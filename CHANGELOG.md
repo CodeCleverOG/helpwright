@@ -4,7 +4,7 @@ Helpwright's CLI, its Dart analyzer helper and its skill share one version. The 
 
 ## Unreleased
 
-## 0.1.0 — unreleased
+## 0.1.0 — 2026-12-11
 
 The first public release, for Flutter apps. All file formats are at version 1.
 

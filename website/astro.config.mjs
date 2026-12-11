@@ -15,12 +15,6 @@ export default defineConfig({
     starlight({
       title: siteConfig.name,
       description: siteConfig.description,
-      logo: {
-        light: './src/assets/mark-light.svg',
-        dark: './src/assets/mark-dark.svg',
-        alt: '',
-        replacesTitle: false,
-      },
       favicon: '/favicon.svg',
       social: repoUrl ? [{ icon: 'github', label: 'GitHub', href: repoUrl }] : [],
       customCss: ['./src/styles/fonts.css', './src/styles/tokens.css', './src/styles/docs.css'],
@@ -48,6 +42,7 @@ export default defineConfig({
       },
       components: {
         Head: './src/components/starlight/Head.astro',
+        SiteTitle: './src/components/starlight/SiteTitle.astro',
         Footer: './src/components/starlight/Footer.astro',
       },
       head: [
