@@ -316,6 +316,18 @@ describe('the version check', () => {
   });
 });
 
+describe('the changelog', () => {
+  it('the website shows CHANGELOG.md as it is (after a change: pnpm sync in website/)', () => {
+    // As website/scripts/sync-from-helpwright.mjs writes it: the title dropped, after its comment.
+    const changelog = read('CHANGELOG.md')
+      .replace(/^# Changelog\s*\n/, '')
+      .trim();
+    const page = read('website/src/content/docs/docs/changelog.md');
+    const shown = page.slice(page.indexOf('-->') + 3).trim();
+    expect(shown, 'run pnpm sync in website/').toBe(changelog);
+  });
+});
+
 describe('the install scripts’ skill options', () => {
   it('accept exactly the agents helpwright skill install knows', () => {
     const agents = Object.keys(HOSTS);

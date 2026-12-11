@@ -12,7 +12,6 @@ export const siteConfig = {
   description:
     'Helpwright turns your app’s code into a complete user manual, writes the FAQs from it, and keeps both up to date when the code changes.',
   version: '0.1.0',
-  stage: 'beta',
   site: 'https://codecleverog.github.io',
   base: '/helpwright',
   repo: 'CodeCleverOG/helpwright',

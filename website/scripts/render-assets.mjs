@@ -79,7 +79,7 @@ ${panelSvg}
 <text x="72" y="368" font-family="${serif}" font-size="58" font-weight="500" letter-spacing="-1" fill="${C.ink}">${esc(best[1])}</text>
 <text x="72" y="436" font-family="${serif}" font-size="40" font-weight="400" fill="${C.muted}">Your user manual and FAQs, kept current.</text>
 <line x1="72" y1="520" x2="722" y2="520" stroke="${C.rule}" stroke-width="1.5"/>
-<text x="72" y="566" font-family="${mono}" font-size="20" fill="${C.muted}">${esc(`${siteConfig.stage[0].toUpperCase()}${siteConfig.stage.slice(1)} · v${siteConfig.version} · Flutter · No API key · Runs 100% local`)}</text>
+<text x="72" y="566" font-family="${mono}" font-size="20" fill="${C.muted}">${esc(`v${siteConfig.version} · Flutter · No API key · Runs 100% local`)}</text>
 </svg>
 `;
 mkdirSync(join(root, 'assets'), { recursive: true });

@@ -36,8 +36,8 @@ const jsonSample = `{
 
 // source: README "How it works" (the 7 steps table)
 const steps = [
-  { name: 'Scan', who: 'Helpwright', cmd: 'helpwright scan', text: 'Builds the app graph: every screen, button, text and path, without running the app and without AI. What it can’t work out is listed as a gap.' },
-  { name: 'Write', who: 'Your agent', text: 'Your agent writes the knowledge base from the app graph. It opens the code only where the graph falls short.' },
+  { name: 'Scan', who: 'Helpwright', cmd: 'helpwright scan', text: 'Builds the app graph: every screen, button, text and path, without running the app and without AI. Same code, same graph. What it can’t work out is listed as a gap.' },
+  { name: 'Write', who: 'Your agent', text: 'Your agent writes the knowledge base from the app graph, with every fact cited. It opens the code only where the graph falls short.' },
   { name: 'Check', who: 'Helpwright', cmd: 'helpwright validate', text: 'Checks every citation, every link, and that nothing users can see is missing.' },
   { name: 'FAQs', who: 'Your agent', text: 'The agent writes the FAQs from the knowledge base.' },
   { name: 'Approve', who: 'You', cmd: 'helpwright approve', text: 'When you ask to export, you read each FAQ and say “approved” in the chat, or approve in your terminal.' },
@@ -47,7 +47,7 @@ const steps = [
 
 // source: README "Trust and privacy" (8 points, shortened)
 const trust = [
-  { t: 'Deterministic scan', d: 'No AI decides what is on a screen. Same code, same graph, byte for byte.' },
+  { t: 'Same code, same graph', d: 'The scan is deterministic: no AI decides what is on a screen, and the same code gives the same graph, byte for byte.' },
   { t: 'Misses are written down', d: 'What Helpwright can’t work out becomes a gap with file and line. Nothing is guessed.' },
   { t: 'Every fact has a source', d: '`helpwright validate` rejects a citation that doesn’t exist or doesn’t match.' },
   { t: 'Coverage is checked', d: 'Validation fails while any screen, task, error or permission the scan found is missing.' },
@@ -68,7 +68,6 @@ const inlineCode = (s: string) =>
       <div class="wrap hero__grid">
         <div class="hero__copy">
           <p class="hero__eyebrow">
-            <span class="pill">{siteConfig.stage[0].toUpperCase() + siteConfig.stage.slice(1)}</span>
             v{siteConfig.version} · Flutter today · React Native, Kotlin and Swift next
           </p>
           <h1 class="hero__title">
@@ -127,7 +126,7 @@ const inlineCode = (s: string) =>
           <Feature title="A manual where every fact has a source." icon="cite">
             Your agent writes the knowledge base from the app graph. Every UI text cites the scan or the exact line of code, and <code>helpwright validate</code> checks them.
           </Feature>
-          <Feature title="Only what changed is rewritten." icon="diff">
+          <Feature title="Only what a change touched is rewritten." icon="diff">
             After a code change, <code>helpwright diff</code> finds the pages and FAQs it touched. Everything else stays word for word, and stays approved.
           </Feature>
         </div>
@@ -180,10 +179,10 @@ const inlineCode = (s: string) =>
       </div>
     </section>
 
-    <!-- source: README "Beta results" (numbers and footnote, exact) and top ("Tested on 19 real Flutter apps") -->
+    <!-- source: README "Test results" (numbers and footnote, exact) and top ("Tested on 19 real Flutter apps") -->
     <section class="section results" aria-labelledby="results-title">
       <div class="wrap">
-        <p class="section__eyebrow">Beta results</p>
+        <p class="section__eyebrow">Test results</p>
         <h2 id="results-title" class="section__title">Tested on real apps, graded by hand against the code.</h2>
         <div class="results__grid">
           <Stat value="19">real Flutter apps tested (11 new to Helpwright)</Stat>
@@ -192,8 +191,8 @@ const inlineCode = (s: string) =>
           <Stat value="Every">user-visible change caught in update tests</Stat>
         </div>
         <p class="results__foot">
-          Prepared questions were written from each app’s code before the run. “Wrong” means the code says otherwise; a few more answers were true but too broad. Beta numbers, November–December 2026; re-measured for each release.{' '}
-          <a href={withBase('/docs/reference/beta-results/')}>Full results →</a>
+          Prepared questions were written from each app’s code before the run. “Wrong” means the code says otherwise; a few more answers were true but too broad. Numbers from tests run in November–December 2026; re-measured for each release.{' '}
+          <a href={withBase('/docs/reference/test-results/')}>Full results →</a>
         </p>
       </div>
     </section>
@@ -257,12 +256,6 @@ const inlineCode = (s: string) =>
     font-size: 0.8125rem;
     color: var(--ink-muted);
     margin: 0 0 1.5rem;
-  }
-  .pill {
-    color: var(--accent);
-    border: 1px solid currentColor;
-    border-radius: 999px;
-    padding: 0.05rem 0.55rem;
   }
   .hero__title {
     font-family: var(--font-display);

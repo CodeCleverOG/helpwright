@@ -12,7 +12,7 @@ and keeps both up to date when the code changes.
 
 <br>
 
-[![Version](https://img.shields.io/badge/version-0.1.0%20beta-A6461A.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.1.0-A6461A.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![No API key](https://img.shields.io/badge/API%20key-not%20needed-brightgreen.svg)](#trust-and-privacy)
 [![No server](https://img.shields.io/badge/no%20server%20·%20no%20telemetry-brightgreen.svg)](#trust-and-privacy)
@@ -26,9 +26,9 @@ and keeps both up to date when the code changes.
 
 <br>
 
-Every app needs a help center, and almost none has a good one. Written by hand, it takes weeks and is out of date by the next release. Written by an AI from scratch, it guesses.
+Every app needs a help center, and almost none has a good one. Written by hand, it takes weeks and is out of date by the next release. Asked alone, your agent writes from whatever it reads, and nothing checks it.
 
-**Helpwright starts from the code.** It maps everything users can see and do in your app into an **app graph**. Your AI agent, following the **Helpwright skill**, turns that graph into a **knowledge base**: a complete user manual, where every fact points to its source. From it, you get:
+**Helpwright starts from the code.** It maps everything users can see and do in your app into an **app graph**, the same way every time and with no AI. Your AI agent, following the **Helpwright skill**, turns that graph into a **knowledge base**: a complete user manual, with every fact cited and checked. From it, you get:
 
 - **The whole manual for your support platform's AI** (Intercom Fin, Freshdesk, Gorgias, HubSpot or any AI tool), as Word and Markdown files, so it answers customers from what your app really does.
 - **The FAQs your users ask**, which you approve, for a **Help screen inside your app** (`faq.json`) and for your support platform.
@@ -36,8 +36,8 @@ Every app needs a help center, and almost none has a good one. Written by hand, 
 When the code changes, Helpwright finds the pages and FAQs the change touched, and only those are rewritten.
 
 <p align="center">
-  <img src=".github/assets/what-helpwright-makes-light.svg#gh-light-mode-only" width="900" alt="Helpwright scans your code; your agent writes the knowledge base, your app's user manual; from it come the manual and the FAQs as files for your support platform, and faq.json for a Help screen in your app">
-  <img src=".github/assets/what-helpwright-makes-dark.svg#gh-dark-mode-only" width="900" alt="Helpwright scans your code; your agent writes the knowledge base, your app's user manual; from it come the manual and the FAQs as files for your support platform, and faq.json for a Help screen in your app">
+  <img src=".github/assets/what-helpwright-makes-light.svg#gh-light-mode-only" width="900" alt="Helpwright scans your code into a deterministic app graph, with no AI; your agent writes the knowledge base, your app's user manual, every fact cited and checked; from it come the manual and the FAQs as files for your support platform, and faq.json for a Help screen in your app; after a code change, only what it touched is rewritten">
+  <img src=".github/assets/what-helpwright-makes-dark.svg#gh-dark-mode-only" width="900" alt="Helpwright scans your code into a deterministic app graph, with no AI; your agent writes the knowledge base, your app's user manual, every fact cited and checked; from it come the manual and the FAQs as files for your support platform, and faq.json for a Help screen in your app; after a code change, only what it touched is rewritten">
 </p>
 
 ```
@@ -46,11 +46,11 @@ When the code changes, Helpwright finds the pages and FAQs the change touched, a
 
 That's the whole interface. Type it in your agent, and Helpwright does what your app needs next.
 
-> **Tested on 19 real Flutter apps.** 98% of the facts we checked by hand were right, and every user-visible change was caught in update tests. [See the results →](#beta-results)
+> **Tested on 19 real Flutter apps.** 98% of the facts we checked by hand were right, and every user-visible change was caught in update tests. [See the results →](#test-results)
 
 <br>
 
-**Contents** · [Get Started](#get-started) · [Why Helpwright](#why-helpwright) · [How it works](#how-it-works) · [The knowledge base](#the-knowledge-base) · [FAQs](#faqs-from-the-knowledge-base) · [Where each file goes](#where-each-file-goes) · [Beta results](#beta-results) · [Trust and privacy](#trust-and-privacy) · [Your agent](#works-with-your-agent) · [Stacks](#one-engine-every-stack) · [What's next](#whats-next) · [Detailed guide](#detailed-guide) · [Troubleshooting](#troubleshooting) · [Questions](#questions) · [Build from source](#build-from-source) · [License](#license)
+**Contents** · [Get Started](#get-started) · [Why Helpwright](#why-helpwright) · [How it works](#how-it-works) · [The knowledge base](#the-knowledge-base) · [FAQs](#faqs-from-the-knowledge-base) · [Where each file goes](#where-each-file-goes) · [Test results](#test-results) · [Trust and privacy](#trust-and-privacy) · [Your agent](#works-with-your-agent) · [Stacks](#one-engine-every-stack) · [What's next](#whats-next) · [Detailed guide](#detailed-guide) · [Troubleshooting](#troubleshooting) · [Questions](#questions) · [Build from source](#build-from-source) · [License](#license)
 
 <br>
 
@@ -96,15 +96,15 @@ After a code change, type `/helpwright` again. Helpwright finds what changed, an
 
 ## Why Helpwright
 
-| | By hand | AI from scratch | **Helpwright** |
+|  | By hand | Your agent alone | **Your agent + Helpwright** |
 |---|---|---|---|
-| **What you get** | Articles to keep up by hand | Text to check line by line | A cited user manual, and FAQs from it, ready for your support platform and your app |
-| **Coverage** | What someone remembered | What the model happened to read | Every screen, task, setting, error and permission, checked |
-| **Accuracy** | Until the next release | Often invented | Every fact cites its source |
-| **Unknowns** | Hidden | Filled in with guesses | Listed, with file and line |
-| **After a change** | Reread everything | Regenerate everything | Only what changed is rewritten |
-| **Who decides** | The writer | Nobody | You approve every FAQ |
-| **Cost** | Weeks of writing | An API bill | The agent you already have |
+| **Starts from** | Memory | The files it opens | A **deterministic** app graph: same code, same graph |
+| **Coverage** | What someone remembers | What it happened to read | Every screen, task, setting, error and permission, or a reason why not |
+| **Unknowns** | Found by users | Not listed | Gaps, with file and line |
+| **Accuracy** | Until the next release | Unchecked | Every citation checked |
+| **After a change** | Reread everything | Start over | Only what the change touched is rewritten |
+| **Review** | The writer | You read it all | Every page and FAQ cites its source, so you can check it; you approve each FAQ |
+| **Cost** | Weeks of writing | Your agent's usage | Your agent's usage; no server, API key or account |
 
 <br>
 
@@ -117,16 +117,16 @@ After a code change, type `/helpwright` again. Helpwright finds what changed, an
             │
             ▼
  ┌─────────────────────┐
- │   helpwright scan   │   the app graph: screens, actions and texts, plus gaps
+ │   helpwright scan   │   a deterministic app graph: screens, actions and texts, plus gaps
  └──────────┬──────────┘   (compiler tools, no AI: same code, same graph)
             ▼
  ┌─────────────────────┐
  │     Your agent      │ ◀──── helpwright diff ◀──── code change
- │ + Helpwright skill  │       (only the pages and FAQs it touched)
+ │ + Helpwright skill  │       (only what it touched is rewritten)
  └──────────┬──────────┘
             ▼
  ╔═════════════════════╗
- ║   KNOWLEDGE BASE    ║   your app's user manual, every fact cited,
+ ║   KNOWLEDGE BASE    ║   your app's user manual, every fact cited and
  ║   .helpwright/kb/   ║   checked by helpwright validate
  ╚══════════╤══════════╝
             │
@@ -149,7 +149,7 @@ After a code change, type `/helpwright` again. Helpwright finds what changed, an
 | Step | What happens |
 |---|---|
 | **1. Scan** | `helpwright scan` maps every screen, button, text and path, without running the app and without AI. Same code, same app graph. What it can't work out is listed as a **gap**, with file and line. |
-| **2. Write** | Your agent writes the knowledge base from the app graph. It opens the code only where the graph falls short. |
+| **2. Write** | Your agent writes the knowledge base from the app graph, with every fact cited. It opens the code only where the graph falls short. |
 | **3. Check** | `helpwright validate` checks every citation, every link, and that nothing users can see is missing. |
 | **4. FAQs** | The agent writes the FAQs from the knowledge base. |
 | **5. Approve and export** | You approve the FAQs, and `helpwright export` writes the files ([details](#4-approve-and-export)). |
@@ -309,7 +309,7 @@ After the app changes and the agent updates the docs, export again, then replace
 
 <br>
 
-## Beta results
+## Test results
 
 We tested Helpwright on **19 real Flutter apps** (15 open source), from a handful of screens to more than a hundred. **11 were new to Helpwright**: we scanned them without opening the code first. All runs used Claude Code with Claude Sonnet, and every result was graded by hand against the code.
 
@@ -324,7 +324,7 @@ We tested Helpwright on **19 real Flutter apps** (15 open source), from a handfu
 | **Scan** | Same code, scanned twice | **Byte-identical**, all 19 apps |
 |  | Full run (scan, knowledge base, FAQs) | 10 to 30 minutes |
 
-<sub>Prepared questions were written from each app's code before the run. "Wrong" means the code says otherwise; a few more answers were true but too broad. Beta numbers, November–December 2026; re-measured for each release.</sub>
+<sub>Prepared questions were written from each app's code before the run. "Wrong" means the code says otherwise; a few more answers were true but too broad. Numbers from tests run in November–December 2026; re-measured for each release.</sub>
 
 <br>
 
@@ -332,7 +332,7 @@ We tested Helpwright on **19 real Flutter apps** (15 open source), from a handfu
 
 A wrong help center is worse than none. Helpwright is built so every answer can be checked.
 
-- **Deterministic scan.** No AI decides what is on a screen. Same code, same app graph, byte for byte.
+- **Same code, same app graph.** The scan is deterministic: no AI decides what is on a screen, and the same code gives the same app graph, byte for byte.
 - **Misses are written down.** Anything Helpwright can't work out becomes a gap with file and line. Nothing is guessed.
 - **Every fact has a source.** `helpwright validate` rejects a citation that doesn't exist or doesn't match.
 - **Coverage is checked.** Validation fails while any screen, task, error or permission the scan found is missing. The agent reads the code for what the scan missed.

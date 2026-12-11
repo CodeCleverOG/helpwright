@@ -1,9 +1,9 @@
 ---
 /** The "How it works" flow (README diagram), redrawn in HTML: scan → agent → KB → FAQs → approve → export, with diff feeding back. */
 const rows = [
-  { box: 'helpwright scan', note: 'the app graph: screens, actions and texts, plus gaps (compiler tools, no AI: same code, same graph)', who: 'Helpwright' },
-  { box: 'Your agent + the Helpwright skill', note: 'writes from the app graph; after a code change, helpwright diff says which pages and FAQs it touched', who: 'Agent', loop: true },
-  { box: 'Knowledge base', note: 'the user manual, every fact cited', who: 'Agent' },
+  { box: 'helpwright scan', note: 'a deterministic app graph: screens, actions and texts, plus gaps (compiler tools, no AI: same code, same graph)', who: 'Helpwright' },
+  { box: 'Your agent + the Helpwright skill', note: 'writes from the app graph; after a code change, only what it touched is rewritten (helpwright diff finds it)', who: 'Agent', loop: true },
+  { box: 'Knowledge base', note: 'the user manual, every fact cited and checked', who: 'Agent' },
   { box: 'FAQs', note: 'the questions users ask', who: 'Agent' },
   { box: 'You approve', note: 'helpwright approve', who: 'You' },
   { box: 'JSON for your app', note: 'helpwright export (plus files for support tools)', who: 'Helpwright' },
@@ -12,7 +12,7 @@ const rows = [
 
 <figure class="fd not-content">
   <figcaption class="sr-only">
-    How Helpwright works: your code goes through helpwright scan, then your agent with the Helpwright skill writes the knowledge base, then the FAQs; you approve them; helpwright export writes JSON for your app. After a code change, helpwright diff tells the agent which pages and FAQs to rewrite.
+    How Helpwright works: your code goes through helpwright scan, which builds a deterministic app graph with no AI; then your agent with the Helpwright skill writes the knowledge base, every fact cited and checked, then the FAQs; you approve them; helpwright export writes JSON for your app. After a code change, only what it touched is rewritten: helpwright diff finds it.
   </figcaption>
   <p class="fd__start">Your code</p>
   <ol class="fd__list" role="list">

@@ -38,5 +38,5 @@
 <text x="72" y="368" font-family="Newsreader 16pt 16pt" font-size="58" font-weight="500" letter-spacing="-1" fill="#1C1A17">lives in your code.</text>
 <text x="72" y="436" font-family="Newsreader 16pt 16pt" font-size="40" font-weight="400" fill="#5F594F">Your user manual and FAQs, kept current.</text>
 <line x1="72" y1="520" x2="722" y2="520" stroke="#E2DCCD" stroke-width="1.5"/>
-<text x="72" y="566" font-family="monospace" font-size="20" fill="#5F594F">Beta · v0.1.0 · Flutter · No API key · Runs 100% local</text>
+<text x="72" y="566" font-family="monospace" font-size="20" fill="#5F594F">v0.1.0 · Flutter · No API key · Runs 100% local</text>
 </svg>

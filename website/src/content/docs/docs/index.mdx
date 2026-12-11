@@ -5,9 +5,9 @@ description: "Helpwright writes your app's help content from its code. A complet
 
 import { LinkCard, CardGrid } from '@astrojs/starlight/components';
 
-Every app needs a help center, and almost none has a good one. Written by hand, it takes weeks and is out of date by the next release. Written by an AI from scratch, it guesses.
+Every app needs a help center, and almost none has a good one. Written by hand, it takes weeks and is out of date by the next release. Asked alone, your agent writes from whatever it reads, and nothing checks it.
 
-**Helpwright starts from the code.** It reads everything users can see and do in your app into an **app graph**. Your AI agent, following the Helpwright skill, turns that graph into a **knowledge base**, a complete user manual where every fact points to its source. From the knowledge base, it writes the **FAQs** your users ask. You approve them, and Helpwright exports them for your app.
+**Helpwright starts from the code.** It reads everything users can see and do in your app into an **app graph**, the same way every time and with no AI. Your AI agent, following the Helpwright skill, turns that graph into a **knowledge base**, a complete user manual with every fact cited and checked. From the knowledge base, it writes the **FAQs** your users ask. You approve them, and Helpwright exports them for your app.
 
 When the code changes, Helpwright finds the pages and FAQs the change touched, and only those are rewritten.
 
@@ -17,7 +17,7 @@ When the code changes, Helpwright finds the pages and FAQs the change touched, a
 
 That's the whole interface. Type it in your agent, and Helpwright does what your app needs next.
 
-**Supported today: Flutter**, with Claude Code, Cursor or Codex. React Native, Kotlin and Swift are next, then React and Next.js. Helpwright is in beta.
+**Supported today: Flutter**, with Claude Code, Cursor or Codex. React Native, Kotlin and Swift are next, then React and Next.js.
 
 <CardGrid>
   <LinkCard title="Quickstart" description="Install, add the skill, type /helpwright. About 10 to 30 minutes for the first run." href="getting-started/quickstart/" />
@@ -26,14 +26,15 @@ That's the whole interface. Type it in your agent, and Helpwright does what your
 
 ## Why Helpwright
 
-|  | By hand | AI from scratch | **Helpwright** |
+|  | By hand | Your agent alone | **Your agent + Helpwright** |
 |---|---|---|---|
-| **Coverage** | What someone remembered | What the model happened to read | Every screen, task, setting, error and permission, checked |
-| **Accuracy** | Until the next release | Often invented | Every fact cites its source |
-| **Unknowns** | Hidden | Filled in with guesses | Listed, with file and line |
-| **After a change** | Reread everything | Regenerate everything | Only what changed is rewritten |
-| **Who decides** | The writer | Nobody | You approve every FAQ |
-| **Cost** | Weeks of writing | An API bill | The agent you already have |
+| **Starts from** | Memory | The files it opens | A **deterministic** app graph: same code, same graph |
+| **Coverage** | What someone remembers | What it happened to read | Every screen, task, setting, error and permission, or a reason why not |
+| **Unknowns** | Found by users | Not listed | Gaps, with file and line |
+| **Accuracy** | Until the next release | Unchecked | Every citation checked |
+| **After a change** | Reread everything | Start over | Only what the change touched is rewritten |
+| **Review** | The writer | You read it all | Every page and FAQ cites its source, so you can check it; you approve each FAQ |
+| **Cost** | Weeks of writing | Your agent's usage | Your agent's usage; no server, API key or account |
 
 ## Who it's for
 

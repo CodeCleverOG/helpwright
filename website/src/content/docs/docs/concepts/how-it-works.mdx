@@ -20,7 +20,7 @@ Three parties share the work, and each does what it is good at:
 | Step | What happens |
 |---|---|
 | **1. Scan** | `helpwright scan` builds the app graph: every screen, button, text and path, without running the app and without AI. Same code, same graph. What it can't work out is listed as a **gap**, with file and line. |
-| **2. Write** | Your agent writes the knowledge base from the app graph. It opens the code only where the graph falls short. |
+| **2. Write** | Your agent writes the knowledge base from the app graph, with every fact cited. It opens the code only where the graph falls short. |
 | **3. Check** | `helpwright validate` checks every citation, every link, and that nothing users can see is missing. |
 | **4. FAQs** | The agent writes the FAQs from the knowledge base. |
 | **5. Approve** | When you ask to export, the agent asks you to approve. You read each FAQ and say "approved" in the chat, or approve in your terminal. |

@@ -12,7 +12,7 @@ Docs users can trust: every fact cites the code or the app graph, unknowns are w
 
 ### Validated
 
-<!-- What the code already does (0.1.0 beta). -->
+<!-- What the code already does (0.1.0). -->
 
 - ✓ Deterministic scan of Flutter apps into the app graph and gaps (`helpwright scan`), byte-identical on the same code — existing
 - ✓ Dart helper that reads code with Dart's analyzer and answers the Code Query API in NCM over JSON-RPC — existing
@@ -25,7 +25,7 @@ Docs users can trust: every fact cites the code or the app graph, unknowns are w
 - ✓ Change detection that lists only the docs a code change touched (`helpwright diff`) — existing
 - ✓ Export as `faq.json`, Markdown and Word (`helpwright export`) — existing
 - ✓ Single-binary release builds for macOS, Linux and Windows with one-line installers — existing
-- ✓ Public website (Astro + Starlight) with docs, roadmap and beta results — existing
+- ✓ Public website (Astro + Starlight) with docs, roadmap and test results — existing
 
 ### Active
 
@@ -50,8 +50,8 @@ Docs users can trust: every fact cites the code or the app graph, unknowns are w
 
 ## Context
 
-- Version 0.1.0 beta. The CLI, core, the Dart helper and the skill share one version.
-- Tested on 19 real Flutter apps in the beta (see the README's "Beta results").
+- Version 0.1.0. The CLI, core, the Dart helper and the skill share one version.
+- Tested on 19 real Flutter apps (see the README's "Test results").
 - Codebase map: `.planning/codebase/` (stack, architecture, structure, conventions, testing, integrations, concerns). The concerns list holds the hardening work deferred until after the release.
 - Contributor docs already exist: `README.md`, `ARCHITECTURE.md`, `profiles/README.md`, `fixtures/README.md`, `CONTRIBUTING.md`, `CLAUDE.md`.
 - Today the only workflows are the release build on a version tag (`release.yml`) and the website deploy (`pages.yml`); nothing runs on pull requests.
