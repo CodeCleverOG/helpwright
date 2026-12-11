@@ -91,7 +91,7 @@ export default defineConfig({
             'docs/reference/helpwright-folder',
             'docs/reference/export-formats',
             'docs/reference/stacks',
-            'docs/reference/beta-results',
+            'docs/reference/test-results',
           ],
         },
         {
