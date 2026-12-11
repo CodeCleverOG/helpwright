@@ -87,11 +87,17 @@ Plans:
   3. The website is reachable at its GitHub Pages address, and the install commands and links on it point at working locations.
   4. Pushing the `v0.1.0` tag publishes a release with the archives for all five platforms and `SHA256SUMS`, and the one-line install command on macOS, Linux and Windows installs it, so `helpwright --version` prints `helpwright 0.1.0`.
   5. `gh attestation verify` succeeds on an archive downloaded from that release, which proves Phase 2's attestations end to end.
-  6. "Beta" is no longer a product label: 0.1.0 is a normal release, the website banner says Helpwright 0.1 is new (Flutter only for now, expect changes) with a link to report issues, and "Beta results" is "Test results" everywhere (the README section, the website page at `docs/reference/test-results` with its sidebar entry and links, and the social preview image). Code comments about the private beta's file format stay.
+  6. "Beta" is no longer a product label: 0.1.0 is a normal release, and the social preview image's label drops "Beta". "Beta results" is "Test results" everywhere (the README section and the website page at `docs/reference/test-results` with its sidebar entry and links). Code comments about the private beta's file format stay.
   7. The "Why Helpwright" section (the README and the website's docs home page) is reviewed before launch: each claim is accurate and backed by the test results or the design (what it adds over a coding agent alone: every screen covered with gaps listed, facts checked against the code, repeatable output, `helpwright diff` for updates, a person approving every answer), the comparison is with a coding agent alone (no separate limits line for now, by the maintainer; Flutter-only stays visible in the badges and "Supported today"), and the README and the website say the same thing.
   8. Helpwright's edge over a coding agent alone is stated where readers meet it, not only in "Why Helpwright": the diagrams, the README's opening and "How it works", and the website's home and docs home name the specific advantage at each step. For example, the first diagram's scan box (`.github/assets/what-helpwright-makes-{light,dark}.svg`, now "the app graph and gaps, no AI") says "a deterministic app graph and gaps, no AI"; the agent step says it writes from checked facts; the diff step says only what a change touched is rewritten. Each wording stays short, true and consistent between the README, the website and the SVG descriptions and alt texts.
 
-**Plans**: TBD
+**Plans**: 4 plans
+
+Plans:
+- [ ] 04-01-PLAN.md — "beta" dropped as a label on the website: the site config and its readers, footers, llms.txt, the docs home, and the social image re-rendered (wave 1)
+- [ ] 04-02-PLAN.md — "Test results" everywhere (the website page, its sidebar entry and links, the README section and badge), and `CHANGELOG.md` reset to one undated 0.1.0 section with its website copy and a test that keeps the copy current (wave 2)
+- [ ] 04-03-PLAN.md — the "Why Helpwright" table and opening line in the README and the docs home, "deterministic" bold once, and the edge at each step in the first diagram (light and dark), its alt texts and both How it works pages (wave 3)
+- [ ] 04-04-PLAN.md — the launch checklist, the Releasing pointer and the project notes, local checks of the branch, then the maintainer's checkpoints: Pages, the merge, the About box, the rule on `main`, the dated changelog, the `v0.1.0` tag, the attestation and the three-system install (wave 4, not autonomous)
 
 ## Progress
 
@@ -103,4 +109,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. CI on pull requests | 3/3 | Complete    | 2026-12-11 |
 | 2. Release trust | 3/3 | Complete    | 2026-12-11 |
 | 3. Contributor workflow | 1/1 | Complete    | 2026-12-11 |
-| 4. Public launch | 0/TBD | Not started | - |
+| 4. Public launch | 0/4 | Planned | - |

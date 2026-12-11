@@ -512,37 +512,47 @@ Then fix the four inbound links and the sidebar slug (Item 1), run `pnpm assets`
 | A6 | A failed tag run is fixed by re-running failed jobs (transient) or by moving the tag / bumping the patch (code) | Item 5 | Only affects the recovery advice |
 | A7 | `releases/latest` ignores pre-releases (set by Phase 2 research) | Item 5 | Not used by this phase's steps; 0.1.0 is stable |
 
-## Open Questions
+## Open Questions (RESOLVED)
+
+All eight are settled: by the maintainer's decisions after research (D-14 to D-20 in 04-CONTEXT.md) or by a plan task.
 
 1. **The social image has no "Beta results" text.**
    - Known: the label line is `Beta · v0.1.0 · Flutter ...` (`og.svg:41`); the criterion 6 text says "Beta results" is "Test results" in the image.
    - Recommendation: change the label line as in Item 2 and say in the plan that the criterion is met by removing "Beta". Optionally upload `og.png` to GitHub's social preview (maintainer).
+   - RESOLVED by D-20: the label line drops "Beta"; the image has no "Beta results" text to rename (Plan 01).
 
 2. **The new scan wording does not fit its 200 px box.**
    - Known: 230 px of text, 200 px box; D-12 forbids added lines or boxes. Measured in Item 4.
    - Recommendation: widen the first column and shift the rest (tested). The alternative is "a deterministic app graph, no AI" (175 px, fits), which drops "and gaps" from D-13. Ask the maintainer only if the widening is rejected.
+   - RESOLVED by D-15: "a deterministic app graph, no AI"; it fits, so nothing is widened (Plan 03 Task 2).
 
 3. **"rewrites only what it touched" has `helpwright diff` as its subject in the diagram.**
    - Known: `diff` lists; the agent rewrites. The SVG lines read "After a code change, / helpwright diff / ...".
    - Recommendation: in the SVG use "only what it touched is rewritten" (174 px, fits), and use "rewrites only what it touched" where the subject is the update step or the agent (README step 6, website step 7). The words are the same; the sentence stays true.
+   - RESOLVED by D-18: the diagram says "only what it touched is rewritten" (Plan 03 Task 2).
 
 4. **The opening paragraph still compares with "an AI from scratch".**
    - Known: `README.md:29` and `docs/index.mdx:8` end "Written by an AI from scratch, it guesses."; D-07 moves the comparison to "your agent alone"; the "guesses" claim is not tested.
    - Recommendation: reword to what is tested, e.g. "An agent that reads the code on its own has nothing that checks what it writes." Confirm with the maintainer when the plan is reviewed.
+   - RESOLVED by D-17: "Asked alone, your agent writes from whatever it reads, and nothing checks it." in the README and the docs home (Plan 03 Task 1).
 
 5. **"Who it's for" exists twice in the README.**
    - Known: `README.md:164` is a bold "Who it's for" for the knowledge base (6 bullets). The website's section (4 bullets, `index.mdx:38`) is for Helpwright as a whole.
    - Recommendation: add the website's four bullets as `## Who it's for` after "Why Helpwright", add it to the contents line, and rename the bold label at line 164 to "Who reads it". Same text on both surfaces.
+   - RESOLVED by D-19: "Who it's for" stays as it is; nothing is added or renamed.
 
 6. **Do the results apply to 0.1.0?**
    - Known: the numbers are from November-December 2026 runs; the rename and export changes came later.
    - Recommendation: keep "re-measured for each release" and the dates; do not add the word "release" to the figures.
+   - RESOLVED by Plan 02 Tasks 1 and 2: the renamed results page and the README keep "re-measured for each release" and the dates ("Numbers from tests run in November–December 2026").
 
 7. **Changelog date placeholder.**
    - Recommendation: `## 0.1.0 — unreleased` on the branch (the workflow refuses it), then a one-commit PR on tag day.
+   - RESOLVED by Plan 02 Task 3 (the `## 0.1.0 — unreleased` heading) and Plan 04 Task 3 (the maintainer dates it in a small pull request before the tag).
 
 8. **"Deterministic is bold once".**
    - Recommendation: once per surface, in the explaining spot (Item 4). Confirm at plan review.
+   - RESOLVED by D-14: bold once per surface and explained once ("same code, same graph"), plain words elsewhere; the bold one is in the table (Plan 03 Task 1).
 
 ## Environment Availability
 
