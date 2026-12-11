@@ -36,8 +36,8 @@ const jsonSample = `{
 
 // source: README "How it works" (the 7 steps table)
 const steps = [
-  { name: 'Scan', who: 'Helpwright', cmd: 'helpwright scan', text: 'Builds the app graph: every screen, button, text and path, without running the app and without AI. What it can’t work out is listed as a gap.' },
-  { name: 'Write', who: 'Your agent', text: 'Your agent writes the knowledge base from the app graph. It opens the code only where the graph falls short.' },
+  { name: 'Scan', who: 'Helpwright', cmd: 'helpwright scan', text: 'Builds the app graph: every screen, button, text and path, without running the app and without AI. Same code, same graph. What it can’t work out is listed as a gap.' },
+  { name: 'Write', who: 'Your agent', text: 'Your agent writes the knowledge base from the app graph, with every fact cited. It opens the code only where the graph falls short.' },
   { name: 'Check', who: 'Helpwright', cmd: 'helpwright validate', text: 'Checks every citation, every link, and that nothing users can see is missing.' },
   { name: 'FAQs', who: 'Your agent', text: 'The agent writes the FAQs from the knowledge base.' },
   { name: 'Approve', who: 'You', cmd: 'helpwright approve', text: 'When you ask to export, you read each FAQ and say “approved” in the chat, or approve in your terminal.' },
@@ -126,7 +126,7 @@ const inlineCode = (s: string) =>
           <Feature title="A manual where every fact has a source." icon="cite">
             Your agent writes the knowledge base from the app graph. Every UI text cites the scan or the exact line of code, and <code>helpwright validate</code> checks them.
           </Feature>
-          <Feature title="Only what changed is rewritten." icon="diff">
+          <Feature title="Only what a change touched is rewritten." icon="diff">
             After a code change, <code>helpwright diff</code> finds the pages and FAQs it touched. Everything else stays word for word, and stays approved.
           </Feature>
         </div>

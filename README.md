@@ -36,8 +36,8 @@ Every app needs a help center, and almost none has a good one. Written by hand, 
 When the code changes, Helpwright finds the pages and FAQs the change touched, and only those are rewritten.
 
 <p align="center">
-  <img src=".github/assets/what-helpwright-makes-light.svg#gh-light-mode-only" width="900" alt="Helpwright scans your code; your agent writes the knowledge base, your app's user manual; from it come the manual and the FAQs as files for your support platform, and faq.json for a Help screen in your app">
-  <img src=".github/assets/what-helpwright-makes-dark.svg#gh-dark-mode-only" width="900" alt="Helpwright scans your code; your agent writes the knowledge base, your app's user manual; from it come the manual and the FAQs as files for your support platform, and faq.json for a Help screen in your app">
+  <img src=".github/assets/what-helpwright-makes-light.svg#gh-light-mode-only" width="900" alt="Helpwright scans your code into a deterministic app graph, with no AI; your agent writes the knowledge base, your app's user manual, every fact cited and checked; from it come the manual and the FAQs as files for your support platform, and faq.json for a Help screen in your app; after a code change, only what it touched is rewritten">
+  <img src=".github/assets/what-helpwright-makes-dark.svg#gh-dark-mode-only" width="900" alt="Helpwright scans your code into a deterministic app graph, with no AI; your agent writes the knowledge base, your app's user manual, every fact cited and checked; from it come the manual and the FAQs as files for your support platform, and faq.json for a Help screen in your app; after a code change, only what it touched is rewritten">
 </p>
 
 ```
@@ -117,16 +117,16 @@ After a code change, type `/helpwright` again. Helpwright finds what changed, an
             │
             ▼
  ┌─────────────────────┐
- │   helpwright scan   │   the app graph: screens, actions and texts, plus gaps
+ │   helpwright scan   │   a deterministic app graph: screens, actions and texts, plus gaps
  └──────────┬──────────┘   (compiler tools, no AI: same code, same graph)
             ▼
  ┌─────────────────────┐
  │     Your agent      │ ◀──── helpwright diff ◀──── code change
- │ + Helpwright skill  │       (only the pages and FAQs it touched)
+ │ + Helpwright skill  │       (only what it touched is rewritten)
  └──────────┬──────────┘
             ▼
  ╔═════════════════════╗
- ║   KNOWLEDGE BASE    ║   your app's user manual, every fact cited,
+ ║   KNOWLEDGE BASE    ║   your app's user manual, every fact cited and
  ║   .helpwright/kb/   ║   checked by helpwright validate
  ╚══════════╤══════════╝
             │
@@ -149,7 +149,7 @@ After a code change, type `/helpwright` again. Helpwright finds what changed, an
 | Step | What happens |
 |---|---|
 | **1. Scan** | `helpwright scan` maps every screen, button, text and path, without running the app and without AI. Same code, same app graph. What it can't work out is listed as a **gap**, with file and line. |
-| **2. Write** | Your agent writes the knowledge base from the app graph. It opens the code only where the graph falls short. |
+| **2. Write** | Your agent writes the knowledge base from the app graph, with every fact cited. It opens the code only where the graph falls short. |
 | **3. Check** | `helpwright validate` checks every citation, every link, and that nothing users can see is missing. |
 | **4. FAQs** | The agent writes the FAQs from the knowledge base. |
 | **5. Approve and export** | You approve the FAQs, and `helpwright export` writes the files ([details](#4-approve-and-export)). |
