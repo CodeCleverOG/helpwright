@@ -1,0 +1,805 @@
+{
+  "entries": [
+    "screen.build",
+    "screen.home"
+  ],
+  "roots": [
+    "screen.about",
+    "screen.address_input",
+    "screen.apk_picker",
+    "screen.changelog",
+    "screen.custom_color",
+    "screen.debug",
+    "screen.device_details",
+    "screen.discovery_debug",
+    "screen.favorites",
+    "screen.file_info",
+    "screen.http_logs",
+    "screen.language",
+    "screen.network_interfaces",
+    "screen.no_permission",
+    "screen.progress",
+    "screen.receive",
+    "screen.receive_history",
+    "screen.receive_options",
+    "screen.security_debug",
+    "screen.selected_files",
+    "screen.send",
+    "screen.send_mode_help",
+    "screen.troubleshoot",
+    "screen.verify",
+    "screen.web_share",
+    "screen.whats_new"
+  ],
+  "screens": [
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.about"
+        }
+      ],
+      "screen": "screen.about"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.add",
+              "to": "screen.add_file_title"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.add_file_title"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.address_input"
+        }
+      ],
+      "screen": "screen.address_input"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.apk_picker"
+        }
+      ],
+      "screen": "screen.apk_picker"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.build"
+        }
+      ],
+      "screen": "screen.build"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_11",
+              "to": "screen.open_file"
+            },
+            {
+              "action": "action.open_file.general_open",
+              "to": "screen.cannot_open_file"
+            }
+          ],
+          "start": "screen.home"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_7",
+              "to": "screen.open_file"
+            },
+            {
+              "action": "action.open_file.general_open",
+              "to": "screen.cannot_open_file"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.cannot_open_file"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_11",
+              "to": "screen.open_file"
+            },
+            {
+              "action": "action.open_file.general_open",
+              "to": "screen.cannot_open_file_title"
+            }
+          ],
+          "start": "screen.home"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_7",
+              "to": "screen.open_file"
+            },
+            {
+              "action": "action.open_file.general_open",
+              "to": "screen.cannot_open_file_title"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.cannot_open_file_title"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.changelog"
+        }
+      ],
+      "screen": "screen.changelog"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.add",
+              "to": "screen.custom_bottom"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.custom_bottom"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.custom_color"
+        }
+      ],
+      "screen": "screen.custom_color"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.debug"
+        }
+      ],
+      "screen": "screen.debug"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.device_details"
+        }
+      ],
+      "screen": "screen.device_details"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.button_7",
+              "to": "screen.device_model"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.device_model"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.discovery_debug"
+        }
+      ],
+      "screen": "screen.discovery_debug"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.button_7",
+              "to": "screen.discovery_timeout"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.discovery_timeout"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_14",
+              "to": "screen.encryption_disabled_notice"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.encryption_disabled_notice"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_14",
+              "to": "screen.encryption_disabled_notice_title"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.encryption_disabled_notice_title"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.address_input.button",
+              "to": "screen.error"
+            }
+          ],
+          "start": "screen.address_input"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.favorites.button",
+              "to": "screen.error"
+            }
+          ],
+          "start": "screen.favorites"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.progress.button",
+              "to": "screen.error"
+            }
+          ],
+          "start": "screen.progress"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.send.button_2",
+              "to": "screen.error"
+            }
+          ],
+          "start": "screen.send"
+        }
+      ],
+      "screen": "screen.error"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.device_details.favorite",
+              "to": "screen.favorite_delete"
+            }
+          ],
+          "start": "screen.device_details"
+        }
+      ],
+      "screen": "screen.favorite_delete"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.device_details.favorite",
+              "to": "screen.favorite_edit"
+            }
+          ],
+          "start": "screen.device_details"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.favorites.add_favorite",
+              "to": "screen.favorite_edit"
+            }
+          ],
+          "start": "screen.favorites"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.favorites.show_device_dialog",
+              "to": "screen.favorite_edit"
+            }
+          ],
+          "start": "screen.favorites"
+        }
+      ],
+      "screen": "screen.favorite_edit"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.favorites"
+        }
+      ],
+      "screen": "screen.favorites"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.file_info"
+        }
+      ],
+      "screen": "screen.file_info"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.receive_options.button_3",
+              "to": "screen.file_name_input"
+            }
+          ],
+          "start": "screen.receive_options"
+        }
+      ],
+      "screen": "screen.file_name_input"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.receive_history.delete_history",
+              "to": "screen.history_clear"
+            }
+          ],
+          "start": "screen.receive_history"
+        }
+      ],
+      "screen": "screen.history_clear"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.home"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.device_details.device_details_http_channels",
+              "to": "screen.http_channels"
+            }
+          ],
+          "start": "screen.device_details"
+        }
+      ],
+      "screen": "screen.http_channels"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.http_logs"
+        }
+      ],
+      "screen": "screen.http_logs"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.language"
+        }
+      ],
+      "screen": "screen.language"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.selected_files.button",
+              "to": "screen.message_input"
+            }
+          ],
+          "start": "screen.selected_files"
+        }
+      ],
+      "screen": "screen.message_input"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.button_7",
+              "to": "screen.multicast_group"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.multicast_group"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.button_6",
+              "to": "screen.network_alias"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.network_alias"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.network_interfaces"
+        }
+      ],
+      "screen": "screen.network_interfaces"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.button_7",
+              "to": "screen.network_port"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.network_port"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.no_permission"
+        }
+      ],
+      "screen": "screen.no_permission"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.troubleshoot.fix_button",
+              "to": "screen.not_available_on_platform"
+            }
+          ],
+          "start": "screen.troubleshoot"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.troubleshoot.open_firewall",
+              "to": "screen.not_available_on_platform"
+            }
+          ],
+          "start": "screen.troubleshoot"
+        }
+      ],
+      "screen": "screen.not_available_on_platform"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_11",
+              "to": "screen.open_file"
+            }
+          ],
+          "start": "screen.home"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_7",
+              "to": "screen.open_file"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.open_file"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_7",
+              "to": "screen.pin"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.pin"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.progress"
+        }
+      ],
+      "screen": "screen.progress"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.web_share.button_2",
+              "to": "screen.qr"
+            }
+          ],
+          "start": "screen.web_share"
+        }
+      ],
+      "screen": "screen.qr"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.receive_options.button_2",
+              "to": "screen.quick_actions"
+            }
+          ],
+          "start": "screen.receive_options"
+        }
+      ],
+      "screen": "screen.quick_actions"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_6",
+              "to": "screen.quick_save_from_favorites_notice"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.quick_save_from_favorites_notice"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_6",
+              "to": "screen.quick_save_from_favorites_notice_title"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.quick_save_from_favorites_notice_title"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_5",
+              "to": "screen.quick_save_notice"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.quick_save_notice"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.toggle_5",
+              "to": "screen.quick_save_notice_title"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.quick_save_notice_title"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.receive"
+        }
+      ],
+      "screen": "screen.receive"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.receive_history"
+        }
+      ],
+      "screen": "screen.receive_history"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.receive_options"
+        }
+      ],
+      "screen": "screen.receive_options"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.security_debug"
+        }
+      ],
+      "screen": "screen.security_debug"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.selected_files"
+        }
+      ],
+      "screen": "screen.selected_files"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.send"
+        }
+      ],
+      "screen": "screen.send"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.send_mode_help"
+        }
+      ],
+      "screen": "screen.send_mode_help"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.troubleshoot"
+        }
+      ],
+      "screen": "screen.troubleshoot"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.verify"
+        }
+      ],
+      "screen": "screen.verify"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.verify.icons",
+              "to": "screen.verify_icons"
+            }
+          ],
+          "start": "screen.verify"
+        }
+      ],
+      "screen": "screen.verify_icons"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.verify.verify_page_text",
+              "to": "screen.verify_verify_page_text"
+            }
+          ],
+          "start": "screen.verify"
+        }
+      ],
+      "screen": "screen.verify_verify_page_text"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.web_share"
+        }
+      ],
+      "screen": "screen.web_share"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.whats_new"
+        }
+      ],
+      "screen": "screen.whats_new"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.web_share.button_3",
+              "to": "screen.zoom"
+            }
+          ],
+          "start": "screen.web_share"
+        }
+      ],
+      "screen": "screen.zoom"
+    }
+  ]
+}

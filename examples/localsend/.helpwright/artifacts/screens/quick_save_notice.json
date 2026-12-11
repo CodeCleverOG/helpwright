@@ -1,0 +1,49 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "37671e81",
+      "text": "b6414a43"
+    },
+    "id": "screen.quick_save_notice",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/quick_save_notice.dart",
+      "line": 7,
+      "symbol": "QuickSaveNotice"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.quickSaveNotice.title"
+      },
+      {
+        "text": "string.dialogs.quickSaveNotice.content",
+        "when": [
+          "condition.opaque.quick_save_notice_7ae6ae1b"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "sheet"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "fd7adb2a",
+      "text": "5e10c412"
+    },
+    "id": "action.quick_save_notice.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/quick_save_notice.dart",
+      "line": 32,
+      "symbol": "QuickSaveNotice.build"
+    }
+  }
+]

@@ -1,0 +1,336 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "6819595e",
+      "text": "16fb63a1"
+    },
+    "id": "screen.send",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/send_page.dart",
+      "line": 25,
+      "symbol": "SendPage"
+    },
+    "texts": [
+      {
+        "text": "string.lit.https",
+        "when": [
+          "condition.opaque.send_e05e837b",
+          "condition.opaque.send_eeb49fee",
+          "condition.opaque.send_fac9f82b"
+        ]
+      },
+      {
+        "text": "string.lit.http",
+        "when": [
+          "condition.opaque.send_8071f283",
+          "condition.opaque.send_e05e837b",
+          "condition.opaque.send_eeb49fee"
+        ]
+      },
+      {
+        "text": "string.lit.webrtc",
+        "when": [
+          "condition.opaque.send_4559f5ff",
+          "condition.opaque.send_e05e837b"
+        ]
+      },
+      {
+        "text": "string.sendPage.calculatingChecksum",
+        "when": [
+          "condition.opaque.send_78dd5abb",
+          "condition.opaque.send_96706327",
+          "condition.opaque.send_c68f9c88",
+          "condition.opaque.send_e05e837b"
+        ]
+      },
+      {
+        "text": "string.sendPage.waiting",
+        "when": [
+          "condition.opaque.send_78dd5abb",
+          "condition.opaque.send_7bf3d429",
+          "condition.opaque.send_c68f9c88",
+          "condition.opaque.send_e05e837b"
+        ]
+      },
+      {
+        "text": "string.sendPage.rejected",
+        "when": [
+          "condition.opaque.send_1e4dba19",
+          "condition.opaque.send_c64f392e",
+          "condition.opaque.send_c68f9c88",
+          "condition.opaque.send_e05e837b"
+        ]
+      },
+      {
+        "text": "string.sendPage.tooManyAttempts",
+        "when": [
+          "condition.opaque.send_5d746c02",
+          "condition.opaque.send_7b22e83f",
+          "condition.opaque.send_c64f392e",
+          "condition.opaque.send_c68f9c88",
+          "condition.opaque.send_e05e837b"
+        ]
+      },
+      {
+        "text": "string.sendPage.busy",
+        "when": [
+          "condition.opaque.send_5d746c02",
+          "condition.opaque.send_954b1ae4",
+          "condition.opaque.send_c64f392e",
+          "condition.opaque.send_c68f9c88",
+          "condition.opaque.send_c829f83c",
+          "condition.opaque.send_e05e837b"
+        ]
+      },
+      {
+        "text": "string.general.error",
+        "when": [
+          "condition.opaque.send_384d741c",
+          "condition.opaque.send_5d746c02",
+          "condition.opaque.send_954b1ae4",
+          "condition.opaque.send_c64f392e",
+          "condition.opaque.send_c68f9c88",
+          "condition.opaque.send_ddbb2a2b",
+          "condition.opaque.send_e05e837b"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "461bb1c8",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.send.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/list_tile/device_list_tile.dart",
+      "line": 34,
+      "symbol": "DeviceListTile.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "6c2bbbf8",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.send.button_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/send_page.dart",
+      "line": 167,
+      "symbol": "_SendPageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.send_a28a28f5",
+          "condition.opaque.send_b5222348",
+          "condition.opaque.send_b5222348_2",
+          "condition.opaque.send_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.send_a91ddd4b",
+          "condition.opaque.send_b5222348",
+          "condition.opaque.send_b5222348_2",
+          "condition.opaque.send_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.send_a28a28f5",
+          "condition.opaque.send_b5222348",
+          "condition.opaque.send_b5222348_2",
+          "condition.opaque.send_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.send_a91ddd4b",
+          "condition.opaque.send_b5222348",
+          "condition.opaque.send_b5222348_2",
+          "condition.opaque.send_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.send_b5222348",
+          "condition.opaque.send_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.send_a28a28f5",
+          "condition.opaque.send_b5222348",
+          "condition.opaque.send_b5222348_2",
+          "condition.opaque.send_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.send_a91ddd4b",
+          "condition.opaque.send_b5222348",
+          "condition.opaque.send_b5222348_2",
+          "condition.opaque.send_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.send_b5222348",
+          "condition.opaque.send_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_SendPageState._myDevice",
+        "when": [
+          "condition.opaque.send_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_SendPageState._targetDevice",
+        "when": [
+          "condition.opaque.send_e3dd8c49"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "0afa0ec3",
+      "text": "e2c10ba6"
+    },
+    "icon": "close",
+    "id": "action.send.general_cancel",
+    "kind": "action",
+    "label": "string.general.cancel",
+    "label_variants": [
+      {
+        "label": "string.general.cancel",
+        "when": [
+          "condition.opaque.send_71ce8ff4"
+        ]
+      },
+      {
+        "label": "string.general.close",
+        "when": [
+          "condition.opaque.send_63ce490f"
+        ]
+      }
+    ],
+    "reaches": [
+      {
+        "file": "lib/pages/send_page.dart",
+        "line": 63,
+        "symbol": "_SendPageState._cancel"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 53,
+        "symbol": "FileTransferNotifier.removeSession"
+      },
+      {
+        "file": "lib/provider/http_provider.dart",
+        "line": 33,
+        "symbol": "HttpClientCollection.pinnedTo"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 767,
+        "symbol": "SendNotifier.cancelSession"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 790,
+        "symbol": "SendNotifier._notifyReceiverCancel"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 823,
+        "symbol": "SendNotifier._cancelRunningRequests"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 839,
+        "symbol": "SendNotifier.closeSession"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 894,
+        "symbol": "provider/network/send_provider#$unnamed.removeSession"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/send_page.dart",
+      "line": 167,
+      "symbol": "_SendPageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "6482eedc",
+      "text": "7fd792e1"
+    },
+    "icon": "verified_user",
+    "id": "action.send.verify_page_title",
+    "kind": "action",
+    "label": "string.verifyPage.title",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/send_page.dart",
+      "line": 142,
+      "symbol": "_SendPageState.build"
+    }
+  }
+]

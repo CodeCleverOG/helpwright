@@ -1,0 +1,78 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "37e6ed13",
+      "text": "77452f1a"
+    },
+    "id": "screen.language",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/language_page.dart",
+      "line": 8,
+      "symbol": "LanguagePage"
+    },
+    "title": "string.settingsTab.general.language",
+    "type": "page"
+  },
+  {
+    "element": "list_item",
+    "hash": {
+      "meaning": "a1489587",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.language.list_item",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/gen/strings.g.dart",
+        "line": 1001,
+        "symbol": "LocaleSettings.setLocale"
+      },
+      {
+        "file": "lib/gen/strings.g.dart",
+        "line": 1005,
+        "symbol": "LocaleSettings.useDeviceLocale"
+      },
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 335,
+        "symbol": "PersistenceService.setLocale"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 119,
+        "symbol": "SettingsService.setLocale"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.list_item",
+      "file": "lib/pages/language_page.dart",
+      "line": 19,
+      "symbol": "LanguagePage.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 337,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Map.remove"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "2eb55c49",
+      "text": "6085bf67"
+    },
+    "id": "screen.address_input",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/address_input_dialog.dart",
+      "line": 35,
+      "symbol": "AddressInputDialog"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.addressInput.hashtag"
+      },
+      {
+        "text": "string.dialogs.addressInput.ip"
+      },
+      {
+        "text": "string.lit.example_123",
+        "when": [
+          "condition.opaque.address_input_0095f63c"
+        ]
+      },
+      {
+        "text": "string.lit.ip_ipprefix_input",
+        "when": [
+          "condition.opaque.address_input_0095f63c",
+          "condition.opaque.address_input_440773df"
+        ]
+      },
+      {
+        "text": "string.lit.ip",
+        "when": [
+          "condition.opaque.address_input_0095f63c",
+          "condition.opaque.address_input_87d419da"
+        ]
+      },
+      {
+        "text": "string.lit.ipprefix_input",
+        "when": [
+          "condition.opaque.address_input_0095f63c",
+          "condition.opaque.address_input_87d419da"
+        ]
+      },
+      {
+        "text": "string.lit.example_ipprefix_123",
+        "when": [
+          "condition.opaque.address_input_1687efad",
+          "condition.opaque.address_input_1c136ae3"
+        ]
+      },
+      {
+        "text": "string.general.error",
+        "when": [
+          "condition.opaque.address_input_6e692621"
+        ]
+      }
+    ],
+    "title": "string.dialogs.addressInput.title",
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "93a4e77f",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.address_input.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/address_input_dialog.dart",
+      "line": 223,
+      "symbol": "_AddressInputDialogState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "091b4c31",
+      "text": "5288c726"
+    },
+    "id": "action.address_input.general_cancel",
+    "kind": "action",
+    "label": "string.general.cancel",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/address_input_dialog.dart",
+      "line": 242,
+      "symbol": "_AddressInputDialogState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "_AddressInputDialogState._error",
+        "when": [
+          "condition.opaque.address_input_614afc30",
+          "condition.opaque.address_input_75263fe9"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_AddressInputDialogState._fetching",
+        "when": [
+          "condition.opaque.address_input_614afc30",
+          "condition.opaque.address_input_75263fe9"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_AddressInputDialogState._fetching",
+        "when": [
+          "condition.opaque.address_input_75263fe9"
+        ]
+      },
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.address_input_75263fe9",
+          "condition.opaque.address_input_ced81e98"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "091b4c31",
+      "text": "acf72758"
+    },
+    "id": "action.address_input.general_confirm",
+    "kind": "action",
+    "label": "string.general.confirm",
+    "reaches": [
+      {
+        "file": "lib/widget/dialogs/address_input_dialog.dart",
+        "line": 49,
+        "symbol": "_AddressInputDialogState._submit"
+      }
+    ],
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/address_input_dialog.dart",
+      "line": 246,
+      "symbol": "_AddressInputDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9748a71f",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.address_input.submit",
+    "input_type": "number",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/widget/dialogs/address_input_dialog.dart",
+      "line": 153,
+      "symbol": "_AddressInputDialogState.build"
+    }
+  }
+]

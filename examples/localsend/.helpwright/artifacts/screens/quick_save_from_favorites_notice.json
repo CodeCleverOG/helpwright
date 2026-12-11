@@ -1,0 +1,43 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "a1cd4823",
+      "text": "1e3f9bb4"
+    },
+    "id": "screen.quick_save_from_favorites_notice",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/quick_save_from_favorites_notice.dart",
+      "line": 7,
+      "symbol": "QuickSaveFromFavoritesNotice"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.quickSaveFromFavoritesNotice.title"
+      }
+    ],
+    "title": null,
+    "type": "sheet"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "19318f1b",
+      "text": "5e10c412"
+    },
+    "id": "action.quick_save_from_favorites_notice.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/quick_save_from_favorites_notice.dart",
+      "line": 32,
+      "symbol": "QuickSaveFromFavoritesNotice.build"
+    }
+  }
+]

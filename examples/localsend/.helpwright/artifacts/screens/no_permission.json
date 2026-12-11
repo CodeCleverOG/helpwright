@@ -1,0 +1,49 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "517cef71",
+      "text": "a34a25f1"
+    },
+    "id": "screen.no_permission",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/no_permission_dialog.dart",
+      "line": 5,
+      "symbol": "NoPermissionDialog"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.noPermission.content"
+      }
+    ],
+    "title": "string.dialogs.noPermission.title",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "7d0bc320",
+      "text": "5e10c412"
+    },
+    "id": "action.no_permission.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/no_permission_dialog.dart",
+      "line": 14,
+      "symbol": "NoPermissionDialog.build"
+    }
+  }
+]

@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "commit": "44f48f18a5503c43873570ff489d27ff1983e198",
+  "app_version": "1.19.0",
+  "docs_revision": 1,
+  "faqs": {
+    "faq.accept_files_automatically": {
+      "file": "468dafe6",
+      "facts": [
+        {"ref":"string.settingsTab.receive.quickSave","meaning":"8d14e068","text":"b926b3e0"},
+        {"ref":"string.settingsTab.receive.quickSaveFromFavorites","meaning":"b0a05391","text":"99c0bb81"},
+        {"ref":"string.settingsTab.receive.title","meaning":"6320a529","text":"f2949c60"},
+        {"ref":"string.settingsTab.title","meaning":"8b7d4d80","text":"a0b1ef5c"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.add_a_favorite_device": {
+      "file": "dc39c54d",
+      "facts": [
+        {"ref":"action.device_details.favorite","meaning":"227d6b5a","text":"3dd3c24f"},
+        {"ref":"action.favorite_edit.delete","meaning":"1f0e3852","text":"30a6c4b9"},
+        {"ref":"action.favorite_edit.general_confirm","meaning":"8414edf7","text":"acf72758"},
+        {"ref":"action.favorites.add_favorite","meaning":"089958c9","text":"90485e61"},
+        {"ref":"string.dialogs.favoriteEditDialog.ip","meaning":"96ff6ad8","text":"b1533e0e"},
+        {"ref":"string.dialogs.favoriteEditDialog.name","meaning":"a1f7b9a4","text":"09024f72"},
+        {"ref":"string.dialogs.favoriteEditDialog.port","meaning":"98547623","text":"9ad75d47"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/model/persistence/favorite_device.mapper.dart#FavoriteDeviceCopyWith.call",
+        "lib/pages/device_details_page.dart#_DeviceDetailsPageState._toggleFavorite",
+        "lib/pages/device_details_page.dart#_DeviceDetailsPageState.build",
+        "lib/widget/dialogs/favorite_dialog.dart#_FavoritesDialogState._showDeviceDialog",
+        "lib/widget/dialogs/favorite_dialog.dart#_FavoritesDialogState.build",
+        "lib/widget/dialogs/favorite_edit_dialog.dart#_FavoriteEditDialogState.build"
+      ]
+    },
+    "faq.auto_accept_link_requests": {
+      "file": "edaf361f",
+      "facts": [
+        {"ref":"string.settingsTab.send.createChecksums","meaning":"00672441","text":"4903fbb7"},
+        {"ref":"string.settingsTab.send.shareViaLinkAutoAccept","meaning":"cfec326b","text":"4062eb63"},
+        {"ref":"string.settingsTab.send.title","meaning":"c8470d6c","text":"d216e164"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.auto_finish_and_history": {
+      "file": "c9419955",
+      "facts": [
+        {"ref":"string.settingsTab.receive.autoFinish","meaning":"a864f358","text":"e51b14b5"},
+        {"ref":"string.settingsTab.receive.saveToHistory","meaning":"fc1de5dc","text":"13bc22fb"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.browser_certificate_warning": {
+      "file": "a07012a4",
+      "facts": [
+        {"ref":"string.webSharePage.encryption","meaning":"2ddce470","text":"49b0558e"},
+        {"ref":"string.webSharePage.encryptionHint","meaning":"6ef8ad4c","text":"5270bd54"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.cannot_add_favorite": {
+      "file": "1393cc36",
+      "facts": [
+        {"ref":"action.favorite_edit.general_confirm","meaning":"8414edf7","text":"acf72758"},
+        {"ref":"string.dialogs.favoriteEditDialog.invalidPort","meaning":"7883456a","text":"3ba5e72c"},
+        {"ref":"string.general.error","meaning":"aafb1c8d","text":"63f7f0c0"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/model/persistence/favorite_device.mapper.dart#FavoriteDeviceCopyWith.call",
+        "lib/widget/dialogs/favorite_edit_dialog.dart#_FavoriteEditDialogState.build"
+      ]
+    },
+    "faq.cannot_open_file": {
+      "file": "63c7b8c8",
+      "facts": [
+        {"ref":"action.cannot_open_file_title.general_close","meaning":"088fc5e4","text":"5e10c412"},
+        {"ref":"screen.cannot_open_file_title","meaning":"7e9c51fd","text":"e93877d9"},
+        {"ref":"string.dialogs.cannotOpenFile.content","meaning":"b9a5bf98","text":"fe4176bf"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/widget/dialogs/cannot_open_file_dialog.dart#CannotOpenFileDialog.open"
+      ]
+    },
+    "faq.change_device_name": {
+      "file": "06672778",
+      "facts": [
+        {"ref":"screen.network_alias","meaning":"d165510a","text":"12b4f524"},
+        {"ref":"string.settingsTab.network.alias","meaning":"eee56c73","text":"09024f72"},
+        {"ref":"string.settingsTab.network.generateRandomAlias","meaning":"2818eaad","text":"60f0c849"},
+        {"ref":"string.settingsTab.network.needRestart","meaning":"00665fb7","text":"2a032594"},
+        {"ref":"string.settingsTab.network.server","meaning":"81a0c157","text":"9291beb1"},
+        {"ref":"string.settingsTab.network.useSystemName","meaning":"2777a28e","text":"4167c090"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/widget/dialogs/text_field_with_actions.dart#_TextFieldWithActionsState.build"
+      ]
+    },
+    "faq.change_language": {
+      "file": "e9cd651a",
+      "facts": [
+        {"ref":"string.settingsTab.general.language","meaning":"eed61eb4","text":"6bebebf2"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.change_save_folder": {
+      "file": "9c70996f",
+      "facts": [
+        {"ref":"string.settingsTab.receive.destination","meaning":"86480b87","text":"34dbf93b"},
+        {"ref":"string.settingsTab.receive.downloads","meaning":"6f6ca847","text":"4e6ab275"},
+        {"ref":"string.settingsTab.receive.saveToGallery","meaning":"03a1282b","text":"f990176f"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.keep_on_top_or_start_with_computer": {
+      "file": "b74e3bdf",
+      "facts": [
+        {"ref":"string.settingsTab.general.alwaysOnTop","meaning":"6c8f15b4","text":"d83b1628"},
+        {"ref":"string.settingsTab.general.alwaysOnTopUnavailable","meaning":"ddc1dffd","text":"7fc77b76"},
+        {"ref":"string.settingsTab.general.launchAtStartup","meaning":"75b1dd43","text":"b691ad07"},
+        {"ref":"string.settingsTab.general.launchMinimized","meaning":"da8571e5","text":"1a13209a"},
+        {"ref":"string.settingsTab.general.minimizeToTray","meaning":"cf4af226","text":"78bf3e74"},
+        {"ref":"string.settingsTab.general.showInContextMenu","meaning":"ac776156","text":"62373eac"},
+        {"ref":"string.settingsTab.general.softwareRendering","meaning":"b1a323be","text":"f22cad5e"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.no_nearby_devices": {
+      "file": "014c6690",
+      "facts": [
+        {"ref":"string.sendTab.nearbyDevices","meaning":"6ac607cf","text":"107685cb"},
+        {"ref":"string.troubleshootPage.firewall.openFirewall","meaning":"4aa73d7f","text":"9b5d3bd3"},
+        {"ref":"string.troubleshootPage.fixButton","meaning":"97f4bea6","text":"0e089526"},
+        {"ref":"string.troubleshootPage.title","meaning":"07fff37b","text":"c2c86c4c"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.open_a_received_file": {
+      "file": "91600de8",
+      "facts": [
+        {"ref":"action.history_clear.delete","meaning":"0c8c0ee8","text":"30a6c4b9"},
+        {"ref":"action.receive_history.delete_history","meaning":"8ac7b0c9","text":"af05ff18"},
+        {"ref":"action.receive_history.open_folder","meaning":"c6f3b3ef","text":"f264906d"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/pages/receive_history_page.dart#ReceiveHistoryPage.build",
+        "lib/util/native/channel/android_channel.dart#getDownloadsDirectoryAndroid",
+        "lib/util/native/channel/android_channel.dart#openContentUri",
+        "lib/util/native/directories.dart#getDefaultDestinationDirectory",
+        "lib/util/native/open_folder.dart#_showInFileManager",
+        "lib/util/native/open_folder.dart#openFolder",
+        "lib/util/native/platform_check.dart#checkPlatform",
+        "lib/widget/dialogs/history_clear_dialog.dart#HistoryClearDialog.build"
+      ]
+    },
+    "faq.others_cannot_send_to_me": {
+      "file": "08aaa8b4",
+      "facts": [
+        {"ref":"string.general.offline","meaning":"4a844c96","text":"bd517561"},
+        {"ref":"string.settingsTab.general.minimizeToTray","meaning":"cf4af226","text":"78bf3e74"},
+        {"ref":"string.settingsTab.network.server","meaning":"81a0c157","text":"9291beb1"},
+        {"ref":"string.settingsTab.receive.requirePin","meaning":"6da0870e","text":"001ccecb"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.port_encryption_multicast": {
+      "file": "30453656",
+      "facts": [
+        {"ref":"screen.encryption_disabled_notice_title","meaning":"7e9c51fd","text":"63f6353b"},
+        {"ref":"string.dialogs.encryptionDisabledNotice.content","meaning":"dd41edad","text":"50f5a864"},
+        {"ref":"string.settingsTab.network.discoveryTimeout","meaning":"f264c926","text":"50a08ed1"},
+        {"ref":"string.settingsTab.network.encryption","meaning":"e39dc0ac","text":"49b0558e"},
+        {"ref":"string.settingsTab.network.multicastGroup","meaning":"574824e3","text":"14a439de"},
+        {"ref":"string.settingsTab.network.port","meaning":"bc9ec888","text":"9ad75d47"},
+        {"ref":"string.settingsTab.network.portWarning","meaning":"7894315e","text":"e82ecf5f"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/widget/dialogs/encryption_disabled_notice.dart#EncryptionDisabledNotice.open"
+      ]
+    },
+    "faq.receive_a_file": {
+      "file": "ddb353dd",
+      "facts": [
+        {"ref":"action.progress.exit","meaning":"d60e61c9","text":"5881362b"},
+        {"ref":"action.receive.accept","meaning":"308a4748","text":"53d783e4"},
+        {"ref":"action.receive.decline","meaning":"fd6802a0","text":"d5207f05"},
+        {"ref":"action.receive.receive_options_page_title","meaning":"d098cdcc","text":"15a50ad9"},
+        {"ref":"action.receive.verify_page_title","meaning":"7b087d38","text":"7fd792e1"},
+        {"ref":"string.general.offline","meaning":"4a844c96","text":"bd517561"},
+        {"ref":"string.receiveTab.title","meaning":"ed86ca40","text":"f2949c60"},
+        {"ref":"string.settingsTab.receive.destination","meaning":"86480b87","text":"34dbf93b"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/model/state/server/server_state.mapper.dart#ServerStateCopyWith.call",
+        "lib/pages/progress_page.dart#_ProgressPageState._askCancelConfirmation",
+        "lib/pages/progress_page.dart#_ProgressPageState._exit",
+        "lib/pages/progress_page.dart#_ProgressPageState.build",
+        "lib/pages/receive_page.dart#_ReceivePageState.build",
+        "lib/provider/file_transfer_provider.dart#FileTransferNotifier.removeSession",
+        "lib/provider/http_provider.dart#HttpClientCollection.pinnedTo",
+        "lib/provider/network/send_provider.dart#SendNotifier._cancelRunningRequests",
+        "lib/provider/network/send_provider.dart#SendNotifier._notifyReceiverCancel",
+        "lib/provider/network/send_provider.dart#SendNotifier.cancelSession",
+        "lib/provider/network/send_provider.dart#SendNotifier.closeSession",
+        "lib/provider/network/server/controller/receive_controller.dart#ReceiveController.cancelSession",
+        "lib/provider/network/server/controller/receive_controller.dart#ReceiveController.closeSession",
+        "lib/provider/network/server/server_provider.dart#ServerService.cancelSession",
+        "lib/provider/network/server/server_provider.dart#ServerService.closeSession"
+      ]
+    },
+    "faq.receive_files_from_a_browser": {
+      "file": "f8a10899",
+      "facts": [
+        {"ref":"action.home.receive_tab_link","meaning":"69c3aa57","text":"f5f01947"},
+        {"ref":"string.receiveTab.title","meaning":"ed86ca40","text":"f2949c60"},
+        {"ref":"string.webSharePage.autoAccept","meaning":"2e9b216a","text":"223d424b"},
+        {"ref":"string.webSharePage.requirePin","meaning":"1b2a7581","text":"001ccecb"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/pages/home_page.dart#_HomePageState.build"
+      ]
+    },
+    "faq.require_a_pin": {
+      "file": "f3291376",
+      "facts": [
+        {"ref":"action.pin.general_confirm","meaning":"d0f0ffe5","text":"acf72758"},
+        {"ref":"screen.pin","meaning":"6e90a77b","text":"4ec05012"},
+        {"ref":"string.settingsTab.receive.requirePin","meaning":"6da0870e","text":"001ccecb"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/widget/dialogs/pin_dialog.dart#PinDialog",
+        "lib/widget/dialogs/pin_dialog.dart#_PinDialogState.build"
+      ]
+    },
+    "faq.send_a_file_to_another_device": {
+      "file": "8694e02e",
+      "facts": [
+        {"ref":"action.home.add","meaning":"ec256782","text":"90485e61"},
+        {"ref":"action.pin.general_confirm","meaning":"d0f0ffe5","text":"acf72758"},
+        {"ref":"action.progress.exit","meaning":"d60e61c9","text":"5881362b"},
+        {"ref":"screen.pin","meaning":"6e90a77b","text":"4ec05012"},
+        {"ref":"string.sendPage.waiting","meaning":"42e6a5d9","text":"1f1b65e5"},
+        {"ref":"string.sendTab.nearbyDevices","meaning":"6ac607cf","text":"107685cb"},
+        {"ref":"string.sendTab.picker.file","meaning":"611e3a85","text":"0c4e340a"},
+        {"ref":"string.sendTab.picker.folder","meaning":"15ac6b06","text":"4c83a447"},
+        {"ref":"string.sendTab.picker.media","meaning":"426618b5","text":"51e51038"},
+        {"ref":"string.sendTab.selection.title","meaning":"e8b40dbb","text":"87d11da2"},
+        {"ref":"string.sendTab.title","meaning":"8bce772e","text":"d216e164"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/model/state/server/server_state.mapper.dart#ServerStateCopyWith.call",
+        "lib/pages/home_page.dart#_HomePageState.build",
+        "lib/pages/progress_page.dart#_ProgressPageState._askCancelConfirmation",
+        "lib/pages/progress_page.dart#_ProgressPageState._exit",
+        "lib/pages/progress_page.dart#_ProgressPageState.build",
+        "lib/provider/file_transfer_provider.dart#FileTransferNotifier.removeSession",
+        "lib/provider/http_provider.dart#HttpClientCollection.pinnedTo",
+        "lib/provider/network/send_provider.dart#SendNotifier._cancelRunningRequests",
+        "lib/provider/network/send_provider.dart#SendNotifier._notifyReceiverCancel",
+        "lib/provider/network/send_provider.dart#SendNotifier.cancelSession",
+        "lib/provider/network/send_provider.dart#SendNotifier.closeSession",
+        "lib/provider/network/server/controller/receive_controller.dart#ReceiveController.cancelSession",
+        "lib/provider/network/server/controller/receive_controller.dart#ReceiveController.closeSession",
+        "lib/provider/network/server/server_provider.dart#ServerService.cancelSession",
+        "lib/provider/network/server/server_provider.dart#ServerService.closeSession",
+        "lib/util/native/platform_check.dart#checkPlatform",
+        "lib/util/native/platform_check.dart#checkPlatformIsDesktop",
+        "lib/widget/dialogs/add_file_dialog.dart#AddFileDialog.open",
+        "lib/widget/dialogs/pin_dialog.dart#PinDialog",
+        "lib/widget/dialogs/pin_dialog.dart#_PinDialogState.build"
+      ]
+    },
+    "faq.send_a_text_or_link": {
+      "file": "b73a85af",
+      "facts": [
+        {"ref":"action.message_input.general_confirm","meaning":"059138a6","text":"acf72758"},
+        {"ref":"screen.message_input","meaning":"d165510a","text":"955a4a2b"},
+        {"ref":"string.general.noItemInClipboard","meaning":"959704c1","text":"ea819eb3"},
+        {"ref":"string.receivePage.subTitleLink","meaning":"8361a528","text":"98677604"},
+        {"ref":"string.receivePage.subTitleMessage","meaning":"cf2873cd","text":"524ec512"},
+        {"ref":"string.sendTab.nearbyDevices","meaning":"6ac607cf","text":"107685cb"},
+        {"ref":"string.sendTab.picker.clipboard","meaning":"6dfd7b75","text":"97c3dfe2"},
+        {"ref":"string.sendTab.picker.text","meaning":"61c69a73","text":"39157720"},
+        {"ref":"string.sendTab.title","meaning":"8bce772e","text":"d216e164"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/widget/dialogs/message_input_dialog.dart#MessageInputDialog",
+        "lib/widget/dialogs/message_input_dialog.dart#_MessageInputDialogState.build"
+      ]
+    },
+    "faq.send_modes_difference": {
+      "file": "ae40d319",
+      "facts": [
+        {"ref":"screen.send_mode_help","meaning":"4fcf8930","text":"4b6b0dae"},
+        {"ref":"string.sendTab.sendModeHelp","meaning":"809df170","text":"25396992"},
+        {"ref":"string.sendTab.sendModes.link","meaning":"72c890a8","text":"3d0cfe48"},
+        {"ref":"string.sendTab.sendModes.multiple","meaning":"24024f91","text":"5e2b52c5"},
+        {"ref":"string.sendTab.sendModes.single","meaning":"9cd6dc39","text":"1943ac46"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/widget/dialogs/send_mode_help_dialog.dart#SendModeHelpDialog"
+      ]
+    },
+    "faq.send_to_device_not_in_list": {
+      "file": "856c0db8",
+      "facts": [
+        {"ref":"action.address_input.general_confirm","meaning":"091b4c31","text":"acf72758"},
+        {"ref":"screen.address_input","meaning":"2eb55c49","text":"6085bf67"},
+        {"ref":"string.dialogs.addressInput.hashtag","meaning":"e76ec6a5","text":"054cc1e1"},
+        {"ref":"string.dialogs.addressInput.ip","meaning":"c352f95f","text":"b1533e0e"},
+        {"ref":"string.dialogs.addressInput.recentlyUsed","meaning":"87071ea3","text":"5c36a8db"},
+        {"ref":"string.sendTab.manualSending","meaning":"acc6a7a3","text":"908c6d70"},
+        {"ref":"string.sendTab.title","meaning":"8bce772e","text":"d216e164"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/widget/dialogs/address_input_dialog.dart#AddressInputDialog",
+        "lib/widget/dialogs/address_input_dialog.dart#_AddressInputDialogState._submit",
+        "lib/widget/dialogs/address_input_dialog.dart#_AddressInputDialogState.build"
+      ]
+    },
+    "faq.share_files_by_link": {
+      "file": "5af893aa",
+      "facts": [
+        {"ref":"screen.qr","meaning":"4fe1b20e","text":"7fd55dd9"},
+        {"ref":"screen.web_share","meaning":"9466cf76","text":"663e121c"},
+        {"ref":"string.sendTab.sendModes.link","meaning":"72c890a8","text":"3d0cfe48"},
+        {"ref":"string.webSharePage.autoAccept","meaning":"2e9b216a","text":"223d424b"},
+        {"ref":"string.webSharePage.openLink","meaning":"361875f9","text":"49342bc4"},
+        {"ref":"string.webSharePage.requests","meaning":"7cb9bd00","text":"36876363"},
+        {"ref":"string.webSharePage.requirePin","meaning":"1b2a7581","text":"001ccecb"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/pages/web_share_page.dart#WebSharePage",
+        "lib/widget/dialogs/qr_dialog.dart#QrDialog"
+      ]
+    },
+    "faq.start_stop_restart_server": {
+      "file": "92d2ac26",
+      "facts": [
+        {"ref":"string.general.offline","meaning":"4a844c96","text":"bd517561"},
+        {"ref":"string.settingsTab.network.needRestart","meaning":"00665fb7","text":"2a032594"},
+        {"ref":"string.settingsTab.network.server","meaning":"81a0c157","text":"9291beb1"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.switch_to_dark_mode": {
+      "file": "9cf05723",
+      "facts": [
+        {"ref":"action.custom_color.general_confirm","meaning":"267897bb","text":"acf72758"},
+        {"ref":"screen.custom_color","meaning":"37e6ed13","text":"98c01428"},
+        {"ref":"string.settingsTab.general.animations","meaning":"e989384a","text":"15dfff34"},
+        {"ref":"string.settingsTab.general.brightness","meaning":"9b00744b","text":"0c837a2f"},
+        {"ref":"string.settingsTab.general.brightnessOptions.dark","meaning":"75eec245","text":"00ee5852"},
+        {"ref":"string.settingsTab.general.brightnessOptions.light","meaning":"ea0103ec","text":"250844e7"},
+        {"ref":"string.settingsTab.general.brightnessOptions.system","meaning":"99bed115","text":"d6d250e2"},
+        {"ref":"string.settingsTab.general.color","meaning":"7357c31c","text":"8dca3557"},
+        {"ref":"string.settingsTab.general.colorOptions.oled","meaning":"73fd5c64","text":"ab4f1b77"},
+        {"ref":"string.settingsTab.general.title","meaning":"bbcb1599","text":"b8fb21c6"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/widget/dialogs/custom_color_dialog.dart#CustomColorDialog",
+        "lib/widget/dialogs/custom_color_dialog.dart#_CustomColorDialogState.build"
+      ]
+    },
+    "faq.why_android_storage_permission": {
+      "file": "6c4b7275",
+      "facts": [
+        {"ref":"action.no_permission.general_close","meaning":"7d0bc320","text":"5e10c412"},
+        {"ref":"screen.no_permission","meaning":"517cef71","text":"a34a25f1"},
+        {"ref":"string.dialogs.noPermission.content","meaning":"8c209bc7","text":"dbd8a7eb"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/widget/dialogs/no_permission_dialog.dart#NoPermissionDialog",
+        "lib/widget/dialogs/no_permission_dialog.dart#NoPermissionDialog.build"
+      ]
+    },
+    "faq.why_local_network_permission": {
+      "file": "b9c66ad0",
+      "facts": [
+        {"ref":"string.dialogs.localNetworkUnauthorized.gotoSettings","meaning":"726567a5","text":"a0b1ef5c"},
+        {"ref":"string.dialogs.localNetworkUnauthorized.title","meaning":"12259f75","text":"09d5afbf"},
+        {"ref":"string.lit.the_app_uses_the_local_network_to_find_and_connect_to_nearby_devices","meaning":"7ea0d5c0","text":"8cc3df6b"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.why_location_permission": {
+      "file": "19a87b28",
+      "facts": [
+        {"ref":"string.lit.the_app_requires_the_local_ip_to_communicate","meaning":"7ea0d5c0","text":"4a3647bc"}
+      ],
+      "code": [],
+      "code_deps": []
+    },
+    "faq.why_photo_access": {
+      "file": "24df5c66",
+      "facts": [
+        {"ref":"screen.no_permission","meaning":"517cef71","text":"a34a25f1"},
+        {"ref":"string.lit.the_app_needs_photo_library_access_so_that_the_user_can_select_photos_to_share","meaning":"7ea0d5c0","text":"18a2abad"},
+        {"ref":"string.lit.the_app_saves_received_media_to_the_photo_library","meaning":"7ea0d5c0","text":"d0286a93"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/widget/dialogs/no_permission_dialog.dart#NoPermissionDialog"
+      ]
+    }
+  },
+  "fingerprints": {
+    "lib/model/persistence/favorite_device.mapper.dart#FavoriteDeviceCopyWith.call": "429e509acc29fc8e",
+    "lib/model/state/server/server_state.mapper.dart#ServerStateCopyWith.call": "9b647a008e8d8fe4",
+    "lib/pages/device_details_page.dart#_DeviceDetailsPageState._toggleFavorite": "f0c972f03701841e",
+    "lib/pages/device_details_page.dart#_DeviceDetailsPageState.build": "3903be56bc134afd",
+    "lib/pages/home_page.dart#_HomePageState.build": "b1ac4aa0862d5234",
+    "lib/pages/progress_page.dart#_ProgressPageState._askCancelConfirmation": "f6ee7f58930ad314",
+    "lib/pages/progress_page.dart#_ProgressPageState._exit": "285e8e90e319a67e",
+    "lib/pages/progress_page.dart#_ProgressPageState.build": "af3728fdf21a43c6",
+    "lib/pages/receive_history_page.dart#ReceiveHistoryPage.build": "6e8552ae1ad6c5bb",
+    "lib/pages/receive_page.dart#_ReceivePageState.build": "2cf1e410dcd3d26b",
+    "lib/pages/web_share_page.dart#WebSharePage": "1feba671b78a45fb",
+    "lib/provider/file_transfer_provider.dart#FileTransferNotifier.removeSession": "b391890b9fd0a5fe",
+    "lib/provider/http_provider.dart#HttpClientCollection.pinnedTo": "08b26003ac68e48c",
+    "lib/provider/network/send_provider.dart#SendNotifier._cancelRunningRequests": "fa1b12dd9b87b107",
+    "lib/provider/network/send_provider.dart#SendNotifier._notifyReceiverCancel": "f1c2d0da9940ecf4",
+    "lib/provider/network/send_provider.dart#SendNotifier.cancelSession": "c3163e0205315b6f",
+    "lib/provider/network/send_provider.dart#SendNotifier.closeSession": "664ea886f95ead85",
+    "lib/provider/network/server/controller/receive_controller.dart#ReceiveController.cancelSession": "246aac59d9c97629",
+    "lib/provider/network/server/controller/receive_controller.dart#ReceiveController.closeSession": "31044281e687bc90",
+    "lib/provider/network/server/server_provider.dart#ServerService.cancelSession": "1e0459ca6c6022d6",
+    "lib/provider/network/server/server_provider.dart#ServerService.closeSession": "7d90a14240aa6899",
+    "lib/util/native/channel/android_channel.dart#getDownloadsDirectoryAndroid": "0375490afa5a65b0",
+    "lib/util/native/channel/android_channel.dart#openContentUri": "9dcb6b164692d964",
+    "lib/util/native/directories.dart#getDefaultDestinationDirectory": "5f07e708cf80db9b",
+    "lib/util/native/open_folder.dart#_showInFileManager": "1fed0bff052869f1",
+    "lib/util/native/open_folder.dart#openFolder": "98531d0c028e9d69",
+    "lib/util/native/platform_check.dart#checkPlatform": "cdf60c7d71898b12",
+    "lib/util/native/platform_check.dart#checkPlatformIsDesktop": "17e2f5a262760859",
+    "lib/widget/dialogs/add_file_dialog.dart#AddFileDialog.open": "097a0da3c2f7c75e",
+    "lib/widget/dialogs/address_input_dialog.dart#AddressInputDialog": "0078e63f536b3846",
+    "lib/widget/dialogs/address_input_dialog.dart#_AddressInputDialogState._submit": "fc95cfde4c2c7f38",
+    "lib/widget/dialogs/address_input_dialog.dart#_AddressInputDialogState.build": "96faa6a1b9dc2499",
+    "lib/widget/dialogs/cannot_open_file_dialog.dart#CannotOpenFileDialog.open": "96e985fb4bec6cf2",
+    "lib/widget/dialogs/custom_color_dialog.dart#CustomColorDialog": "c49b32f01f0b0e73",
+    "lib/widget/dialogs/custom_color_dialog.dart#_CustomColorDialogState.build": "30da66a8818cb82e",
+    "lib/widget/dialogs/encryption_disabled_notice.dart#EncryptionDisabledNotice.open": "b0699c9aeb646b8c",
+    "lib/widget/dialogs/favorite_dialog.dart#_FavoritesDialogState._showDeviceDialog": "d0ee1941a8dbb266",
+    "lib/widget/dialogs/favorite_dialog.dart#_FavoritesDialogState.build": "84b23eb06831f6e8",
+    "lib/widget/dialogs/favorite_edit_dialog.dart#_FavoriteEditDialogState.build": "420c7ca8bc3fbca5",
+    "lib/widget/dialogs/history_clear_dialog.dart#HistoryClearDialog.build": "3a9b6a1263ac659a",
+    "lib/widget/dialogs/message_input_dialog.dart#MessageInputDialog": "e5530ebf67b428f3",
+    "lib/widget/dialogs/message_input_dialog.dart#_MessageInputDialogState.build": "8663545eef09c8c2",
+    "lib/widget/dialogs/no_permission_dialog.dart#NoPermissionDialog": "6838eb5bee8710f4",
+    "lib/widget/dialogs/no_permission_dialog.dart#NoPermissionDialog.build": "96822dfdaaf8135d",
+    "lib/widget/dialogs/pin_dialog.dart#PinDialog": "23b02c203d6354fb",
+    "lib/widget/dialogs/pin_dialog.dart#_PinDialogState.build": "7fb1456e2a8c5e96",
+    "lib/widget/dialogs/qr_dialog.dart#QrDialog": "cf1c587c28523f30",
+    "lib/widget/dialogs/send_mode_help_dialog.dart#SendModeHelpDialog": "f37c53ea2884f9e0",
+    "lib/widget/dialogs/text_field_with_actions.dart#_TextFieldWithActionsState.build": "1212b52d683ec89e"
+  }
+}

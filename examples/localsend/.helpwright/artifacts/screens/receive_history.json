@@ -1,0 +1,174 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "6993d067",
+      "text": "353fba36"
+    },
+    "id": "screen.receive_history",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/receive_history_page.dart",
+      "line": 45,
+      "symbol": "ReceiveHistoryPage"
+    },
+    "texts": [
+      {
+        "text": "string.receiveHistoryPage.empty",
+        "when": [
+          "condition.opaque.receive_history_5b8a780f",
+          "condition.opaque.receive_history_8c35eab6",
+          "condition.opaque.receive_history_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.value_value_senderalias",
+        "when": [
+          "condition.opaque.receive_history_41000478_2",
+          "condition.opaque.receive_history_8c35eab6",
+          "condition.opaque.receive_history_a3240eac"
+        ]
+      }
+    ],
+    "title": "string.receiveHistoryPage.title",
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "491c75ab",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.receive_history.button",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/gen/strings_en.g.dart",
+        "line": 1539,
+        "symbol": "Translations$dialogs$cannotOpenFile$en.content"
+      },
+      {
+        "file": "lib/pages/receive_history_page.dart",
+        "line": 48,
+        "symbol": "ReceiveHistoryPage._openFile"
+      },
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 67,
+        "symbol": "openContentUri"
+      },
+      {
+        "file": "lib/util/native/open_file.dart",
+        "line": 10,
+        "symbol": "openFile"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/widget/dialogs/cannot_open_file_dialog.dart",
+        "line": 12,
+        "symbol": "CannotOpenFileDialog.open"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_history_page.dart",
+      "line": 71,
+      "symbol": "ReceiveHistoryPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "8ac7b0c9",
+      "text": "af05ff18"
+    },
+    "icon": "delete",
+    "id": "action.receive_history.delete_history",
+    "kind": "action",
+    "label": "string.receiveHistoryPage.deleteHistory",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_history_page.dart",
+      "line": 71,
+      "symbol": "ReceiveHistoryPage.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "c6f3b3ef",
+      "text": "f264906d"
+    },
+    "icon": "folder",
+    "id": "action.receive_history.open_folder",
+    "kind": "action",
+    "label": "string.receiveHistoryPage.openFolder",
+    "reaches": [
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 43,
+        "symbol": "getDownloadsDirectoryAndroid"
+      },
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 67,
+        "symbol": "openContentUri"
+      },
+      {
+        "file": "lib/util/native/directories.dart",
+        "line": 7,
+        "symbol": "getDefaultDestinationDirectory"
+      },
+      {
+        "file": "lib/util/native/open_folder.dart",
+        "line": 12,
+        "symbol": "openFolder"
+      },
+      {
+        "file": "lib/util/native/open_folder.dart",
+        "line": 46,
+        "symbol": "_showInFileManager"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_history_page.dart",
+      "line": 71,
+      "symbol": "ReceiveHistoryPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "effect",
+        "reason": "native_code",
+        "symbol": "flutter#MethodChannel.invokeMethod"
+      }
+    ]
+  }
+]

@@ -1,0 +1,3469 @@
+[
+  {
+    "entry": true,
+    "hash": {
+      "meaning": "e81b067d",
+      "text": "20f03b99"
+    },
+    "id": "screen.home",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/home_page.dart",
+      "line": 39,
+      "symbol": "HomePage"
+    },
+    "texts": [
+      {
+        "text": "string.lit.localsend",
+        "when": [
+          "condition.opaque.home_8e1759ca",
+          "condition.opaque.home_caeec89c"
+        ]
+      },
+      {
+        "text": "string.receiveTab.title",
+        "when": [
+          "condition.opaque.home_8e1759ca"
+        ]
+      },
+      {
+        "text": "string.sendTab.title",
+        "when": [
+          "condition.opaque.home_8e1759ca"
+        ]
+      },
+      {
+        "text": "string.settingsTab.title",
+        "when": [
+          "condition.opaque.home_8e1759ca"
+        ]
+      },
+      {
+        "text": "string.general.offline",
+        "when": [
+          "condition.opaque.home_ab08ec27"
+        ]
+      },
+      {
+        "text": "string.receiveTab.infoBox.alias"
+      },
+      {
+        "text": "string.receiveTab.infoBox.ip"
+      },
+      {
+        "text": "string.general.unknown",
+        "when": [
+          "condition.opaque.home_80f8ea44"
+        ]
+      },
+      {
+        "text": "string.receiveTab.infoBox.port"
+      },
+      {
+        "text": "string.sendTab.selection.title",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.sendTab.selection.files",
+        "when": [
+          "condition.opaque.home_5564ef24",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.sendTab.selection.size",
+        "when": [
+          "condition.opaque.home_5564ef24",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.sendTab.nearbyDevices",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.sendTab.sendModes.single",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.sendTab.sendModes.multiple",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.sendTab.sendModes.link",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.sendTab.sendModeHelp",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit._-042ed39a",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_cda311da"
+        ]
+      },
+      {
+        "text": "string.lit._-f9aa01c7",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_cda311da"
+        ]
+      },
+      {
+        "text": "string.lit.https",
+        "when": [
+          "condition.opaque.home_2a1d9e21",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_bb0fc1b5",
+          "condition.opaque.home_de2380dd",
+          "condition.opaque.home_eeb49fee",
+          "condition.opaque.home_fac9f82b"
+        ]
+      },
+      {
+        "text": "string.lit.http",
+        "when": [
+          "condition.opaque.home_2a1d9e21",
+          "condition.opaque.home_8071f283",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_bb0fc1b5",
+          "condition.opaque.home_de2380dd",
+          "condition.opaque.home_eeb49fee"
+        ]
+      },
+      {
+        "text": "string.lit.webrtc",
+        "when": [
+          "condition.opaque.home_2a1d9e21",
+          "condition.opaque.home_4559f5ff",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_bb0fc1b5",
+          "condition.opaque.home_de2380dd"
+        ]
+      },
+      {
+        "text": "string.lit.https",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_e4c202ad",
+          "condition.opaque.home_eeb49fee",
+          "condition.opaque.home_fac9f82b"
+        ]
+      },
+      {
+        "text": "string.lit.http",
+        "when": [
+          "condition.opaque.home_8071f283",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_e4c202ad",
+          "condition.opaque.home_eeb49fee"
+        ]
+      },
+      {
+        "text": "string.lit.webrtc",
+        "when": [
+          "condition.opaque.home_4559f5ff",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_e4c202ad"
+        ]
+      },
+      {
+        "text": "string.settingsTab.title",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.title",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.brightness",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.color",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.language",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.alwaysOnTop",
+        "when": [
+          "condition.opaque.home_5d0ebe18",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.alwaysOnTopUnavailable",
+        "when": [
+          "condition.opaque.home_5d0ebe18",
+          "condition.opaque.home_7ae6ae1b",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_c1e9e4ce"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.saveWindowPlacementWindows",
+        "when": [
+          "condition.opaque.home_1a8739e8",
+          "condition.opaque.home_5d0ebe18",
+          "condition.opaque.home_89891475",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.platform.windows"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.saveWindowPlacement",
+        "when": [
+          "condition.opaque.home_1a8739e8",
+          "condition.opaque.home_5d0ebe18",
+          "condition.opaque.home_89891475",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.platform.not_windows"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.minimizeToTray",
+        "when": [
+          "condition.opaque.home_5d0ebe18",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_c738917b"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.launchAtStartup",
+        "when": [
+          "condition.opaque.home_5d0ebe18",
+          "condition.opaque.home_5d0ebe18_2",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.launchMinimized",
+        "when": [
+          "condition.opaque.home_5d0ebe18",
+          "condition.opaque.home_5d0ebe18_2",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.showInContextMenu",
+        "when": [
+          "condition.opaque.home_1a8739e8_2",
+          "condition.opaque.home_5d0ebe18",
+          "condition.opaque.home_7131607f",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.softwareRendering",
+        "when": [
+          "condition.opaque.home_1a8739e8_3",
+          "condition.opaque.home_5d0ebe18",
+          "condition.opaque.home_7131607f_2",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.softwareRenderingDescription",
+        "when": [
+          "condition.opaque.home_1a8739e8_3",
+          "condition.opaque.home_5d0ebe18",
+          "condition.opaque.home_7131607f_2",
+          "condition.opaque.home_7ae6ae1b",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.general.animations",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.receive.title",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.receive.quickSave",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.receive.quickSaveFromFavorites",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.receive.requirePin",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.receive.destination",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac",
+          "condition.opaque.home_f6bf2f66"
+        ]
+      },
+      {
+        "text": "string.settingsTab.receive.saveToGallery",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_96f08517",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.receive.autoFinish",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.receive.saveToHistory",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.receive.verifyChecksums",
+        "when": [
+          "condition.opaque.home_1a8739e8_4",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.send.title",
+        "when": [
+          "condition.opaque.home_1a8739e8_5",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.send.shareViaLinkAutoAccept",
+        "when": [
+          "condition.opaque.home_1a8739e8_5",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.send.createChecksums",
+        "when": [
+          "condition.opaque.home_1a8739e8_5",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.title",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.needRestart",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.server_value",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.alias",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.deviceType",
+        "when": [
+          "condition.opaque.home_1a8739e8_6",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.deviceModel",
+        "when": [
+          "condition.opaque.home_1a8739e8_7",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.port",
+        "when": [
+          "condition.opaque.home_1a8739e8_8",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.network",
+        "when": [
+          "condition.opaque.home_1a8739e8_9",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.discoveryTimeout",
+        "when": [
+          "condition.opaque.home_1a8739e8_10",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.encryption",
+        "when": [
+          "condition.opaque.home_1a8739e8_11",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.multicastGroup",
+        "when": [
+          "condition.opaque.home_1a8739e8_12",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.portWarning",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.network.multicastGroupWarning",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.other.title",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.aboutPage.title",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.other.support",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.other.privacyPolicy",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.other.termsOfUse",
+        "when": [
+          "condition.opaque.home_2fc93a3c",
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.settingsTab.advancedSettings",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.localsend",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.version_combinedstring",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.year_tien_do_nam",
+        "when": [
+          "condition.opaque.home_8c35eab6",
+          "condition.opaque.home_a3240eac"
+        ]
+      },
+      {
+        "text": "string.sendTab.placeItems",
+        "when": [
+          "condition.opaque.home_30f4134e"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "5b2fdc01",
+      "text": "20a200e8"
+    },
+    "id": "action.home.a",
+    "kind": "action",
+    "label": "string.lit.a",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "ec256782",
+      "text": "90485e61"
+    },
+    "icon": "add",
+    "id": "action.home.add",
+    "kind": "action",
+    "label": "string.general.add",
+    "reaches": [
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/widget/dialogs/add_file_dialog.dart",
+        "line": 16,
+        "symbol": "AddFileDialog.open"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "1a6a1fc8",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/receive_tab.dart",
+      "line": 162,
+      "symbol": "_CornerButtons.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "15c50763",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.button_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/send_tab.dart",
+      "line": 99,
+      "symbol": "SendTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/send_tab.dart",
+        "line": 100,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Type.toString"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "812a88e4",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.button_3",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/send_tab.dart",
+      "line": 338,
+      "symbol": "_ScanButton.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/send_tab.dart",
+        "line": 340,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Type.toString"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "pick_file",
+        "when": [
+          "condition.opaque.home_7131607f_3",
+          "condition.opaque.home_8447f572",
+          "condition.opaque.home_c3535e21"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "b612ed97",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.button_4",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 427,
+        "symbol": "PersistenceService.setDestination"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 161,
+        "symbol": "SettingsService.setDestination"
+      },
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 28,
+        "symbol": "pickDirectoryPathAndroid"
+      },
+      {
+        "file": "lib/util/native/macos_channel.dart",
+        "line": 27,
+        "symbol": "removeExistingDestinationAccess"
+      },
+      {
+        "file": "lib/util/native/macos_channel.dart",
+        "line": 31,
+        "symbol": "persistDestinationFolderAccess"
+      },
+      {
+        "file": "lib/util/native/pick_directory_path.dart",
+        "line": 11,
+        "symbol": "pickDirectoryPath"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "57946e29",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.button_5",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SettingsTabVm.onTapStopServer"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "fa86ebe1",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.button_6",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 286,
+        "symbol": "PersistenceService.setAlias"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 84,
+        "symbol": "SettingsService.setAlias"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "a3838032",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.button_7",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "f94228a4",
+      "text": "3f0891ab"
+    },
+    "icon": "history",
+    "id": "action.home.changelog_page_title",
+    "kind": "action",
+    "label": "string.changelogPage.title",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "e8648860",
+      "text": "8b1b1cb8"
+    },
+    "id": "action.home.filtered",
+    "kind": "action",
+    "label": "string.settingsTab.network.networkOptions.filtered",
+    "label_variants": [
+      {
+        "label": "string.settingsTab.network.networkOptions.filtered",
+        "when": [
+          "condition.opaque.home_de81c654"
+        ]
+      },
+      {
+        "label": "string.settingsTab.network.networkOptions.all",
+        "when": [
+          "condition.opaque.home_4196b485",
+          "condition.opaque.home_51b4d2b0"
+        ]
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 463,
+      "symbol": "SettingsTab.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "37b4c1f1",
+      "text": "df85c49e"
+    },
+    "id": "action.home.general_edit",
+    "kind": "action",
+    "label": "string.general.edit",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "86fbf8e5",
+      "text": "cec72488"
+    },
+    "id": "action.home.general_open",
+    "kind": "action",
+    "label": "string.general.open",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 542,
+      "symbol": "SettingsTab.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "open_url"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "86fbf8e5",
+      "text": "cec72488"
+    },
+    "id": "action.home.general_open_2",
+    "kind": "action",
+    "label": "string.general.open",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 556,
+      "symbol": "SettingsTab.build"
+    }
+  },
+  {
+    "element": "icon_button",
+    "hash": {
+      "meaning": "376e9112",
+      "text": "1d8fc6ce"
+    },
+    "icon": "info_outline",
+    "id": "action.home.info_outline",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "lib/pages/tabs/send_tab.dart",
+      "line": 551,
+      "symbol": "_MultiSendDeviceListTile.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "8308e476",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_tap_address",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/send_tab.dart",
+      "line": 185,
+      "symbol": "SendTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/send_tab.dart",
+        "line": 186,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SendTabVm.onTapAddress"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "b0d6a8ae",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_tap_device",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/send_tab.dart",
+      "line": 223,
+      "symbol": "SendTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/send_tab.dart",
+        "line": 228,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SendTabVm.onTapDevice"
+      },
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "5f5d60af",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_tap_device_multi_send",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/send_tab.dart",
+      "line": 551,
+      "symbol": "_MultiSendDeviceListTile.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/send_tab.dart",
+        "line": 558,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SendTabVm.onTapDeviceMultiSend"
+      },
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "8a45edff",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_tap_favorite",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/send_tab.dart",
+      "line": 192,
+      "symbol": "SendTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/send_tab.dart",
+        "line": 193,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SendTabVm.onTapFavorite"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "fae5b19c",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_tap_language",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 85,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/settings_tab.dart",
+        "line": 88,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SettingsTabVm.onTapLanguage"
+      },
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "d8091ed3",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_tap_restart_server",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/settings_tab.dart",
+        "line": 358,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SettingsTabVm.onTapRestartServer"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "809cc833",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_tap_start_server",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/settings_tab.dart",
+        "line": 349,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SettingsTabVm.onTapStartServer"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "e3d8982b",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_toggle_auto_start",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 123,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/settings_tab.dart",
+        "line": 126,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SettingsTabVm.onToggleAutoStart"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "2673f4bf",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_toggle_auto_start_launch_hidden",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 135,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/settings_tab.dart",
+        "line": 138,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SettingsTabVm.onToggleAutoStartLaunchHidden"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "71b16835",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_toggle_show_in_context_menu",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 144,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/settings_tab.dart",
+        "line": 147,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SettingsTabVm.onToggleShowInContextMenu"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "9a20293b",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.on_toggle_software_rendering",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 151,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/settings_tab.dart",
+        "line": 155,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SettingsTabVm.onToggleSoftwareRendering"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "86fbf8e5",
+      "text": "857135f0"
+    },
+    "id": "action.home.other_donate",
+    "kind": "action",
+    "label": "string.settingsTab.other.donate",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 549,
+      "symbol": "SettingsTab.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "69c3aa57",
+      "text": "f5f01947"
+    },
+    "icon": "language",
+    "id": "action.home.receive_tab_link",
+    "kind": "action",
+    "label": "string.receiveTab.link",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/receive_tab.dart",
+        "line": 110,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Type.toString"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "19a81209",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 563,
+        "symbol": "PersistenceService.setAlwaysOnTop"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 255,
+        "symbol": "SettingsService.setAlwaysOnTop"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 59,
+        "symbol": "checkPlatformIsNotWaylandDesktop"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 91,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "part": "effect",
+        "reason": "native_code",
+        "symbol": "flutter#MethodChannel.invokeMethod"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "883c190a",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_10",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 447,
+        "symbol": "PersistenceService.setSaveToHistory"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 175,
+        "symbol": "SettingsService.setSaveToHistory"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 273,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 448,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#ArgumentError.checkNotNull"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_8f28b8fc",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_2",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_2"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.home_0d774f09",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_a04740c0",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_cdb65f43",
+          "condition.opaque.home_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.home_1dfc5d46",
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.home_33bb52d4",
+          "condition.opaque.home_3e61c928",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_94dd6665",
+          "condition.opaque.home_978b99e8",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_759adb23",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_0d774f09",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_84db4acc",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_a04740c0",
+          "condition.opaque.home_a5936800",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_0d774f09",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_a04740c0",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_cdb65f43",
+          "condition.opaque.home_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_0d774f09_2",
+          "condition.opaque.home_134f0aee_2",
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_60b359f8",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_84db4acc",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_c854ada5",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_134f0aee",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_84db4acc",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_1dfc5d46",
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_33bb52d4",
+          "condition.opaque.home_3e61c928",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_94dd6665",
+          "condition.opaque.home_978b99e8",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_759adb23",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_8f28b8fc",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_2",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_2"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.home_367f7085",
+          "condition.opaque.home_603980c8",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b5222348",
+          "condition.opaque.home_b63db072",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.home_367f7085",
+          "condition.opaque.home_603980c8",
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b5222348",
+          "condition.opaque.home_b63db072",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b893dde2",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_f3bbfda5"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.home_6280efc2_2",
+          "condition.opaque.home_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.home_6280efc2_2"
+        ]
+      }
+    ],
+    "element": "toggle",
+    "hash": {
+      "meaning": "f09ab505",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_11",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/gen/strings_en.g.dart",
+        "line": 749,
+        "symbol": "Translations$aliasGenerator$en.combination"
+      },
+      {
+        "file": "lib/model/state/send/send_session_state.mapper.dart",
+        "line": 183,
+        "symbol": "SendSessionStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/send/web/web_download_session.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadSessionCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/send/web/web_download_state.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/receive_session_state.mapper.dart",
+        "line": 188,
+        "symbol": "ReceiveSessionStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/receiving_file.mapper.dart",
+        "line": 130,
+        "symbol": "ReceivingFileCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/server_state.dart",
+        "line": 37,
+        "symbol": "ServerState.updateWebDownloadState"
+      },
+      {
+        "file": "lib/model/state/server/server_state.mapper.dart",
+        "line": 123,
+        "symbol": "ServerStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 22,
+        "symbol": "FileTransferNotifier.setStatus"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 28,
+        "symbol": "FileTransferNotifier.setStatuses"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 36,
+        "symbol": "FileTransferNotifier.setProgress"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 45,
+        "symbol": "FileTransferNotifier.getStatuses"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 49,
+        "symbol": "FileTransferNotifier.getProgress"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 53,
+        "symbol": "FileTransferNotifier.removeSession"
+      },
+      {
+        "file": "lib/provider/logging/discovery_logs_provider.dart",
+        "line": 20,
+        "symbol": "DiscoveryLogger.addLog"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 806,
+        "symbol": "SendNotifier.cancelSessionByReceiver"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 823,
+        "symbol": "SendNotifier._cancelRunningRequests"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 879,
+        "symbol": "provider/network/send_provider#$unnamed.updateSession"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 55,
+        "symbol": "ReceiveController.onRegister"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 70,
+        "symbol": "ReceiveController.onPrepareUpload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 243,
+        "symbol": "ReceiveController.onFileUpload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 276,
+        "symbol": "ReceiveController.onFileUploadProgress"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 295,
+        "symbol": "ReceiveController._updateForegroundServiceProgress"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 324,
+        "symbol": "ReceiveController.onFileUploadResult"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 452,
+        "symbol": "ReceiveController.onSessionEnd"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 468,
+        "symbol": "ReceiveController.onPrepareUploadAborted"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 479,
+        "symbol": "ReceiveController.onCancelReceived"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 503,
+        "symbol": "ReceiveController.onShow"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 528,
+        "symbol": "ReceiveController.acceptFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 609,
+        "symbol": "ReceiveController._buildReceiveConfig"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 620,
+        "symbol": "ReceiveController.declineFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 685,
+        "symbol": "ReceiveController.closeSession"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 702,
+        "symbol": "_cancelBySender"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 727,
+        "symbol": "provider/network/server/controller/receive_controller#$unnamed.fileFinished"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 86,
+        "symbol": "SendController.onPrepareDownload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 118,
+        "symbol": "SendController.onFileDownload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 154,
+        "symbol": "SendController.acceptRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 194,
+        "symbol": "parseDeviceInfoFromUserAgent"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 214,
+        "symbol": "provider/network/server/controller/send_controller#$unnamed.updateSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 102,
+        "symbol": "ServerService.startServerFromSettings"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 115,
+        "symbol": "ServerService.startServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 229,
+        "symbol": "ServerService.stopServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 238,
+        "symbol": "ServerService.restartServerFromSettings"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 243,
+        "symbol": "ServerService.restartServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 253,
+        "symbol": "ServerService.acceptFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 257,
+        "symbol": "ServerService.declineFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 277,
+        "symbol": "ServerService.closeSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 338,
+        "symbol": "ServerService._handleEvent"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 377,
+        "symbol": "ServerService._restartAfterListenerFailure"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 408,
+        "symbol": "ServerService._restartDeadServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 433,
+        "symbol": "ServerService._syncServerState"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 411,
+        "symbol": "PersistenceService.setVerifyChecksums"
+      },
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 24,
+        "symbol": "SelectedReceivingFilesNotifier.setFiles"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 308,
+        "symbol": "SettingsService.setVerifyChecksums"
+      },
+      {
+        "file": "lib/util/alias_generator.dart",
+        "line": 5,
+        "symbol": "generateRandomAlias"
+      },
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 43,
+        "symbol": "getDownloadsDirectoryAndroid"
+      },
+      {
+        "file": "lib/util/native/directories.dart",
+        "line": 7,
+        "symbol": "getDefaultDestinationDirectory"
+      },
+      {
+        "file": "lib/util/native/directories.dart",
+        "line": 41,
+        "symbol": "getCacheDirectory"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 33,
+        "symbol": "checkPlatformHasTray"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 48,
+        "symbol": "checkPlatformWithGallery"
+      },
+      {
+        "file": "lib/util/native/tray_helper.dart",
+        "line": 87,
+        "symbol": "showFromTray"
+      },
+      {
+        "file": "lib/util/native/web_pages_loader.dart",
+        "line": 15,
+        "symbol": "loadCustomWebPages"
+      },
+      {
+        "file": "lib/util/native/web_pages_loader.dart",
+        "line": 28,
+        "symbol": "_readOptionalFile"
+      },
+      {
+        "file": "lib/util/user_agent_analyzer.dart",
+        "line": 2,
+        "symbol": "UserAgentAnalyzer.getBrowser"
+      },
+      {
+        "file": "lib/util/user_agent_analyzer.dart",
+        "line": 22,
+        "symbol": "UserAgentAnalyzer.getOS"
+      },
+      {
+        "file": "lib/widget/dialogs/open_file_dialog.dart",
+        "line": 26,
+        "symbol": "OpenFileDialog.open"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 281,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "3a53b719",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_12",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 387,
+        "symbol": "PersistenceService.setShareViaLinkAutoAccept"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 285,
+        "symbol": "SettingsService.setShareViaLinkAutoAccept"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 299,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 388,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#ArgumentError.checkNotNull"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "3a53b719",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_13",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 403,
+        "symbol": "PersistenceService.setCreateChecksums"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 301,
+        "symbol": "SettingsService.setCreateChecksums"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 306,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 404,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#ArgumentError.checkNotNull"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "fff3a4ca",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_14",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 500,
+        "symbol": "PersistenceService.setHttps"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 233,
+        "symbol": "SettingsService.setHttps"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/widget/dialogs/encryption_disabled_notice.dart",
+        "line": 10,
+        "symbol": "EncryptionDisabledNotice.open"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 488,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "b1eec3f1",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_15",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 455,
+        "symbol": "PersistenceService.setAdvancedSettingsEnabled"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 112,
+        "symbol": "SettingsService.setAdvancedSettingsEnabled"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 582,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/tabs/settings_tab.dart",
+        "line": 587,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#SettingsTabVm.onTapAdvanced"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "e6917944",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_3",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 492,
+        "symbol": "PersistenceService.setMinimizeToTray"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 226,
+        "symbol": "SettingsService.setMinimizeToTray"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 114,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 493,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#ArgumentError.checkNotNull"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "883c190a",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_4",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 571,
+        "symbol": "PersistenceService.setEnableAnimations"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 264,
+        "symbol": "SettingsService.setEnableAnimations"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 159,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 572,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#ArgumentError.checkNotNull"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "ac5b917f",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_5",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 459,
+        "symbol": "PersistenceService.getQuickSave"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 464,
+        "symbol": "PersistenceService.setQuickSave"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 182,
+        "symbol": "SettingsService.setQuickSave"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 193,
+        "symbol": "SettingsService.setQuickSaveFromFavorites"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 204,
+        "symbol": "SettingsService._setQuickSaveMode"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/widget/dialogs/quick_save_notice.dart",
+        "line": 10,
+        "symbol": "QuickSaveNotice.open"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 171,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "e9324245",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_6",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 459,
+        "symbol": "PersistenceService.getQuickSave"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 464,
+        "symbol": "PersistenceService.setQuickSave"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 182,
+        "symbol": "SettingsService.setQuickSave"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 193,
+        "symbol": "SettingsService.setQuickSaveFromFavorites"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 204,
+        "symbol": "SettingsService._setQuickSaveMode"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/widget/dialogs/quick_save_from_favorites_notice.dart",
+        "line": 10,
+        "symbol": "QuickSaveFromFavoritesNotice.open"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 185,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_8f28b8fc",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_2",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_2"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.home_0d774f09",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_a04740c0",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_cdb65f43",
+          "condition.opaque.home_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.home_1dfc5d46",
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.home_33bb52d4",
+          "condition.opaque.home_3e61c928",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_94dd6665",
+          "condition.opaque.home_978b99e8",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_759adb23",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_0d774f09",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_84db4acc",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_a04740c0",
+          "condition.opaque.home_a5936800",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_0d774f09",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_a04740c0",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_cdb65f43",
+          "condition.opaque.home_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_0d774f09_2",
+          "condition.opaque.home_134f0aee_2",
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_60b359f8",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_84db4acc",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_c854ada5",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_134f0aee",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_84db4acc",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_1dfc5d46",
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_33bb52d4",
+          "condition.opaque.home_3e61c928",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_94dd6665",
+          "condition.opaque.home_978b99e8",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_759adb23",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_33bb52d4_2",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_94dd6665_2",
+          "condition.opaque.home_978b99e8_2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_3",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_3",
+          "condition.opaque.home_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_78871715",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_8f28b8fc",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b9970f00_2",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_d2f92d75_2"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.home_367f7085",
+          "condition.opaque.home_603980c8",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b5222348",
+          "condition.opaque.home_b63db072",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.home_367f7085",
+          "condition.opaque.home_603980c8",
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b5222348",
+          "condition.opaque.home_b63db072",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_9b2c4574",
+          "condition.opaque.home_b893dde2",
+          "condition.opaque.home_c71f5ac0",
+          "condition.opaque.home_f3bbfda5"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.home_6280efc2",
+          "condition.opaque.home_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.home_6280efc2"
+        ]
+      }
+    ],
+    "element": "toggle",
+    "hash": {
+      "meaning": "376c7cc4",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_7",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/gen/strings_en.g.dart",
+        "line": 749,
+        "symbol": "Translations$aliasGenerator$en.combination"
+      },
+      {
+        "file": "lib/model/state/send/send_session_state.mapper.dart",
+        "line": 183,
+        "symbol": "SendSessionStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/send/web/web_download_session.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadSessionCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/send/web/web_download_state.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/receive_session_state.mapper.dart",
+        "line": 188,
+        "symbol": "ReceiveSessionStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/receiving_file.mapper.dart",
+        "line": 130,
+        "symbol": "ReceivingFileCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/server_state.dart",
+        "line": 37,
+        "symbol": "ServerState.updateWebDownloadState"
+      },
+      {
+        "file": "lib/model/state/server/server_state.mapper.dart",
+        "line": 123,
+        "symbol": "ServerStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 22,
+        "symbol": "FileTransferNotifier.setStatus"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 28,
+        "symbol": "FileTransferNotifier.setStatuses"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 36,
+        "symbol": "FileTransferNotifier.setProgress"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 45,
+        "symbol": "FileTransferNotifier.getStatuses"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 49,
+        "symbol": "FileTransferNotifier.getProgress"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 53,
+        "symbol": "FileTransferNotifier.removeSession"
+      },
+      {
+        "file": "lib/provider/logging/discovery_logs_provider.dart",
+        "line": 20,
+        "symbol": "DiscoveryLogger.addLog"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 806,
+        "symbol": "SendNotifier.cancelSessionByReceiver"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 823,
+        "symbol": "SendNotifier._cancelRunningRequests"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 879,
+        "symbol": "provider/network/send_provider#$unnamed.updateSession"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 55,
+        "symbol": "ReceiveController.onRegister"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 70,
+        "symbol": "ReceiveController.onPrepareUpload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 243,
+        "symbol": "ReceiveController.onFileUpload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 276,
+        "symbol": "ReceiveController.onFileUploadProgress"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 295,
+        "symbol": "ReceiveController._updateForegroundServiceProgress"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 324,
+        "symbol": "ReceiveController.onFileUploadResult"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 452,
+        "symbol": "ReceiveController.onSessionEnd"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 468,
+        "symbol": "ReceiveController.onPrepareUploadAborted"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 479,
+        "symbol": "ReceiveController.onCancelReceived"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 503,
+        "symbol": "ReceiveController.onShow"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 528,
+        "symbol": "ReceiveController.acceptFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 609,
+        "symbol": "ReceiveController._buildReceiveConfig"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 620,
+        "symbol": "ReceiveController.declineFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 685,
+        "symbol": "ReceiveController.closeSession"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 702,
+        "symbol": "_cancelBySender"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 727,
+        "symbol": "provider/network/server/controller/receive_controller#$unnamed.fileFinished"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 86,
+        "symbol": "SendController.onPrepareDownload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 118,
+        "symbol": "SendController.onFileDownload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 154,
+        "symbol": "SendController.acceptRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 194,
+        "symbol": "parseDeviceInfoFromUserAgent"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 214,
+        "symbol": "provider/network/server/controller/send_controller#$unnamed.updateSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 102,
+        "symbol": "ServerService.startServerFromSettings"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 115,
+        "symbol": "ServerService.startServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 229,
+        "symbol": "ServerService.stopServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 238,
+        "symbol": "ServerService.restartServerFromSettings"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 243,
+        "symbol": "ServerService.restartServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 253,
+        "symbol": "ServerService.acceptFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 257,
+        "symbol": "ServerService.declineFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 277,
+        "symbol": "ServerService.closeSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 338,
+        "symbol": "ServerService._handleEvent"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 377,
+        "symbol": "ServerService._restartAfterListenerFailure"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 408,
+        "symbol": "ServerService._restartDeadServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 433,
+        "symbol": "ServerService._syncServerState"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 472,
+        "symbol": "PersistenceService.setReceivePin"
+      },
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 24,
+        "symbol": "SelectedReceivingFilesNotifier.setFiles"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 212,
+        "symbol": "SettingsService.setReceivePin"
+      },
+      {
+        "file": "lib/util/alias_generator.dart",
+        "line": 5,
+        "symbol": "generateRandomAlias"
+      },
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 43,
+        "symbol": "getDownloadsDirectoryAndroid"
+      },
+      {
+        "file": "lib/util/native/directories.dart",
+        "line": 7,
+        "symbol": "getDefaultDestinationDirectory"
+      },
+      {
+        "file": "lib/util/native/directories.dart",
+        "line": 41,
+        "symbol": "getCacheDirectory"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 33,
+        "symbol": "checkPlatformHasTray"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 48,
+        "symbol": "checkPlatformWithGallery"
+      },
+      {
+        "file": "lib/util/native/tray_helper.dart",
+        "line": 87,
+        "symbol": "showFromTray"
+      },
+      {
+        "file": "lib/util/native/web_pages_loader.dart",
+        "line": 15,
+        "symbol": "loadCustomWebPages"
+      },
+      {
+        "file": "lib/util/native/web_pages_loader.dart",
+        "line": 28,
+        "symbol": "_readOptionalFile"
+      },
+      {
+        "file": "lib/util/user_agent_analyzer.dart",
+        "line": 2,
+        "symbol": "UserAgentAnalyzer.getBrowser"
+      },
+      {
+        "file": "lib/util/user_agent_analyzer.dart",
+        "line": 22,
+        "symbol": "UserAgentAnalyzer.getOS"
+      },
+      {
+        "file": "lib/widget/dialogs/open_file_dialog.dart",
+        "line": 26,
+        "symbol": "OpenFileDialog.open"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 199,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "3da09384",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_8",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 439,
+        "symbol": "PersistenceService.setSaveToGallery"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 168,
+        "symbol": "SettingsService.setSaveToGallery"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 259,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 440,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#ArgumentError.checkNotNull"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "883c190a",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_9",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 484,
+        "symbol": "PersistenceService.setAutoFinish"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 219,
+        "symbol": "SettingsService.setAutoFinish"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 266,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 485,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#ArgumentError.checkNotNull"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "_ReceiveTabState._showAdvanced",
+        "when": [
+          "condition.opaque.home_2d7dbb7f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_ReceiveTabState._showAdvanced",
+        "when": [
+          "condition.opaque.home_b7c0bd8f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_ReceiveTabState._showHistoryButton",
+        "when": [
+          "condition.opaque.home_2d7dbb7f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_ReceiveTabState._showHistoryButton",
+        "when": [
+          "condition.opaque.home_b7c0bd8f"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "40c5ec3a",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.toggle_advanced",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/pages/tabs/receive_tab.dart",
+        "line": 39,
+        "symbol": "_ReceiveTabState._toggleAdvanced"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/tabs/receive_tab.dart",
+      "line": 128,
+      "symbol": "_ReceiveTabState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "86fbf8e5",
+      "text": "9265538b"
+    },
+    "id": "action.home.troubleshoot_page_title",
+    "kind": "action",
+    "label": "string.troubleshootPage.title",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7619a738",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.home.field",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/pages/home_page.dart",
+      "line": 106,
+      "symbol": "_HomePageState.build"
+    }
+  }
+]

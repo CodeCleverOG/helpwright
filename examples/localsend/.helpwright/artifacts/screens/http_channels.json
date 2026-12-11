@@ -1,0 +1,26 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "a1cd4823",
+      "text": "4090454f"
+    },
+    "id": "screen.http_channels",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 267,
+      "symbol": "_HttpChannelsSheet"
+    },
+    "texts": [
+      {
+        "text": "string.lit.host_port"
+      }
+    ],
+    "title": null,
+    "type": "sheet"
+  }
+]

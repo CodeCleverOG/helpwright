@@ -1,0 +1,294 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "44ee3e89",
+      "text": "02be855c"
+    },
+    "id": "screen.receive",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/receive_page.dart",
+      "line": 54,
+      "symbol": "ReceivePage"
+    },
+    "texts": [
+      {
+        "text": "string.receivePage.subTitleLink",
+        "when": [
+          "condition.opaque.receive_014c65cc",
+          "condition.opaque.receive_75a1b7fd",
+          "condition.opaque.receive_d823d34b"
+        ]
+      },
+      {
+        "text": "string.receivePage.subTitleMessage",
+        "when": [
+          "condition.opaque.receive_014c65cc",
+          "condition.opaque.receive_0b19059c",
+          "condition.opaque.receive_75a1b7fd"
+        ]
+      },
+      {
+        "text": "string.receivePage.subTitle",
+        "when": [
+          "condition.opaque.receive_484c70e0",
+          "condition.opaque.receive_75a1b7fd"
+        ]
+      },
+      {
+        "text": "string.receivePage.canceled",
+        "when": [
+          "condition.opaque.receive_3fa96a2b",
+          "condition.opaque.receive_484c70e0_2",
+          "condition.opaque.receive_75a1b7fd"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "308a4748",
+      "text": "53d783e4"
+    },
+    "icon": "check_circle",
+    "id": "action.receive.accept",
+    "kind": "action",
+    "label": "string.general.accept",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_page.dart",
+      "line": 266,
+      "symbol": "_ReceivePageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#ReceivePageVm.onAccept"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "61c0a0bd",
+      "text": "39abca40"
+    },
+    "icon": "copy",
+    "id": "action.receive.copy",
+    "kind": "action",
+    "label": "string.general.copy",
+    "reaches": [
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_page.dart",
+      "line": 228,
+      "symbol": "_ReceivePageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "fd6802a0",
+      "text": "d5207f05"
+    },
+    "icon": "close",
+    "id": "action.receive.decline",
+    "kind": "action",
+    "label": "string.general.decline",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_page.dart",
+      "line": 266,
+      "symbol": "_ReceivePageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/receive_page.dart",
+        "line": 334,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#ReceivePageVm.onDecline"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "3173ac5d",
+      "text": "5e10c412"
+    },
+    "icon": "close",
+    "id": "action.receive.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_page.dart",
+      "line": 266,
+      "symbol": "_ReceivePageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/receive_page.dart",
+        "line": 299,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#ReceivePageVm.onAccept"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "85582348",
+      "text": "5e10c412"
+    },
+    "icon": "check_circle",
+    "id": "action.receive.general_close_2",
+    "kind": "action",
+    "label": "string.general.close",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_page.dart",
+      "line": 266,
+      "symbol": "_ReceivePageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/receive_page.dart",
+        "line": 322,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#ReceivePageVm.onClose"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "open_url"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "e6cfae26",
+      "text": "cec72488"
+    },
+    "icon": "open_in_new",
+    "id": "action.receive.general_open",
+    "kind": "action",
+    "label": "string.general.open",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_page.dart",
+      "line": 243,
+      "symbol": "_ReceivePageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "d098cdcc",
+      "text": "15a50ad9"
+    },
+    "icon": "settings",
+    "id": "action.receive.receive_options_page_title",
+    "kind": "action",
+    "label": "string.receiveOptionsPage.title",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_page.dart",
+      "line": 179,
+      "symbol": "_ReceivePageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "7b087d38",
+      "text": "7fd792e1"
+    },
+    "icon": "verified_user",
+    "id": "action.receive.verify_page_title",
+    "kind": "action",
+    "label": "string.verifyPage.title",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_page.dart",
+      "line": 165,
+      "symbol": "_ReceivePageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "1c1dad3d",
+      "text": "7fd792e1"
+    },
+    "icon": "verified_user",
+    "id": "action.receive.verify_page_title_2",
+    "kind": "action",
+    "label": "string.verifyPage.title",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_page.dart",
+      "line": 219,
+      "symbol": "_ReceivePageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "cb322c82",
+      "text": "09b1fa18"
+    },
+    "id": "message.receive.copied_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/pages/receive_page.dart",
+      "line": 234,
+      "symbol": "_ReceivePageState.build"
+    },
+    "text": "string.general.copiedToClipboard",
+    "type": "info"
+  }
+]

@@ -1,0 +1,869 @@
+[
+  {
+    "expression": "activityTimeOfDay case ActivityTimeOfDay.evening",
+    "hash": {
+      "meaning": "b15152e6",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.activities_090402bf",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_title.dart",
+      "line": 41,
+      "symbol": "ActivitiesTitle._label"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!value",
+    "hash": {
+      "meaning": "93f73980",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.activities_1864d974",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_list.dart",
+      "line": 45,
+      "symbol": "ActivitiesList.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!(activityTimeOfDay case ActivityTimeOfDay.daytime)",
+    "hash": {
+      "meaning": "6034b418",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.activities_26ebdd1a",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_title.dart",
+      "line": 40,
+      "symbol": "ActivitiesTitle._label"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "viewModel.selectedActivities.isNotEmpty",
+    "hash": {
+      "meaning": "2baa3e9b",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.activities_4b52d6cc",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 175,
+      "symbol": "_BottomArea.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!widget.viewModel.loadActivities.completed",
+    "hash": {
+      "meaning": "9c8b5b54",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.activities_65a8e0bb",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 60,
+      "symbol": "_ActivitiesScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "value",
+    "hash": {
+      "meaning": "497ee7df",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.activities_a0b7821a",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_list.dart",
+      "line": 45,
+      "symbol": "ActivitiesList.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "widget.viewModel.loadActivities.error",
+    "hash": {
+      "meaning": "80c95d21",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.activities_a33a319b",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 70,
+      "symbol": "_ActivitiesScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!list.isEmpty",
+    "hash": {
+      "meaning": "c7ce6c5d",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.activities_b3bd724d",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_title.dart",
+      "line": 28,
+      "symbol": "ActivitiesTitle.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!_running",
+    "hash": {
+      "meaning": "cc2aaea5",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.activities_b548bcea",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/utils/command.dart",
+      "line": 56,
+      "symbol": "Command._execute"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "activityTimeOfDay case ActivityTimeOfDay.daytime",
+    "hash": {
+      "meaning": "964026ab",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.activities_b884f9ff",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_title.dart",
+      "line": 40,
+      "symbol": "ActivitiesTitle._label"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "widget.viewModel.booking != null",
+    "hash": {
+      "meaning": "6c4aef5c",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.booking_03293aab",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 53,
+      "symbol": "_BookingScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!(booking == null)",
+    "hash": {
+      "meaning": "6b4420e2",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.booking_1426b50e",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/booking/widgets/booking_body.dart",
+      "line": 25,
+      "symbol": "BookingBody.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!widget.viewModel.createBooking.running",
+    "hash": {
+      "meaning": "16dbf937",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.booking_1c3d2d19",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 68,
+      "symbol": "_BookingScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!widget.viewModel.createBooking.error",
+    "hash": {
+      "meaning": "211a0a21",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.booking_1dbaa2b6",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 73,
+      "symbol": "_BookingScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "widget.viewModel.createBooking.error",
+    "hash": {
+      "meaning": "756876ff",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.booking_9c70cd53",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 73,
+      "symbol": "_BookingScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!widget.viewModel.loadBooking.running",
+    "hash": {
+      "meaning": "53d00c92",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.booking_b51ea876",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 68,
+      "symbol": "_BookingScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!_running",
+    "hash": {
+      "meaning": "cc2aaea5",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.booking_b548bcea",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/utils/command.dart",
+      "line": 56,
+      "symbol": "Command._execute"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "widget.viewModel.loadBooking.error",
+    "hash": {
+      "meaning": "0bcd80cd",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.booking_e38f19fa",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 83,
+      "symbol": "_BookingScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!(user == null)",
+    "hash": {
+      "meaning": "dc117cc4",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.home_b3da13fe",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/home/widgets/home_title.dart",
+      "line": 23,
+      "symbol": "HomeHeader.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!_running",
+    "hash": {
+      "meaning": "cc2aaea5",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.home_b548bcea",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/utils/command.dart",
+      "line": 56,
+      "symbol": "Command._execute"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!loggedIn",
+    "hash": {
+      "meaning": "4b147c09",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.home_c9650847",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/routing/router.dart",
+      "line": 129,
+      "symbol": "_redirect"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "widget.viewModel.load.error",
+    "hash": {
+      "meaning": "cfc0ce1c",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.home_cf6f811d",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 70,
+      "symbol": "_HomeScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!widget.viewModel.load.running",
+    "hash": {
+      "meaning": "064cbc3f",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.home_fe1e9964",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 66,
+      "symbol": "_HomeScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!_running",
+    "hash": {
+      "meaning": "cc2aaea5",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.login_b548bcea",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/utils/command.dart",
+      "line": 56,
+      "symbol": "Command._execute"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!(config == null)",
+    "hash": {
+      "meaning": "e5d55f22",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.results_2a989f4e",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/core/ui/search_bar.dart",
+      "line": 64,
+      "symbol": "_QueryText.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "widget.viewModel.search.error",
+    "hash": {
+      "meaning": "df3e2572",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.results_2d818dc4",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/results/widgets/results_screen.dart",
+      "line": 66,
+      "symbol": "_ResultsScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!(guests == null)",
+    "hash": {
+      "meaning": "568443c4",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.results_49d37f55",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/core/ui/search_bar.dart",
+      "line": 69,
+      "symbol": "_QueryText.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!(continent == null)",
+    "hash": {
+      "meaning": "8e3aae63",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.results_5bf91feb",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/core/ui/search_bar.dart",
+      "line": 69,
+      "symbol": "_QueryText.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "config == null",
+    "hash": {
+      "meaning": "65de6e29",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.results_8ce0272b",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/core/ui/search_bar.dart",
+      "line": 64,
+      "symbol": "_QueryText.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!widget.viewModel.search.completed",
+    "hash": {
+      "meaning": "28e04fc9",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.results_988682f1",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/results/widgets/results_screen.dart",
+      "line": 56,
+      "symbol": "_ResultsScreenState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "startDate == null || endDate == null || guests == null || continent == null",
+    "hash": {
+      "meaning": "275493dd",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.results_9f7a5b81",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/core/ui/search_bar.dart",
+      "line": 69,
+      "symbol": "_QueryText.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!(endDate == null)",
+    "hash": {
+      "meaning": "dedf46e7",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.results_a8f7b5d7",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/core/ui/search_bar.dart",
+      "line": 69,
+      "symbol": "_QueryText.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!_running",
+    "hash": {
+      "meaning": "cc2aaea5",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.results_b548bcea",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/utils/command.dart",
+      "line": 56,
+      "symbol": "Command._execute"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!(startDate == null)",
+    "hash": {
+      "meaning": "bdba22c3",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.results_e336697f",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/core/ui/search_bar.dart",
+      "line": 69,
+      "symbol": "_QueryText.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!viewModel.load.running",
+    "hash": {
+      "meaning": "075c885e",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.search_form_135e9c7d",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/search_form/widgets/search_form_continent.dart",
+      "line": 34,
+      "symbol": "SearchFormContinent.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "viewModel.selectedContinent != name",
+    "hash": {
+      "meaning": "ac12bd5d",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.search_form_1d599af8",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/search_form/widgets/search_form_continent.dart",
+      "line": 147,
+      "symbol": "_CarouselItem.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "widget.viewModel.valid",
+    "hash": {
+      "meaning": "6033a9b7",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.search_form_9cdb76e4",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/search_form/widgets/search_form_submit.dart",
+      "line": 69,
+      "symbol": "_SearchFormSubmitState.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "viewModel.selectedContinent == name",
+    "hash": {
+      "meaning": "0b5116eb",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.search_form_9da52cdb",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/search_form/widgets/search_form_continent.dart",
+      "line": 147,
+      "symbol": "_CarouselItem.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "viewModel.load.error",
+    "hash": {
+      "meaning": "42bec3ef",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.search_form_b2c2a80c",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/search_form/widgets/search_form_continent.dart",
+      "line": 37,
+      "symbol": "SearchFormContinent.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!_running",
+    "hash": {
+      "meaning": "cc2aaea5",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.search_form_b548bcea",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/utils/command.dart",
+      "line": 56,
+      "symbol": "Command._execute"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "!(dateRange != null)",
+    "hash": {
+      "meaning": "348e40b2",
+      "text": "4f53cda1"
+    },
+    "id": "condition.opaque.search_form_e9dafb26",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/search_form/widgets/search_form_date.dart",
+      "line": 59,
+      "symbol": "SearchFormDate.build"
+    },
+    "type": "opaque"
+  },
+  {
+    "expression": "widget.viewModel.deleteBooking.completed",
+    "hash": {
+      "meaning": "91f06cd8",
+      "text": "4f53cda1"
+    },
+    "id": "condition.state.delete_booking_completed",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 132,
+      "symbol": "_HomeScreenState._onResult"
+    },
+    "type": "state"
+  },
+  {
+    "expression": "widget.viewModel.deleteBooking.error",
+    "hash": {
+      "meaning": "ea591ba1",
+      "text": "4f53cda1"
+    },
+    "id": "condition.state.delete_booking_error",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 139,
+      "symbol": "_HomeScreenState._onResult"
+    },
+    "type": "state"
+  },
+  {
+    "expression": "widget.viewModel.login.completed",
+    "hash": {
+      "meaning": "41866d61",
+      "text": "4f53cda1"
+    },
+    "id": "condition.state.login_completed",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/auth/login/widgets/login_screen.dart",
+      "line": 92,
+      "symbol": "_LoginScreenState._onResult"
+    },
+    "type": "state"
+  },
+  {
+    "expression": "widget.viewModel.login.error",
+    "hash": {
+      "meaning": "ce259d15",
+      "text": "4f53cda1"
+    },
+    "id": "condition.state.login_error",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/auth/login/widgets/login_screen.dart",
+      "line": 97,
+      "symbol": "_LoginScreenState._onResult"
+    },
+    "type": "state"
+  },
+  {
+    "expression": "widget.viewModel.logout.error",
+    "hash": {
+      "meaning": "0c6fb30c",
+      "text": "4f53cda1"
+    },
+    "id": "condition.state.logout_error",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/auth/logout/widgets/logout_button.dart",
+      "line": 72,
+      "symbol": "_LogoutButtonState._onResult"
+    },
+    "type": "state"
+  },
+  {
+    "expression": "widget.viewModel.saveActivities.completed",
+    "hash": {
+      "meaning": "377e95e7",
+      "text": "4f53cda1"
+    },
+    "id": "condition.state.save_activities_completed",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 125,
+      "symbol": "_ActivitiesScreenState._onResult"
+    },
+    "type": "state"
+  },
+  {
+    "expression": "widget.viewModel.saveActivities.error",
+    "hash": {
+      "meaning": "3fb0503c",
+      "text": "4f53cda1"
+    },
+    "id": "condition.state.save_activities_error",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 130,
+      "symbol": "_ActivitiesScreenState._onResult"
+    },
+    "type": "state"
+  },
+  {
+    "expression": "widget.viewModel.shareBooking.error",
+    "hash": {
+      "meaning": "2de23bdd",
+      "text": "4f53cda1"
+    },
+    "id": "condition.state.share_booking_error",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 101,
+      "symbol": "_BookingScreenState._listener"
+    },
+    "type": "state"
+  },
+  {
+    "expression": "widget.viewModel.updateItineraryConfig.completed",
+    "hash": {
+      "meaning": "fd29f8e9",
+      "text": "4f53cda1"
+    },
+    "id": "condition.state.update_itinerary_config_completed",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/results/widgets/results_screen.dart",
+      "line": 102,
+      "symbol": "_ResultsScreenState._onResult"
+    },
+    "type": "state"
+  },
+  {
+    "expression": "widget.viewModel.updateItineraryConfig.error",
+    "hash": {
+      "meaning": "34c64971",
+      "text": "4f53cda1"
+    },
+    "id": "condition.state.update_itinerary_config_error",
+    "kind": "condition",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/conditions",
+      "file": "lib/ui/results/widgets/results_screen.dart",
+      "line": 107,
+      "symbol": "_ResultsScreenState._onResult"
+    },
+    "type": "state"
+  }
+]

@@ -1,0 +1,233 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "02a10dfe",
+      "text": "2a31cba6"
+    },
+    "id": "screen.results",
+    "kind": "screen",
+    "routes": [
+      "/results"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/ui/results/widgets/results_screen.dart",
+      "line": 16,
+      "symbol": "ResultsScreen"
+    },
+    "texts": [
+      {
+        "text": "string.lit.search_destination",
+        "when": [
+          "condition.opaque.results_8ce0272b"
+        ]
+      },
+      {
+        "text": "string.lit.search_destination",
+        "when": [
+          "condition.opaque.results_2a989f4e",
+          "condition.opaque.results_9f7a5b81"
+        ]
+      },
+      {
+        "text": "string.lit.continent_value_guests_guests",
+        "when": [
+          "condition.opaque.results_2a989f4e",
+          "condition.opaque.results_49d37f55",
+          "condition.opaque.results_5bf91feb",
+          "condition.opaque.results_a8f7b5d7",
+          "condition.opaque.results_e336697f"
+        ]
+      },
+      {
+        "text": "string.lit.error_while_loading_destinations",
+        "when": [
+          "condition.opaque.results_2d818dc4",
+          "condition.opaque.results_988682f1"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "a5a770da",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.results.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/results/widgets/results_screen.dart",
+      "line": 133,
+      "symbol": "_AppSearchBar.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "c0d051c8",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.results.button_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/results/widgets/results_screen.dart",
+      "line": 61,
+      "symbol": "_ResultsScreenState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.results_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.update_itinerary_config_completed"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.update_itinerary_config_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.results_b548bcea"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "6e031b8d",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.results.button_4",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 94,
+        "symbol": "Command1.execute"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/results/widgets/results_screen.dart",
+      "line": 161,
+      "symbol": "_Grid.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.results_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.results_b548bcea"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "a5e1024d",
+      "text": "de51aa83"
+    },
+    "id": "action.results.try_again",
+    "kind": "action",
+    "label": "string.lit.try_again",
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 81,
+        "symbol": "Command0.execute"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/results/widgets/results_screen.dart",
+      "line": 69,
+      "symbol": "_ResultsScreenState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b28a4af7",
+      "text": "e92c61a2"
+    },
+    "id": "message.results.error_while_saving_itinerary",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/ui/results/widgets/results_screen.dart",
+      "line": 110,
+      "symbol": "_ResultsScreenState._onResult"
+    },
+    "text": "string.lit.error_while_saving_itinerary",
+    "type": "info"
+  }
+]

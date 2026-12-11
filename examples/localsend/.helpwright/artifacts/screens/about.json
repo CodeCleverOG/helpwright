@@ -1,0 +1,252 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "b39f1f68",
+      "text": "9d829689"
+    },
+    "id": "screen.about",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 20,
+      "symbol": "AboutPage"
+    },
+    "texts": [
+      {
+        "text": "string.lit.localsend",
+        "when": [
+          "condition.opaque.about_8c35eab6",
+          "condition.opaque.about_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.year_tien_do_nam",
+        "when": [
+          "condition.opaque.about_8c35eab6",
+          "condition.opaque.about_a3240eac"
+        ]
+      },
+      {
+        "text": "string.aboutPage.author",
+        "when": [
+          "condition.opaque.about_8c35eab6",
+          "condition.opaque.about_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.value_tien_do_nam_tienisto",
+        "when": [
+          "condition.opaque.about_8c35eab6",
+          "condition.opaque.about_a3240eac",
+          "condition.opaque.about_d6689555"
+        ]
+      },
+      {
+        "text": "string.lit.value_tien_do_nam_tienisto",
+        "when": [
+          "condition.opaque.about_0967a590",
+          "condition.opaque.about_467afe78",
+          "condition.opaque.about_8c35eab6",
+          "condition.opaque.about_a3240eac"
+        ]
+      },
+      {
+        "text": "string.aboutPage.contributors",
+        "when": [
+          "condition.opaque.about_8c35eab6",
+          "condition.opaque.about_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.value_label",
+        "when": [
+          "condition.opaque.about_8c35eab6",
+          "condition.opaque.about_a3240eac",
+          "condition.opaque.about_d6689555"
+        ]
+      },
+      {
+        "text": "string.lit.value_label",
+        "when": [
+          "condition.opaque.about_0967a590",
+          "condition.opaque.about_467afe78",
+          "condition.opaque.about_8c35eab6",
+          "condition.opaque.about_a3240eac"
+        ]
+      },
+      {
+        "text": "string.aboutPage.packagers",
+        "when": [
+          "condition.opaque.about_8c35eab6",
+          "condition.opaque.about_a3240eac"
+        ]
+      },
+      {
+        "text": "string.aboutPage.translators",
+        "when": [
+          "condition.opaque.about_8c35eab6",
+          "condition.opaque.about_a3240eac"
+        ]
+      }
+    ],
+    "title": "string.aboutPage.title",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "open_url"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "9c1a1bad",
+      "text": "844a5af7"
+    },
+    "id": "action.about.apache_license_2_0",
+    "kind": "action",
+    "label": "string.lit.apache_license_2_0",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 30,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "9c1a1bad",
+      "text": "e699b6a2"
+    },
+    "id": "action.about.debugging",
+    "kind": "action",
+    "label": "string.lit.debugging",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 30,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "open_url"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "9c1a1bad",
+      "text": "792bbda8"
+    },
+    "id": "action.about.homepage",
+    "kind": "action",
+    "label": "string.lit.homepage",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 30,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "e24d7447",
+      "text": "2065700f"
+    },
+    "id": "action.about.license_notices",
+    "kind": "action",
+    "label": "string.lit.license_notices",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 30,
+      "symbol": "AboutPage.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/about/about_page.dart",
+        "line": 164,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "flutter#LicensePage"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "open_url"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "9c1a1bad",
+      "text": "a0445745"
+    },
+    "id": "action.about.localsend_org",
+    "kind": "action",
+    "label": "string.lit.localsend_org",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 30,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "open_url"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "9c1a1bad",
+      "text": "5502d0a0"
+    },
+    "id": "action.about.source_code_codeberg",
+    "kind": "action",
+    "label": "string.lit.source_code_codeberg",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 30,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "open_url"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "9c1a1bad",
+      "text": "b9536509"
+    },
+    "id": "action.about.source_code_github",
+    "kind": "action",
+    "label": "string.lit.source_code_github",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 30,
+      "symbol": "AboutPage.build"
+    }
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "ddc6d6f9",
+      "text": "38f75159"
+    },
+    "id": "screen.zoom",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/zoom_dialog.dart",
+      "line": 9,
+      "symbol": "ZoomDialog"
+    },
+    "texts": [
+      {
+        "text": "string.lit.pin",
+        "when": [
+          "condition.opaque.zoom_abd60eec"
+        ]
+      },
+      {
+        "text": "string.webSharePage.pendingRequests",
+        "when": [
+          "condition.opaque.zoom_119c9894",
+          "condition.opaque.zoom_498544d9",
+          "condition.opaque.zoom_68762cde"
+        ]
+      }
+    ],
+    "title": "string.dialogs.zoom.title",
+    "type": "dialog"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "e4221b87",
+      "text": "5e10c412"
+    },
+    "id": "action.zoom.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/zoom_dialog.dart",
+      "line": 80,
+      "symbol": "ZoomDialog.build"
+    }
+  }
+]

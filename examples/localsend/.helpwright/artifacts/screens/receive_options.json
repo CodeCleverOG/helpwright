@@ -1,0 +1,280 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "60862eab",
+      "text": "3f26de96"
+    },
+    "id": "screen.receive_options",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/receive_options_page.dart",
+      "line": 17,
+      "symbol": "ReceiveOptionsPage"
+    },
+    "texts": [
+      {
+        "text": "string.receiveOptionsPage.title",
+        "when": [
+          "condition.opaque.receive_options_3b757307"
+        ]
+      },
+      {
+        "text": "string.receiveOptionsPage.destination",
+        "when": [
+          "condition.opaque.receive_options_3b757307"
+        ]
+      },
+      {
+        "text": "string.receiveOptionsPage.appDirectory",
+        "when": [
+          "condition.opaque.receive_options_3b757307",
+          "condition.opaque.receive_options_7dbb76f2"
+        ]
+      },
+      {
+        "text": "string.receiveOptionsPage.saveToGallery",
+        "when": [
+          "condition.opaque.receive_options_3b757307",
+          "condition.opaque.receive_options_96f08517"
+        ]
+      },
+      {
+        "text": "string.lit.on",
+        "when": [
+          "condition.opaque.receive_options_3b757307",
+          "condition.opaque.receive_options_96f08517",
+          "condition.opaque.receive_options_c100f95c"
+        ]
+      },
+      {
+        "text": "string.general.off",
+        "when": [
+          "condition.opaque.receive_options_3b757307",
+          "condition.opaque.receive_options_96f08517",
+          "condition.opaque.receive_options_9bc86dff"
+        ]
+      },
+      {
+        "text": "string.receiveOptionsPage.saveToGalleryOff",
+        "when": [
+          "condition.opaque.receive_options_3b757307",
+          "condition.opaque.receive_options_57f6fd1b",
+          "condition.opaque.receive_options_8cc2acc7",
+          "condition.opaque.receive_options_96f08517"
+        ]
+      },
+      {
+        "text": "string.general.files",
+        "when": [
+          "condition.opaque.receive_options_3b757307"
+        ]
+      },
+      {
+        "text": "string.lit.value_value-2ab245f6",
+        "when": [
+          "condition.opaque.receive_options_3b757307"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "pick_file",
+        "when": [
+          "condition.opaque.receive_options_7131607f",
+          "condition.opaque.receive_options_c3535e21"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "0a77d8b5",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.receive_options.button",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/server/receive_session_state.mapper.dart",
+        "line": 188,
+        "symbol": "ReceiveSessionStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/server_state.mapper.dart",
+        "line": 123,
+        "symbol": "ServerStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 631,
+        "symbol": "ReceiveController.setSessionDestinationDir"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 262,
+        "symbol": "ServerService.setSessionDestinationDir"
+      },
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 28,
+        "symbol": "pickDirectoryPathAndroid"
+      },
+      {
+        "file": "lib/util/native/pick_directory_path.dart",
+        "line": 11,
+        "symbol": "pickDirectoryPath"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_options_page.dart",
+      "line": 52,
+      "symbol": "ReceiveOptionsPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "2528fb6e",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.receive_options.button_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_options_page.dart",
+      "line": 110,
+      "symbol": "ReceiveOptionsPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "592558c7",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.receive_options.button_3",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 41,
+        "symbol": "SelectedReceivingFilesNotifier.rename"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_options_page.dart",
+      "line": 165,
+      "symbol": "ReceiveOptionsPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "8273770c",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.receive_options.set_files",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 24,
+        "symbol": "SelectedReceivingFilesNotifier.setFiles"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/receive_options_page.dart",
+      "line": 120,
+      "symbol": "ReceiveOptionsPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "df79f571",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.receive_options.toggle",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 30,
+        "symbol": "SelectedReceivingFilesNotifier.unselect"
+      },
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 34,
+        "symbol": "SelectedReceivingFilesNotifier.select"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/receive_options_page.dart",
+      "line": 37,
+      "symbol": "ReceiveOptionsPage.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 31,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Map.remove"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  }
+]

@@ -1,0 +1,193 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "f6ccca1d",
+      "text": "7a0ece3b"
+    },
+    "id": "screen.device_details",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 23,
+      "symbol": "DeviceDetailsPage"
+    },
+    "texts": [
+      {
+        "text": "string.deviceDetailsPage.channels.title",
+        "when": [
+          "condition.opaque.device_details_8c35eab6",
+          "condition.opaque.device_details_a3240eac",
+          "condition.opaque.device_details_e7eb29fb"
+        ]
+      },
+      {
+        "text": "string.deviceDetailsPage.channels.you",
+        "when": [
+          "condition.opaque.device_details_8c35eab6",
+          "condition.opaque.device_details_a3240eac",
+          "condition.opaque.device_details_e7eb29fb"
+        ]
+      },
+      {
+        "text": "string.deviceDetailsPage.logs.title",
+        "when": [
+          "condition.opaque.device_details_8c35eab6",
+          "condition.opaque.device_details_a3240eac"
+        ]
+      },
+      {
+        "text": "string.deviceDetailsPage.logs.empty",
+        "when": [
+          "condition.opaque.device_details_2fee1178",
+          "condition.opaque.device_details_8c35eab6",
+          "condition.opaque.device_details_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.value-05e208cf",
+        "when": [
+          "condition.opaque.device_details_7443cdd7_2",
+          "condition.opaque.device_details_8c35eab6",
+          "condition.opaque.device_details_a3240eac"
+        ]
+      }
+    ],
+    "title": "string.deviceDetailsPage.title",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.device_details_7443cdd7"
+        ]
+      }
+    ],
+    "element": "icon_button",
+    "hash": {
+      "meaning": "d45c8aff",
+      "text": "39abca40"
+    },
+    "icon": "copy",
+    "id": "action.device_details.copy",
+    "kind": "action",
+    "label": "string.general.copy",
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 75,
+      "symbol": "_DeviceDetailsPageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "978fe73c",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.device_details.device_details_http_channels",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 75,
+      "symbol": "_DeviceDetailsPageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "227d6b5a",
+      "text": "3dd3c24f"
+    },
+    "id": "action.device_details.favorite",
+    "kind": "action",
+    "label": "string.deviceDetailsPage.favorite",
+    "reaches": [
+      {
+        "file": "lib/pages/device_details_page.dart",
+        "line": 49,
+        "symbol": "_DeviceDetailsPageState._toggleFavorite"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 81,
+      "symbol": "_DeviceDetailsPageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "91db3f80",
+      "text": "7fd792e1"
+    },
+    "id": "action.device_details.verify",
+    "kind": "action",
+    "label": "string.deviceDetailsPage.verify",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 89,
+      "symbol": "_DeviceDetailsPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "07d08625",
+      "text": "09b1fa18"
+    },
+    "id": "message.device_details.copied_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 150,
+      "symbol": "_DeviceDetailsPageState.build"
+    },
+    "text": "string.general.copiedToClipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "431c1904",
+      "text": "1ded0100"
+    },
+    "id": "message.device_details.t_general_error_e",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 154,
+      "symbol": "_DeviceDetailsPageState.build"
+    },
+    "text": "string.lit.error_e",
+    "type": "error"
+  }
+]

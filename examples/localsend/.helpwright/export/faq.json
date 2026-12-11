@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "app": "localsend_app",
+  "app_version": "1.19.0",
+  "docs_revision": 1,
+  "locale": "en",
+  "generated_from": null,
+  "faqs": [
+    {
+      "id": "faq.accept_files_automatically",
+      "kind": "how_to",
+      "question": "How do I accept files automatically?",
+      "questions": [
+        "How do I accept files automatically?",
+        "How do I accept files only from my favorite devices?",
+        "What is Quick Save?",
+        "Why am I not asked before files arrive?"
+      ],
+      "answer_markdown": "Turn on **Quick Save** on the **Settings** tab.\n\n1. On the **Settings** tab, under **Receive**, turn on **Quick Save** to accept every file request. Everyone on your network can then send you files.\n2. Or turn on **Quick Save for \"Favorites\"** to accept only from devices in your favorites. It is already on in a new install.\n\nOnly one of the two can be on. Text and link messages still show the request screen.",
+      "related": []
+    },
+    {
+      "id": "faq.add_a_favorite_device",
+      "kind": "how_to",
+      "question": "How do I add a device to my favorites?",
+      "questions": [
+        "How do I add a device to my favorites?",
+        "How do I rename or delete a favorite?",
+        "What is a favorite device for?"
+      ],
+      "answer_markdown": "Open **Favorites** from the **Send** tab and tap **Add**, or add a nearby device from its details.\n\n1. On the **Send** tab, tap the heart button and then **Add**. Or tap a nearby device's info button and then **Favorite**.\n2. Fill in **Device name** (empty means the device's own name is used), **IP Address** and **Port**.\n3. Tap **Confirm**.\n\nTo change one, open **Favorites**, tap its edit button and tap **Confirm** after your changes. To remove it, tap **Delete** in that form and confirm.",
+      "related": []
+    },
+    {
+      "id": "faq.auto_accept_link_requests",
+      "kind": "how_to",
+      "question": "How do I make Share via link accept requests automatically?",
+      "questions": [
+        "How do I make Share via link accept requests automatically?",
+        "What does Create checksums when sending files do?"
+      ],
+      "answer_markdown": "Turn on **Advanced settings** on the **Settings** tab, then in **Send** turn on **Automatically accept requests in \"Share via link\" mode**. The checkbox on the link page then starts ticked.\n\nThe other switch, **Create checksums when sending files**, is off at first; when on, LocalSend calculates a checksum of each file before sending.",
+      "related": []
+    },
+    {
+      "id": "faq.auto_finish_and_history",
+      "kind": "meaning",
+      "question": "What do Auto Finish and Save to history do?",
+      "questions": [
+        "What do Auto Finish and Save to history do?",
+        "What is Auto Finish?",
+        "How do I stop LocalSend keeping a history of received files?"
+      ],
+      "answer_markdown": "Both are under **Receive** on the **Settings** tab.\n\n- **Auto Finish** closes the progress screen by itself three seconds after a transfer finishes. It starts off.\n- **Save to history** is on at first. When off, new transfers are not added to the history; entries already there stay.",
+      "related": []
+    },
+    {
+      "id": "faq.browser_certificate_warning",
+      "kind": "problem",
+      "question": "Why does the browser say the link is not safe?",
+      "questions": [
+        "Why does the browser say the link is not safe?",
+        "Why does the browser warn about a certificate?"
+      ],
+      "answer_markdown": "With **Encryption** ticked, the link uses a certificate that LocalSend made itself, and browsers warn about it. The page says: \"LocalSend uses a self-signed certificate. You need to accept it in your browser.\" Accept it in the browser to continue.",
+      "related": []
+    },
+    {
+      "id": "faq.cannot_add_favorite",
+      "kind": "problem",
+      "question": "Why can't I add a favorite?",
+      "questions": [
+        "Why can't I add a favorite?",
+        "Why does adding a favorite show an error?",
+        "Enter a whole number between 1 and 65535."
+      ],
+      "answer_markdown": "Adding a favorite contacts the device first, so it fails when the address or port is wrong or the device is not reachable.\n\n- If the form shows **Error** with an info icon, tap the icon to read the reason, fix the address or port and tap **Confirm** again.\n- \"Enter a whole number between 1 and 65535.\" means the port is not a whole number in that range.\n- Tapping **Confirm** does nothing while the IP address is empty.",
+      "related": []
+    },
+    {
+      "id": "faq.cannot_open_file",
+      "kind": "problem",
+      "question": "Why can I not open a file I received?",
+      "questions": [
+        "Why can I not open a file I received?",
+        "Cannot open file",
+        "Could not open the file. Has this file been moved, renamed or deleted?"
+      ],
+      "answer_markdown": "The file was probably moved, renamed or deleted after it arrived.\n\nLocalSend shows **Cannot open file**: 'Could not open \"…\". Has this file been moved, renamed or deleted?' where … is the file's path. Check that path in the file's details in the history, then close the message with **Close**.",
+      "related": []
+    },
+    {
+      "id": "faq.change_device_name",
+      "kind": "how_to",
+      "question": "How do I change my device name?",
+      "questions": [
+        "How do I change my device name?",
+        "How do other devices see me?",
+        "How do I get a random name?"
+      ],
+      "answer_markdown": "On the **Settings** tab, under **Network**, tap **Device name**.\n\n1. In **Device name**, type a name, or use \"Generate random alias\" or \"Use system name\".\n2. Tap **Confirm**. The name cannot be empty.\n\nIf \"Restart the server to apply the settings!\" appears, restart the server with the refresh button next to **Server**.",
+      "related": []
+    },
+    {
+      "id": "faq.change_language",
+      "kind": "how_to",
+      "question": "How do I change the language of the app?",
+      "questions": [
+        "How do I change the language of the app?",
+        "Can LocalSend use my phone language?"
+      ],
+      "answer_markdown": "On the **Settings** tab, under **General**, tap the button next to **Language** and choose a language. It shows **System** when it follows your device.",
+      "related": []
+    },
+    {
+      "id": "faq.change_save_folder",
+      "kind": "how_to",
+      "question": "How do I change where received files are saved?",
+      "questions": [
+        "How do I change where received files are saved?",
+        "Why is there no Save to folder setting?",
+        "Why are my received photos not in my gallery?"
+      ],
+      "answer_markdown": "On the **Settings** tab, under **Receive**, tap **Save to folder** and choose a folder. It is only there on computers and Android.\n\n- The button shows \"(Downloads)\" until you choose another folder; tap it while a folder is chosen to go back to Downloads.\n- Photos and videos go to the gallery when **Save media to gallery** is on, which it is at first. That option exists only on devices with a gallery, and you can override it for one transfer in **Options** on the request screen.",
+      "related": []
+    },
+    {
+      "id": "faq.keep_on_top_or_start_with_computer",
+      "kind": "how_to",
+      "question": "How do I keep LocalSend running in the tray or start it with my computer?",
+      "questions": [
+        "How do I keep LocalSend running in the tray or start it with my computer?",
+        "How do I keep LocalSend on top of other windows?",
+        "How do I add LocalSend to the right-click menu on Windows?",
+        "Why is the Always on top option greyed out?",
+        "What if the window stays blank on Linux?"
+      ],
+      "answer_markdown": "These options are only on computers, in the **General** section of the **Settings** tab.\n\n- **Minimize to the System Tray/Menu Bar when closing** keeps LocalSend running when you close the window, so you can still receive.\n- **Autostart after login** starts it when you log in; then **Autostart: Start hidden** starts it without the window.\n- **Always on top** is greyed out under Wayland on Linux: \"Not supported on Wayland\".\n- On Windows, with **Advanced settings** on, **Show LocalSend in context menu** adds the right-click entry.\n- On Linux, with **Advanced settings** on, **Software rendering** helps if the window stays blank; it takes effect after a restart.",
+      "related": []
+    },
+    {
+      "id": "faq.no_nearby_devices",
+      "kind": "problem",
+      "question": "Why does LocalSend not show any nearby devices?",
+      "questions": [
+        "Why does LocalSend not show any nearby devices?",
+        "Why can't I find my other device?",
+        "What does Troubleshoot do?",
+        "Why does Fix automatically only work on Windows?"
+      ],
+      "answer_markdown": "Most often the two devices are not on the same network, or a firewall blocks LocalSend.\n\n1. Tap the circular-arrows button next to **Nearby devices** to search again.\n2. Tap **Troubleshoot**. On Windows, **Fix automatically** adds firewall rules and needs administrator rights; on Windows and macOS, **Open Firewall** opens the firewall settings.\n3. Check that both devices use the same port, multicast address and encryption, that **Network** is not filtering your network, and that LocalSend may use the local network.\n4. Send by address instead, or save the device as a favorite.",
+      "related": []
+    },
+    {
+      "id": "faq.open_a_received_file",
+      "kind": "how_to",
+      "question": "How do I find and open a file I received?",
+      "questions": [
+        "How do I find and open a file I received?",
+        "Where is my received files history?",
+        "How do I clear the history of received files?",
+        "How do I read a message someone sent me?"
+      ],
+      "answer_markdown": "Open the history from the **Receive** tab.\n\n1. On the **Receive** tab, tap the history (clock) button at the top right.\n2. Tap a file or message to open it, or use the menu on its row to show it in its folder or see its details. **Open folder** opens the whole save folder (not on iPhone or iPad).\n3. To empty the list, tap **Delete history** and confirm with **Delete**. Deleting entries only clears the list.\n\nEntries appear only while **Save to history** is on.",
+      "related": []
+    },
+    {
+      "id": "faq.others_cannot_send_to_me",
+      "kind": "problem",
+      "question": "Why can't other devices send files to me?",
+      "questions": [
+        "Why can't other devices send files to me?",
+        "Why does the Receive tab say Offline?",
+        "Do I have to keep LocalSend open to receive?"
+      ],
+      "answer_markdown": "Check first whether the **Receive** tab says **Offline**: then your receiving service is stopped. Start it with the play button next to **Server** on the **Settings** tab.\n\nOther causes: LocalSend was closed (it keeps running only if **Minimize to the System Tray/Menu Bar when closing** is on), a firewall blocks it, you changed the port or encryption, you are already receiving, or you set **Require PIN** and the sender does not know it.",
+      "related": []
+    },
+    {
+      "id": "faq.port_encryption_multicast",
+      "kind": "meaning",
+      "question": "What do port, encryption and multicast address change?",
+      "questions": [
+        "What do port, encryption and multicast address change?",
+        "How do I turn encryption off?",
+        "Why can other devices not see me after I changed the port?",
+        "What is the discovery timeout?"
+      ],
+      "answer_markdown": "They are advanced network options on the **Settings** tab; turn on **Advanced settings** to see them. Other devices have to use the same **Port**, **Multicast address** and **Encryption** to find you.\n\n- With a custom port, LocalSend warns: \"You might not be detected by other devices because you are using a custom port. (default: …)\".\n- Turning **Encryption** off shows **Encryption disabled**: \"Communication now takes place via the unencrypted HTTP protocol. To use HTTPS protocol, enable encryption again.\"\n- **Discovery Timeout** is a number you can type.",
+      "related": []
+    },
+    {
+      "id": "faq.receive_a_file",
+      "kind": "how_to",
+      "question": "How do I receive a file from another device?",
+      "questions": [
+        "How do I receive a file from another device?",
+        "How do I accept or decline files?",
+        "What do I need to do to receive files?",
+        "Where are the files I received saved?"
+      ],
+      "answer_markdown": "Keep LocalSend open; when someone sends you something, a request appears and you tap **Accept** or **Decline**.\n\n1. Make sure the **Receive** tab does not say **Offline**.\n2. When the request appears, tap **Accept** or **Decline**. To check who sent it, tap **Verify**; to choose a folder or untick files first, tap **Options**.\n3. Watch the progress and tap **Done** when it finishes.\n\nFiles go to your **Save to folder** (the Downloads folder by default), and photos and videos go to the gallery when **Save media to gallery** is on. Each file is added to the history.",
+      "related": []
+    },
+    {
+      "id": "faq.receive_files_from_a_browser",
+      "kind": "how_to",
+      "question": "How do I receive files from someone who only has a web browser?",
+      "questions": [
+        "How do I receive files from someone who only has a web browser?",
+        "How do I let someone upload files to my phone?",
+        "Can I require a PIN for uploads?"
+      ],
+      "answer_markdown": "Open **Receive via link** and give the other person the link.\n\n1. On the **Receive** tab, tap **Receive via link**.\n2. On the page, wait for the link and give it, or its QR code, to the other person.\n3. Optional: tick **Require PIN** or **Automatically accept requests**.\n4. When they upload, accept the request as for any other transfer, unless uploads are accepted automatically.\n\nGoing back from the page stops it.",
+      "related": []
+    },
+    {
+      "id": "faq.require_a_pin",
+      "kind": "how_to",
+      "question": "How do I protect receiving with a PIN?",
+      "questions": [
+        "How do I protect receiving with a PIN?",
+        "How do I remove the PIN?",
+        "Why does the sender ask me for a PIN?"
+      ],
+      "answer_markdown": "Turn on **Require PIN** on the **Settings** tab.\n\n1. On the **Settings** tab, under **Receive**, turn on **Require PIN**.\n2. Type the PIN in **Enter PIN** and tap **Confirm**.\n3. Tell the PIN to people who send you files.\n\nTurn the switch off to remove it. If the receiving service is running, LocalSend restarts it.",
+      "related": []
+    },
+    {
+      "id": "faq.send_a_file_to_another_device",
+      "kind": "how_to",
+      "question": "How do I send a file to another device?",
+      "questions": [
+        "How do I send a file to another device?",
+        "How do I send a folder?",
+        "How do I send photos and videos?",
+        "How do I send files from my computer to my phone?"
+      ],
+      "answer_markdown": "Open LocalSend on both devices (on the same Wi-Fi), pick what to send on the **Send** tab, then tap the other device.\n\n1. On the **Send** tab, under **Selection**, tap **File**, **Folder** or **Media** (photos and videos). Which choices appear depends on your device. On a computer you can also drag files onto the LocalSend window.\n2. Choose the items. To add more, tap **Add**.\n3. Under **Nearby devices**, tap the device you want.\n4. Wait for \"Waiting for response…\" to change: the other person has to accept. If they set a PIN, type it in **Enter PIN** and tap **Confirm**.\n\nWhen they accept, you see each file's progress and then **Done**.",
+      "related": []
+    },
+    {
+      "id": "faq.send_a_text_or_link",
+      "kind": "how_to",
+      "question": "How do I send a text or a link to another device?",
+      "questions": [
+        "How do I send a text or a link to another device?",
+        "How do I send what I copied?",
+        "How do I send a message instead of a file?"
+      ],
+      "answer_markdown": "Use **Text** or **Paste** instead of a file.\n\n1. On the **Send** tab, tap **Text** to type something, or **Paste** to use what you copied.\n2. If you chose **Text**, type it in **Type message** and tap **Confirm**.\n3. Tap a device under **Nearby devices**.\n\nThe other device shows \"sent you a link:\" when your text is a web address, otherwise \"sent you a message:\". If nothing is on your clipboard, **Paste** shows \"No items in Clipboard.\".",
+      "related": []
+    },
+    {
+      "id": "faq.send_modes_difference",
+      "kind": "meaning",
+      "question": "What is the difference between Single recipient and Multiple recipients?",
+      "questions": [
+        "What is the difference between Single recipient and Multiple recipients?",
+        "Why did my selection disappear after sending?",
+        "How do I send the same files to several devices?"
+      ],
+      "answer_markdown": "With **Single recipient** your selection is cleared after the transfer finishes; with **Multiple recipients** it is kept, so you can send it to more devices.\n\nChange it with the gear button next to **Nearby devices** on the **Send** tab. **Single recipient** is the mode at first. **Explanation** opens **Send modes** with these descriptions. **Share via link** opens a link page instead.",
+      "related": []
+    },
+    {
+      "id": "faq.send_to_device_not_in_list",
+      "kind": "how_to",
+      "question": "How do I send to a device that is not in the list?",
+      "questions": [
+        "How do I send to a device that is not in the list?",
+        "How do I send to an IP address?",
+        "What do I type for the hashtag?",
+        "How do I send to the same address again?"
+      ],
+      "answer_markdown": "Send to it by address: tap the manual sending button on the **Send** tab and type the end of its address or the full address.\n\n1. On the **Send** tab, tap the pointer button next to **Nearby devices** (its hint is \"Manual sending\"). Select something to send first, or LocalSend asks what to add.\n2. In **Enter address**, pick **Hashtag** and type the last number of the other device's address, or pick **IP Address** and type the whole address. Addresses you used before are under \"Recently used:\"; tap one to try it.\n3. Tap **Confirm**.\n\nOn the other device, the number is shown after the number sign under its name on the **Receive** tab.",
+      "related": []
+    },
+    {
+      "id": "faq.share_files_by_link",
+      "kind": "how_to",
+      "question": "How do I send files to someone who does not have LocalSend?",
+      "questions": [
+        "How do I send files to someone who does not have LocalSend?",
+        "How do I share files with a link?",
+        "How do I show a QR code for the link?",
+        "How do I accept a download request from a browser?"
+      ],
+      "answer_markdown": "Use **Share via link**: the other person opens the link in a web browser on the same network.\n\n1. Select the files on the **Send** tab, then tap the gear button next to **Nearby devices** and choose **Share via link**.\n2. On **Share via link**, wait for the link under \"Open this link in your browser:\". Give it to the other person, or open the **QR Code** with the QR icon next to the link.\n3. When they open it, their request appears under **Requests**. Tap the check button to accept, or tick **Automatically accept requests** before.\n\nTo require a PIN, tick **Require PIN** and give them the PIN. Going back from the page stops sharing.",
+      "related": []
+    },
+    {
+      "id": "faq.start_stop_restart_server",
+      "kind": "how_to",
+      "question": "How do I start, stop or restart receiving?",
+      "questions": [
+        "How do I start, stop or restart receiving?",
+        "What does Restart the server to apply the settings mean?",
+        "How do I stop others from sending to me?"
+      ],
+      "answer_markdown": "Use the buttons next to **Server** on the **Settings** tab, under **Network**.\n\n- While it is stopped, the label adds \"(Offline)\" and a play button starts it.\n- While it runs, a refresh button restarts it and a stop button stops it. Stopping means nobody can send to you and the **Receive** tab shows **Offline**.\n- \"Restart the server to apply the settings!\" means your name, port or encryption changed. Restart to apply them.",
+      "related": []
+    },
+    {
+      "id": "faq.switch_to_dark_mode",
+      "kind": "how_to",
+      "question": "How do I switch to dark mode or change the colors?",
+      "questions": [
+        "How do I switch to dark mode or change the colors?",
+        "How do I get a black theme for an OLED screen?",
+        "How do I use my own color?",
+        "How do I turn off animations?"
+      ],
+      "answer_markdown": "On the **Settings** tab, under **General**, change **Theme** and **Color**.\n\n1. **Theme**: **System**, **Light** or **Dark**.\n2. **Color**: **OLED** makes the background black and switches the theme to **Dark**; **Custom** opens a color picker where **Confirm** applies your choice.\n3. To stop the effects, turn off **Animations**.",
+      "related": []
+    },
+    {
+      "id": "faq.why_android_storage_permission",
+      "kind": "problem",
+      "question": "Why does LocalSend ask for storage or install permission on Android?",
+      "questions": [
+        "Why does LocalSend ask for storage or install permission on Android?",
+        "Why does it say No permission when I pick a folder?",
+        "Why does it ask to install apps?"
+      ],
+      "answer_markdown": "LocalSend asks for file and photo access when you pick a **Folder** or **Media**, to save received files on Android versions before 13, and for permission to install apps when you open a received app file.\n\nIf you refuse, picking can fail with **No permission**: \"You have not granted the necessary permissions. Please grant them in the settings.\" Close it with **Close**, allow access in Android's settings for LocalSend, and pick again.",
+      "related": []
+    },
+    {
+      "id": "faq.why_local_network_permission",
+      "kind": "meaning",
+      "question": "Why does LocalSend ask for access to my local network?",
+      "questions": [
+        "Why does LocalSend ask for access to my local network?",
+        "What happens if I deny the local network permission?",
+        "How do I allow it later?"
+      ],
+      "answer_markdown": "LocalSend uses the local network to find and connect to nearby devices: \"The app uses the local network to find and connect to nearby devices.\"\n\nIf you say no, LocalSend cannot find other devices and transfers may not work. On Android a panel appears at start: **No permission**, with **Settings**, which opens LocalSend's page in the system settings so you can allow it.",
+      "related": []
+    },
+    {
+      "id": "faq.why_location_permission",
+      "kind": "meaning",
+      "question": "Why does LocalSend list a location permission on iPhone or Mac?",
+      "questions": [
+        "Why does LocalSend list a location permission on iPhone or Mac?",
+        "Does LocalSend track my location?"
+      ],
+      "answer_markdown": "The permission text says \"The app requires the local IP to communicate.\" It is declared for iPhone, iPad and Mac. The manual does not say more than that, for example when the prompt appears.",
+      "related": []
+    },
+    {
+      "id": "faq.why_photo_access",
+      "kind": "meaning",
+      "question": "Why does LocalSend ask for access to my photos?",
+      "questions": [
+        "Why does LocalSend ask for access to my photos?",
+        "What if I do not allow photo access?",
+        "Why are received photos saved to my photo library?"
+      ],
+      "answer_markdown": "On iPhone, iPad and Mac, LocalSend asks to read photos so you can pick some to send (\"The app needs photo library access so that the user can select photos to share.\") and to add received photos and videos to your library (\"The app saves received media to the photo library.\").\n\nIf LocalSend cannot read what you pick, it shows **No permission**. Allow photo access in your device's settings and try again. You can still send with **File** and **Folder**.",
+      "related": []
+    }
+  ]
+}

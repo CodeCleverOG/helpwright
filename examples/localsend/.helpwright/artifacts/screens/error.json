@@ -1,0 +1,44 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "d165510a",
+      "text": "7d17e914"
+    },
+    "id": "screen.error",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/error_dialog.dart",
+      "line": 5,
+      "symbol": "ErrorDialog"
+    },
+    "title": "string.dialogs.errorDialog.title",
+    "type": "dialog"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "40b53d77",
+      "text": "5e10c412"
+    },
+    "id": "action.error.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/error_dialog.dart",
+      "line": 16,
+      "symbol": "ErrorDialog.build"
+    }
+  }
+]

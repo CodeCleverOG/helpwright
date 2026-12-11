@@ -1,0 +1,63 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "d165510a",
+      "text": "f772fd08"
+    },
+    "id": "screen.discovery_timeout",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/text_field_tv.dart",
+      "line": 43,
+      "symbol": "_TextFieldTvState.build"
+    },
+    "title": "string.settingsTab.network.discoveryTimeout",
+    "type": "dialog"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "c6939bd9",
+      "text": "acf72758"
+    },
+    "id": "action.discovery_timeout.general_confirm",
+    "kind": "action",
+    "label": "string.general.confirm",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/text_field_tv.dart",
+      "line": 53,
+      "symbol": "_TextFieldTvState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7afd922a",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.discovery_timeout.field",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/widget/dialogs/text_field_tv.dart",
+      "line": 45,
+      "symbol": "_TextFieldTvState.build"
+    }
+  }
+]

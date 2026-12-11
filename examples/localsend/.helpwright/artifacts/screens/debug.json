@@ -1,0 +1,545 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "c3a7301d",
+      "text": "596309c7"
+    },
+    "id": "screen.debug",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 16,
+      "symbol": "DebugPage"
+    },
+    "texts": [
+      {
+        "text": "string.lit.debug_mode"
+      },
+      {
+        "text": "string.lit.portable_mode"
+      },
+      {
+        "text": "string.lit.executable_path"
+      },
+      {
+        "text": "string.lit.working_directory"
+      },
+      {
+        "text": "string.lit.settings_path",
+        "when": [
+          "condition.opaque.debug_9f82c641"
+        ]
+      },
+      {
+        "text": "string.lit.app_arguments"
+      },
+      {
+        "text": "string.lit.dart_sdk"
+      },
+      {
+        "text": "string.lit.more"
+      }
+    ],
+    "title": "string.lit.debugging",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.debug_25b6c8d8"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "8cdc1043",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.debug.button",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 32,
+      "symbol": "DebugPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.debug_25b6c8d8"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "4a00a2b5",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.debug.button_2",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 36,
+      "symbol": "DebugPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.debug_25b6c8d8"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "6559d8fc",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.debug.button_3",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 40,
+      "symbol": "DebugPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.debug_25b6c8d8"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "c8ff7106",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.debug.button_4",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 44,
+      "symbol": "DebugPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.debug_25b6c8d8"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "ca2c3ea9",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.debug.button_5",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 49,
+      "symbol": "DebugPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.debug_25b6c8d8"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "033313ee",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.debug.button_6",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 53,
+      "symbol": "DebugPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.debug_25b6c8d8"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "2b7e5aeb",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.debug.button_7",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 57,
+      "symbol": "DebugPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "2ec3c86d",
+      "text": "bf3c6fe5"
+    },
+    "id": "action.debug.clear_settings",
+    "kind": "action",
+    "label": "string.lit.clear_settings",
+    "reaches": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 603,
+        "symbol": "PersistenceService.clear"
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 85,
+      "symbol": "DebugPage.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 604,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Map.clear"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "4d65062e",
+      "text": "61359f98"
+    },
+    "id": "action.debug.discovery",
+    "kind": "action",
+    "label": "string.lit.discovery",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 72,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "4d65062e",
+      "text": "f484ee48"
+    },
+    "id": "action.debug.http_logs",
+    "kind": "action",
+    "label": "string.lit.http_logs",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 76,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "e5475e7d",
+      "text": "a7854e85"
+    },
+    "id": "action.debug.refena_tracing",
+    "kind": "action",
+    "label": "string.lit.refena_tracing",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 81,
+      "symbol": "DebugPage.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/debug/debug_page.dart",
+        "line": 82,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "refena_flutter#RefenaTracingPage"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "4d65062e",
+      "text": "9c4bacc0"
+    },
+    "id": "action.debug.security",
+    "kind": "action",
+    "label": "string.lit.security",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 68,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d3efbcea",
+      "text": "24fb984b"
+    },
+    "id": "message.debug.copied_app_arguments_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    },
+    "text": "string.lit.copied_app_arguments_to_clipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "d3efbcea",
+      "text": "2756e4e8"
+    },
+    "id": "message.debug.copied_dart_sdk_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    },
+    "text": "string.lit.copied_dart_sdk_to_clipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "d3efbcea",
+      "text": "2767fdec"
+    },
+    "id": "message.debug.copied_debug_mode_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    },
+    "text": "string.lit.copied_debug_mode_to_clipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "d3efbcea",
+      "text": "acfe3796"
+    },
+    "id": "message.debug.copied_executable_path_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    },
+    "text": "string.lit.copied_executable_path_to_clipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "d3efbcea",
+      "text": "c585b467"
+    },
+    "id": "message.debug.copied_portable_mode_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    },
+    "text": "string.lit.copied_portable_mode_to_clipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "d3efbcea",
+      "text": "c7a7379c"
+    },
+    "id": "message.debug.copied_settings_path_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    },
+    "text": "string.lit.copied_settings_path_to_clipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "d3efbcea",
+      "text": "959f1f13"
+    },
+    "id": "message.debug.copied_working_directory_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    },
+    "text": "string.lit.copied_working_directory_to_clipboard",
+    "type": "info"
+  }
+]

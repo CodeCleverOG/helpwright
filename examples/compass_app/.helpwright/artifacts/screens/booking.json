@@ -1,0 +1,214 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "19a04dc0",
+      "text": "c62dd130"
+    },
+    "id": "screen.booking",
+    "kind": "screen",
+    "routes": [
+      "/booking",
+      "/booking/:id"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 14,
+      "symbol": "BookingScreen"
+    },
+    "texts": [
+      {
+        "text": "string.lit.error_while_loading_booking",
+        "when": [
+          "condition.opaque.booking_1c3d2d19",
+          "condition.opaque.booking_9c70cd53",
+          "condition.opaque.booking_b51ea876"
+        ]
+      },
+      {
+        "text": "string.lit.error_while_loading_booking",
+        "when": [
+          "condition.opaque.booking_1c3d2d19",
+          "condition.opaque.booking_1dbaa2b6",
+          "condition.opaque.booking_b51ea876",
+          "condition.opaque.booking_e38f19fa"
+        ]
+      },
+      {
+        "text": "string.lit.your_chosen_activities",
+        "when": [
+          "condition.opaque.booking_1426b50e"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "6089fa04",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.booking.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 94,
+      "symbol": "_BookingScreenState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "49db2423",
+      "text": "5e10c412"
+    },
+    "id": "action.booking.close",
+    "kind": "action",
+    "label": "string.lit.close",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 85,
+      "symbol": "_BookingScreenState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.booking_03293aab",
+          "condition.opaque.booking_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.share_booking_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.booking_03293aab",
+          "condition.opaque.booking_b548bcea"
+        ]
+      }
+    ],
+    "element": "fab",
+    "hash": {
+      "meaning": "9a244692",
+      "text": "634dc564"
+    },
+    "icon": "share_outlined",
+    "id": "action.booking.share_trip",
+    "kind": "action",
+    "label": "string.lit.share_trip",
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 81,
+        "symbol": "Command0.execute"
+      }
+    ],
+    "slot": "floatingActionButton.builder",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.fab",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 48,
+      "symbol": "_BookingScreenState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.booking_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.share_booking_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.booking_b548bcea"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "4ee4afb2",
+      "text": "de51aa83"
+    },
+    "id": "action.booking.try_again",
+    "kind": "action",
+    "label": "string.lit.try_again",
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 81,
+        "symbol": "Command0.execute"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 75,
+      "symbol": "_BookingScreenState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c379fb91",
+      "text": "b6efe38b"
+    },
+    "id": "message.booking.error_while_sharing_booking",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/ui/booking/widgets/booking_screen.dart",
+      "line": 104,
+      "symbol": "_BookingScreenState._listener"
+    },
+    "text": "string.lit.error_while_sharing_booking",
+    "type": "info"
+  }
+]

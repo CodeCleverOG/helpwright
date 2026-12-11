@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "app": "compass_app",
+  "app_version": "0.1.0",
+  "docs_revision": 1,
+  "locale": "en",
+  "generated_from": null,
+  "faqs": [
+    {
+      "id": "faq.book_a_trip",
+      "kind": "how_to",
+      "question": "How do I book a trip?",
+      "questions": [
+        "How do I book a trip?",
+        "How do I plan a new trip?"
+      ],
+      "answer_markdown": "You plan a trip in four steps, starting from your home screen.\n\n1. On the home screen, tap **Book New Trip**.\n2. Tap one of the continent pictures to choose it.\n3. Tap the **When** row and choose a start and end day in the date picker. You can only choose days from today up to one year ahead.\n4. On the **Who** row, tap the plus (+) button once for each guest.\n5. Tap **Search** and tap the card of the destination you want.\n6. Tick each activity you want and tap **Confirm**.\n\nYour new trip opens with the destination, dates and your chosen activities, and it is added to your list on the home screen.",
+      "related": []
+    },
+    {
+      "id": "faq.cant_log_in",
+      "kind": "problem",
+      "question": "Why can't I log in?",
+      "questions": [
+        "Why can't I log in?",
+        "Login doesn't work",
+        "What does \"Error while trying to login\" mean?"
+      ],
+      "answer_markdown": "Sign-in failed, so you stay on the sign-in screen and see \"Error while trying to login\". Check your email and your password, then tap **Try again** on the message or tap **Login** again.",
+      "related": []
+    },
+    {
+      "id": "faq.cant_share_trip",
+      "kind": "problem",
+      "question": "Why can't I share my trip?",
+      "questions": [
+        "Why can't I share my trip?",
+        "Share doesn't work",
+        "What does \"Error while sharing booking\" mean?"
+      ],
+      "answer_markdown": "Sharing failed, and you see \"Error while sharing booking\". Tap **Try again** on the message, or tap **Share Trip** again. If **Share Trip** is greyed out, the trip hasn't finished loading.",
+      "related": []
+    },
+    {
+      "id": "faq.cant_sign_out",
+      "kind": "problem",
+      "question": "Why can't I sign out?",
+      "questions": [
+        "Why can't I sign out?",
+        "Logout doesn't work",
+        "What does \"Error while trying to logout\" mean?"
+      ],
+      "answer_markdown": "Signing out failed, so you stay signed in on the home screen and see \"Error while trying to logout\". Tap **Try again** on the message, or tap the logout icon again.",
+      "related": []
+    },
+    {
+      "id": "faq.change_my_search",
+      "kind": "how_to",
+      "question": "How do I change my search after I see the results?",
+      "questions": [
+        "How do I change my search after I see the results?",
+        "How do I go back to the search form?",
+        "Are my earlier choices kept?"
+      ],
+      "answer_markdown": "Tap the search bar at the top of the results screen, or go back. You return to the search form, and your earlier continent, dates and guests are still filled in. Change what you want and tap **Search** again.",
+      "related": []
+    },
+    {
+      "id": "faq.confirm_button_greyed_out",
+      "kind": "problem",
+      "question": "Why is the Confirm button greyed out?",
+      "questions": [
+        "Why is the Confirm button greyed out?",
+        "I can't save my trip",
+        "Confirm doesn't work"
+      ],
+      "answer_markdown": "**Confirm** is greyed out until you have ticked at least one activity. Tick the checkbox of an activity you want; the bar at the bottom counts how many you have chosen, and **Confirm** turns on once the count is 1 or more.",
+      "related": []
+    },
+    {
+      "id": "faq.couldnt_save_search",
+      "kind": "problem",
+      "question": "Why does nothing happen when I tap Search or a destination?",
+      "questions": [
+        "Why does nothing happen when I tap Search or a destination?",
+        "What does \"Error while saving itinerary\" mean?",
+        "What does \"Error while saving activities\" mean?"
+      ],
+      "answer_markdown": "The app couldn't save your choices, so you stay on the same screen and see a message. After **Search** or a destination card, it says \"Error while saving itinerary\": tap **Try again** on the message, or tap the card again. After **Confirm**, it says \"Error while saving activities\": tap **Try again** on the message or **Confirm** again.",
+      "related": []
+    },
+    {
+      "id": "faq.delete_a_trip",
+      "kind": "how_to",
+      "question": "How do I delete a trip?",
+      "questions": [
+        "How do I delete a trip?",
+        "How do I cancel a booking?",
+        "How do I remove a trip from my list?"
+      ],
+      "answer_markdown": "1. On the home screen, find the trip in your list.\n2. Swipe it from right to left. Swiping from left to right does nothing.\n\nThe trip leaves the list and you see \"Booking deleted\". The app doesn't ask you to confirm first, and you can't undo it from the app.",
+      "related": []
+    },
+    {
+      "id": "faq.earlier_choices_on_search_form",
+      "kind": "meaning",
+      "question": "Why does the search form already have my earlier choices?",
+      "questions": [
+        "Why does the search form already have my earlier choices?",
+        "How do I start a search from scratch?"
+      ],
+      "answer_markdown": "The search form shows what you chose last time. To start fresh, tap the selected continent again to clear it, choose new dates, and use the minus (−) button beside the guest number to lower the guest count. Signing out also clears your search.",
+      "related": []
+    },
+    {
+      "id": "faq.list_wont_load",
+      "kind": "problem",
+      "question": "Why won't the continents, destinations or activities load?",
+      "questions": [
+        "Why won't the continents, destinations or activities load?",
+        "What does \"Error while loading destinations\" mean?",
+        "What does \"Error while loading activities\" mean?",
+        "What does \"Error while loading continents\" mean?"
+      ],
+      "answer_markdown": "The list couldn't load, so you see an error where it should be, with a **Try again** button under it. Tap **Try again** to load it again. The texts are \"Error while loading continents\" on the search form, \"Error while loading destinations\" on the results, and \"Error while loading activities\" on the activities.",
+      "related": []
+    },
+    {
+      "id": "faq.open_a_saved_trip",
+      "kind": "how_to",
+      "question": "How do I see my saved trips?",
+      "questions": [
+        "How do I see my saved trips?",
+        "How do I open a trip I booked earlier?",
+        "Where does my trip go after I confirm?",
+        "Why is my list of trips empty?"
+      ],
+      "answer_markdown": "Your saved trips are listed on the home screen, each with its destination name and dates.\n\n1. On the home screen, find the trip in your list.\n2. Tap it.\n\nThe trip opens with its destination, dates, tags and the activities you chose. If the list is empty, you have no saved trips yet. To plan one, see [How do I book a trip?](faq.book_a_trip).",
+      "related": [
+        "faq.book_a_trip"
+      ]
+    },
+    {
+      "id": "faq.search_button_greyed_out",
+      "kind": "problem",
+      "question": "Why is the Search button greyed out?",
+      "questions": [
+        "Why is the Search button greyed out?",
+        "I can't tap Search",
+        "Search doesn't work"
+      ],
+      "answer_markdown": "**Search** stays greyed out until you have chosen a continent, dates and at least one guest. Tap a continent picture, tap the **When** row to choose dates, and tap the plus (+) button beside the guest number so the number is at least 1. When all three are set, **Search** turns on.",
+      "related": []
+    },
+    {
+      "id": "faq.share_a_trip",
+      "kind": "how_to",
+      "question": "How do I share my trip?",
+      "questions": [
+        "How do I share my trip?",
+        "What gets shared?",
+        "Why is the Share Trip button greyed out?"
+      ],
+      "answer_markdown": "1. Open the trip: tap it in your list on the home screen, or confirm a new one.\n2. Tap **Share Trip** at the lower right. It is greyed out until the trip has loaded.\n3. Choose how to share in your device's share options.\n\nWhat you share is plain text: \"Trip to\" and the destination, the dates, and a list of the chosen activities.",
+      "related": []
+    },
+    {
+      "id": "faq.sign_in",
+      "kind": "how_to",
+      "question": "How do I sign in?",
+      "questions": [
+        "How do I sign in?",
+        "How do I log in?",
+        "Why are the email and password already filled in?"
+      ],
+      "answer_markdown": "You sign in on the sign-in screen, which the app shows whenever you are signed out.\n\n1. Check the email and the password fields. Both start filled in with example details (email@example.com and password).\n2. Change them to your own details if you need to.\n3. Tap **Login**.\n\nYou go to your home screen.",
+      "related": []
+    },
+    {
+      "id": "faq.sign_out",
+      "kind": "how_to",
+      "question": "How do I sign out?",
+      "questions": [
+        "How do I sign out?",
+        "How do I log out?",
+        "Does signing out delete my trips?"
+      ],
+      "answer_markdown": "1. On the home screen, tap the square button with a logout icon next to your profile picture. It shows once your account details have loaded.\n\nThe app signs you out at once, without asking you to confirm, and takes you to the sign-in screen. Signing out clears the search you had in progress, so the search form starts empty next time. Your saved trips are not deleted.",
+      "related": []
+    },
+    {
+      "id": "faq.trip_still_in_the_list",
+      "kind": "problem",
+      "question": "Why is my trip still in the list after I swipe it away?",
+      "questions": [
+        "Why is my trip still in the list after I swipe it away?",
+        "I can't delete a trip",
+        "What does \"Error while deleting booking\" mean?"
+      ],
+      "answer_markdown": "The app couldn't delete the trip, so it stays in your list and you see \"Error while deleting booking\". Swipe the trip from right to left again.",
+      "related": []
+    },
+    {
+      "id": "faq.trip_wont_open",
+      "kind": "problem",
+      "question": "Why does my trip say it couldn't load?",
+      "questions": [
+        "Why does my trip say it couldn't load?",
+        "What does \"Error while loading booking\" mean?"
+      ],
+      "answer_markdown": "The trip couldn't load, and you see \"Error while loading booking\". If you opened a saved trip, tap **Close** to return to the home screen, then open it again. If you just confirmed a new trip, tap **Try again**.",
+      "related": []
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "c7486be0",
+      "text": "33a5731f"
+    },
+    "id": "screen.network_interfaces",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/settings/network_interfaces_page.dart",
+      "line": 14,
+      "symbol": "NetworkInterfacesPage"
+    },
+    "texts": [
+      {
+        "text": "string.networkInterfacesPage.info",
+        "when": [
+          "condition.opaque.network_interfaces_8c35eab6",
+          "condition.opaque.network_interfaces_a3240eac"
+        ]
+      },
+      {
+        "text": "string.networkInterfacesPage.preview",
+        "when": [
+          "condition.opaque.network_interfaces_8c35eab6",
+          "condition.opaque.network_interfaces_a3240eac"
+        ]
+      },
+      {
+        "text": "string.networkInterfacesPage.whitelist",
+        "when": [
+          "condition.opaque.network_interfaces_8c35eab6",
+          "condition.opaque.network_interfaces_a3240eac"
+        ]
+      },
+      {
+        "text": "string.networkInterfacesPage.blacklist",
+        "when": [
+          "condition.opaque.network_interfaces_8c35eab6",
+          "condition.opaque.network_interfaces_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.example",
+        "when": [
+          "condition.opaque.network_interfaces_8c35eab6",
+          "condition.opaque.network_interfaces_a3240eac",
+          "condition.opaque.network_interfaces_ff50d088"
+        ]
+      },
+      {
+        "text": "string.lit.123_123_123_123",
+        "when": [
+          "condition.opaque.network_interfaces_8c35eab6",
+          "condition.opaque.network_interfaces_a3240eac",
+          "condition.opaque.network_interfaces_ff50d088"
+        ]
+      },
+      {
+        "text": "string.lit.123_123_123",
+        "when": [
+          "condition.opaque.network_interfaces_8c35eab6",
+          "condition.opaque.network_interfaces_a3240eac",
+          "condition.opaque.network_interfaces_ff50d088"
+        ]
+      }
+    ],
+    "title": "string.networkInterfacesPage.title",
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "d4c1aa11",
+      "text": "90485e61"
+    },
+    "icon": "add",
+    "id": "action.network_interfaces.add",
+    "kind": "action",
+    "label": "string.general.add",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/settings/network_interfaces_page.dart",
+      "line": 52,
+      "symbol": "_NetworkInterfacesPageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/settings/network_interfaces_page.dart",
+        "line": 208,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "dart:core#Function.call"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "bfc26ce6",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.network_interfaces.toggle",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 355,
+        "symbol": "PersistenceService.setNetworkWhitelist"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 367,
+        "symbol": "PersistenceService.setNetworkBlacklist"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 133,
+        "symbol": "SettingsService.setNetworkWhitelist"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 140,
+        "symbol": "SettingsService.setNetworkBlacklist"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/settings/network_interfaces_page.dart",
+      "line": 119,
+      "symbol": "_NetworkInterfacesPageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 357,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Map.remove"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "bfc26ce6",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.network_interfaces.toggle_2",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 355,
+        "symbol": "PersistenceService.setNetworkWhitelist"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 367,
+        "symbol": "PersistenceService.setNetworkBlacklist"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 133,
+        "symbol": "SettingsService.setNetworkWhitelist"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 140,
+        "symbol": "SettingsService.setNetworkBlacklist"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/settings/network_interfaces_page.dart",
+      "line": 136,
+      "symbol": "_NetworkInterfacesPageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 369,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Map.remove"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  }
+]

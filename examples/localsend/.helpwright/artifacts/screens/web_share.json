@@ -1,0 +1,2503 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "9466cf76",
+      "text": "663e121c"
+    },
+    "id": "screen.web_share",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 30,
+      "symbol": "WebSharePage"
+    },
+    "texts": [
+      {
+        "text": "string.webReceivePage.title",
+        "when": [
+          "condition.opaque.web_share_27ff1a1d"
+        ]
+      },
+      {
+        "text": "string.webSharePage.loading",
+        "when": [
+          "condition.opaque.web_share_56b591ee",
+          "condition.opaque.web_share_9a6bf613",
+          "condition.opaque.web_share_e9b4a65e"
+        ]
+      },
+      {
+        "text": "string.webSharePage.stopping",
+        "when": [
+          "condition.opaque.web_share_56b591ee",
+          "condition.opaque.web_share_99cc4e20_3",
+          "condition.opaque.web_share_9a6bf613"
+        ]
+      },
+      {
+        "text": "string.webSharePage.error",
+        "when": [
+          "condition.opaque.web_share_5993d1f6_2",
+          "condition.opaque.web_share_99cc4e20_2",
+          "condition.opaque.web_share_9a6bf613",
+          "condition.opaque.web_share_e8384c2b"
+        ]
+      },
+      {
+        "text": "string.webSharePage.openLink",
+        "when": [
+          "condition.opaque.web_share_528d2bdd",
+          "condition.opaque.web_share_5778e6f1",
+          "condition.opaque.web_share_8c35eab6",
+          "condition.opaque.web_share_9bf3af6d",
+          "condition.opaque.web_share_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.value_ip_port",
+        "when": [
+          "condition.opaque.web_share_528d2bdd",
+          "condition.opaque.web_share_5778e6f1",
+          "condition.opaque.web_share_8c35eab6",
+          "condition.opaque.web_share_9bf3af6d",
+          "condition.opaque.web_share_a3240eac"
+        ]
+      },
+      {
+        "text": "string.webSharePage.requests",
+        "when": [
+          "condition.opaque.web_share_119c9894",
+          "condition.opaque.web_share_528d2bdd",
+          "condition.opaque.web_share_5778e6f1",
+          "condition.opaque.web_share_8c35eab6",
+          "condition.opaque.web_share_9bf3af6d",
+          "condition.opaque.web_share_a3240eac"
+        ]
+      },
+      {
+        "text": "string.webSharePage.noRequests",
+        "when": [
+          "condition.opaque.web_share_119c9894",
+          "condition.opaque.web_share_528d2bdd",
+          "condition.opaque.web_share_5778e6f1",
+          "condition.opaque.web_share_8c35eab6",
+          "condition.opaque.web_share_992d59b3",
+          "condition.opaque.web_share_9bf3af6d",
+          "condition.opaque.web_share_a3240eac"
+        ]
+      },
+      {
+        "text": "string.general.accepted",
+        "when": [
+          "condition.opaque.web_share_119c9894",
+          "condition.opaque.web_share_528d2bdd",
+          "condition.opaque.web_share_5778e6f1",
+          "condition.opaque.web_share_8c35eab6",
+          "condition.opaque.web_share_9bf3af6d",
+          "condition.opaque.web_share_a3240eac",
+          "condition.opaque.web_share_a55010db"
+        ]
+      },
+      {
+        "text": "string.webSharePage.encryption",
+        "when": [
+          "condition.opaque.web_share_528d2bdd",
+          "condition.opaque.web_share_5778e6f1",
+          "condition.opaque.web_share_8c35eab6",
+          "condition.opaque.web_share_9bf3af6d",
+          "condition.opaque.web_share_a3240eac"
+        ]
+      },
+      {
+        "text": "string.webSharePage.encryptionHint",
+        "when": [
+          "condition.opaque.web_share_394f917d",
+          "condition.opaque.web_share_528d2bdd",
+          "condition.opaque.web_share_5778e6f1",
+          "condition.opaque.web_share_8c35eab6",
+          "condition.opaque.web_share_9bf3af6d",
+          "condition.opaque.web_share_a3240eac"
+        ]
+      },
+      {
+        "text": "string.webSharePage.autoAccept",
+        "when": [
+          "condition.opaque.web_share_528d2bdd",
+          "condition.opaque.web_share_5778e6f1",
+          "condition.opaque.web_share_8c35eab6",
+          "condition.opaque.web_share_9bf3af6d",
+          "condition.opaque.web_share_a3240eac"
+        ]
+      },
+      {
+        "text": "string.webSharePage.requirePin",
+        "when": [
+          "condition.opaque.web_share_528d2bdd",
+          "condition.opaque.web_share_5778e6f1",
+          "condition.opaque.web_share_8c35eab6",
+          "condition.opaque.web_share_9bf3af6d",
+          "condition.opaque.web_share_a3240eac"
+        ]
+      },
+      {
+        "text": "string.webSharePage.pinHint",
+        "when": [
+          "condition.opaque.web_share_528d2bdd",
+          "condition.opaque.web_share_5778e6f1",
+          "condition.opaque.web_share_8c35eab6",
+          "condition.opaque.web_share_9bf3af6d",
+          "condition.opaque.web_share_a3240eac",
+          "condition.opaque.web_share_abd60eec"
+        ]
+      }
+    ],
+    "title": "string.webSharePage.title",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "125e66b9",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.web_share.button",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 182,
+      "symbol": "_WebSharePageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "8735c0ea",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.web_share.button_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 182,
+      "symbol": "_WebSharePageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "d81d6f98",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.web_share.button_3",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 182,
+      "symbol": "_WebSharePageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "5d433093",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.web_share.button_4",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/send/web/web_download_state.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/server_state.dart",
+        "line": 37,
+        "symbol": "ServerState.updateWebDownloadState"
+      },
+      {
+        "file": "lib/model/state/server/server_state.mapper.dart",
+        "line": 123,
+        "symbol": "ServerStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 172,
+        "symbol": "SendController.declineRequest"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 334,
+        "symbol": "ServerService.declineWebDownloadRequest"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 182,
+      "symbol": "_WebSharePageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 173,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#ServerUtils.getStateOrNull"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "5d433093",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.web_share.button_5",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/send/web/web_download_session.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadSessionCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/send/web/web_download_state.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/server_state.dart",
+        "line": 37,
+        "symbol": "ServerState.updateWebDownloadState"
+      },
+      {
+        "file": "lib/model/state/server/server_state.mapper.dart",
+        "line": 123,
+        "symbol": "ServerStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 154,
+        "symbol": "SendController.acceptRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 214,
+        "symbol": "provider/network/server/controller/send_controller#$unnamed.updateSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 329,
+        "symbol": "ServerService.acceptWebDownloadRequest"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 182,
+      "symbol": "_WebSharePageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 155,
+        "part": "effect",
+        "reason": "runtime_value",
+        "symbol": "localsend_app#ServerUtils.getStateOrNull"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_8f28b8fc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_2",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_2"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_8f28b8fc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_2",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_2"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_cdb65f43",
+          "condition.opaque.web_share_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_cdb65f43",
+          "condition.opaque.web_share_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_1dfc5d46",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_1dfc5d46",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_33bb52d4",
+          "condition.opaque.web_share_3e61c928",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_94dd6665",
+          "condition.opaque.web_share_978b99e8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_33bb52d4",
+          "condition.opaque.web_share_3e61c928",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_94dd6665",
+          "condition.opaque.web_share_978b99e8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_759adb23",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_759adb23",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_a5936800",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_cdb65f43",
+          "condition.opaque.web_share_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_a5936800",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_cdb65f43",
+          "condition.opaque.web_share_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09_2",
+          "condition.opaque.web_share_134f0aee_2",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_60b359f8",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_c854ada5",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09_2",
+          "condition.opaque.web_share_134f0aee_2",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_60b359f8",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_c854ada5",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_134f0aee",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_134f0aee",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1dfc5d46",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1dfc5d46",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_33bb52d4",
+          "condition.opaque.web_share_3e61c928",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_94dd6665",
+          "condition.opaque.web_share_978b99e8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_33bb52d4",
+          "condition.opaque.web_share_3e61c928",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_94dd6665",
+          "condition.opaque.web_share_978b99e8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_759adb23",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_759adb23",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_8f28b8fc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_2",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_2"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_8f28b8fc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b9970f00_2",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_2"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.web_share_367f7085",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_603980c8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b5222348",
+          "condition.opaque.web_share_b63db072",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.web_share_367f7085",
+          "condition.opaque.web_share_603980c8",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b5222348",
+          "condition.opaque.web_share_b63db072",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.web_share_367f7085",
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_603980c8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b5222348",
+          "condition.opaque.web_share_b63db072",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.web_share_367f7085",
+          "condition.opaque.web_share_603980c8",
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_b5222348",
+          "condition.opaque.web_share_b63db072",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.web_share_4bffcc9f",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.web_share_4bffcc9f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.web_share_80d3476f",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.web_share_80d3476f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_WebSharePageState._encrypted"
+      },
+      {
+        "kind": "change",
+        "target": "_WebSharePageState._initializedError"
+      },
+      {
+        "kind": "change",
+        "target": "_WebSharePageState._stateEnum"
+      }
+    ],
+    "element": "toggle",
+    "hash": {
+      "meaning": "e77961a3",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.web_share.toggle",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/gen/strings_en.g.dart",
+        "line": 749,
+        "symbol": "Translations$aliasGenerator$en.combination"
+      },
+      {
+        "file": "lib/model/state/send/send_session_state.mapper.dart",
+        "line": 183,
+        "symbol": "SendSessionStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/send/web/web_download_session.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadSessionCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/send/web/web_download_state.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/receive_session_state.mapper.dart",
+        "line": 188,
+        "symbol": "ReceiveSessionStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/receiving_file.mapper.dart",
+        "line": 130,
+        "symbol": "ReceivingFileCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/server_state.dart",
+        "line": 37,
+        "symbol": "ServerState.updateWebDownloadState"
+      },
+      {
+        "file": "lib/model/state/server/server_state.mapper.dart",
+        "line": 123,
+        "symbol": "ServerStateCopyWith.call"
+      },
+      {
+        "file": "lib/pages/web_share_page.dart",
+        "line": 56,
+        "symbol": "_WebSharePageState._init"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 22,
+        "symbol": "FileTransferNotifier.setStatus"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 28,
+        "symbol": "FileTransferNotifier.setStatuses"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 36,
+        "symbol": "FileTransferNotifier.setProgress"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 45,
+        "symbol": "FileTransferNotifier.getStatuses"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 49,
+        "symbol": "FileTransferNotifier.getProgress"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 53,
+        "symbol": "FileTransferNotifier.removeSession"
+      },
+      {
+        "file": "lib/provider/logging/discovery_logs_provider.dart",
+        "line": 20,
+        "symbol": "DiscoveryLogger.addLog"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 806,
+        "symbol": "SendNotifier.cancelSessionByReceiver"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 823,
+        "symbol": "SendNotifier._cancelRunningRequests"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 879,
+        "symbol": "provider/network/send_provider#$unnamed.updateSession"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 55,
+        "symbol": "ReceiveController.onRegister"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 70,
+        "symbol": "ReceiveController.onPrepareUpload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 243,
+        "symbol": "ReceiveController.onFileUpload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 276,
+        "symbol": "ReceiveController.onFileUploadProgress"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 295,
+        "symbol": "ReceiveController._updateForegroundServiceProgress"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 324,
+        "symbol": "ReceiveController.onFileUploadResult"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 452,
+        "symbol": "ReceiveController.onSessionEnd"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 468,
+        "symbol": "ReceiveController.onPrepareUploadAborted"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 479,
+        "symbol": "ReceiveController.onCancelReceived"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 503,
+        "symbol": "ReceiveController.onShow"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 528,
+        "symbol": "ReceiveController.acceptFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 609,
+        "symbol": "ReceiveController._buildReceiveConfig"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 620,
+        "symbol": "ReceiveController.declineFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 685,
+        "symbol": "ReceiveController.closeSession"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 702,
+        "symbol": "_cancelBySender"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 727,
+        "symbol": "provider/network/server/controller/receive_controller#$unnamed.fileFinished"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 35,
+        "symbol": "SendController.buildWebDownloadState"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 86,
+        "symbol": "SendController.onPrepareDownload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 118,
+        "symbol": "SendController.onFileDownload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 154,
+        "symbol": "SendController.acceptRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 194,
+        "symbol": "parseDeviceInfoFromUserAgent"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 214,
+        "symbol": "provider/network/server/controller/send_controller#$unnamed.updateSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 115,
+        "symbol": "ServerService.startServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 229,
+        "symbol": "ServerService.stopServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 243,
+        "symbol": "ServerService.restartServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 253,
+        "symbol": "ServerService.acceptFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 257,
+        "symbol": "ServerService.declineFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 277,
+        "symbol": "ServerService.closeSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 283,
+        "symbol": "ServerService.restartServerWithWebDownload"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 338,
+        "symbol": "ServerService._handleEvent"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 377,
+        "symbol": "ServerService._restartAfterListenerFailure"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 408,
+        "symbol": "ServerService._restartDeadServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 433,
+        "symbol": "ServerService._syncServerState"
+      },
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 24,
+        "symbol": "SelectedReceivingFilesNotifier.setFiles"
+      },
+      {
+        "file": "lib/util/alias_generator.dart",
+        "line": 5,
+        "symbol": "generateRandomAlias"
+      },
+      {
+        "file": "lib/util/message_preview.dart",
+        "line": 16,
+        "symbol": "createMessagePreview"
+      },
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 43,
+        "symbol": "getDownloadsDirectoryAndroid"
+      },
+      {
+        "file": "lib/util/native/directories.dart",
+        "line": 7,
+        "symbol": "getDefaultDestinationDirectory"
+      },
+      {
+        "file": "lib/util/native/directories.dart",
+        "line": 41,
+        "symbol": "getCacheDirectory"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 33,
+        "symbol": "checkPlatformHasTray"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 48,
+        "symbol": "checkPlatformWithGallery"
+      },
+      {
+        "file": "lib/util/native/tray_helper.dart",
+        "line": 87,
+        "symbol": "showFromTray"
+      },
+      {
+        "file": "lib/util/native/web_pages_loader.dart",
+        "line": 15,
+        "symbol": "loadCustomWebPages"
+      },
+      {
+        "file": "lib/util/native/web_pages_loader.dart",
+        "line": 28,
+        "symbol": "_readOptionalFile"
+      },
+      {
+        "file": "lib/util/user_agent_analyzer.dart",
+        "line": 2,
+        "symbol": "UserAgentAnalyzer.getBrowser"
+      },
+      {
+        "file": "lib/util/user_agent_analyzer.dart",
+        "line": 22,
+        "symbol": "UserAgentAnalyzer.getOS"
+      },
+      {
+        "file": "lib/widget/dialogs/open_file_dialog.dart",
+        "line": 26,
+        "symbol": "OpenFileDialog.open"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 182,
+      "symbol": "_WebSharePageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "toggle",
+    "hash": {
+      "meaning": "b428c0af",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.web_share.toggle_2",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/send/web/web_download_state.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/server_state.dart",
+        "line": 37,
+        "symbol": "ServerState.updateWebDownloadState"
+      },
+      {
+        "file": "lib/model/state/server/server_state.mapper.dart",
+        "line": 123,
+        "symbol": "ServerStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/settings_state.mapper.dart",
+        "line": 315,
+        "symbol": "SettingsStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 324,
+        "symbol": "ServerService.setWebDownloadAutoAccept"
+      },
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 395,
+        "symbol": "PersistenceService.setReceiveViaLinkAutoAccept"
+      },
+      {
+        "file": "lib/provider/settings_provider.dart",
+        "line": 293,
+        "symbol": "SettingsService.setReceiveViaLinkAutoAccept"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 182,
+      "symbol": "_WebSharePageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/provider/persistence_provider.dart",
+        "line": 396,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#ArgumentError.checkNotNull"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_8f28b8fc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_2",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_2"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ecd3a64f",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_8f28b8fc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_2",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_2",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_cdb65f43",
+          "condition.opaque.web_share_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_cdb65f43",
+          "condition.opaque.web_share_d2f92d75_4",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_1dfc5d46",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_33bb52d4",
+          "condition.opaque.web_share_3e61c928",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_94dd6665",
+          "condition.opaque.web_share_978b99e8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_759adb23",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dfc5d46",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ecd3a64f",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_33bb52d4",
+          "condition.opaque.web_share_3e61c928",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_94dd6665",
+          "condition.opaque.web_share_978b99e8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_759adb23",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ecd3a64f",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_a5936800",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_cdb65f43",
+          "condition.opaque.web_share_d2f92d75_4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_a5936800",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_4",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09",
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_a04740c0",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_cdb65f43",
+          "condition.opaque.web_share_d2f92d75_4",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09_2",
+          "condition.opaque.web_share_134f0aee_2",
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_60b359f8",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_c854ada5",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_0d774f09_2",
+          "condition.opaque.web_share_134f0aee_2",
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_60b359f8",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_c854ada5",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ecd3a64f",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_134f0aee",
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_134f0aee",
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_84db4acc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_1dfc5d46",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_33bb52d4",
+          "condition.opaque.web_share_3e61c928",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_94dd6665",
+          "condition.opaque.web_share_978b99e8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_759adb23",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_8f28b8fc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_2",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_2"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dfc5d46",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ecd3a64f",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_33bb52d4",
+          "condition.opaque.web_share_3e61c928",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_94dd6665",
+          "condition.opaque.web_share_978b99e8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_759adb23",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ecd3a64f",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_33bb52d4_2",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_94dd6665_2",
+          "condition.opaque.web_share_978b99e8_2",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_3",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_3",
+          "condition.opaque.web_share_ecd3a64f",
+          "condition.opaque.web_share_ee0c0324"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_78871715",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_8f28b8fc",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b9970f00_2",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_d2f92d75_2",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_367f7085",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_603980c8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b5222348",
+          "condition.opaque.web_share_b63db072",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_367f7085",
+          "condition.opaque.web_share_603980c8",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b5222348",
+          "condition.opaque.web_share_b63db072",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_ecd3a64f",
+          "condition.opaque.web_share_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_367f7085",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_603980c8",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b5222348",
+          "condition.opaque.web_share_b63db072",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_367f7085",
+          "condition.opaque.web_share_603980c8",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_9b2c4574",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_b5222348",
+          "condition.opaque.web_share_b63db072",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_ecd3a64f",
+          "condition.opaque.web_share_f1afe250"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_c225b8e5",
+          "condition.opaque.web_share_c71f5ac0"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_1dd1955b",
+          "condition.opaque.web_share_2e283946",
+          "condition.opaque.web_share_43c2f2fa",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_c225b8e5"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_c71f5ac0",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ServerService._subscription",
+        "when": [
+          "condition.opaque.web_share_1da38eea",
+          "condition.opaque.web_share_6cdca421",
+          "condition.opaque.web_share_9bc61271",
+          "condition.opaque.web_share_ecd3a64f"
+        ]
+      }
+    ],
+    "element": "toggle",
+    "hash": {
+      "meaning": "b9d719ef",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.web_share.toggle_3",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/gen/strings_en.g.dart",
+        "line": 749,
+        "symbol": "Translations$aliasGenerator$en.combination"
+      },
+      {
+        "file": "lib/model/state/send/send_session_state.mapper.dart",
+        "line": 183,
+        "symbol": "SendSessionStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/send/web/web_download_session.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadSessionCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/send/web/web_download_state.mapper.dart",
+        "line": 131,
+        "symbol": "WebDownloadStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/receive_session_state.mapper.dart",
+        "line": 188,
+        "symbol": "ReceiveSessionStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/receiving_file.mapper.dart",
+        "line": 130,
+        "symbol": "ReceivingFileCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/server/server_state.dart",
+        "line": 37,
+        "symbol": "ServerState.updateWebDownloadState"
+      },
+      {
+        "file": "lib/model/state/server/server_state.mapper.dart",
+        "line": 123,
+        "symbol": "ServerStateCopyWith.call"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 22,
+        "symbol": "FileTransferNotifier.setStatus"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 28,
+        "symbol": "FileTransferNotifier.setStatuses"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 36,
+        "symbol": "FileTransferNotifier.setProgress"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 45,
+        "symbol": "FileTransferNotifier.getStatuses"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 49,
+        "symbol": "FileTransferNotifier.getProgress"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 53,
+        "symbol": "FileTransferNotifier.removeSession"
+      },
+      {
+        "file": "lib/provider/logging/discovery_logs_provider.dart",
+        "line": 20,
+        "symbol": "DiscoveryLogger.addLog"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 806,
+        "symbol": "SendNotifier.cancelSessionByReceiver"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 823,
+        "symbol": "SendNotifier._cancelRunningRequests"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 879,
+        "symbol": "provider/network/send_provider#$unnamed.updateSession"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 55,
+        "symbol": "ReceiveController.onRegister"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 70,
+        "symbol": "ReceiveController.onPrepareUpload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 243,
+        "symbol": "ReceiveController.onFileUpload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 276,
+        "symbol": "ReceiveController.onFileUploadProgress"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 295,
+        "symbol": "ReceiveController._updateForegroundServiceProgress"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 324,
+        "symbol": "ReceiveController.onFileUploadResult"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 452,
+        "symbol": "ReceiveController.onSessionEnd"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 468,
+        "symbol": "ReceiveController.onPrepareUploadAborted"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 479,
+        "symbol": "ReceiveController.onCancelReceived"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 503,
+        "symbol": "ReceiveController.onShow"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 528,
+        "symbol": "ReceiveController.acceptFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 609,
+        "symbol": "ReceiveController._buildReceiveConfig"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 620,
+        "symbol": "ReceiveController.declineFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 685,
+        "symbol": "ReceiveController.closeSession"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 702,
+        "symbol": "_cancelBySender"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 727,
+        "symbol": "provider/network/server/controller/receive_controller#$unnamed.fileFinished"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 86,
+        "symbol": "SendController.onPrepareDownload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 118,
+        "symbol": "SendController.onFileDownload"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 154,
+        "symbol": "SendController.acceptRequest"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 194,
+        "symbol": "parseDeviceInfoFromUserAgent"
+      },
+      {
+        "file": "lib/provider/network/server/controller/send_controller.dart",
+        "line": 214,
+        "symbol": "provider/network/server/controller/send_controller#$unnamed.updateSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 115,
+        "symbol": "ServerService.startServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 229,
+        "symbol": "ServerService.stopServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 243,
+        "symbol": "ServerService.restartServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 253,
+        "symbol": "ServerService.acceptFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 257,
+        "symbol": "ServerService.declineFileRequest"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 277,
+        "symbol": "ServerService.closeSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 301,
+        "symbol": "ServerService.setWebPin"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 338,
+        "symbol": "ServerService._handleEvent"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 377,
+        "symbol": "ServerService._restartAfterListenerFailure"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 408,
+        "symbol": "ServerService._restartDeadServer"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 433,
+        "symbol": "ServerService._syncServerState"
+      },
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 24,
+        "symbol": "SelectedReceivingFilesNotifier.setFiles"
+      },
+      {
+        "file": "lib/util/alias_generator.dart",
+        "line": 5,
+        "symbol": "generateRandomAlias"
+      },
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 43,
+        "symbol": "getDownloadsDirectoryAndroid"
+      },
+      {
+        "file": "lib/util/native/directories.dart",
+        "line": 7,
+        "symbol": "getDefaultDestinationDirectory"
+      },
+      {
+        "file": "lib/util/native/directories.dart",
+        "line": 41,
+        "symbol": "getCacheDirectory"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 33,
+        "symbol": "checkPlatformHasTray"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 48,
+        "symbol": "checkPlatformWithGallery"
+      },
+      {
+        "file": "lib/util/native/tray_helper.dart",
+        "line": 87,
+        "symbol": "showFromTray"
+      },
+      {
+        "file": "lib/util/native/web_pages_loader.dart",
+        "line": 15,
+        "symbol": "loadCustomWebPages"
+      },
+      {
+        "file": "lib/util/native/web_pages_loader.dart",
+        "line": 28,
+        "symbol": "_readOptionalFile"
+      },
+      {
+        "file": "lib/util/user_agent_analyzer.dart",
+        "line": 2,
+        "symbol": "UserAgentAnalyzer.getBrowser"
+      },
+      {
+        "file": "lib/util/user_agent_analyzer.dart",
+        "line": 22,
+        "symbol": "UserAgentAnalyzer.getOS"
+      },
+      {
+        "file": "lib/widget/dialogs/open_file_dialog.dart",
+        "line": 26,
+        "symbol": "OpenFileDialog.open"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 182,
+      "symbol": "_WebSharePageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "hash": {
+      "meaning": "56770750",
+      "text": "09b1fa18"
+    },
+    "id": "message.web_share.copied_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 213,
+      "symbol": "_WebSharePageState.build"
+    },
+    "text": "string.general.copiedToClipboard",
+    "type": "info"
+  }
+]

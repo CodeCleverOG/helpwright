@@ -1,0 +1,44 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "d165510a",
+      "text": "6fc1d44c"
+    },
+    "id": "screen.quick_save_from_favorites_notice_title",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/quick_save_from_favorites_notice.dart",
+      "line": 14,
+      "symbol": "QuickSaveFromFavoritesNotice.open"
+    },
+    "title": "string.dialogs.quickSaveFromFavoritesNotice.title",
+    "type": "dialog"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "7e23ff4c",
+      "text": "5e10c412"
+    },
+    "id": "action.quick_save_from_favorites_notice_title.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/quick_save_from_favorites_notice.dart",
+      "line": 18,
+      "symbol": "QuickSaveFromFavoritesNotice.open"
+    }
+  }
+]

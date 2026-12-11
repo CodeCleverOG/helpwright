@@ -1,0 +1,49 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "37671e81",
+      "text": "629caf77"
+    },
+    "id": "screen.cannot_open_file",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/cannot_open_file_dialog.dart",
+      "line": 7,
+      "symbol": "CannotOpenFileDialog"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.cannotOpenFile.title"
+      },
+      {
+        "text": "string.dialogs.cannotOpenFile.content",
+        "when": [
+          "condition.opaque.cannot_open_file_7ae6ae1b"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "sheet"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "a36e0132",
+      "text": "5e10c412"
+    },
+    "id": "action.cannot_open_file.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/cannot_open_file_dialog.dart",
+      "line": 42,
+      "symbol": "CannotOpenFileDialog.build"
+    }
+  }
+]

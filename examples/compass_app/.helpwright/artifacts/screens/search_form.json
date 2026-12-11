@@ -1,0 +1,356 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "26320ba1",
+      "text": "054101d2"
+    },
+    "id": "screen.search_form",
+    "kind": "screen",
+    "routes": [
+      "/search"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/ui/search_form/widgets/search_form_screen.dart",
+      "line": 23,
+      "symbol": "SearchFormScreen"
+    },
+    "texts": [
+      {
+        "text": "string.lit.search_destination"
+      },
+      {
+        "text": "string.lit.error_while_loading_continents",
+        "when": [
+          "condition.opaque.search_form_135e9c7d",
+          "condition.opaque.search_form_b2c2a80c"
+        ]
+      },
+      {
+        "text": "string.lit.add_dates",
+        "when": [
+          "condition.opaque.search_form_e9dafb26"
+        ]
+      },
+      {
+        "text": "string.lit.who"
+      },
+      {
+        "text": "string.lit.search"
+      }
+    ],
+    "title": null,
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "SearchFormViewModel.guests"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "79db37eb",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.search_form.add_guests",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/search_form/widgets/search_form_screen.dart",
+      "line": 54,
+      "symbol": "SearchFormScreen.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "79db37eb",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.search_form.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/search_form/widgets/search_form_screen.dart",
+      "line": 49,
+      "symbol": "SearchFormScreen.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "8ad22361",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.search_form.button_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/search_form/widgets/search_form_screen.dart",
+      "line": 49,
+      "symbol": "SearchFormScreen.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "SearchFormViewModel.selectedContinent",
+        "when": [
+          "condition.opaque.search_form_1d599af8"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SearchFormViewModel.selectedContinent",
+        "when": [
+          "condition.opaque.search_form_9da52cdb"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "79db37eb",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.search_form.button_3",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/search_form/widgets/search_form_screen.dart",
+      "line": 52,
+      "symbol": "SearchFormScreen.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "SearchFormViewModel.guests"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "79db37eb",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.search_form.remove_guests",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/search_form/widgets/search_form_screen.dart",
+      "line": 54,
+      "symbol": "SearchFormScreen.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.search_form_9cdb76e4",
+          "condition.opaque.search_form_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.update_itinerary_config_completed"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.update_itinerary_config_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.search_form_9cdb76e4",
+          "condition.opaque.search_form_b548bcea"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "3c593bfc",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.search_form.submit_button",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 81,
+        "symbol": "Command0.execute"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/search_form/widgets/search_form_screen.dart",
+      "line": 56,
+      "symbol": "SearchFormScreen.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.search_form_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.update_itinerary_config_completed"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.update_itinerary_config_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.search_form_b548bcea"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "a9bc1031",
+      "text": "de51aa83"
+    },
+    "id": "action.search_form.try_again",
+    "kind": "action",
+    "label": "string.lit.try_again",
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 81,
+        "symbol": "Command0.execute"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/search_form/widgets/search_form_continent.dart",
+      "line": 39,
+      "symbol": "SearchFormContinent.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "SearchFormViewModel.dateRange"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "82dcc507",
+      "text": "8c30e3b3"
+    },
+    "id": "action.search_form.when",
+    "kind": "action",
+    "label": "string.lit.when",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/search_form/widgets/search_form_screen.dart",
+      "line": 53,
+      "symbol": "SearchFormScreen.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4f28ec08",
+      "text": "e92c61a2"
+    },
+    "id": "message.search_form.error_while_saving_itinerary",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/ui/search_form/widgets/search_form_submit.dart",
+      "line": 88,
+      "symbol": "_SearchFormSubmitState._onResult"
+    },
+    "text": "string.lit.error_while_saving_itinerary",
+    "type": "info"
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "c34d2c10",
+      "text": "1d8fc6ce"
+    },
+    "id": "screen.custom_bottom",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/custom_bottom_sheet.dart",
+      "line": 4,
+      "symbol": "CustomBottomSheet"
+    },
+    "title": null,
+    "type": "sheet"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "561c67d0",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.custom_bottom.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/add_file_dialog.dart",
+      "line": 62,
+      "symbol": "AddFileDialog.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/widget/dialogs/add_file_dialog.dart",
+        "line": 68,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Type.toString"
+      },
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  }
+]

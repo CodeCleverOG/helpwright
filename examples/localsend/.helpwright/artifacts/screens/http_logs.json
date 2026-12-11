@@ -1,0 +1,168 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "37e6ed13",
+      "text": "f484ee48"
+    },
+    "id": "screen.http_logs",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/debug/http_logs_page.dart",
+      "line": 12,
+      "symbol": "HttpLogsPage"
+    },
+    "title": "string.lit.http_logs",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.http_logs_25b6c8d8"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "ae7d49dc",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.http_logs.button",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/http_logs_page.dart",
+      "line": 46,
+      "symbol": "HttpLogsPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "5175d9dc",
+      "text": "05cb6510"
+    },
+    "id": "action.http_logs.clear",
+    "kind": "action",
+    "label": "string.lit.clear",
+    "reaches": [
+      {
+        "file": "lib/provider/logging/http_logs_provider.dart",
+        "line": 26,
+        "symbol": "HttpLogsService.clear"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/http_logs_page.dart",
+      "line": 46,
+      "symbol": "HttpLogsPage.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.http_logs_f7f4f08c"
+        ]
+      }
+    ],
+    "element": "icon_button",
+    "hash": {
+      "meaning": "756662b8",
+      "text": "09cd2ed4"
+    },
+    "icon": "copy",
+    "id": "action.http_logs.copy_all_logs",
+    "kind": "action",
+    "label": "string.lit.copy_all_logs",
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "slot": "appBar.actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "lib/pages/debug/http_logs_page.dart",
+      "line": 22,
+      "symbol": "HttpLogsPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "3a3b119d",
+      "text": "5a40825e"
+    },
+    "id": "message.http_logs.copied_http_logs_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/pages/debug/http_logs_page.dart",
+      "line": 35,
+      "symbol": "HttpLogsPage.build"
+    },
+    "text": "string.lit.copied_http_logs_to_clipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "3a3b119d",
+      "text": "49a7e30a"
+    },
+    "id": "message.http_logs.copied_log_log_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    },
+    "text": "string.lit.copied_log_to_clipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "167c6fe5",
+      "text": "6db6c15f"
+    },
+    "id": "message.http_logs.failed_to_copy_logs_e",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/pages/debug/http_logs_page.dart",
+      "line": 39,
+      "symbol": "HttpLogsPage.build"
+    },
+    "text": "string.lit.failed_to_copy_logs_e",
+    "type": "error"
+  }
+]

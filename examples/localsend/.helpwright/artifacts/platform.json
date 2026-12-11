@@ -1,0 +1,274 @@
+[
+  {
+    "hash": {
+      "meaning": "b1fe39b2",
+      "text": "1d8fc6ce"
+    },
+    "id": "permission.android.access_media_location",
+    "kind": "permission",
+    "name": "android.permission.ACCESS_MEDIA_LOCATION",
+    "platform": "android",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:android_manifest",
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "line": 11
+    },
+    "usage_description": null
+  },
+  {
+    "hash": {
+      "meaning": "54ae838c",
+      "text": "1d8fc6ce"
+    },
+    "id": "permission.android.read_external_storage",
+    "kind": "permission",
+    "name": "android.permission.READ_EXTERNAL_STORAGE",
+    "platform": "android",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:android_manifest",
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "line": 5
+    },
+    "usage_description": null
+  },
+  {
+    "hash": {
+      "meaning": "1942b9bb",
+      "text": "1d8fc6ce"
+    },
+    "id": "permission.android.read_media_images",
+    "kind": "permission",
+    "name": "android.permission.READ_MEDIA_IMAGES",
+    "platform": "android",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:android_manifest",
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "line": 8
+    },
+    "usage_description": null
+  },
+  {
+    "hash": {
+      "meaning": "4c40b25c",
+      "text": "1d8fc6ce"
+    },
+    "id": "permission.android.read_media_video",
+    "kind": "permission",
+    "name": "android.permission.READ_MEDIA_VIDEO",
+    "platform": "android",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:android_manifest",
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "line": 9
+    },
+    "usage_description": null
+  },
+  {
+    "hash": {
+      "meaning": "cac9b51a",
+      "text": "1d8fc6ce"
+    },
+    "id": "permission.android.request_install_packages",
+    "kind": "permission",
+    "name": "android.permission.REQUEST_INSTALL_PACKAGES",
+    "platform": "android",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:android_manifest",
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "line": 14
+    },
+    "usage_description": null
+  },
+  {
+    "hash": {
+      "meaning": "ad276c25",
+      "text": "1d8fc6ce"
+    },
+    "id": "permission.android.write_external_storage",
+    "kind": "permission",
+    "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+    "platform": "android",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:android_manifest",
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "line": 6
+    },
+    "usage_description": null
+  },
+  {
+    "hash": {
+      "meaning": "7dcabfde",
+      "text": "60f252a5"
+    },
+    "id": "permission.ios.local_network",
+    "kind": "permission",
+    "name": "NSLocalNetworkUsageDescription",
+    "platform": "ios",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "ios/Runner/Info.plist",
+      "line": 150
+    },
+    "usage_description": "string.lit.the_app_uses_the_local_network_to_find_and_connect_to_nearby_devices"
+  },
+  {
+    "hash": {
+      "meaning": "663b0857",
+      "text": "048dd3c1"
+    },
+    "id": "permission.ios.location_always_and_when_in_use",
+    "kind": "permission",
+    "name": "NSLocationAlwaysAndWhenInUseUsageDescription",
+    "platform": "ios",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "ios/Runner/Info.plist",
+      "line": 146
+    },
+    "usage_description": "string.lit.the_app_requires_the_local_ip_to_communicate"
+  },
+  {
+    "hash": {
+      "meaning": "f7fc95be",
+      "text": "048dd3c1"
+    },
+    "id": "permission.ios.location_when_in_use",
+    "kind": "permission",
+    "name": "NSLocationWhenInUseUsageDescription",
+    "platform": "ios",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "ios/Runner/Info.plist",
+      "line": 148
+    },
+    "usage_description": "string.lit.the_app_requires_the_local_ip_to_communicate"
+  },
+  {
+    "hash": {
+      "meaning": "ddf2f6a0",
+      "text": "d44e423e"
+    },
+    "id": "permission.ios.photo_library",
+    "kind": "permission",
+    "name": "NSPhotoLibraryUsageDescription",
+    "platform": "ios",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "ios/Runner/Info.plist",
+      "line": 142
+    },
+    "usage_description": "string.lit.the_app_needs_photo_library_access_so_that_the_user_can_select_photos_to_share"
+  },
+  {
+    "hash": {
+      "meaning": "9358d118",
+      "text": "f5995566"
+    },
+    "id": "permission.ios.photo_library_add",
+    "kind": "permission",
+    "name": "NSPhotoLibraryAddUsageDescription",
+    "platform": "ios",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "ios/Runner/Info.plist",
+      "line": 144
+    },
+    "usage_description": "string.lit.the_app_saves_received_media_to_the_photo_library"
+  },
+  {
+    "hash": {
+      "meaning": "a76b9dcb",
+      "text": "60f252a5"
+    },
+    "id": "permission.macos.local_network",
+    "kind": "permission",
+    "name": "NSLocalNetworkUsageDescription",
+    "platform": "macos",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "macos/Runner/Info.plist",
+      "line": 115
+    },
+    "usage_description": "string.lit.the_app_uses_the_local_network_to_find_and_connect_to_nearby_devices"
+  },
+  {
+    "hash": {
+      "meaning": "4872a04b",
+      "text": "048dd3c1"
+    },
+    "id": "permission.macos.location_always_and_when_in_use",
+    "kind": "permission",
+    "name": "NSLocationAlwaysAndWhenInUseUsageDescription",
+    "platform": "macos",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "macos/Runner/Info.plist",
+      "line": 111
+    },
+    "usage_description": "string.lit.the_app_requires_the_local_ip_to_communicate"
+  },
+  {
+    "hash": {
+      "meaning": "af17193e",
+      "text": "048dd3c1"
+    },
+    "id": "permission.macos.location_when_in_use",
+    "kind": "permission",
+    "name": "NSLocationWhenInUseUsageDescription",
+    "platform": "macos",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "macos/Runner/Info.plist",
+      "line": 113
+    },
+    "usage_description": "string.lit.the_app_requires_the_local_ip_to_communicate"
+  },
+  {
+    "hash": {
+      "meaning": "02e93425",
+      "text": "d44e423e"
+    },
+    "id": "permission.macos.photo_library",
+    "kind": "permission",
+    "name": "NSPhotoLibraryUsageDescription",
+    "platform": "macos",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "macos/Runner/Info.plist",
+      "line": 107
+    },
+    "usage_description": "string.lit.the_app_needs_photo_library_access_so_that_the_user_can_select_photos_to_share"
+  },
+  {
+    "hash": {
+      "meaning": "970b8044",
+      "text": "f5995566"
+    },
+    "id": "permission.macos.photo_library_add",
+    "kind": "permission",
+    "name": "NSPhotoLibraryAddUsageDescription",
+    "platform": "macos",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "macos/Runner/Info.plist",
+      "line": 109
+    },
+    "usage_description": "string.lit.the_app_saves_received_media_to_the_photo_library"
+  }
+]

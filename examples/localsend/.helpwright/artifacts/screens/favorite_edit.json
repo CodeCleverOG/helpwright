@@ -1,0 +1,268 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "c8f51df6",
+      "text": "86056849"
+    },
+    "id": "screen.favorite_edit",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/favorite_edit_dialog.dart",
+      "line": 18,
+      "symbol": "FavoriteEditDialog"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.favoriteEditDialog.titleAdd",
+        "when": [
+          "condition.opaque.favorite_edit_8e3ebd0c"
+        ]
+      },
+      {
+        "text": "string.dialogs.favoriteEditDialog.name"
+      },
+      {
+        "text": "string.dialogs.favoriteEditDialog.ip"
+      },
+      {
+        "text": "string.dialogs.favoriteEditDialog.port"
+      },
+      {
+        "text": "string.general.error",
+        "when": [
+          "condition.opaque.favorite_edit_6e692621"
+        ]
+      }
+    ],
+    "title": "string.dialogs.favoriteEditDialog.titleEdit",
+    "type": "dialog"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "4a531c43",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.favorite_edit.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/favorite_edit_dialog.dart",
+      "line": 127,
+      "symbol": "_FavoriteEditDialogState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.favorite_edit_54554663"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "1f0e3852",
+      "text": "30a6c4b9"
+    },
+    "icon": "delete",
+    "id": "action.favorite_edit.delete",
+    "kind": "action",
+    "label": "string.general.delete",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/favorite_edit_dialog.dart",
+      "line": 98,
+      "symbol": "_FavoriteEditDialogState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "8414edf7",
+      "text": "5288c726"
+    },
+    "id": "action.favorite_edit.general_cancel",
+    "kind": "action",
+    "label": "string.general.cancel",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/favorite_edit_dialog.dart",
+      "line": 147,
+      "symbol": "_FavoriteEditDialogState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "_FavoriteEditDialogState._error",
+        "when": [
+          "condition.opaque.favorite_edit_196bee1f",
+          "condition.opaque.favorite_edit_23621a8d",
+          "condition.opaque.favorite_edit_733c7018",
+          "condition.opaque.favorite_edit_75263fe9",
+          "condition.opaque.favorite_edit_866dd956",
+          "condition.opaque.favorite_edit_a37022c4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_FavoriteEditDialogState._fetching",
+        "when": [
+          "condition.opaque.favorite_edit_196bee1f",
+          "condition.opaque.favorite_edit_23621a8d",
+          "condition.opaque.favorite_edit_733c7018",
+          "condition.opaque.favorite_edit_75263fe9",
+          "condition.opaque.favorite_edit_866dd956",
+          "condition.opaque.favorite_edit_a37022c4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_FavoriteEditDialogState._portError",
+        "when": [
+          "condition.opaque.favorite_edit_038ec640",
+          "condition.opaque.favorite_edit_75263fe9",
+          "condition.opaque.favorite_edit_866dd956"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_FavoriteEditDialogState._portError",
+        "when": [
+          "condition.opaque.favorite_edit_196bee1f",
+          "condition.opaque.favorite_edit_23621a8d",
+          "condition.opaque.favorite_edit_733c7018",
+          "condition.opaque.favorite_edit_75263fe9",
+          "condition.opaque.favorite_edit_866dd956"
+        ]
+      },
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.favorite_edit_00e11759_2",
+          "condition.opaque.favorite_edit_196bee1f",
+          "condition.opaque.favorite_edit_23621a8d",
+          "condition.opaque.favorite_edit_274007f6",
+          "condition.opaque.favorite_edit_733c7018",
+          "condition.opaque.favorite_edit_75263fe9",
+          "condition.opaque.favorite_edit_866dd956"
+        ]
+      },
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.favorite_edit_196bee1f",
+          "condition.opaque.favorite_edit_23621a8d",
+          "condition.opaque.favorite_edit_733c7018",
+          "condition.opaque.favorite_edit_75263fe9",
+          "condition.opaque.favorite_edit_866dd956",
+          "condition.opaque.favorite_edit_a37022c4"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "8414edf7",
+      "text": "acf72758"
+    },
+    "id": "action.favorite_edit.general_confirm",
+    "kind": "action",
+    "label": "string.general.confirm",
+    "reaches": [
+      {
+        "file": "lib/model/persistence/favorite_device.mapper.dart",
+        "line": 129,
+        "symbol": "FavoriteDeviceCopyWith.call"
+      }
+    ],
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/favorite_edit_dialog.dart",
+      "line": 151,
+      "symbol": "_FavoriteEditDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a269e53a",
+      "text": "685d3b3f"
+    },
+    "hint": "string.dialogs.favoriteEditDialog.auto",
+    "id": "field.favorite_edit.field",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/widget/dialogs/favorite_edit_dialog.dart",
+      "line": 72,
+      "symbol": "_FavoriteEditDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ec91b4e1",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.favorite_edit.field_2",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/widget/dialogs/favorite_edit_dialog.dart",
+      "line": 82,
+      "symbol": "_FavoriteEditDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "17bddb7c",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.favorite_edit.field_3",
+    "input_type": "number",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/widget/dialogs/favorite_edit_dialog.dart",
+      "line": 90,
+      "symbol": "_FavoriteEditDialogState.build"
+    }
+  }
+]

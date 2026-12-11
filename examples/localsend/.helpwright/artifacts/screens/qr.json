@@ -1,0 +1,54 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "4fe1b20e",
+      "text": "7fd55dd9"
+    },
+    "id": "screen.qr",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/qr_dialog.dart",
+      "line": 10,
+      "symbol": "QrDialog"
+    },
+    "texts": [
+      {
+        "text": "string.webSharePage.pendingRequests",
+        "when": [
+          "condition.opaque.qr_119c9894",
+          "condition.opaque.qr_498544d9",
+          "condition.opaque.qr_68762cde"
+        ]
+      }
+    ],
+    "title": "string.dialogs.qr.title",
+    "type": "dialog"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "81835bc1",
+      "text": "5e10c412"
+    },
+    "id": "action.qr.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/qr_dialog.dart",
+      "line": 89,
+      "symbol": "QrDialog.build"
+    }
+  }
+]

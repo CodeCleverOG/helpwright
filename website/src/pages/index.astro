@@ -6,7 +6,7 @@ import InstallCommand from '../components/InstallCommand.astro';
 import CodeWindow from '../components/CodeWindow.astro';
 import Feature from '../components/Feature.astro';
 import Stat from '../components/Stat.astro';
-import { siteConfig, withBase } from '../site.config';
+import { repoUrl, siteConfig, withBase } from '../site.config';
 
 const quickstart = withBase('/docs/getting-started/quickstart/');
 
@@ -193,6 +193,12 @@ const inlineCode = (s: string) =>
         <p class="results__foot">
           Prepared questions were written from each app’s code before the run. “Wrong” means the code says otherwise; a few more answers were true but too broad. Numbers from tests run in November–December 2026; re-measured for each release.{' '}
           <a href={withBase('/docs/reference/test-results/')}>Full results →</a>
+          {repoUrl && (
+            <>
+              {' '}
+              <a href={`${repoUrl}/tree/main/examples`}>See real output →</a>
+            </>
+          )}
         </p>
       </div>
     </section>

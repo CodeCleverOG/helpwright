@@ -1,0 +1,74 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "12799872",
+      "text": "1f17b061"
+    },
+    "id": "screen.file_info",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/file_info_dialog.dart",
+      "line": 7,
+      "symbol": "FileInfoDialog"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.fileInfo.fileName",
+        "when": [
+          "condition.opaque.file_info_8344a812"
+        ]
+      },
+      {
+        "text": "string.dialogs.fileInfo.path",
+        "when": [
+          "condition.opaque.file_info_8344a812"
+        ]
+      },
+      {
+        "text": "string.progressPage.savedToGallery",
+        "when": [
+          "condition.opaque.file_info_8344a812",
+          "condition.opaque.file_info_e2980378"
+        ]
+      },
+      {
+        "text": "string.dialogs.fileInfo.size"
+      },
+      {
+        "text": "string.dialogs.fileInfo.sender"
+      },
+      {
+        "text": "string.dialogs.fileInfo.time"
+      }
+    ],
+    "title": "string.dialogs.fileInfo.title",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "a0ae8755",
+      "text": "5e10c412"
+    },
+    "id": "action.file_info.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/file_info_dialog.dart",
+      "line": 80,
+      "symbol": "FileInfoDialog.build"
+    }
+  }
+]

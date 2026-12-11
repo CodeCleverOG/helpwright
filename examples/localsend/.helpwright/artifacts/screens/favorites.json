@@ -1,0 +1,182 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "47e46df0",
+      "text": "bfd4dfcb"
+    },
+    "id": "screen.favorites",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/favorite_dialog.dart",
+      "line": 17,
+      "symbol": "FavoritesDialog"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.favoriteDialog.noFavorites",
+        "when": [
+          "condition.opaque.favorites_b5f97214"
+        ]
+      },
+      {
+        "text": "string.general.error",
+        "when": [
+          "condition.opaque.favorites_6e692621"
+        ]
+      }
+    ],
+    "title": "string.dialogs.favoriteDialog.title",
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "089958c9",
+      "text": "90485e61"
+    },
+    "id": "action.favorites.add_favorite",
+    "kind": "action",
+    "label": "string.dialogs.favoriteDialog.addFavorite",
+    "reaches": [
+      {
+        "file": "lib/widget/dialogs/favorite_dialog.dart",
+        "line": 68,
+        "symbol": "_FavoritesDialogState._showDeviceDialog"
+      }
+    ],
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/favorite_dialog.dart",
+      "line": 151,
+      "symbol": "_FavoritesDialogState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "ecb254a8",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.favorites.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/favorite_dialog.dart",
+      "line": 125,
+      "symbol": "_FavoritesDialogState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "_FavoritesDialogState._error",
+        "when": [
+          "condition.opaque.favorites_75263fe9"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_FavoritesDialogState._fetching",
+        "when": [
+          "condition.opaque.favorites_75263fe9"
+        ]
+      },
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.favorites_75263fe9"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "c10dc2e0",
+      "text": "3d24a2fa"
+    },
+    "id": "action.favorites.check_connection_to_device",
+    "kind": "action",
+    "label": "string.lit.alias_ip",
+    "reaches": [
+      {
+        "file": "lib/widget/dialogs/favorite_dialog.dart",
+        "line": 36,
+        "symbol": "_FavoritesDialogState._checkConnectionToDevice"
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/favorite_dialog.dart",
+      "line": 101,
+      "symbol": "_FavoritesDialogState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "ff820c80",
+      "text": "5288c726"
+    },
+    "id": "action.favorites.general_cancel",
+    "kind": "action",
+    "label": "string.general.cancel",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/favorite_dialog.dart",
+      "line": 147,
+      "symbol": "_FavoritesDialogState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "bc06ff6e",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.favorites.show_device_dialog",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/widget/dialogs/favorite_dialog.dart",
+        "line": 68,
+        "symbol": "_FavoritesDialogState._showDeviceDialog"
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/favorite_dialog.dart",
+      "line": 110,
+      "symbol": "_FavoritesDialogState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  }
+]

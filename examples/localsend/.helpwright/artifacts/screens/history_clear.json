@@ -1,0 +1,72 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "7e9c51fd",
+      "text": "b57d80a3"
+    },
+    "id": "screen.history_clear",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/history_clear_dialog.dart",
+      "line": 5,
+      "symbol": "HistoryClearDialog"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.historyClearDialog.content"
+      }
+    ],
+    "title": "string.dialogs.historyClearDialog.title",
+    "type": "dialog"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "0c8c0ee8",
+      "text": "30a6c4b9"
+    },
+    "id": "action.history_clear.delete",
+    "kind": "action",
+    "label": "string.general.delete",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/history_clear_dialog.dart",
+      "line": 18,
+      "symbol": "HistoryClearDialog.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "0c8c0ee8",
+      "text": "5288c726"
+    },
+    "id": "action.history_clear.general_cancel",
+    "kind": "action",
+    "label": "string.general.cancel",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/history_clear_dialog.dart",
+      "line": 14,
+      "symbol": "HistoryClearDialog.build"
+    }
+  }
+]

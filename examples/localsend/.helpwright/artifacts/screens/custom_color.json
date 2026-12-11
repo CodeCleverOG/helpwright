@@ -1,0 +1,370 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "37e6ed13",
+      "text": "98c01428"
+    },
+    "id": "screen.custom_color",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/custom_color_dialog.dart",
+      "line": 10,
+      "symbol": "CustomColorDialog"
+    },
+    "title": "string.settingsTab.general.colorOptions.custom",
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "56e893b8",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.custom_color.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/custom_color_dialog.dart",
+      "line": 27,
+      "symbol": "_CustomColorDialogState.build"
+    },
+    "unresolved": [
+      {
+        "file": "package:flex_color_picker/src/color_indicator.dart",
+        "line": 192,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "flex_color_picker#ColorIndicator.onSelect"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "gesture": "drag",
+    "hash": {
+      "meaning": "0e6ef798",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.custom_color.button_drag",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/custom_color_dialog.dart",
+      "line": 27,
+      "symbol": "_CustomColorDialogState.build"
+    },
+    "unresolved": [
+      {
+        "file": "package:flex_color_picker/src/color_wheel_picker.dart",
+        "line": 358,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "flex_color_picker#ColorWheelPicker.onWheel"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "a298d6d9",
+      "text": "5288c726"
+    },
+    "id": "action.custom_color.general_cancel",
+    "kind": "action",
+    "label": "string.general.cancel",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/custom_color_dialog.dart",
+      "line": 45,
+      "symbol": "_CustomColorDialogState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "267897bb",
+      "text": "acf72758"
+    },
+    "id": "action.custom_color.general_confirm",
+    "kind": "action",
+    "label": "string.general.confirm",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/custom_color_dialog.dart",
+      "line": 49,
+      "symbol": "_CustomColorDialogState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/widget/dialogs/custom_color_dialog.dart",
+        "line": 54,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Type.toString"
+      }
+    ]
+  },
+  {
+    "element": "icon_button",
+    "hash": {
+      "meaning": "ab3e977f",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.custom_color.get_clipboard",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "package:flex_color_picker/src/color_picker.dart",
+      "line": 1966
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.custom_color_8b8d21dc_2",
+          "condition.opaque.custom_color_bf0976c5"
+        ]
+      }
+    ],
+    "element": "icon_button",
+    "hash": {
+      "meaning": "e2d78371",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.custom_color.icon_button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "package:flex_color_picker/src/color_picker.dart",
+      "line": 1966
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.custom_color_8b8d21dc",
+          "condition.opaque.custom_color_b1f41e06"
+        ]
+      }
+    ],
+    "element": "icon_button",
+    "hash": {
+      "meaning": "13c6d4a4",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.custom_color.icon_button_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "package:flex_color_picker/src/color_picker.dart",
+      "line": 1966
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.custom_color_8b8d21dc_2",
+          "condition.opaque.custom_color_bf0976c5"
+        ]
+      }
+    ],
+    "element": "icon_button",
+    "hash": {
+      "meaning": "19b1b1a2",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.custom_color.icon_button_3",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "package:flex_color_picker/src/color_picker.dart",
+      "line": 1966
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "c7b79141",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.custom_color.request_focus",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/custom_color_dialog.dart",
+      "line": 27,
+      "symbol": "_CustomColorDialogState.build"
+    },
+    "unresolved": [
+      {
+        "file": "package:flutter/src/widgets/focus_manager.dart",
+        "line": 1156,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "flutter#FocusNode._reparent"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.custom_color_fc535030"
+        ]
+      }
+    ],
+    "element": "icon_button",
+    "hash": {
+      "meaning": "f06e8759",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.custom_color.set_clipboard",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "package:flex_color_picker/src/color_picker.dart",
+      "line": 1966
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy"
+      }
+    ],
+    "element": "icon_button",
+    "hash": {
+      "meaning": "527bd2e9",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.custom_color.set_clipboard_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "lib/widget/dialogs/custom_color_dialog.dart",
+      "line": 27,
+      "symbol": "_CustomColorDialogState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "hash": {
+      "meaning": "c5b5f66b",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.custom_color.field",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/widget/dialogs/custom_color_dialog.dart",
+      "line": 27,
+      "symbol": "_CustomColorDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "509e303e",
+      "text": "1d8fc6ce"
+    },
+    "id": "message.custom_color.message",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "package:flex_color_picker/src/color_picker.dart",
+      "line": 2633
+    },
+    "text": null,
+    "type": "info"
+  }
+]

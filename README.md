@@ -48,6 +48,8 @@ When the code changes, Helpwright finds the pages and FAQs the change touched, a
 That's the whole interface. Type it in your agent, and Helpwright does what your app needs next.
 
 > **Tested on 19 real Flutter apps.** 98% of the facts we checked by hand were right, and every user-visible change was caught in update tests. [See the results →](#test-results)
+>
+> **See real output.** The full knowledge base, FAQs and exports Helpwright made for two open-source apps, Compass and LocalSend, are in [examples/](examples/).
 
 <br>
 
@@ -219,6 +221,8 @@ The habit appears on the **Habits** tab [ref:screen.habits].
 - `[ref:…]` is a fact from the scan. `[code:…]` is the exact line the agent read.
 - Helpwright checks both: the words must be the app's real words, and the line must exist.
 - `questions` lists what users type into a help search, so a support AI finds the section by their words.
+
+Whole knowledge bases, as written and approved, are in [examples/](examples/): [Compass](examples/compass_app/) (15 sections) and [LocalSend](examples/localsend/) (42 sections).
 
 **One knowledge base, many outputs.** The manual for your support platform and FAQs today; help articles, a help center and an in-app chatbot next. They all come from the same source, so they never contradict each other.
 
