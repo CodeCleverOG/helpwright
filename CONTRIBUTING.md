@@ -60,7 +60,7 @@ Helpwright follows [semantic versioning](https://semver.org). Before 1.0, a mino
 - **What counts as breaking:** a change to a command, a flag, an exit code, the `--json` output, a `helpwright.yaml` key, a file format, or what the skill does.
 - **Scan output:** a change to what `helpwright scan` writes is always called out in `CHANGELOG.md`, even when it is a fix, because it makes `helpwright diff` flag approved docs.
 - **File formats:** `schema_version` moves only with a file-format change.
-- **The changelog:** every pull request that changes what users see adds a line under `## Unreleased` in `CHANGELOG.md`.
+- **The changelog:** every pull request that changes what users see adds a line under `## Unreleased` in `CHANGELOG.md`, adding that heading above the latest release if it isn't there yet.
 - **1.0** comes when the CLI's flags, its `--json` output and the file formats are stable enough to promise compatibility.
 - **Pre-releases:** a version such as `0.2.0-beta.1`, set in every version file, tagged `v0.2.0-beta.1`, with a dated `CHANGELOG.md` section of its own. It is published as a GitHub pre-release, which the install scripts never pick; `HELPWRIGHT_VERSION=0.2.0-beta.1` installs one on purpose.
 

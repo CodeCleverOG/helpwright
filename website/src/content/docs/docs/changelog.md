@@ -7,8 +7,6 @@ description: What changed in each version of Helpwright.
 
 Helpwright's CLI, its Dart analyzer helper and its skill share one version. The files Helpwright writes carry a format number (`schema_version`); a newer Helpwright reads every older format, and an older Helpwright stops at a newer one and asks you to update.
 
-## Unreleased
-
 ## 0.1.0 — 2026-12-11
 
 The first public release, for Flutter apps. All file formats are at version 1.
