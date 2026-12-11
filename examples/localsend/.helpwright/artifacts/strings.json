@@ -1,0 +1,6831 @@
+[
+  {
+    "hash": {
+      "meaning": "bf03a203",
+      "text": "45bd47f0"
+    },
+    "id": "string.aboutPage.author",
+    "key": "aboutPage.author",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 323
+    }
+  },
+  {
+    "hash": {
+      "meaning": "88a9ed5a",
+      "text": "04cbc7f4"
+    },
+    "id": "string.aboutPage.contributors",
+    "key": "aboutPage.contributors",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 324
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7831c14f",
+      "text": "3ec299a3"
+    },
+    "id": "string.aboutPage.packagers",
+    "key": "aboutPage.packagers",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 325
+    }
+  },
+  {
+    "hash": {
+      "meaning": "11b38c18",
+      "text": "fe1ff8de"
+    },
+    "id": "string.aboutPage.title",
+    "key": "aboutPage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 318
+    }
+  },
+  {
+    "hash": {
+      "meaning": "13eb8ea9",
+      "text": "a06d34f6"
+    },
+    "id": "string.aboutPage.translators",
+    "key": "aboutPage.translators",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 326
+    }
+  },
+  {
+    "hash": {
+      "meaning": "740656c0",
+      "text": "47840334"
+    },
+    "id": "string.aliasGenerator.combination",
+    "key": "aliasGenerator.combination",
+    "kind": "string",
+    "params": [
+      "adjective",
+      "fruit"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 420
+    }
+  },
+  {
+    "hash": {
+      "meaning": "03c6b7de",
+      "text": "771024ba"
+    },
+    "id": "string.apkPickerPage.apps",
+    "key": "apkPickerPage.apps",
+    "kind": "string",
+    "params": [
+      "n"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 208
+    }
+  },
+  {
+    "hash": {
+      "meaning": "bd58d326",
+      "text": "41bc2736"
+    },
+    "id": "string.apkPickerPage.excludeAppsWithoutLaunchIntent",
+    "key": "apkPickerPage.excludeAppsWithoutLaunchIntent",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 207
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b45440ef",
+      "text": "26c2eae4"
+    },
+    "id": "string.apkPickerPage.excludeSystemApps",
+    "key": "apkPickerPage.excludeSystemApps",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 206
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ac9d2c5a",
+      "text": "346649a3"
+    },
+    "id": "string.apkPickerPage.title",
+    "key": "apkPickerPage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 205
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7a9cfd71",
+      "text": "cd47f708"
+    },
+    "id": "string.appName",
+    "key": "appName",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 2
+    }
+  },
+  {
+    "hash": {
+      "meaning": "abf3a76d",
+      "text": "184c450d"
+    },
+    "id": "string.assetPicker.accessAllTip",
+    "key": "assetPicker.accessAllTip",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 577
+    }
+  },
+  {
+    "hash": {
+      "meaning": "3ade7ac3",
+      "text": "05375aa0"
+    },
+    "id": "string.assetPicker.accessLimitedAssets",
+    "key": "assetPicker.accessLimitedAssets",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 579
+    }
+  },
+  {
+    "hash": {
+      "meaning": "816f5e38",
+      "text": "b167c687"
+    },
+    "id": "string.assetPicker.accessiblePathName",
+    "key": "assetPicker.accessiblePathName",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 580
+    }
+  },
+  {
+    "hash": {
+      "meaning": "85aade3f",
+      "text": "5e3392ac"
+    },
+    "id": "string.assetPicker.cancel",
+    "key": "assetPicker.cancel",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 565
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8dc0a2d8",
+      "text": "67dd3305"
+    },
+    "id": "string.assetPicker.changeAccessibleLimitedAssets",
+    "key": "assetPicker.changeAccessibleLimitedAssets",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 576
+    }
+  },
+  {
+    "hash": {
+      "meaning": "2042bc18",
+      "text": "d451ce84"
+    },
+    "id": "string.assetPicker.confirm",
+    "key": "assetPicker.confirm",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 564
+    }
+  },
+  {
+    "hash": {
+      "meaning": "1abef693",
+      "text": "349528a6"
+    },
+    "id": "string.assetPicker.edit",
+    "key": "assetPicker.edit",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 566
+    }
+  },
+  {
+    "hash": {
+      "meaning": "45ac3a77",
+      "text": "d21ac5ea"
+    },
+    "id": "string.assetPicker.emptyList",
+    "key": "assetPicker.emptyList",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 572
+    }
+  },
+  {
+    "hash": {
+      "meaning": "39a064fe",
+      "text": "4cbd5766"
+    },
+    "id": "string.assetPicker.gifIndicator",
+    "key": "assetPicker.gifIndicator",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 567
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b4c8025c",
+      "text": "d27939f7"
+    },
+    "id": "string.assetPicker.goToSystemSettings",
+    "key": "assetPicker.goToSystemSettings",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 578
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0d33cf87",
+      "text": "1d2a2fa7"
+    },
+    "id": "string.assetPicker.loadFailed",
+    "key": "assetPicker.loadFailed",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 568
+    }
+  },
+  {
+    "hash": {
+      "meaning": "dd291e98",
+      "text": "b865eac7"
+    },
+    "id": "string.assetPicker.original",
+    "key": "assetPicker.original",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 569
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a1250b89",
+      "text": "4eb2137e"
+    },
+    "id": "string.assetPicker.preview",
+    "key": "assetPicker.preview",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 570
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d16961e0",
+      "text": "15a062e2"
+    },
+    "id": "string.assetPicker.sActionPlayHint",
+    "key": "assetPicker.sActionPlayHint",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 585
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9c0ba760",
+      "text": "f497a3c3"
+    },
+    "id": "string.assetPicker.sActionPreviewHint",
+    "key": "assetPicker.sActionPreviewHint",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 586
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b3408a3b",
+      "text": "c82e7b30"
+    },
+    "id": "string.assetPicker.sActionSelectHint",
+    "key": "assetPicker.sActionSelectHint",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 587
+    }
+  },
+  {
+    "hash": {
+      "meaning": "34ca351f",
+      "text": "a5823a74"
+    },
+    "id": "string.assetPicker.sActionSwitchPathLabel",
+    "key": "assetPicker.sActionSwitchPathLabel",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 588
+    }
+  },
+  {
+    "hash": {
+      "meaning": "bc4b6f3e",
+      "text": "9e0ecaea"
+    },
+    "id": "string.assetPicker.sActionUseCameraHint",
+    "key": "assetPicker.sActionUseCameraHint",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 589
+    }
+  },
+  {
+    "hash": {
+      "meaning": "020077d5",
+      "text": "4a0e4c38"
+    },
+    "id": "string.assetPicker.sNameDurationLabel",
+    "key": "assetPicker.sNameDurationLabel",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 590
+    }
+  },
+  {
+    "hash": {
+      "meaning": "007ba555",
+      "text": "858d763c"
+    },
+    "id": "string.assetPicker.sTypeAudioLabel",
+    "key": "assetPicker.sTypeAudioLabel",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 581
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4793911d",
+      "text": "74511393"
+    },
+    "id": "string.assetPicker.sTypeImageLabel",
+    "key": "assetPicker.sTypeImageLabel",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 582
+    }
+  },
+  {
+    "hash": {
+      "meaning": "92303d54",
+      "text": "a4aa3cbe"
+    },
+    "id": "string.assetPicker.sTypeOtherLabel",
+    "key": "assetPicker.sTypeOtherLabel",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 584
+    }
+  },
+  {
+    "hash": {
+      "meaning": "092cf0a0",
+      "text": "5ab65f8b"
+    },
+    "id": "string.assetPicker.sTypeVideoLabel",
+    "key": "assetPicker.sTypeVideoLabel",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 583
+    }
+  },
+  {
+    "hash": {
+      "meaning": "54683322",
+      "text": "0ce0a2b1"
+    },
+    "id": "string.assetPicker.sUnitAssetCountLabel",
+    "key": "assetPicker.sUnitAssetCountLabel",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 591
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ce05ac12",
+      "text": "b006a067"
+    },
+    "id": "string.assetPicker.select",
+    "key": "assetPicker.select",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 571
+    }
+  },
+  {
+    "hash": {
+      "meaning": "bcfa576d",
+      "text": "3ef2f40b"
+    },
+    "id": "string.assetPicker.unSupportedAssetType",
+    "key": "assetPicker.unSupportedAssetType",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 573
+    }
+  },
+  {
+    "hash": {
+      "meaning": "57367271",
+      "text": "6b213982"
+    },
+    "id": "string.assetPicker.unableToAccessAll",
+    "key": "assetPicker.unableToAccessAll",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 574
+    }
+  },
+  {
+    "hash": {
+      "meaning": "eb65238c",
+      "text": "44d1472a"
+    },
+    "id": "string.assetPicker.viewingLimitedAssetsTip",
+    "key": "assetPicker.viewingLimitedAssetsTip",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 575
+    }
+  },
+  {
+    "hash": {
+      "meaning": "16abb4d6",
+      "text": "6fbfe1f3"
+    },
+    "id": "string.changelogPage.title",
+    "key": "changelogPage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 336
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a9481ef9",
+      "text": "dee4ff98"
+    },
+    "id": "string.deviceDetailsPage.channels.failed",
+    "key": "deviceDetailsPage.channels.failed",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 229
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8a9ae251",
+      "text": "5d6ba20c"
+    },
+    "id": "string.deviceDetailsPage.channels.incoming",
+    "key": "deviceDetailsPage.channels.incoming",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 226
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f983266d",
+      "text": "563ed928"
+    },
+    "id": "string.deviceDetailsPage.channels.notSeen",
+    "key": "deviceDetailsPage.channels.notSeen",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 230
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a8b954a4",
+      "text": "5587c512"
+    },
+    "id": "string.deviceDetailsPage.channels.notTested",
+    "key": "deviceDetailsPage.channels.notTested",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 228
+    }
+  },
+  {
+    "hash": {
+      "meaning": "76937e1e",
+      "text": "743b496a"
+    },
+    "id": "string.deviceDetailsPage.channels.outgoing",
+    "key": "deviceDetailsPage.channels.outgoing",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 225
+    }
+  },
+  {
+    "hash": {
+      "meaning": "344157bb",
+      "text": "9837fdc0"
+    },
+    "id": "string.deviceDetailsPage.channels.title",
+    "key": "deviceDetailsPage.channels.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 223
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b183af8c",
+      "text": "cfd00608"
+    },
+    "id": "string.deviceDetailsPage.channels.works",
+    "key": "deviceDetailsPage.channels.works",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 227
+    }
+  },
+  {
+    "hash": {
+      "meaning": "269d2e7d",
+      "text": "a5286373"
+    },
+    "id": "string.deviceDetailsPage.channels.you",
+    "key": "deviceDetailsPage.channels.you",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 224
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c09a1541",
+      "text": "95143f08"
+    },
+    "id": "string.deviceDetailsPage.favorite",
+    "key": "deviceDetailsPage.favorite",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 215
+    }
+  },
+  {
+    "hash": {
+      "meaning": "499ad7c4",
+      "text": "d2d06e26"
+    },
+    "id": "string.deviceDetailsPage.info.name",
+    "key": "deviceDetailsPage.info.name",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 218
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7718bc6c",
+      "text": "e713b014"
+    },
+    "id": "string.deviceDetailsPage.info.protocol",
+    "key": "deviceDetailsPage.info.protocol",
+    "kind": "string",
+    "params": [
+      "version"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 220
+    }
+  },
+  {
+    "hash": {
+      "meaning": "82d82380",
+      "text": "e3b651fd"
+    },
+    "id": "string.deviceDetailsPage.info.version",
+    "key": "deviceDetailsPage.info.version",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 219
+    }
+  },
+  {
+    "hash": {
+      "meaning": "94e0eb78",
+      "text": "70ce123f"
+    },
+    "id": "string.deviceDetailsPage.logs.empty",
+    "key": "deviceDetailsPage.logs.empty",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 234
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0aab3730",
+      "text": "4a119ebb"
+    },
+    "id": "string.deviceDetailsPage.logs.inbound",
+    "key": "deviceDetailsPage.logs.inbound",
+    "kind": "string",
+    "params": [
+      "host",
+      "protocol"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 237
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9e261ef0",
+      "text": "9e3d39bb"
+    },
+    "id": "string.deviceDetailsPage.logs.multicastInbound",
+    "key": "deviceDetailsPage.logs.multicastInbound",
+    "kind": "string",
+    "params": [
+      "host"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 238
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8ecf19ae",
+      "text": "803eccb5"
+    },
+    "id": "string.deviceDetailsPage.logs.outbound",
+    "key": "deviceDetailsPage.logs.outbound",
+    "kind": "string",
+    "params": [
+      "host",
+      "protocol"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 235
+    }
+  },
+  {
+    "hash": {
+      "meaning": "00604633",
+      "text": "35118be3"
+    },
+    "id": "string.deviceDetailsPage.logs.outboundFailed",
+    "key": "deviceDetailsPage.logs.outboundFailed",
+    "kind": "string",
+    "params": [
+      "error",
+      "host",
+      "protocol"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 236
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d151babf",
+      "text": "2e72c41d"
+    },
+    "id": "string.deviceDetailsPage.logs.title",
+    "key": "deviceDetailsPage.logs.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 233
+    }
+  },
+  {
+    "hash": {
+      "meaning": "db3c4937",
+      "text": "fb1c6f53"
+    },
+    "id": "string.deviceDetailsPage.title",
+    "key": "deviceDetailsPage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 214
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d2e19326",
+      "text": "613d5099"
+    },
+    "id": "string.deviceDetailsPage.verify",
+    "key": "deviceDetailsPage.verify",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 216
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6090f59e",
+      "text": "e1a775f3"
+    },
+    "id": "string.dialogs.addFile.content",
+    "key": "dialogs.addFile.content",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 426
+    }
+  },
+  {
+    "hash": {
+      "meaning": "5dc609ba",
+      "text": "ded96ee5"
+    },
+    "id": "string.dialogs.addFile.title",
+    "key": "dialogs.addFile.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 425
+    }
+  },
+  {
+    "hash": {
+      "meaning": "e76ec6a5",
+      "text": "054cc1e1"
+    },
+    "id": "string.dialogs.addressInput.hashtag",
+    "key": "dialogs.addressInput.hashtag",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 434
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c352f95f",
+      "text": "b1533e0e"
+    },
+    "id": "string.dialogs.addressInput.ip",
+    "key": "dialogs.addressInput.ip",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 435
+    }
+  },
+  {
+    "hash": {
+      "meaning": "87071ea3",
+      "text": "5c36a8db"
+    },
+    "id": "string.dialogs.addressInput.recentlyUsed",
+    "key": "dialogs.addressInput.recentlyUsed",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 436
+    }
+  },
+  {
+    "hash": {
+      "meaning": "55ff604c",
+      "text": "f804d3bd"
+    },
+    "id": "string.dialogs.addressInput.title",
+    "key": "dialogs.addressInput.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 433
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7035dbe6",
+      "text": "04a119e7"
+    },
+    "id": "string.dialogs.cancelSession.content",
+    "key": "dialogs.cancelSession.content",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 440
+    }
+  },
+  {
+    "hash": {
+      "meaning": "2cb59dfe",
+      "text": "8dbdaa93"
+    },
+    "id": "string.dialogs.cancelSession.title",
+    "key": "dialogs.cancelSession.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 439
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b9a5bf98",
+      "text": "fe4176bf"
+    },
+    "id": "string.dialogs.cannotOpenFile.content",
+    "key": "dialogs.cannotOpenFile.content",
+    "kind": "string",
+    "params": [
+      "file"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 444
+    }
+  },
+  {
+    "hash": {
+      "meaning": "5cfc116b",
+      "text": "00172eeb"
+    },
+    "id": "string.dialogs.cannotOpenFile.title",
+    "key": "dialogs.cannotOpenFile.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 443
+    }
+  },
+  {
+    "hash": {
+      "meaning": "dd41edad",
+      "text": "50f5a864"
+    },
+    "id": "string.dialogs.encryptionDisabledNotice.content",
+    "key": "dialogs.encryptionDisabledNotice.content",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 448
+    }
+  },
+  {
+    "hash": {
+      "meaning": "cddd1e0f",
+      "text": "a7f9ffb1"
+    },
+    "id": "string.dialogs.encryptionDisabledNotice.title",
+    "key": "dialogs.encryptionDisabledNotice.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 447
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c031966d",
+      "text": "63f7f0c0"
+    },
+    "id": "string.dialogs.errorDialog.title",
+    "key": "dialogs.errorDialog.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 451
+    }
+  },
+  {
+    "hash": {
+      "meaning": "e93481af",
+      "text": "e8330829"
+    },
+    "id": "string.dialogs.favoriteDeleteDialog.content",
+    "key": "dialogs.favoriteDeleteDialog.content",
+    "kind": "string",
+    "params": [
+      "name"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 460
+    }
+  },
+  {
+    "hash": {
+      "meaning": "04111745",
+      "text": "34ea4695"
+    },
+    "id": "string.dialogs.favoriteDeleteDialog.title",
+    "key": "dialogs.favoriteDeleteDialog.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 459
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f855292d",
+      "text": "05895c2f"
+    },
+    "id": "string.dialogs.favoriteDialog.addFavorite",
+    "key": "dialogs.favoriteDialog.addFavorite",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 456
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c2954b9f",
+      "text": "6206b646"
+    },
+    "id": "string.dialogs.favoriteDialog.noFavorites",
+    "key": "dialogs.favoriteDialog.noFavorites",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 455
+    }
+  },
+  {
+    "hash": {
+      "meaning": "509e6bf9",
+      "text": "717e2432"
+    },
+    "id": "string.dialogs.favoriteDialog.title",
+    "key": "dialogs.favoriteDialog.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 454
+    }
+  },
+  {
+    "hash": {
+      "meaning": "2dd2a3b9",
+      "text": "2f6c3f9b"
+    },
+    "id": "string.dialogs.favoriteEditDialog.auto",
+    "key": "dialogs.favoriteEditDialog.auto",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 466
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7883456a",
+      "text": "3ba5e72c"
+    },
+    "id": "string.dialogs.favoriteEditDialog.invalidPort",
+    "key": "dialogs.favoriteEditDialog.invalidPort",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 469
+    }
+  },
+  {
+    "hash": {
+      "meaning": "96ff6ad8",
+      "text": "b1533e0e"
+    },
+    "id": "string.dialogs.favoriteEditDialog.ip",
+    "key": "dialogs.favoriteEditDialog.ip",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 467
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a1f7b9a4",
+      "text": "09024f72"
+    },
+    "id": "string.dialogs.favoriteEditDialog.name",
+    "key": "dialogs.favoriteEditDialog.name",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 465
+    }
+  },
+  {
+    "hash": {
+      "meaning": "98547623",
+      "text": "9ad75d47"
+    },
+    "id": "string.dialogs.favoriteEditDialog.port",
+    "key": "dialogs.favoriteEditDialog.port",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 468
+    }
+  },
+  {
+    "hash": {
+      "meaning": "3ac195fa",
+      "text": "0253659b"
+    },
+    "id": "string.dialogs.favoriteEditDialog.titleAdd",
+    "key": "dialogs.favoriteEditDialog.titleAdd",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 463
+    }
+  },
+  {
+    "hash": {
+      "meaning": "1697fcbc",
+      "text": "a0b1ef5c"
+    },
+    "id": "string.dialogs.favoriteEditDialog.titleEdit",
+    "key": "dialogs.favoriteEditDialog.titleEdit",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 464
+    }
+  },
+  {
+    "hash": {
+      "meaning": "3fd88b31",
+      "text": "4d94c056"
+    },
+    "id": "string.dialogs.fileInfo.fileName",
+    "key": "dialogs.fileInfo.fileName",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 473
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6f787c5b",
+      "text": "f7c3524b"
+    },
+    "id": "string.dialogs.fileInfo.path",
+    "key": "dialogs.fileInfo.path",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 474
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a6f2a390",
+      "text": "d38f351d"
+    },
+    "id": "string.dialogs.fileInfo.sender",
+    "key": "dialogs.fileInfo.sender",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 476
+    }
+  },
+  {
+    "hash": {
+      "meaning": "954dadcf",
+      "text": "bc7aa305"
+    },
+    "id": "string.dialogs.fileInfo.size",
+    "key": "dialogs.fileInfo.size",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 475
+    }
+  },
+  {
+    "hash": {
+      "meaning": "74b61013",
+      "text": "db0d2e76"
+    },
+    "id": "string.dialogs.fileInfo.time",
+    "key": "dialogs.fileInfo.time",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 477
+    }
+  },
+  {
+    "hash": {
+      "meaning": "60513f0a",
+      "text": "d6edafe5"
+    },
+    "id": "string.dialogs.fileInfo.title",
+    "key": "dialogs.fileInfo.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 472
+    }
+  },
+  {
+    "hash": {
+      "meaning": "dba34625",
+      "text": "1c0d834a"
+    },
+    "id": "string.dialogs.fileNameInput.original",
+    "key": "dialogs.fileNameInput.original",
+    "kind": "string",
+    "params": [
+      "original"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 481
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9bd7e108",
+      "text": "2384d775"
+    },
+    "id": "string.dialogs.fileNameInput.title",
+    "key": "dialogs.fileNameInput.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 480
+    }
+  },
+  {
+    "hash": {
+      "meaning": "14938d08",
+      "text": "cb3541c6"
+    },
+    "id": "string.dialogs.historyClearDialog.content",
+    "key": "dialogs.historyClearDialog.content",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 485
+    }
+  },
+  {
+    "hash": {
+      "meaning": "717db6d6",
+      "text": "3790381f"
+    },
+    "id": "string.dialogs.historyClearDialog.title",
+    "key": "dialogs.historyClearDialog.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 484
+    }
+  },
+  {
+    "hash": {
+      "meaning": "67415859",
+      "text": "7d2de515"
+    },
+    "id": "string.dialogs.localNetworkUnauthorized.description",
+    "key": "dialogs.localNetworkUnauthorized.description",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 489
+    }
+  },
+  {
+    "hash": {
+      "meaning": "726567a5",
+      "text": "a0b1ef5c"
+    },
+    "id": "string.dialogs.localNetworkUnauthorized.gotoSettings",
+    "key": "dialogs.localNetworkUnauthorized.gotoSettings",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 490
+    }
+  },
+  {
+    "hash": {
+      "meaning": "12259f75",
+      "text": "09d5afbf"
+    },
+    "id": "string.dialogs.localNetworkUnauthorized.title",
+    "key": "dialogs.localNetworkUnauthorized.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 488
+    }
+  },
+  {
+    "hash": {
+      "meaning": "328f5499",
+      "text": "f1bec98d"
+    },
+    "id": "string.dialogs.messageInput.multiline",
+    "key": "dialogs.messageInput.multiline",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 494
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0c229ed7",
+      "text": "bf8b458d"
+    },
+    "id": "string.dialogs.messageInput.title",
+    "key": "dialogs.messageInput.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 493
+    }
+  },
+  {
+    "hash": {
+      "meaning": "bb3e3835",
+      "text": "62924ca6"
+    },
+    "id": "string.dialogs.noFiles.content",
+    "key": "dialogs.noFiles.content",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 498
+    }
+  },
+  {
+    "hash": {
+      "meaning": "80d625a9",
+      "text": "72d5d2ae"
+    },
+    "id": "string.dialogs.noFiles.title",
+    "key": "dialogs.noFiles.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 497
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8c209bc7",
+      "text": "dbd8a7eb"
+    },
+    "id": "string.dialogs.noPermission.content",
+    "key": "dialogs.noPermission.content",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 502
+    }
+  },
+  {
+    "hash": {
+      "meaning": "02637478",
+      "text": "09d5afbf"
+    },
+    "id": "string.dialogs.noPermission.title",
+    "key": "dialogs.noPermission.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 501
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9fe77de7",
+      "text": "a66960d9"
+    },
+    "id": "string.dialogs.notAvailableOnPlatform.content",
+    "key": "dialogs.notAvailableOnPlatform.content",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 506
+    }
+  },
+  {
+    "hash": {
+      "meaning": "56583f79",
+      "text": "e67bc23c"
+    },
+    "id": "string.dialogs.notAvailableOnPlatform.title",
+    "key": "dialogs.notAvailableOnPlatform.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 505
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0a82146f",
+      "text": "7a8e2f55"
+    },
+    "id": "string.dialogs.openFile.content",
+    "key": "dialogs.openFile.content",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 430
+    }
+  },
+  {
+    "hash": {
+      "meaning": "40802081",
+      "text": "5a27473a"
+    },
+    "id": "string.dialogs.openFile.title",
+    "key": "dialogs.openFile.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 429
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8a5b0370",
+      "text": "4381b8b1"
+    },
+    "id": "string.dialogs.pin.title",
+    "key": "dialogs.pin.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 530
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ef1d8362",
+      "text": "b521c42d"
+    },
+    "id": "string.dialogs.qr.title",
+    "key": "dialogs.qr.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 509
+    }
+  },
+  {
+    "hash": {
+      "meaning": "bd837a20",
+      "text": "b136ee39"
+    },
+    "id": "string.dialogs.quickActions.counter",
+    "key": "dialogs.quickActions.counter",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 513
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b60bf72a",
+      "text": "95f5837e"
+    },
+    "id": "string.dialogs.quickActions.padZero",
+    "key": "dialogs.quickActions.padZero",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 515
+    }
+  },
+  {
+    "hash": {
+      "meaning": "467c9327",
+      "text": "645d6415"
+    },
+    "id": "string.dialogs.quickActions.prefix",
+    "key": "dialogs.quickActions.prefix",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 514
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c27c1f1a",
+      "text": "ff30b3d2"
+    },
+    "id": "string.dialogs.quickActions.random",
+    "key": "dialogs.quickActions.random",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 517
+    }
+  },
+  {
+    "hash": {
+      "meaning": "59ec6321",
+      "text": "73c052f8"
+    },
+    "id": "string.dialogs.quickActions.sortBeforeCount",
+    "key": "dialogs.quickActions.sortBeforeCount",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 516
+    }
+  },
+  {
+    "hash": {
+      "meaning": "1abb9906",
+      "text": "8207e4c4"
+    },
+    "id": "string.dialogs.quickActions.title",
+    "key": "dialogs.quickActions.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 512
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d3db02fe",
+      "text": "99c0bb81"
+    },
+    "id": "string.dialogs.quickSaveFromFavoritesNotice.title",
+    "key": "dialogs.quickSaveFromFavoritesNotice.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 524
+    }
+  },
+  {
+    "hash": {
+      "meaning": "38d7d7a8",
+      "text": "c64fe3c4"
+    },
+    "id": "string.dialogs.quickSaveNotice.content",
+    "key": "dialogs.quickSaveNotice.content",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 521
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8a382908",
+      "text": "b926b3e0"
+    },
+    "id": "string.dialogs.quickSaveNotice.title",
+    "key": "dialogs.quickSaveNotice.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 520
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6eb11eae",
+      "text": "e20af49c"
+    },
+    "id": "string.dialogs.sendModeHelp.link",
+    "key": "dialogs.sendModeHelp.link",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 536
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a3a00600",
+      "text": "7284a5e5"
+    },
+    "id": "string.dialogs.sendModeHelp.multiple",
+    "key": "dialogs.sendModeHelp.multiple",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 535
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4d812b31",
+      "text": "38ee3f24"
+    },
+    "id": "string.dialogs.sendModeHelp.single",
+    "key": "dialogs.sendModeHelp.single",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 534
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a2401504",
+      "text": "aa8e90fe"
+    },
+    "id": "string.dialogs.sendModeHelp.title",
+    "key": "dialogs.sendModeHelp.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 533
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a3c275ec",
+      "text": "76e5e307"
+    },
+    "id": "string.dialogs.zoom.title",
+    "key": "dialogs.zoom.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 539
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b21fc20f",
+      "text": "849aea0e"
+    },
+    "id": "string.donationPage.donate",
+    "key": "donationPage.donate",
+    "kind": "string",
+    "params": [
+      "amount"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 331
+    }
+  },
+  {
+    "hash": {
+      "meaning": "e14cf314",
+      "text": "a1052fb6"
+    },
+    "id": "string.donationPage.info",
+    "key": "donationPage.info",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 330
+    }
+  },
+  {
+    "hash": {
+      "meaning": "dde7a6ac",
+      "text": "7c581ab3"
+    },
+    "id": "string.donationPage.restore",
+    "key": "donationPage.restore",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 333
+    }
+  },
+  {
+    "hash": {
+      "meaning": "88a7c95e",
+      "text": "a08e7d86"
+    },
+    "id": "string.donationPage.thanks",
+    "key": "donationPage.thanks",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 332
+    }
+  },
+  {
+    "hash": {
+      "meaning": "2ed806c8",
+      "text": "47cbbca4"
+    },
+    "id": "string.donationPage.title",
+    "key": "donationPage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 329
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7d927faf",
+      "text": "d79eca63"
+    },
+    "id": "string.general.accept",
+    "key": "general.accept",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 4
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0c4e5613",
+      "text": "fe212a76"
+    },
+    "id": "string.general.accepted",
+    "key": "general.accepted",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 5
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a49067b6",
+      "text": "05895c2f"
+    },
+    "id": "string.general.add",
+    "key": "general.add",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 6
+    }
+  },
+  {
+    "hash": {
+      "meaning": "60c5b581",
+      "text": "480576cc"
+    },
+    "id": "string.general.advanced",
+    "key": "general.advanced",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 7
+    }
+  },
+  {
+    "hash": {
+      "meaning": "dd93e6d4",
+      "text": "5e3392ac"
+    },
+    "id": "string.general.cancel",
+    "key": "general.cancel",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 8
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ea68a00e",
+      "text": "25cb6862"
+    },
+    "id": "string.general.close",
+    "key": "general.close",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 9
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ee5bff6c",
+      "text": "d451ce84"
+    },
+    "id": "string.general.confirm",
+    "key": "general.confirm",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 10
+    }
+  },
+  {
+    "hash": {
+      "meaning": "37242074",
+      "text": "7f3de5a8"
+    },
+    "id": "string.general.continueStr",
+    "key": "general.continueStr",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 11
+    }
+  },
+  {
+    "hash": {
+      "meaning": "5a161071",
+      "text": "4262fcc3"
+    },
+    "id": "string.general.copiedToClipboard",
+    "key": "general.copiedToClipboard",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 13
+    }
+  },
+  {
+    "hash": {
+      "meaning": "2a2e51c2",
+      "text": "9118bf74"
+    },
+    "id": "string.general.copy",
+    "key": "general.copy",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 12
+    }
+  },
+  {
+    "hash": {
+      "meaning": "eb4dab86",
+      "text": "c3880fec"
+    },
+    "id": "string.general.decline",
+    "key": "general.decline",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 14
+    }
+  },
+  {
+    "hash": {
+      "meaning": "94be8c28",
+      "text": "0a739868"
+    },
+    "id": "string.general.delete",
+    "key": "general.delete",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 16
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b991fb79",
+      "text": "f292695e"
+    },
+    "id": "string.general.done",
+    "key": "general.done",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 15
+    }
+  },
+  {
+    "hash": {
+      "meaning": "04269c99",
+      "text": "349528a6"
+    },
+    "id": "string.general.edit",
+    "key": "general.edit",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 17
+    }
+  },
+  {
+    "hash": {
+      "meaning": "aafb1c8d",
+      "text": "63f7f0c0"
+    },
+    "id": "string.general.error",
+    "key": "general.error",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 18
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ed9451bb",
+      "text": "1e8d0603"
+    },
+    "id": "string.general.example",
+    "key": "general.example",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 19
+    }
+  },
+  {
+    "hash": {
+      "meaning": "e6c1b00a",
+      "text": "d89a1167"
+    },
+    "id": "string.general.files",
+    "key": "general.files",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 20
+    }
+  },
+  {
+    "hash": {
+      "meaning": "db65f6a6",
+      "text": "52da589c"
+    },
+    "id": "string.general.finished",
+    "key": "general.finished",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 21
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0facc6b4",
+      "text": "3750cbd1"
+    },
+    "id": "string.general.kHide",
+    "key": "general.kHide",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 22
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4081503d",
+      "text": "94092996"
+    },
+    "id": "string.general.kOn",
+    "key": "general.kOn",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 25
+    }
+  },
+  {
+    "hash": {
+      "meaning": "959704c1",
+      "text": "ea819eb3"
+    },
+    "id": "string.general.noItemInClipboard",
+    "key": "general.noItemInClipboard",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 41
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8f3a2617",
+      "text": "a9b1c743"
+    },
+    "id": "string.general.off",
+    "key": "general.off",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 23
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4a844c96",
+      "text": "bd517561"
+    },
+    "id": "string.general.offline",
+    "key": "general.offline",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 24
+    }
+  },
+  {
+    "hash": {
+      "meaning": "5953b20b",
+      "text": "2d512c9f"
+    },
+    "id": "string.general.online",
+    "key": "general.online",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 26
+    }
+  },
+  {
+    "hash": {
+      "meaning": "48c9e495",
+      "text": "12f1516d"
+    },
+    "id": "string.general.open",
+    "key": "general.open",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 27
+    }
+  },
+  {
+    "hash": {
+      "meaning": "2fea46ee",
+      "text": "c20d41e9"
+    },
+    "id": "string.general.queue",
+    "key": "general.queue",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 28
+    }
+  },
+  {
+    "hash": {
+      "meaning": "64d19fa1",
+      "text": "b926b3e0"
+    },
+    "id": "string.general.quickSave",
+    "key": "general.quickSave",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 29
+    }
+  },
+  {
+    "hash": {
+      "meaning": "fdfa25c3",
+      "text": "99c0bb81"
+    },
+    "id": "string.general.quickSaveFromFavorites",
+    "key": "general.quickSaveFromFavorites",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 30
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f61cead0",
+      "text": "d8776692"
+    },
+    "id": "string.general.renamed",
+    "key": "general.renamed",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 31
+    }
+  },
+  {
+    "hash": {
+      "meaning": "584adca5",
+      "text": "d1b9ef0e"
+    },
+    "id": "string.general.reset",
+    "key": "general.reset",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 32
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c6a12732",
+      "text": "4a33e5c7"
+    },
+    "id": "string.general.restart",
+    "key": "general.restart",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 33
+    }
+  },
+  {
+    "hash": {
+      "meaning": "bfd765ec",
+      "text": "78779ede"
+    },
+    "id": "string.general.save",
+    "key": "general.save",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 38
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0226641d",
+      "text": "a0b1ef5c"
+    },
+    "id": "string.general.settings",
+    "key": "general.settings",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 34
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d6daa3b6",
+      "text": "f0ac447b"
+    },
+    "id": "string.general.skipped",
+    "key": "general.skipped",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 35
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7f2fdc61",
+      "text": "a2f3ee25"
+    },
+    "id": "string.general.start",
+    "key": "general.start",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 36
+    }
+  },
+  {
+    "hash": {
+      "meaning": "991974ae",
+      "text": "6fcb7693"
+    },
+    "id": "string.general.stop",
+    "key": "general.stop",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 37
+    }
+  },
+  {
+    "hash": {
+      "meaning": "13d7496d",
+      "text": "9f6079bc"
+    },
+    "id": "string.general.unchanged",
+    "key": "general.unchanged",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 39
+    }
+  },
+  {
+    "hash": {
+      "meaning": "48409724",
+      "text": "8931415e"
+    },
+    "id": "string.general.unknown",
+    "key": "general.unknown",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 40
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "e792fc43"
+    },
+    "id": "string.lit.123_123_123",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/settings/network_interfaces_page.dart",
+      "line": 201,
+      "symbol": "_NetworkInterfacesPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "0d34e0f7"
+    },
+    "id": "string.lit.123_123_123_123",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/settings/network_interfaces_page.dart",
+      "line": 200,
+      "symbol": "_NetworkInterfacesPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "7a92f1fa"
+    },
+    "id": "string.lit._-042ed39a",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/list_tile/device_placeholder_list_tile.dart",
+      "line": 39,
+      "symbol": "DevicePlaceholderListTile.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "d39d5e50"
+    },
+    "id": "string.lit._-5031a812",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/changelog_release.dart",
+      "line": 108,
+      "symbol": "ChangelogReleaseBody.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "e7b67826"
+    },
+    "id": "string.lit._-f9aa01c7",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/list_tile/device_placeholder_list_tile.dart",
+      "line": 44,
+      "symbol": "DevicePlaceholderListTile.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "1de418f4"
+    },
+    "id": "string.lit.a",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/list_tile/device_placeholder_list_tile.dart",
+      "line": 30,
+      "symbol": "DevicePlaceholderListTile.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "b1a18ce5"
+    },
+    "id": "string.lit.add_length_value",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "length",
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/apk_picker_page.dart",
+      "line": 123,
+      "symbol": "_ApkPickerPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "febcdbc4"
+    },
+    "id": "string.lit.alias_ip",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "alias",
+      "ip"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/favorite_dialog.dart",
+      "line": 106,
+      "symbol": "_FavoritesDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "8dca5b50"
+    },
+    "id": "string.lit.announce",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 55,
+      "symbol": "DiscoveryDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "1552649e"
+    },
+    "id": "string.lit.apache_license_2_0",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 160,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "6bd84dcc"
+    },
+    "id": "string.lit.app_arguments",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 54,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "106dca99"
+    },
+    "id": "string.lit.breaking_change",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/changelog_release.dart",
+      "line": 116,
+      "symbol": "ChangelogReleaseBody.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "e51be6c4"
+    },
+    "id": "string.lit.certificate",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/security_debug_page.dart",
+      "line": 34,
+      "symbol": "SecurityDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "e2e315e9"
+    },
+    "id": "string.lit.certificate_sha_256_fingerprint",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/security_debug_page.dart",
+      "line": 30,
+      "symbol": "SecurityDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "2449c72f"
+    },
+    "id": "string.lit.change",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "change"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/whats_new_page.dart",
+      "line": 36,
+      "symbol": "WhatsNewPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "6cdd3004"
+    },
+    "id": "string.lit.clear",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 60,
+      "symbol": "DiscoveryDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "39c14e0f"
+    },
+    "id": "string.lit.clear_settings",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 87,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "eb63a34c"
+    },
+    "id": "string.lit.close_countdown",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "_countdown",
+      "close"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/open_file_dialog.dart",
+      "line": 103,
+      "symbol": "_OpenFileDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "a1af5fa1"
+    },
+    "id": "string.lit.copied_app_arguments_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "a970d3d0"
+    },
+    "id": "string.lit.copied_certificate_sha_256_fingerprint_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "71a107b1"
+    },
+    "id": "string.lit.copied_certificate_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "bfe3eb55"
+    },
+    "id": "string.lit.copied_dart_sdk_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "90a7afa7"
+    },
+    "id": "string.lit.copied_debug_mode_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "506dc652"
+    },
+    "id": "string.lit.copied_discovery_logs_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 37,
+      "symbol": "DiscoveryDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "7f8d2d4e"
+    },
+    "id": "string.lit.copied_executable_path_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "77d01f39"
+    },
+    "id": "string.lit.copied_http_logs_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/http_logs_page.dart",
+      "line": 35,
+      "symbol": "HttpLogsPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "5d6cfda3"
+    },
+    "id": "string.lit.copied_log_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "log"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "175dfd80"
+    },
+    "id": "string.lit.copied_portable_mode_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "1d1f0824"
+    },
+    "id": "string.lit.copied_private_key_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "8968addb"
+    },
+    "id": "string.lit.copied_public_key_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "7884ce1e"
+    },
+    "id": "string.lit.copied_settings_path_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "03e4d256"
+    },
+    "id": "string.lit.copied_working_directory_to_clipboard",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "3204c9a0"
+    },
+    "id": "string.lit.copy_all_logs",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 25,
+      "symbol": "DiscoveryDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "1fcd4bca"
+    },
+    "id": "string.lit.dart_sdk",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 58,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "9968d372"
+    },
+    "id": "string.lit.debug_mode",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 33,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "4babfb76"
+    },
+    "id": "string.lit.debugging",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 172,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "b504c2a3"
+    },
+    "id": "string.lit.discovery",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 74,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "94101c74"
+    },
+    "id": "string.lit.discovery_debugging",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 22,
+      "symbol": "DiscoveryDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "2ff8b642"
+    },
+    "id": "string.lit.done_finishcounter",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "_finishCounter",
+      "done"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/progress_page.dart",
+      "line": 540,
+      "symbol": "_ProgressPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "51b8af92"
+    },
+    "id": "string.lit.error_e",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "e",
+      "error"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 154,
+      "symbol": "_DeviceDetailsPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "59dc027b"
+    },
+    "id": "string.lit.error_e_st",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "e",
+      "st"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/apk_picker_page.dart",
+      "line": 268,
+      "symbol": "_ApkPickerPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "2ab67ff1"
+    },
+    "id": "string.lit.example",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "example"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/settings/network_interfaces_page.dart",
+      "line": 198,
+      "symbol": "_NetworkInterfacesPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "9fced1ff"
+    },
+    "id": "string.lit.example_123",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "example"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/address_input_dialog.dart",
+      "line": 169,
+      "symbol": "_AddressInputDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "8b5caeb8"
+    },
+    "id": "string.lit.example_ipprefix_123",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "example",
+      "ipPrefix"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/address_input_dialog.dart",
+      "line": 191,
+      "symbol": "_AddressInputDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "9f3b4f98"
+    },
+    "id": "string.lit.example_prefix_04_jpg",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "_prefix",
+      "example"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/quick_actions_dialog.dart",
+      "line": 135,
+      "symbol": "_QuickActionsDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "b20f8d40"
+    },
+    "id": "string.lit.example_prefix_4_jpg",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "_prefix",
+      "example"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/quick_actions_dialog.dart",
+      "line": 135,
+      "symbol": "_QuickActionsDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "456becfa"
+    },
+    "id": "string.lit.example_randomuuid_jpg",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "_randomUuid",
+      "example"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/quick_actions_dialog.dart",
+      "line": 137,
+      "symbol": "_QuickActionsDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "7b49f10b"
+    },
+    "id": "string.lit.executable_path",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 41,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "7528d93e"
+    },
+    "id": "string.lit.failed_to_copy_logs_e",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "e"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 41,
+      "symbol": "DiscoveryDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "3750cbd1"
+    },
+    "id": "string.lit.hide",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/gen/strings_en.g.dart",
+      "line": 141,
+      "symbol": "Translations$general$en.hide"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "4055547e"
+    },
+    "id": "string.lit.homepage",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 142,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "40ff545a"
+    },
+    "id": "string.lit.host_port",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "host",
+      "port"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 309,
+      "symbol": "_ChannelInfo.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "632c2b4d"
+    },
+    "id": "string.lit.http",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/list_tile/device_list_tile.dart",
+      "line": 68,
+      "symbol": "DeviceListTile.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "2f7b945e"
+    },
+    "id": "string.lit.http_logs",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 78,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "a873787f"
+    },
+    "id": "string.lit.https",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/list_tile/device_list_tile.dart",
+      "line": 68,
+      "symbol": "DeviceListTile.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "fbec649e"
+    },
+    "id": "string.lit.humanname",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "humanName"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/not_available_on_platform_dialog.dart",
+      "line": 22,
+      "symbol": "NotAvailableOnPlatformDialog.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "abd05dc9"
+    },
+    "id": "string.lit.ip",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "ip"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/address_input_dialog.dart",
+      "line": 179,
+      "symbol": "_AddressInputDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "67892ab1"
+    },
+    "id": "string.lit.ip_ipprefix_input",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "_input",
+      "ip",
+      "ipPrefix"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/address_input_dialog.dart",
+      "line": 174,
+      "symbol": "_AddressInputDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "a55e798c"
+    },
+    "id": "string.lit.ipprefix_input",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "_input",
+      "ipPrefix"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/address_input_dialog.dart",
+      "line": 184,
+      "symbol": "_AddressInputDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "a3d6aaa1"
+    },
+    "id": "string.lit.license_notices",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 166,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "cd47f708"
+    },
+    "id": "string.lit.localsend",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/home_page.dart",
+      "line": 122,
+      "symbol": "_HomePageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "4cb71827"
+    },
+    "id": "string.lit.localsend_org",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 45,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "72d3797a"
+    },
+    "id": "string.lit.more",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 62,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "94092996"
+    },
+    "id": "string.lit.on",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/gen/strings_en.g.dart",
+      "line": 150,
+      "symbol": "Translations$general$en.on"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "f922017d"
+    },
+    "id": "string.lit.pin",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "pin"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/dialogs/zoom_dialog.dart",
+      "line": 56,
+      "symbol": "ZoomDialog.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "128f3ae8"
+    },
+    "id": "string.lit.portable_mode",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 37,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "487c9c69"
+    },
+    "id": "string.lit.private_key",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/security_debug_page.dart",
+      "line": 38,
+      "symbol": "SecurityDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "5de18d5e"
+    },
+    "id": "string.lit.public_key",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/security_debug_page.dart",
+      "line": 42,
+      "symbol": "SecurityDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "2a93edab"
+    },
+    "id": "string.lit.refena_tracing",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 83,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "5d1f2a81"
+    },
+    "id": "string.lit.reset",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/security_debug_page.dart",
+      "line": 25,
+      "symbol": "SecurityDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "f1d0ff1b"
+    },
+    "id": "string.lit.security",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 70,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "36cb8509"
+    },
+    "id": "string.lit.security_debugging",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/security_debug_page.dart",
+      "line": 15,
+      "symbol": "SecurityDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "70b6a546"
+    },
+    "id": "string.lit.select_multiple_apps",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/apk_picker_page.dart",
+      "line": 173,
+      "symbol": "_ApkPickerPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "a8881b42"
+    },
+    "id": "string.lit.server_value",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "server",
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 335,
+      "symbol": "SettingsTab.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "b86fc9ad"
+    },
+    "id": "string.lit.settings_path",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 50,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "20964270"
+    },
+    "id": "string.lit.source_code_codeberg",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 154,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "46a3c4a5"
+    },
+    "id": "string.lit.source_code_github",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 148,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "18a2abad"
+    },
+    "id": "string.lit.the_app_needs_photo_library_access_so_that_the_user_can_select_photos_to_share",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "ios/Runner/Info.plist",
+      "line": 143
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "4a3647bc"
+    },
+    "id": "string.lit.the_app_requires_the_local_ip_to_communicate",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "ios/Runner/Info.plist",
+      "line": 147
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "d0286a93"
+    },
+    "id": "string.lit.the_app_saves_received_media_to_the_photo_library",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "ios/Runner/Info.plist",
+      "line": 145
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "8cc3df6b"
+    },
+    "id": "string.lit.the_app_uses_the_local_network_to_find_and_connect_to_nearby_devices",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:info_plist",
+      "file": "ios/Runner/Info.plist",
+      "line": 151
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "ff3918f1"
+    },
+    "id": "string.lit.value-05e208cf",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/device_details_page.dart",
+      "line": 171,
+      "symbol": "_DeviceDetailsPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "9ddec9d8"
+    },
+    "id": "string.lit.value-22dd37a7",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/progress_page.dart",
+      "line": 399,
+      "symbol": "_ProgressPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "ffac74f6"
+    },
+    "id": "string.lit.value-8863c9dc",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/selected_files_page.dart",
+      "line": 93,
+      "symbol": "SelectedFilesPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "f17bd204"
+    },
+    "id": "string.lit.value_ip_port",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "ip",
+      "port",
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/web_share_page.dart",
+      "line": 195,
+      "symbol": "_WebSharePageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "8f2da570"
+    },
+    "id": "string.lit.value_label",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "label",
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 190,
+      "symbol": "_buildContributor"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "b523bbcf"
+    },
+    "id": "string.lit.value_tien_do_nam_tienisto",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 190,
+      "symbol": "_buildContributor"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "16aabed9"
+    },
+    "id": "string.lit.value_value-2ab245f6",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/receive_options_page.dart",
+      "line": 152,
+      "symbol": "ReceiveOptionsPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "028bfdbf"
+    },
+    "id": "string.lit.value_value-854c76e7",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/apk_picker_page.dart",
+      "line": 240,
+      "symbol": "_ApkPickerPageState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "32536896"
+    },
+    "id": "string.lit.value_value_senderalias",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "senderAlias",
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/receive_history_page.dart",
+      "line": 190,
+      "symbol": "ReceiveHistoryPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "f8fa686a"
+    },
+    "id": "string.lit.version_combinedstring",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "combinedString"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 601,
+      "symbol": "SettingsTab.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "dc5ab878"
+    },
+    "id": "string.lit.webrtc",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/widget/list_tile/device_list_tile.dart",
+      "line": 74,
+      "symbol": "DeviceListTile.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "4143c9e3"
+    },
+    "id": "string.lit.working_directory",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/debug/debug_page.dart",
+      "line": 45,
+      "symbol": "DebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "ec2c46c7"
+    },
+    "id": "string.lit.year_tien_do_nam",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "year"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/pages/about/about_page.dart",
+      "line": 36,
+      "symbol": "AboutPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ec2d2e1e",
+      "text": "6f5e1509"
+    },
+    "id": "string.networkInterfacesPage.blacklist",
+    "key": "networkInterfacesPage.blacklist",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 190
+    }
+  },
+  {
+    "hash": {
+      "meaning": "43c1b679",
+      "text": "8af7bc04"
+    },
+    "id": "string.networkInterfacesPage.info",
+    "key": "networkInterfacesPage.info",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 187
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0d08b479",
+      "text": "4eb2137e"
+    },
+    "id": "string.networkInterfacesPage.preview",
+    "key": "networkInterfacesPage.preview",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 188
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d36c5315",
+      "text": "8147b360"
+    },
+    "id": "string.networkInterfacesPage.title",
+    "key": "networkInterfacesPage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 186
+    }
+  },
+  {
+    "hash": {
+      "meaning": "cc964eab",
+      "text": "d3a9decf"
+    },
+    "id": "string.networkInterfacesPage.whitelist",
+    "key": "networkInterfacesPage.whitelist",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 189
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9378911f",
+      "text": "afdb18ef"
+    },
+    "id": "string.progressPage.remainingTime.hours",
+    "key": "progressPage.remainingTime.hours",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 293
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ba741ddc",
+      "text": "31e266ce"
+    },
+    "id": "string.progressPage.remainingTime.hoursUnit",
+    "key": "progressPage.remainingTime.hoursUnit",
+    "kind": "string",
+    "params": [
+      "h"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 289
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a49aa567",
+      "text": "7769b9ae"
+    },
+    "id": "string.progressPage.remainingTime.minutes",
+    "key": "progressPage.remainingTime.minutes",
+    "kind": "string",
+    "params": [
+      "m",
+      "ss"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 292
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b04859aa",
+      "text": "4d576a3d"
+    },
+    "id": "string.progressPage.remainingTime.minutesUnit",
+    "key": "progressPage.remainingTime.minutesUnit",
+    "kind": "string",
+    "params": [
+      "m"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 286
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9308feb7",
+      "text": "2bf9f35f"
+    },
+    "id": "string.progressPage.savedToGallery",
+    "key": "progressPage.savedToGallery",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 273
+    }
+  },
+  {
+    "hash": {
+      "meaning": "61f99738",
+      "text": "c4717940"
+    },
+    "id": "string.progressPage.titleReceiving",
+    "key": "progressPage.titleReceiving",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 272
+    }
+  },
+  {
+    "hash": {
+      "meaning": "29fc408f",
+      "text": "4ba5ce86"
+    },
+    "id": "string.progressPage.titleSending",
+    "key": "progressPage.titleSending",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 271
+    }
+  },
+  {
+    "hash": {
+      "meaning": "de743caa",
+      "text": "f7fe9722"
+    },
+    "id": "string.progressPage.total.count",
+    "key": "progressPage.total.count",
+    "kind": "string",
+    "params": [
+      "curr",
+      "n"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 281
+    }
+  },
+  {
+    "hash": {
+      "meaning": "bed4ce20",
+      "text": "e4e132fc"
+    },
+    "id": "string.progressPage.total.size",
+    "key": "progressPage.total.size",
+    "kind": "string",
+    "params": [
+      "curr",
+      "n"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 282
+    }
+  },
+  {
+    "hash": {
+      "meaning": "da588190",
+      "text": "a3d6ed3f"
+    },
+    "id": "string.progressPage.total.speed",
+    "key": "progressPage.total.speed",
+    "kind": "string",
+    "params": [
+      "speed"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 283
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b36c340a",
+      "text": "f1655f06"
+    },
+    "id": "string.progressPage.total.title.canceledReceiver",
+    "key": "progressPage.total.title.canceledReceiver",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 279
+    }
+  },
+  {
+    "hash": {
+      "meaning": "27c463cc",
+      "text": "94d63413"
+    },
+    "id": "string.progressPage.total.title.canceledSender",
+    "key": "progressPage.total.title.canceledSender",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 278
+    }
+  },
+  {
+    "hash": {
+      "meaning": "e8793042",
+      "text": "30524ed7"
+    },
+    "id": "string.progressPage.total.title.finishedError",
+    "key": "progressPage.total.title.finishedError",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 277
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f0298859",
+      "text": "590701d2"
+    },
+    "id": "string.progressPage.total.title.sending",
+    "key": "progressPage.total.title.sending",
+    "kind": "string",
+    "params": [
+      "time"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 276
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a35c9bb3",
+      "text": "bdf571c2"
+    },
+    "id": "string.receiveHistoryPage.deleteHistory",
+    "key": "receiveHistoryPage.deleteHistory",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 195
+    }
+  },
+  {
+    "hash": {
+      "meaning": "82f86ae5",
+      "text": "5b302ebe"
+    },
+    "id": "string.receiveHistoryPage.empty",
+    "key": "receiveHistoryPage.empty",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 196
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8f2b700c",
+      "text": "21bad2c8"
+    },
+    "id": "string.receiveHistoryPage.entryActions.deleteFromHistory",
+    "key": "receiveHistoryPage.entryActions.deleteFromHistory",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 201
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a86716ef",
+      "text": "a4d24de0"
+    },
+    "id": "string.receiveHistoryPage.entryActions.info",
+    "key": "receiveHistoryPage.entryActions.info",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 200
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d6ebd6f4",
+      "text": "5a27473a"
+    },
+    "id": "string.receiveHistoryPage.entryActions.open",
+    "key": "receiveHistoryPage.entryActions.open",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 198
+    }
+  },
+  {
+    "hash": {
+      "meaning": "639397c6",
+      "text": "b92b2128"
+    },
+    "id": "string.receiveHistoryPage.entryActions.showInFolder",
+    "key": "receiveHistoryPage.entryActions.showInFolder",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 199
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a8722824",
+      "text": "5fa12193"
+    },
+    "id": "string.receiveHistoryPage.openFolder",
+    "key": "receiveHistoryPage.openFolder",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 194
+    }
+  },
+  {
+    "hash": {
+      "meaning": "653a6e22",
+      "text": "b02b7011"
+    },
+    "id": "string.receiveHistoryPage.title",
+    "key": "receiveHistoryPage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 193
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f37b4597",
+      "text": "8c6a8318"
+    },
+    "id": "string.receiveOptionsPage.appDirectory",
+    "key": "receiveOptionsPage.appDirectory",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 259
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ec482d79",
+      "text": "34dbf93b"
+    },
+    "id": "string.receiveOptionsPage.destination",
+    "key": "receiveOptionsPage.destination",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 258
+    }
+  },
+  {
+    "hash": {
+      "meaning": "43476640",
+      "text": "f990176f"
+    },
+    "id": "string.receiveOptionsPage.saveToGallery",
+    "key": "receiveOptionsPage.saveToGallery",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 260
+    }
+  },
+  {
+    "hash": {
+      "meaning": "133df95a",
+      "text": "8de46755"
+    },
+    "id": "string.receiveOptionsPage.saveToGalleryOff",
+    "key": "receiveOptionsPage.saveToGalleryOff",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 261
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c2305ebb",
+      "text": "b66e30ab"
+    },
+    "id": "string.receiveOptionsPage.title",
+    "key": "receiveOptionsPage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 257
+    }
+  },
+  {
+    "hash": {
+      "meaning": "08637dfd",
+      "text": "bbbf4232"
+    },
+    "id": "string.receivePage.canceled",
+    "key": "receivePage.canceled",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 254
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c4095a06",
+      "text": "76b6a2ba"
+    },
+    "id": "string.receivePage.subTitle",
+    "key": "receivePage.subTitle",
+    "kind": "string",
+    "params": [
+      "n"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 248
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8361a528",
+      "text": "98677604"
+    },
+    "id": "string.receivePage.subTitleLink",
+    "key": "receivePage.subTitleLink",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 253
+    }
+  },
+  {
+    "hash": {
+      "meaning": "cf2873cd",
+      "text": "524ec512"
+    },
+    "id": "string.receivePage.subTitleMessage",
+    "key": "receivePage.subTitleMessage",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 252
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8be48dc6",
+      "text": "0fcd1d37"
+    },
+    "id": "string.receiveTab.infoBox.alias",
+    "key": "receiveTab.infoBox.alias",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 48
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8c1fe4e1",
+      "text": "457ef1f5"
+    },
+    "id": "string.receiveTab.infoBox.ip",
+    "key": "receiveTab.infoBox.ip",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 46
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7b5bcfb9",
+      "text": "ef7d3e15"
+    },
+    "id": "string.receiveTab.infoBox.port",
+    "key": "receiveTab.infoBox.port",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 47
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4e1abe9e",
+      "text": "31fb16b6"
+    },
+    "id": "string.receiveTab.link",
+    "key": "receiveTab.link",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 55
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a766c428",
+      "text": "717e2432"
+    },
+    "id": "string.receiveTab.quickSave.favorites",
+    "key": "receiveTab.quickSave.favorites",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 52
+    }
+  },
+  {
+    "hash": {
+      "meaning": "cd5fdd29",
+      "text": "94092996"
+    },
+    "id": "string.receiveTab.quickSave.kOn",
+    "key": "receiveTab.quickSave.kOn",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 53
+    }
+  },
+  {
+    "hash": {
+      "meaning": "5eca9277",
+      "text": "a9b1c743"
+    },
+    "id": "string.receiveTab.quickSave.off",
+    "key": "receiveTab.quickSave.off",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 51
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ed86ca40",
+      "text": "f2949c60"
+    },
+    "id": "string.receiveTab.title",
+    "key": "receiveTab.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 44
+    }
+  },
+  {
+    "hash": {
+      "meaning": "5ea49579",
+      "text": "3100540e"
+    },
+    "id": "string.sanitization.empty",
+    "key": "sanitization.empty",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 543
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4eb359d1",
+      "text": "7f0736e4"
+    },
+    "id": "string.sanitization.invalid",
+    "key": "sanitization.invalid",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 544
+    }
+  },
+  {
+    "hash": {
+      "meaning": "42e1b841",
+      "text": "3003087d"
+    },
+    "id": "string.selectedFilesPage.deleteAll",
+    "key": "selectedFilesPage.deleteAll",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 211
+    }
+  },
+  {
+    "hash": {
+      "meaning": "60b18af9",
+      "text": "ee6473c3"
+    },
+    "id": "string.sendPage.busy",
+    "key": "sendPage.busy",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 268
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b0e6658d",
+      "text": "0c1bcfcf"
+    },
+    "id": "string.sendPage.calculatingChecksum",
+    "key": "sendPage.calculatingChecksum",
+    "kind": "string",
+    "params": [
+      "curr",
+      "n"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 264
+    }
+  },
+  {
+    "hash": {
+      "meaning": "633fc0d0",
+      "text": "eb6ccf00"
+    },
+    "id": "string.sendPage.rejected",
+    "key": "sendPage.rejected",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 266
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f7d750b6",
+      "text": "40d7e354"
+    },
+    "id": "string.sendPage.tooManyAttempts",
+    "key": "sendPage.tooManyAttempts",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 267
+    }
+  },
+  {
+    "hash": {
+      "meaning": "42e6a5d9",
+      "text": "1f1b65e5"
+    },
+    "id": "string.sendPage.waiting",
+    "key": "sendPage.waiting",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 265
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d2ebdab3",
+      "text": "66248d04"
+    },
+    "id": "string.sendTab.help",
+    "key": "sendTab.help",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 84
+    }
+  },
+  {
+    "hash": {
+      "meaning": "acc6a7a3",
+      "text": "908c6d70"
+    },
+    "id": "string.sendTab.manualSending",
+    "key": "sendTab.manualSending",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 76
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6ac607cf",
+      "text": "107685cb"
+    },
+    "id": "string.sendTab.nearbyDevices",
+    "key": "sendTab.nearbyDevices",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 73
+    }
+  },
+  {
+    "hash": {
+      "meaning": "e3f62e6c",
+      "text": "7d411dc7"
+    },
+    "id": "string.sendTab.picker.app",
+    "key": "sendTab.picker.app",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 69
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6dfd7b75",
+      "text": "97c3dfe2"
+    },
+    "id": "string.sendTab.picker.clipboard",
+    "key": "sendTab.picker.clipboard",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 70
+    }
+  },
+  {
+    "hash": {
+      "meaning": "611e3a85",
+      "text": "0c4e340a"
+    },
+    "id": "string.sendTab.picker.file",
+    "key": "sendTab.picker.file",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 65
+    }
+  },
+  {
+    "hash": {
+      "meaning": "15ac6b06",
+      "text": "4c83a447"
+    },
+    "id": "string.sendTab.picker.folder",
+    "key": "sendTab.picker.folder",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 66
+    }
+  },
+  {
+    "hash": {
+      "meaning": "426618b5",
+      "text": "51e51038"
+    },
+    "id": "string.sendTab.picker.media",
+    "key": "sendTab.picker.media",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 67
+    }
+  },
+  {
+    "hash": {
+      "meaning": "61c69a73",
+      "text": "39157720"
+    },
+    "id": "string.sendTab.picker.text",
+    "key": "sendTab.picker.text",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 68
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f7869401",
+      "text": "84a8186d"
+    },
+    "id": "string.sendTab.placeItems",
+    "key": "sendTab.placeItems",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 85
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6a39a71d",
+      "text": "ae754aaf"
+    },
+    "id": "string.sendTab.scan",
+    "key": "sendTab.scan",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 75
+    }
+  },
+  {
+    "hash": {
+      "meaning": "fc0bf86b",
+      "text": "ff8a3b2a"
+    },
+    "id": "string.sendTab.selection.files",
+    "key": "sendTab.selection.files",
+    "kind": "string",
+    "params": [
+      "files"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 61
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ce4cdfd7",
+      "text": "6825e0cb"
+    },
+    "id": "string.sendTab.selection.size",
+    "key": "sendTab.selection.size",
+    "kind": "string",
+    "params": [
+      "size"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 62
+    }
+  },
+  {
+    "hash": {
+      "meaning": "e8b40dbb",
+      "text": "87d11da2"
+    },
+    "id": "string.sendTab.selection.title",
+    "key": "sendTab.selection.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 60
+    }
+  },
+  {
+    "hash": {
+      "meaning": "072bbcb0",
+      "text": "2105a994"
+    },
+    "id": "string.sendTab.sendMode",
+    "key": "sendTab.sendMode",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 77
+    }
+  },
+  {
+    "hash": {
+      "meaning": "809df170",
+      "text": "25396992"
+    },
+    "id": "string.sendTab.sendModeHelp",
+    "key": "sendTab.sendModeHelp",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 83
+    }
+  },
+  {
+    "hash": {
+      "meaning": "72c890a8",
+      "text": "3d0cfe48"
+    },
+    "id": "string.sendTab.sendModes.link",
+    "key": "sendTab.sendModes.link",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 81
+    }
+  },
+  {
+    "hash": {
+      "meaning": "24024f91",
+      "text": "5e2b52c5"
+    },
+    "id": "string.sendTab.sendModes.multiple",
+    "key": "sendTab.sendModes.multiple",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 80
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9cd6dc39",
+      "text": "1943ac46"
+    },
+    "id": "string.sendTab.sendModes.single",
+    "key": "sendTab.sendModes.single",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 79
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d266633c",
+      "text": "cc6507ff"
+    },
+    "id": "string.sendTab.shareIntentInfo",
+    "key": "sendTab.shareIntentInfo",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 72
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0dd46a29",
+      "text": "ef3c6134"
+    },
+    "id": "string.sendTab.thisDevice",
+    "key": "sendTab.thisDevice",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 74
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8bce772e",
+      "text": "d216e164"
+    },
+    "id": "string.sendTab.title",
+    "key": "sendTab.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 58
+    }
+  },
+  {
+    "hash": {
+      "meaning": "259eff7b",
+      "text": "3d181743"
+    },
+    "id": "string.settingsTab.advancedSettings",
+    "key": "settingsTab.advancedSettings",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 164
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6c8f15b4",
+      "text": "d83b1628"
+    },
+    "id": "string.settingsTab.general.alwaysOnTop",
+    "key": "settingsTab.general.alwaysOnTop",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 109
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ddc1dffd",
+      "text": "7fc77b76"
+    },
+    "id": "string.settingsTab.general.alwaysOnTopUnavailable",
+    "key": "settingsTab.general.alwaysOnTopUnavailable",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 110
+    }
+  },
+  {
+    "hash": {
+      "meaning": "e989384a",
+      "text": "15dfff34"
+    },
+    "id": "string.settingsTab.general.animations",
+    "key": "settingsTab.general.animations",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 117
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9b00744b",
+      "text": "0c837a2f"
+    },
+    "id": "string.settingsTab.general.brightness",
+    "key": "settingsTab.general.brightness",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 91
+    }
+  },
+  {
+    "hash": {
+      "meaning": "75eec245",
+      "text": "00ee5852"
+    },
+    "id": "string.settingsTab.general.brightnessOptions.dark",
+    "key": "settingsTab.general.brightnessOptions.dark",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 94
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ea0103ec",
+      "text": "250844e7"
+    },
+    "id": "string.settingsTab.general.brightnessOptions.light",
+    "key": "settingsTab.general.brightnessOptions.light",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 95
+    }
+  },
+  {
+    "hash": {
+      "meaning": "99bed115",
+      "text": "d6d250e2"
+    },
+    "id": "string.settingsTab.general.brightnessOptions.system",
+    "key": "settingsTab.general.brightnessOptions.system",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 93
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7357c31c",
+      "text": "8dca3557"
+    },
+    "id": "string.settingsTab.general.color",
+    "key": "settingsTab.general.color",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 97
+    }
+  },
+  {
+    "hash": {
+      "meaning": "52feb01f",
+      "text": "89766cd9"
+    },
+    "id": "string.settingsTab.general.colorOptions.custom",
+    "key": "settingsTab.general.colorOptions.custom",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 101
+    }
+  },
+  {
+    "hash": {
+      "meaning": "73fd5c64",
+      "text": "ab4f1b77"
+    },
+    "id": "string.settingsTab.general.colorOptions.oled",
+    "key": "settingsTab.general.colorOptions.oled",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 100
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8bccbce2",
+      "text": "d6d250e2"
+    },
+    "id": "string.settingsTab.general.colorOptions.system",
+    "key": "settingsTab.general.colorOptions.system",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 99
+    }
+  },
+  {
+    "hash": {
+      "meaning": "eed61eb4",
+      "text": "6bebebf2"
+    },
+    "id": "string.settingsTab.general.language",
+    "key": "settingsTab.general.language",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 103
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4f73c464",
+      "text": "d6d250e2"
+    },
+    "id": "string.settingsTab.general.languageOptions.system",
+    "key": "settingsTab.general.languageOptions.system",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 105
+    }
+  },
+  {
+    "hash": {
+      "meaning": "75b1dd43",
+      "text": "b691ad07"
+    },
+    "id": "string.settingsTab.general.launchAtStartup",
+    "key": "settingsTab.general.launchAtStartup",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 112
+    }
+  },
+  {
+    "hash": {
+      "meaning": "da8571e5",
+      "text": "1a13209a"
+    },
+    "id": "string.settingsTab.general.launchMinimized",
+    "key": "settingsTab.general.launchMinimized",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 113
+    }
+  },
+  {
+    "hash": {
+      "meaning": "cf4af226",
+      "text": "78bf3e74"
+    },
+    "id": "string.settingsTab.general.minimizeToTray",
+    "key": "settingsTab.general.minimizeToTray",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 111
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f01d0860",
+      "text": "f0891e08"
+    },
+    "id": "string.settingsTab.general.saveWindowPlacement",
+    "key": "settingsTab.general.saveWindowPlacement",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 107
+    }
+  },
+  {
+    "hash": {
+      "meaning": "1374854f",
+      "text": "66164176"
+    },
+    "id": "string.settingsTab.general.saveWindowPlacementWindows",
+    "key": "settingsTab.general.saveWindowPlacementWindows",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 108
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ac776156",
+      "text": "62373eac"
+    },
+    "id": "string.settingsTab.general.showInContextMenu",
+    "key": "settingsTab.general.showInContextMenu",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 114
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b1a323be",
+      "text": "f22cad5e"
+    },
+    "id": "string.settingsTab.general.softwareRendering",
+    "key": "settingsTab.general.softwareRendering",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 115
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b58ac5c7",
+      "text": "e05c98e6"
+    },
+    "id": "string.settingsTab.general.softwareRenderingDescription",
+    "key": "settingsTab.general.softwareRenderingDescription",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 116
+    }
+  },
+  {
+    "hash": {
+      "meaning": "bbcb1599",
+      "text": "b8fb21c6"
+    },
+    "id": "string.settingsTab.general.title",
+    "key": "settingsTab.general.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 90
+    }
+  },
+  {
+    "hash": {
+      "meaning": "eee56c73",
+      "text": "09024f72"
+    },
+    "id": "string.settingsTab.network.alias",
+    "key": "settingsTab.network.alias",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 140
+    }
+  },
+  {
+    "hash": {
+      "meaning": "e57957ee",
+      "text": "f4ae6d59"
+    },
+    "id": "string.settingsTab.network.deviceModel",
+    "key": "settingsTab.network.deviceModel",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 142
+    }
+  },
+  {
+    "hash": {
+      "meaning": "dfa077d9",
+      "text": "b3b6f896"
+    },
+    "id": "string.settingsTab.network.deviceType",
+    "key": "settingsTab.network.deviceType",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 141
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f264c926",
+      "text": "50a08ed1"
+    },
+    "id": "string.settingsTab.network.discoveryTimeout",
+    "key": "settingsTab.network.discoveryTimeout",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 149
+    }
+  },
+  {
+    "hash": {
+      "meaning": "e39dc0ac",
+      "text": "49b0558e"
+    },
+    "id": "string.settingsTab.network.encryption",
+    "key": "settingsTab.network.encryption",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 153
+    }
+  },
+  {
+    "hash": {
+      "meaning": "2818eaad",
+      "text": "60f0c849"
+    },
+    "id": "string.settingsTab.network.generateRandomAlias",
+    "key": "settingsTab.network.generateRandomAlias",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 151
+    }
+  },
+  {
+    "hash": {
+      "meaning": "574824e3",
+      "text": "14a439de"
+    },
+    "id": "string.settingsTab.network.multicastGroup",
+    "key": "settingsTab.network.multicastGroup",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 154
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d245f56e",
+      "text": "7b77107e"
+    },
+    "id": "string.settingsTab.network.multicastGroupWarning",
+    "key": "settingsTab.network.multicastGroupWarning",
+    "kind": "string",
+    "params": [
+      "defaultMulticast"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 155
+    }
+  },
+  {
+    "hash": {
+      "meaning": "00665fb7",
+      "text": "2a032594"
+    },
+    "id": "string.settingsTab.network.needRestart",
+    "key": "settingsTab.network.needRestart",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 138
+    }
+  },
+  {
+    "hash": {
+      "meaning": "3b92163c",
+      "text": "616c010d"
+    },
+    "id": "string.settingsTab.network.network",
+    "key": "settingsTab.network.network",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 144
+    }
+  },
+  {
+    "hash": {
+      "meaning": "118afcaa",
+      "text": "57268c90"
+    },
+    "id": "string.settingsTab.network.networkOptions.all",
+    "key": "settingsTab.network.networkOptions.all",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 146
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b3e75bcd",
+      "text": "17edc18f"
+    },
+    "id": "string.settingsTab.network.networkOptions.filtered",
+    "key": "settingsTab.network.networkOptions.filtered",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 147
+    }
+  },
+  {
+    "hash": {
+      "meaning": "bc9ec888",
+      "text": "9ad75d47"
+    },
+    "id": "string.settingsTab.network.port",
+    "key": "settingsTab.network.port",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 143
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7894315e",
+      "text": "e82ecf5f"
+    },
+    "id": "string.settingsTab.network.portWarning",
+    "key": "settingsTab.network.portWarning",
+    "kind": "string",
+    "params": [
+      "defaultPort"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 152
+    }
+  },
+  {
+    "hash": {
+      "meaning": "81a0c157",
+      "text": "9291beb1"
+    },
+    "id": "string.settingsTab.network.server",
+    "key": "settingsTab.network.server",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 139
+    }
+  },
+  {
+    "hash": {
+      "meaning": "54968841",
+      "text": "616c010d"
+    },
+    "id": "string.settingsTab.network.title",
+    "key": "settingsTab.network.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 137
+    }
+  },
+  {
+    "hash": {
+      "meaning": "2777a28e",
+      "text": "4167c090"
+    },
+    "id": "string.settingsTab.network.useSystemName",
+    "key": "settingsTab.network.useSystemName",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 150
+    }
+  },
+  {
+    "hash": {
+      "meaning": "62c698a0",
+      "text": "47cbbca4"
+    },
+    "id": "string.settingsTab.other.donate",
+    "key": "settingsTab.other.donate",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 160
+    }
+  },
+  {
+    "hash": {
+      "meaning": "756433ba",
+      "text": "a6cf2311"
+    },
+    "id": "string.settingsTab.other.privacyPolicy",
+    "key": "settingsTab.other.privacyPolicy",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 161
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0a4c5b0b",
+      "text": "e9339628"
+    },
+    "id": "string.settingsTab.other.support",
+    "key": "settingsTab.other.support",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 159
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9ad9d10d",
+      "text": "1eeff9b2"
+    },
+    "id": "string.settingsTab.other.termsOfUse",
+    "key": "settingsTab.other.termsOfUse",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 162
+    }
+  },
+  {
+    "hash": {
+      "meaning": "1566d751",
+      "text": "773df6d4"
+    },
+    "id": "string.settingsTab.other.title",
+    "key": "settingsTab.other.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 158
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a864f358",
+      "text": "e51b14b5"
+    },
+    "id": "string.settingsTab.receive.autoFinish",
+    "key": "settingsTab.receive.autoFinish",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 124
+    }
+  },
+  {
+    "hash": {
+      "meaning": "86480b87",
+      "text": "34dbf93b"
+    },
+    "id": "string.settingsTab.receive.destination",
+    "key": "settingsTab.receive.destination",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 125
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6f6ca847",
+      "text": "4e6ab275"
+    },
+    "id": "string.settingsTab.receive.downloads",
+    "key": "settingsTab.receive.downloads",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 126
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8d14e068",
+      "text": "b926b3e0"
+    },
+    "id": "string.settingsTab.receive.quickSave",
+    "key": "settingsTab.receive.quickSave",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 121
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b0a05391",
+      "text": "99c0bb81"
+    },
+    "id": "string.settingsTab.receive.quickSaveFromFavorites",
+    "key": "settingsTab.receive.quickSaveFromFavorites",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 122
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6da0870e",
+      "text": "001ccecb"
+    },
+    "id": "string.settingsTab.receive.requirePin",
+    "key": "settingsTab.receive.requirePin",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 123
+    }
+  },
+  {
+    "hash": {
+      "meaning": "03a1282b",
+      "text": "f990176f"
+    },
+    "id": "string.settingsTab.receive.saveToGallery",
+    "key": "settingsTab.receive.saveToGallery",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 127
+    }
+  },
+  {
+    "hash": {
+      "meaning": "fc1de5dc",
+      "text": "13bc22fb"
+    },
+    "id": "string.settingsTab.receive.saveToHistory",
+    "key": "settingsTab.receive.saveToHistory",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 128
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6320a529",
+      "text": "f2949c60"
+    },
+    "id": "string.settingsTab.receive.title",
+    "key": "settingsTab.receive.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 120
+    }
+  },
+  {
+    "hash": {
+      "meaning": "3e72b900",
+      "text": "435f8774"
+    },
+    "id": "string.settingsTab.receive.verifyChecksums",
+    "key": "settingsTab.receive.verifyChecksums",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 129
+    }
+  },
+  {
+    "hash": {
+      "meaning": "00672441",
+      "text": "4903fbb7"
+    },
+    "id": "string.settingsTab.send.createChecksums",
+    "key": "settingsTab.send.createChecksums",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 134
+    }
+  },
+  {
+    "hash": {
+      "meaning": "cfec326b",
+      "text": "4062eb63"
+    },
+    "id": "string.settingsTab.send.shareViaLinkAutoAccept",
+    "key": "settingsTab.send.shareViaLinkAutoAccept",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 133
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c8470d6c",
+      "text": "d216e164"
+    },
+    "id": "string.settingsTab.send.title",
+    "key": "settingsTab.send.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 132
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8b7d4d80",
+      "text": "a0b1ef5c"
+    },
+    "id": "string.settingsTab.title",
+    "key": "settingsTab.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 88
+    }
+  },
+  {
+    "hash": {
+      "meaning": "201e9682",
+      "text": "223b41cb"
+    },
+    "id": "string.tray.close",
+    "key": "tray.close",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 549
+    }
+  },
+  {
+    "hash": {
+      "meaning": "12d9ea83",
+      "text": "b8734cdf"
+    },
+    "id": "string.tray.closeWindows",
+    "key": "tray.closeWindows",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 550
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d0d5feff",
+      "text": "12f1516d"
+    },
+    "id": "string.tray.open",
+    "key": "tray.open",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 548
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4aa73d7f",
+      "text": "9b5d3bd3"
+    },
+    "id": "string.troubleshootPage.firewall.openFirewall",
+    "key": "troubleshootPage.firewall.openFirewall",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 174
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b8d82d1a",
+      "text": "6ca70741"
+    },
+    "id": "string.troubleshootPage.firewall.solution",
+    "key": "troubleshootPage.firewall.solution",
+    "kind": "string",
+    "params": [
+      "port"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 173
+    }
+  },
+  {
+    "hash": {
+      "meaning": "ff061c4a",
+      "text": "4714bd47"
+    },
+    "id": "string.troubleshootPage.firewall.symptom",
+    "key": "troubleshootPage.firewall.symptom",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 172
+    }
+  },
+  {
+    "hash": {
+      "meaning": "97f4bea6",
+      "text": "0e089526"
+    },
+    "id": "string.troubleshootPage.fixButton",
+    "key": "troubleshootPage.fixButton",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 170
+    }
+  },
+  {
+    "hash": {
+      "meaning": "925ab88c",
+      "text": "ba3a0efe"
+    },
+    "id": "string.troubleshootPage.noConnection.solution",
+    "key": "troubleshootPage.noConnection.solution",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 182
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b6934c5d",
+      "text": "44a85e00"
+    },
+    "id": "string.troubleshootPage.noConnection.symptom",
+    "key": "troubleshootPage.noConnection.symptom",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 181
+    }
+  },
+  {
+    "hash": {
+      "meaning": "26046552",
+      "text": "96248d61"
+    },
+    "id": "string.troubleshootPage.noDiscovery.solution",
+    "key": "troubleshootPage.noDiscovery.solution",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 178
+    }
+  },
+  {
+    "hash": {
+      "meaning": "511a9817",
+      "text": "cac49785"
+    },
+    "id": "string.troubleshootPage.noDiscovery.symptom",
+    "key": "troubleshootPage.noDiscovery.symptom",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 177
+    }
+  },
+  {
+    "hash": {
+      "meaning": "24344121",
+      "text": "8610728c"
+    },
+    "id": "string.troubleshootPage.solution",
+    "key": "troubleshootPage.solution",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 169
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c85b7be1",
+      "text": "9bdd2603"
+    },
+    "id": "string.troubleshootPage.subTitle",
+    "key": "troubleshootPage.subTitle",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 168
+    }
+  },
+  {
+    "hash": {
+      "meaning": "07fff37b",
+      "text": "c2c86c4c"
+    },
+    "id": "string.troubleshootPage.title",
+    "key": "troubleshootPage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 167
+    }
+  },
+  {
+    "hash": {
+      "meaning": "af1c17b5",
+      "text": "73f6a671"
+    },
+    "id": "string.verifyPage.icons",
+    "key": "verifyPage.icons",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 243
+    }
+  },
+  {
+    "hash": {
+      "meaning": "1cab25f2",
+      "text": "2bb686f9"
+    },
+    "id": "string.verifyPage.question",
+    "key": "verifyPage.question",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 245
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8b9b3d65",
+      "text": "39157720"
+    },
+    "id": "string.verifyPage.text",
+    "key": "verifyPage.text",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 244
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f461989b",
+      "text": "613d5099"
+    },
+    "id": "string.verifyPage.title",
+    "key": "verifyPage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 242
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c9264d2e",
+      "text": "4381b8b1"
+    },
+    "id": "string.web.enterPin",
+    "key": "web.enterPin",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 554
+    }
+  },
+  {
+    "hash": {
+      "meaning": "3cf8f075",
+      "text": "d7faab6c"
+    },
+    "id": "string.web.fileName",
+    "key": "web.fileName",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 559
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c602a05a",
+      "text": "d89a1167"
+    },
+    "id": "string.web.files",
+    "key": "web.files",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 558
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d93a9c33",
+      "text": "421b8e28"
+    },
+    "id": "string.web.invalidPin",
+    "key": "web.invalidPin",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 555
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a0b18ddc",
+      "text": "4cd4edfc"
+    },
+    "id": "string.web.rejected",
+    "key": "web.rejected",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 557
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b1db51f1",
+      "text": "bac6062f"
+    },
+    "id": "string.web.size",
+    "key": "web.size",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 560
+    }
+  },
+  {
+    "hash": {
+      "meaning": "99a5c1ea",
+      "text": "40d7e354"
+    },
+    "id": "string.web.tooManyAttempts",
+    "key": "web.tooManyAttempts",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 556
+    }
+  },
+  {
+    "hash": {
+      "meaning": "b961cc81",
+      "text": "1f1b65e5"
+    },
+    "id": "string.web.waiting",
+    "key": "web.waiting",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 553
+    }
+  },
+  {
+    "hash": {
+      "meaning": "62e43761",
+      "text": "31fb16b6"
+    },
+    "id": "string.webReceivePage.title",
+    "key": "webReceivePage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 315
+    }
+  },
+  {
+    "hash": {
+      "meaning": "2e9b216a",
+      "text": "223d424b"
+    },
+    "id": "string.webSharePage.autoAccept",
+    "key": "webSharePage.autoAccept",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 308
+    }
+  },
+  {
+    "hash": {
+      "meaning": "2ddce470",
+      "text": "49b0558e"
+    },
+    "id": "string.webSharePage.encryption",
+    "key": "webSharePage.encryption",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 307
+    }
+  },
+  {
+    "hash": {
+      "meaning": "6ef8ad4c",
+      "text": "5270bd54"
+    },
+    "id": "string.webSharePage.encryptionHint",
+    "key": "webSharePage.encryptionHint",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 311
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a6102c8c",
+      "text": "411cbc01"
+    },
+    "id": "string.webSharePage.error",
+    "key": "webSharePage.error",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 300
+    }
+  },
+  {
+    "hash": {
+      "meaning": "8a6f753d",
+      "text": "479d17e4"
+    },
+    "id": "string.webSharePage.loading",
+    "key": "webSharePage.loading",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 298
+    }
+  },
+  {
+    "hash": {
+      "meaning": "f6880590",
+      "text": "42d2ba3e"
+    },
+    "id": "string.webSharePage.noRequests",
+    "key": "webSharePage.noRequests",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 306
+    }
+  },
+  {
+    "hash": {
+      "meaning": "361875f9",
+      "text": "49342bc4"
+    },
+    "id": "string.webSharePage.openLink",
+    "key": "webSharePage.openLink",
+    "kind": "string",
+    "params": [
+      "n"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 301
+    }
+  },
+  {
+    "hash": {
+      "meaning": "16507816",
+      "text": "ff2f5fce"
+    },
+    "id": "string.webSharePage.pendingRequests",
+    "key": "webSharePage.pendingRequests",
+    "kind": "string",
+    "params": [
+      "n"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 312
+    }
+  },
+  {
+    "hash": {
+      "meaning": "d90894eb",
+      "text": "9d712373"
+    },
+    "id": "string.webSharePage.pinHint",
+    "key": "webSharePage.pinHint",
+    "kind": "string",
+    "params": [
+      "pin"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 310
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7cb9bd00",
+      "text": "36876363"
+    },
+    "id": "string.webSharePage.requests",
+    "key": "webSharePage.requests",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 305
+    }
+  },
+  {
+    "hash": {
+      "meaning": "1b2a7581",
+      "text": "001ccecb"
+    },
+    "id": "string.webSharePage.requirePin",
+    "key": "webSharePage.requirePin",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 309
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9e7753b7",
+      "text": "dbfc688f"
+    },
+    "id": "string.webSharePage.stopping",
+    "key": "webSharePage.stopping",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 299
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4359d3bb",
+      "text": "3d0cfe48"
+    },
+    "id": "string.webSharePage.title",
+    "key": "webSharePage.title",
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 297
+    }
+  },
+  {
+    "hash": {
+      "meaning": "18a8fd01",
+      "text": "beeb7825"
+    },
+    "id": "string.whatsNewPage.title",
+    "key": "whatsNewPage.title",
+    "kind": "string",
+    "params": [
+      "version"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "resources:slang",
+      "file": "assets/i18n/en.json",
+      "line": 339
+    }
+  }
+]

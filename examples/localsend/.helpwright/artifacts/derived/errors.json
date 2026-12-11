@@ -1,0 +1,41 @@
+[
+  {
+    "conditions": [
+      "condition.opaque.device_details_7443cdd7"
+    ],
+    "fields": [],
+    "message": "message.device_details.t_general_error_e",
+    "screens": [
+      "screen.device_details"
+    ],
+    "triggers": [
+      "action.device_details.copy"
+    ]
+  },
+  {
+    "conditions": [
+      "condition.opaque.discovery_debug_f7f4f08c"
+    ],
+    "fields": [],
+    "message": "message.discovery_debug.failed_to_copy_logs_e",
+    "screens": [
+      "screen.discovery_debug"
+    ],
+    "triggers": [
+      "action.discovery_debug.copy_all_logs"
+    ]
+  },
+  {
+    "conditions": [
+      "condition.opaque.http_logs_f7f4f08c"
+    ],
+    "fields": [],
+    "message": "message.http_logs.failed_to_copy_logs_e",
+    "screens": [
+      "screen.http_logs"
+    ],
+    "triggers": [
+      "action.http_logs.copy_all_logs"
+    ]
+  }
+]

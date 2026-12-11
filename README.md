@@ -220,6 +220,8 @@ The habit appears on the **Habits** tab [ref:screen.habits].
 - Helpwright checks both: the words must be the app's real words, and the line must exist.
 - `questions` lists what users type into a help search, so a support AI finds the section by their words.
 
+Whole knowledge bases, as written and approved, are in [examples/](examples/): [Compass](examples/compass_app/) (15 sections) and [LocalSend](examples/localsend/) (42 sections).
+
 **One knowledge base, many outputs.** The manual for your support platform and FAQs today; help articles, a help center and an in-app chatbot next. They all come from the same source, so they never contradict each other.
 
 <br>
@@ -327,6 +329,8 @@ We tested Helpwright on **19 real Flutter apps** (15 open source), from a handfu
 |  | Full run (scan, knowledge base, FAQs) | 10 to 30 minutes |
 
 <sub>Prepared questions were written from each app's code before the run. "Wrong" means the code says otherwise; a few more answers were true but too broad. Numbers from tests run in November–December 2026; re-measured for each release.</sub>
+
+**See real output.** The full knowledge base, FAQs and exports Helpwright made for two open-source apps, Compass and LocalSend, are in [examples/](examples/).
 
 <br>
 

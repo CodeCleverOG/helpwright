@@ -1,0 +1,40 @@
+[
+  {
+    "entry": true,
+    "hash": {
+      "meaning": "b06a47d6",
+      "text": "1d8fc6ce"
+    },
+    "id": "screen.build",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/config/init_error.dart",
+      "line": 68,
+      "symbol": "_ErrorAppState.build"
+    },
+    "title": null,
+    "type": "page"
+  },
+  {
+    "hash": {
+      "meaning": "6ef6b4f3",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.build.field",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/config/init_error.dart",
+      "line": 69,
+      "symbol": "_ErrorAppState.build"
+    }
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "e98dd807",
+      "text": "1f5ab130"
+    },
+    "id": "screen.whats_new",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/whats_new_page.dart",
+      "line": 7,
+      "symbol": "WhatsNewPage"
+    },
+    "texts": [
+      {
+        "text": "string.lit.change",
+        "when": [
+          "condition.opaque.whats_new_8c35eab6",
+          "condition.opaque.whats_new_a3240eac"
+        ]
+      }
+    ],
+    "title": "string.whatsNewPage.title",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "4f1f2de0",
+      "text": "3f0891ab"
+    },
+    "id": "action.whats_new.changelog_page_title",
+    "kind": "action",
+    "label": "string.changelogPage.title",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/whats_new_dialog.dart",
+      "line": 28,
+      "symbol": "WhatsNewDialog.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "4573a9bc",
+      "text": "e143cd3f"
+    },
+    "icon": "done",
+    "id": "action.whats_new.done",
+    "kind": "action",
+    "label": "string.general.done",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/whats_new_page.dart",
+      "line": 30,
+      "symbol": "WhatsNewPage.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/whats_new_page.dart",
+        "line": 42,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Type.toString"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "4f1f2de0",
+      "text": "5e10c412"
+    },
+    "id": "action.whats_new.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/whats_new_dialog.dart",
+      "line": 28,
+      "symbol": "WhatsNewDialog.build"
+    }
+  }
+]

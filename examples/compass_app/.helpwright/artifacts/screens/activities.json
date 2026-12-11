@@ -1,0 +1,284 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "8c49f28a",
+      "text": "4ff2caec"
+    },
+    "id": "screen.activities",
+    "kind": "screen",
+    "routes": [
+      "/activities"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 20,
+      "symbol": "ActivitiesScreen"
+    },
+    "texts": [
+      {
+        "text": "string.lit.activities"
+      },
+      {
+        "text": "string.lit.error_while_loading_activities",
+        "when": [
+          "condition.opaque.activities_65a8e0bb",
+          "condition.opaque.activities_a33a319b"
+        ]
+      },
+      {
+        "text": "string.lit.daytime",
+        "when": [
+          "condition.opaque.activities_b3bd724d",
+          "condition.opaque.activities_b884f9ff"
+        ]
+      },
+      {
+        "text": "string.lit.evening",
+        "when": [
+          "condition.opaque.activities_090402bf",
+          "condition.opaque.activities_26ebdd1a",
+          "condition.opaque.activities_b3bd724d"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "fd39288b",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.activities.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 65,
+      "symbol": "_ActivitiesScreenState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "bd40e344",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.activities.button_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 65,
+      "symbol": "_ActivitiesScreenState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.activities_4b52d6cc",
+          "condition.opaque.activities_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.save_activities_completed"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.save_activities_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.activities_4b52d6cc",
+          "condition.opaque.activities_b548bcea"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "fab6441a",
+      "text": "acf72758"
+    },
+    "id": "action.activities.confirm",
+    "kind": "action",
+    "label": "string.lit.confirm",
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 81,
+        "symbol": "Command0.execute"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 114,
+      "symbol": "_ActivitiesScreenState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "ActivitiesViewModel._selectedActivities",
+        "when": [
+          "condition.opaque.activities_1864d974"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "ActivitiesViewModel._selectedActivities",
+        "when": [
+          "condition.opaque.activities_a0b7821a"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "0b0de644",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.activities.on_changed",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+        "line": 107,
+        "symbol": "ActivitiesViewModel.addActivity"
+      },
+      {
+        "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+        "line": 120,
+        "symbol": "ActivitiesViewModel.removeActivity"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 99,
+      "symbol": "_ActivitiesScreenState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.activities_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.save_activities_completed"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.save_activities_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.activities_b548bcea"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "0ba229a2",
+      "text": "de51aa83"
+    },
+    "id": "action.activities.try_again",
+    "kind": "action",
+    "label": "string.lit.try_again",
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 81,
+        "symbol": "Command0.execute"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 73,
+      "symbol": "_ActivitiesScreenState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4cea49e2",
+      "text": "1d04fd1e"
+    },
+    "id": "message.activities.error_while_saving_activities",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/ui/activities/widgets/activities_screen.dart",
+      "line": 133,
+      "symbol": "_ActivitiesScreenState._onResult"
+    },
+    "text": "string.lit.error_while_saving_activities",
+    "type": "info"
+  }
+]

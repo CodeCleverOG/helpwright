@@ -1,0 +1,5006 @@
+[
+  {
+    "detail": "string",
+    "file": "lib/config/assets.dart",
+    "kind": "unexplained_string",
+    "line": 6,
+    "symbol": "Assets.activities",
+    "texts": [
+      "assets/activities.json"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/config/assets.dart",
+    "kind": "unexplained_string",
+    "line": 7,
+    "symbol": "Assets.destinations",
+    "texts": [
+      "assets/destinations.json"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unexplained_string",
+    "line": 32,
+    "symbol": "AuthRepositoryRemote._log",
+    "texts": [
+      "AuthRepositoryRemote"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unexplained_string",
+    "line": 43,
+    "symbol": "AuthRepositoryRemote._fetch",
+    "texts": [
+      "Failed to fech Token from SharedPreferences"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unexplained_string",
+    "line": 71,
+    "symbol": "AuthRepositoryRemote.login",
+    "texts": [
+      "User logged int"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unexplained_string",
+    "line": 78,
+    "symbol": "AuthRepositoryRemote.login",
+    "texts": [
+      "Error logging in: {error}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unexplained_string",
+    "line": 88,
+    "symbol": "AuthRepositoryRemote.logout",
+    "texts": [
+      "User logged out"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unexplained_string",
+    "line": 93,
+    "symbol": "AuthRepositoryRemote.logout",
+    "texts": [
+      "Failed to clear stored auth token"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unexplained_string",
+    "line": 108,
+    "symbol": "AuthRepositoryRemote._authHeaderProvider",
+    "texts": [
+      "Bearer {_authToken}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unexplained_string",
+    "line": 37,
+    "symbol": "BookingRepositoryLocal.getBooking",
+    "texts": [
+      "Booking not found"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unexplained_string",
+    "line": 59,
+    "symbol": "BookingRepositoryLocal._createSummaries",
+    "texts": [
+      "{name}, {continent}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/repositories/booking/booking_repository_remote.dart",
+    "kind": "unexplained_string",
+    "line": 28,
+    "symbol": "BookingRepositoryRemote.createBooking",
+    "texts": [
+      "{name}, {continent}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 44,
+    "symbol": "ApiClient.getContinents",
+    "texts": [
+      "/continent"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 54,
+    "symbol": "ApiClient.getContinents",
+    "texts": [
+      "Invalid response"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 66,
+    "symbol": "ApiClient.getDestinations",
+    "texts": [
+      "/destination"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 76,
+    "symbol": "ApiClient.getDestinations",
+    "texts": [
+      "Invalid response"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 91,
+    "symbol": "ApiClient.getActivityByDestination",
+    "texts": [
+      "/destination/{ref}/activity"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 102,
+    "symbol": "ApiClient.getActivityByDestination",
+    "texts": [
+      "Invalid response"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 114,
+    "symbol": "ApiClient.getBookings",
+    "texts": [
+      "/booking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 124,
+    "symbol": "ApiClient.getBookings",
+    "texts": [
+      "Invalid response"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 136,
+    "symbol": "ApiClient.getBooking",
+    "texts": [
+      "/booking/{id}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 144,
+    "symbol": "ApiClient.getBooking",
+    "texts": [
+      "Invalid response"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 156,
+    "symbol": "ApiClient.postBooking",
+    "texts": [
+      "/booking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 165,
+    "symbol": "ApiClient.postBooking",
+    "texts": [
+      "Invalid response"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 177,
+    "symbol": "ApiClient.getUser",
+    "texts": [
+      "/user"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 185,
+    "symbol": "ApiClient.getUser",
+    "texts": [
+      "Invalid response"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 197,
+    "symbol": "ApiClient.deleteBooking",
+    "texts": [
+      "/booking/{id}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unexplained_string",
+    "line": 204,
+    "symbol": "ApiClient.deleteBooking",
+    "texts": [
+      "Invalid response"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/auth_api_client.dart",
+    "kind": "unexplained_string",
+    "line": 25,
+    "symbol": "AuthApiClient.login",
+    "texts": [
+      "/login"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/api/auth_api_client.dart",
+    "kind": "unexplained_string",
+    "line": 32,
+    "symbol": "AuthApiClient.login",
+    "texts": [
+      "Login error"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 19,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "Europe"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 20,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "https://rstr.in/google/tripedia/TmR12QdlVTT"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 23,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "Asia"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 24,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "https://rstr.in/google/tripedia/VJ8BXlQg8O1"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 27,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "South America"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 28,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "https://rstr.in/google/tripedia/flm_-o1aI8e"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 31,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "Africa"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 32,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "https://rstr.in/google/tripedia/-nzi8yFOBpF"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 35,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "North America"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 36,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "https://rstr.in/google/tripedia/jlbgFDrSUVE"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 39,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "Oceania"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 40,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "https://rstr.in/google/tripedia/vxyrDE-fZVL"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 43,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "Australia"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 44,
+    "symbol": "LocalDataService.getContinents",
+    "texts": [
+      "https://rstr.in/google/tripedia/z6vy6HeRyvZ"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 66,
+    "symbol": "LocalDataService.getUser",
+    "texts": [
+      "Sofie"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unexplained_string",
+    "line": 68,
+    "symbol": "LocalDataService.getUser",
+    "texts": [
+      "assets/user.jpg"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unexplained_string",
+    "line": 11,
+    "symbol": "SharedPreferencesService._tokenKey",
+    "texts": [
+      "TOKEN"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unexplained_string",
+    "line": 12,
+    "symbol": "SharedPreferencesService._log",
+    "texts": [
+      "SharedPreferencesService"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unexplained_string",
+    "line": 17,
+    "symbol": "SharedPreferencesService.fetchToken",
+    "texts": [
+      "Got token from SharedPreferences"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unexplained_string",
+    "line": 20,
+    "symbol": "SharedPreferencesService.fetchToken",
+    "texts": [
+      "Failed to get token"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unexplained_string",
+    "line": 29,
+    "symbol": "SharedPreferencesService.saveToken",
+    "texts": [
+      "Removed token"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unexplained_string",
+    "line": 32,
+    "symbol": "SharedPreferencesService.saveToken",
+    "texts": [
+      "Replaced token"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unexplained_string",
+    "line": 37,
+    "symbol": "SharedPreferencesService.saveToken",
+    "texts": [
+      "Failed to set token"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 32,
+    "symbol": "BookingCreateUseCase._log",
+    "texts": [
+      "BookingCreateUseCase"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 38,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Destination is not set"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 39,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Destination is not set"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 46,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Destination loaded: {ref}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 48,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Error fetching destination: {error}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 54,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Activities are not set"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 55,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Activities are not set"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 62,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Error fetching activities: {error}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 72,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Activities loaded ({length})"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 76,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Dates are not set"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 77,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Dates are not set"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 90,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Booking saved successfully"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 93,
+    "symbol": "BookingCreateUseCase.createFrom",
+    "texts": [
+      "Failed to save booking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 28,
+    "symbol": "BookingShareUseCase._log",
+    "texts": [
+      "BookingShareUseCase"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 32,
+    "symbol": "BookingShareUseCase.shareBooking",
+    "texts": [
+      "Trip to {name}\non {value}\nActivities:\n{value}."
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 37,
+    "symbol": "BookingShareUseCase.shareBooking",
+    "texts": [
+      "Sharing booking: {text}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 40,
+    "symbol": "BookingShareUseCase.shareBooking",
+    "texts": [
+      "Shared booking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unexplained_string",
+    "line": 43,
+    "symbol": "BookingShareUseCase.shareBooking",
+    "texts": [
+      "Failed to share booking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/routing/routes.dart",
+    "kind": "unexplained_string",
+    "line": 6,
+    "symbol": "Routes.home",
+    "texts": [
+      "/"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/routing/routes.dart",
+    "kind": "unexplained_string",
+    "line": 7,
+    "symbol": "Routes.login",
+    "texts": [
+      "/login"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/routing/routes.dart",
+    "kind": "unexplained_string",
+    "line": 9,
+    "symbol": "Routes.searchRelative",
+    "texts": [
+      "search"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/routing/routes.dart",
+    "kind": "unexplained_string",
+    "line": 11,
+    "symbol": "Routes.resultsRelative",
+    "texts": [
+      "results"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/routing/routes.dart",
+    "kind": "unexplained_string",
+    "line": 13,
+    "symbol": "Routes.activitiesRelative",
+    "texts": [
+      "activities"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/routing/routes.dart",
+    "kind": "unexplained_string",
+    "line": 14,
+    "symbol": "Routes.booking",
+    "texts": [
+      "/booking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/routing/routes.dart",
+    "kind": "unexplained_string",
+    "line": 15,
+    "symbol": "Routes.bookingRelative",
+    "texts": [
+      "booking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/routing/routes.dart",
+    "kind": "unexplained_string",
+    "line": 16,
+    "symbol": "Routes.bookingWithId",
+    "texts": [
+      "/booking/{id}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 25,
+    "symbol": "ActivitiesViewModel._log",
+    "texts": [
+      "ActivitiesViewModel"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 51,
+    "symbol": "ActivitiesViewModel._loadActivities",
+    "texts": [
+      "Failed to load stored ItineraryConfig"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 58,
+    "symbol": "ActivitiesViewModel._loadActivities",
+    "texts": [
+      "Destination missing in ItineraryConfig"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 59,
+    "symbol": "ActivitiesViewModel._loadActivities",
+    "texts": [
+      "Destination not found"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 92,
+    "symbol": "ActivitiesViewModel._loadActivities",
+    "texts": [
+      "Activities (daytime: {length}, evening: {length}) loaded"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 98,
+    "symbol": "ActivitiesViewModel._loadActivities",
+    "texts": [
+      "Failed to load activities"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 115,
+    "symbol": "ActivitiesViewModel.addActivity",
+    "texts": [
+      "Activity {activityRef} added"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 128,
+    "symbol": "ActivitiesViewModel.removeActivity",
+    "texts": [
+      "Activity {activityRef} removed"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 137,
+    "symbol": "ActivitiesViewModel._saveActivities",
+    "texts": [
+      "Failed to load stored ItineraryConfig"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 149,
+    "symbol": "ActivitiesViewModel._saveActivities",
+    "texts": [
+      "Failed to store ItineraryConfig"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/auth/login/view_models/login_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 18,
+    "symbol": "LoginViewModel._log",
+    "texts": [
+      "LoginViewModel"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/auth/login/view_models/login_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 29,
+    "symbol": "LoginViewModel._login",
+    "texts": [
+      "Login failed! {error}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/auth/login/widgets/login_screen.dart",
+    "kind": "unexplained_string",
+    "line": 25,
+    "symbol": "_LoginScreenState._email",
+    "texts": [
+      "email@example.com"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/auth/login/widgets/login_screen.dart",
+    "kind": "unexplained_string",
+    "line": 28,
+    "symbol": "_LoginScreenState._password",
+    "texts": [
+      "password"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/auth/login/widgets/tilted_cards.dart",
+    "kind": "unexplained_string",
+    "line": 26,
+    "symbol": "TiltedCards.build",
+    "texts": [
+      "https://rstr.in/google/tripedia/g2i0BsYPKW-"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/auth/login/widgets/tilted_cards.dart",
+    "kind": "unexplained_string",
+    "line": 35,
+    "symbol": "TiltedCards.build",
+    "texts": [
+      "https://rstr.in/google/tripedia/980sqNgaDRK"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/auth/login/widgets/tilted_cards.dart",
+    "kind": "unexplained_string",
+    "line": 42,
+    "symbol": "TiltedCards.build",
+    "texts": [
+      "https://rstr.in/google/tripedia/pHfPmf3o5NU"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/auth/login/widgets/tilted_cards.dart",
+    "kind": "unexplained_string",
+    "line": 90,
+    "symbol": "_Card.build",
+    "texts": [
+      "assets/logo.svg"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 36,
+    "symbol": "BookingViewModel._log",
+    "texts": [
+      "BookingViewModel"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 52,
+    "symbol": "BookingViewModel._createBooking",
+    "texts": [
+      "Loading booking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 57,
+    "symbol": "BookingViewModel._createBooking",
+    "texts": [
+      "Loaded stored ItineraryConfig"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 61,
+    "symbol": "BookingViewModel._createBooking",
+    "texts": [
+      "Created Booking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 66,
+    "symbol": "BookingViewModel._createBooking",
+    "texts": [
+      "Booking error: {error}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 71,
+    "symbol": "BookingViewModel._createBooking",
+    "texts": [
+      "ItineraryConfig error: {error}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 81,
+    "symbol": "BookingViewModel._load",
+    "texts": [
+      "Loaded booking {id}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 85,
+    "symbol": "BookingViewModel._load",
+    "texts": [
+      "Failed to load booking {id}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 34,
+    "symbol": "AppLocalization._strings",
+    "texts": [
+      "{name}'s Trips"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 37,
+    "symbol": "AppLocalization._strings",
+    "texts": [
+      "{1} selected"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 46,
+    "symbol": "AppLocalization._get",
+    "texts": [
+      "[{value}]"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 48,
+    "symbol": "AppLocalization.activities",
+    "texts": [
+      "activities"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 50,
+    "symbol": "AppLocalization.addDates",
+    "texts": [
+      "addDates"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 52,
+    "symbol": "AppLocalization.confirm",
+    "texts": [
+      "confirm"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 54,
+    "symbol": "AppLocalization.daytime",
+    "texts": [
+      "daytime"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 56,
+    "symbol": "AppLocalization.errorWhileLoadingActivities",
+    "texts": [
+      "errorWhileLoadingActivities"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 58,
+    "symbol": "AppLocalization.errorWhileLoadingBooking",
+    "texts": [
+      "errorWhileLoadingBooking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 60,
+    "symbol": "AppLocalization.errorWhileLoadingContinents",
+    "texts": [
+      "errorWhileLoadingContinents"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 63,
+    "symbol": "AppLocalization.errorWhileLoadingDestinations",
+    "texts": [
+      "errorWhileLoadingDestinations"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 65,
+    "symbol": "AppLocalization.errorWhileSavingActivities",
+    "texts": [
+      "errorWhileSavingActivities"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 67,
+    "symbol": "AppLocalization.errorWhileSavingItinerary",
+    "texts": [
+      "errorWhileSavingItinerary"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 69,
+    "symbol": "AppLocalization.evening",
+    "texts": [
+      "evening"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 71,
+    "symbol": "AppLocalization.search",
+    "texts": [
+      "search"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 73,
+    "symbol": "AppLocalization.searchDestination",
+    "texts": [
+      "searchDestination"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 75,
+    "symbol": "AppLocalization.shareTrip",
+    "texts": [
+      "shareTrip"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 77,
+    "symbol": "AppLocalization.tryAgain",
+    "texts": [
+      "tryAgain"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 79,
+    "symbol": "AppLocalization.yourChosenActivities",
+    "texts": [
+      "yourChosenActivities"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 81,
+    "symbol": "AppLocalization.when",
+    "texts": [
+      "when"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 83,
+    "symbol": "AppLocalization.errorWhileLogin",
+    "texts": [
+      "errorWhileLogin"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 85,
+    "symbol": "AppLocalization.login",
+    "texts": [
+      "login"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 87,
+    "symbol": "AppLocalization.errorWhileLogout",
+    "texts": [
+      "errorWhileLogout"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 89,
+    "symbol": "AppLocalization.close",
+    "texts": [
+      "close"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 91,
+    "symbol": "AppLocalization.errorWhileSharing",
+    "texts": [
+      "errorWhileSharing"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 93,
+    "symbol": "AppLocalization.bookNewTrip",
+    "texts": [
+      "bookNewTrip"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 95,
+    "symbol": "AppLocalization.errorWhileLoadingHome",
+    "texts": [
+      "errorWhileLoadingHome"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 97,
+    "symbol": "AppLocalization.bookingDeleted",
+    "texts": [
+      "bookingDeleted"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 99,
+    "symbol": "AppLocalization.errorWhileDeletingBooking",
+    "texts": [
+      "errorWhileDeletingBooking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 101,
+    "symbol": "AppLocalization.nameTrips",
+    "texts": [
+      "nameTrips"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 101,
+    "symbol": "AppLocalization.nameTrips",
+    "texts": [
+      "{name}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 104,
+    "symbol": "AppLocalization.selected",
+    "texts": [
+      "selected"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 104,
+    "symbol": "AppLocalization.selected",
+    "texts": [
+      "{1}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unexplained_string",
+    "line": 109,
+    "symbol": "AppLocalizationDelegate.isSupported",
+    "texts": [
+      "en"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/date_format_start_end.dart",
+    "kind": "unexplained_string",
+    "line": 19,
+    "symbol": "dateFormatStartEnd",
+    "texts": [
+      "{dayStart} - {dayMonthEnd}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/date_format_start_end.dart",
+    "kind": "unexplained_string",
+    "line": 23,
+    "symbol": "dateFormatStartEnd",
+    "texts": [
+      "{dayMonthStart} - {dayMonthEnd}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 77,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Adventure sports"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 78,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Beach"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 79,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "City"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 80,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Cultural experiences"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 81,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Food tours"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 81,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Foodie"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 82,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Hiking"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 83,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Historic"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 84,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Coastal"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 84,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Island"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 84,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Lake"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 84,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "River"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 85,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Luxury"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 86,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Mountain"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 86,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Wildlife watching"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 87,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Nightlife"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 88,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Off-the-beaten-path"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 89,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Romantic"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 90,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Rural"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 91,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Secluded"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 92,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Sightseeing"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 93,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Skiing"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 94,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Wine tasting"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unexplained_string",
+    "line": 95,
+    "symbol": "TagChip._iconFrom",
+    "texts": [
+      "Winter destination"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 29,
+    "symbol": "HomeViewModel._log",
+    "texts": [
+      "HomeViewModel"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 46,
+    "symbol": "HomeViewModel._load",
+    "texts": [
+      "Loaded bookings"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 48,
+    "symbol": "HomeViewModel._load",
+    "texts": [
+      "Failed to load bookings"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 56,
+    "symbol": "HomeViewModel._load",
+    "texts": [
+      "Loaded user"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 58,
+    "symbol": "HomeViewModel._load",
+    "texts": [
+      "Failed to load user"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 72,
+    "symbol": "HomeViewModel._deleteBooking",
+    "texts": [
+      "Deleted booking {id}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 74,
+    "symbol": "HomeViewModel._deleteBooking",
+    "texts": [
+      "Failed to delete booking {id}"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 84,
+    "symbol": "HomeViewModel._deleteBooking",
+    "texts": [
+      "Loaded bookings"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 86,
+    "symbol": "HomeViewModel._deleteBooking",
+    "texts": [
+      "Failed to load bookings"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 27,
+    "symbol": "ResultsViewModel._log",
+    "texts": [
+      "ResultsViewModel"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 56,
+    "symbol": "ResultsViewModel._search",
+    "texts": [
+      "Failed to load stored ItineraryConfig"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 77,
+    "symbol": "ResultsViewModel._search",
+    "texts": [
+      "Destinations ({length}) loaded"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 81,
+    "symbol": "ResultsViewModel._search",
+    "texts": [
+      "Failed to load destinations"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 97,
+    "symbol": "ResultsViewModel._updateItineraryConfig",
+    "texts": [
+      "Failed to load stored ItineraryConfig"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 109,
+    "symbol": "ResultsViewModel._updateItineraryConfig",
+    "texts": [
+      "Failed to store ItineraryConfig"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 29,
+    "symbol": "SearchFormViewModel._log",
+    "texts": [
+      "SearchFormViewModel"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 103,
+    "symbol": "SearchFormViewModel._loadContinents",
+    "texts": [
+      "Continents ({length}) loaded"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 105,
+    "symbol": "SearchFormViewModel._loadContinents",
+    "texts": [
+      "Failed to load continents"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 125,
+    "symbol": "SearchFormViewModel._loadItineraryConfig",
+    "texts": [
+      "ItineraryConfig loaded"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 128,
+    "symbol": "SearchFormViewModel._loadItineraryConfig",
+    "texts": [
+      "Failed to load stored ItineraryConfig"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 145,
+    "symbol": "SearchFormViewModel._updateItineraryConfig",
+    "texts": [
+      "ItineraryConfig saved"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unexplained_string",
+    "line": 147,
+    "symbol": "SearchFormViewModel._updateItineraryConfig",
+    "texts": [
+      "Failed to store ItineraryConfig"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/utils/image_error_listener.dart",
+    "kind": "unexplained_string",
+    "line": 7,
+    "symbol": "_log",
+    "texts": [
+      "ImageErrorListener"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/utils/image_error_listener.dart",
+    "kind": "unexplained_string",
+    "line": 10,
+    "symbol": "imageErrorListener",
+    "texts": [
+      "Failed to load image"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/utils/result.dart",
+    "kind": "unexplained_string",
+    "line": 36,
+    "symbol": "Ok.toString",
+    "texts": [
+      "Result<{T}>.ok({value})"
+    ]
+  },
+  {
+    "detail": "string",
+    "file": "lib/utils/result.dart",
+    "kind": "unexplained_string",
+    "line": 47,
+    "symbol": "Error.toString",
+    "texts": [
+      "Result<{T}>.error({error})"
+    ]
+  },
+  {
+    "detail": "class",
+    "file": "lib/config/assets.dart",
+    "kind": "unreached_declaration",
+    "line": 5,
+    "symbol": "Assets"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/activity/activity_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "ActivityRepository"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/activity/activity_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "ActivityRepositoryLocal"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/activity/activity_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 13,
+    "symbol": "ActivityRepositoryRemote"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/auth/auth_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "AuthRepository"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/auth/auth_repository_dev.dart",
+    "kind": "unreached_declaration",
+    "line": 8,
+    "symbol": "AuthRepositoryDev"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 15,
+    "symbol": "AuthRepositoryRemote"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/booking/booking_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "BookingRepository"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 13,
+    "symbol": "BookingRepositoryLocal"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/booking/booking_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 14,
+    "symbol": "BookingRepositoryRemote"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/continent/continent_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "ContinentRepository"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/continent/continent_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "ContinentRepositoryLocal"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/continent/continent_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 13,
+    "symbol": "ContinentRepositoryRemote"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/destination/destination_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "DestinationRepository"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/destination/destination_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "DestinationRepositoryLocal"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/destination/destination_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 13,
+    "symbol": "DestinationRepositoryRemote"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/itinerary_config/itinerary_config_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "ItineraryConfigRepository"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/itinerary_config/itinerary_config_repository_memory.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "ItineraryConfigRepositoryMemory"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/user/user_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "UserRepository"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/user/user_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 10,
+    "symbol": "UserRepositoryLocal"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/repositories/user/user_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "UserRepositoryRemote"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 18,
+    "symbol": "ApiClient"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/services/api/auth_api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "AuthApiClient"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/services/api/model/booking/booking_api_model.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "BookingApiModel"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/services/api/model/login_request/login_request.dart",
+    "kind": "unreached_declaration",
+    "line": 13,
+    "symbol": "LoginRequest"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/services/api/model/login_response/login_response.dart",
+    "kind": "unreached_declaration",
+    "line": 13,
+    "symbol": "LoginResponse"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/services/api/model/user/user_api_model.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "UserApiModel"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unreached_declaration",
+    "line": 15,
+    "symbol": "LocalDataService"
+  },
+  {
+    "detail": "class",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unreached_declaration",
+    "line": 10,
+    "symbol": "SharedPreferencesService"
+  },
+  {
+    "detail": "class",
+    "file": "lib/domain/models/activity/activity.dart",
+    "kind": "unreached_declaration",
+    "line": 14,
+    "symbol": "Activity"
+  },
+  {
+    "detail": "class",
+    "file": "lib/domain/models/booking/booking.dart",
+    "kind": "unreached_declaration",
+    "line": 14,
+    "symbol": "Booking"
+  },
+  {
+    "detail": "class",
+    "file": "lib/domain/models/booking/booking_summary.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "BookingSummary"
+  },
+  {
+    "detail": "class",
+    "file": "lib/domain/models/continent/continent.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "Continent"
+  },
+  {
+    "detail": "class",
+    "file": "lib/domain/models/destination/destination.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "Destination"
+  },
+  {
+    "detail": "class",
+    "file": "lib/domain/models/itinerary_config/itinerary_config.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "ItineraryConfig"
+  },
+  {
+    "detail": "class",
+    "file": "lib/domain/models/user/user.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "User"
+  },
+  {
+    "detail": "class",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "BookingCreateUseCase"
+  },
+  {
+    "detail": "class",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "BookingShareUseCase"
+  },
+  {
+    "detail": "class",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 5,
+    "symbol": "Routes"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/auth/login/view_models/login_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "LoginViewModel"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/auth/logout/view_models/logout_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "LogoutViewModel"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/auth/logout/widgets/logout_button.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "LogoutButton"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "BookingViewModel"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 107,
+    "symbol": "AppLocalizationDelegate"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 47,
+    "symbol": "_DimensMobile"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 61,
+    "symbol": "_DimensDesktop"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unreached_declaration",
+    "line": 115,
+    "symbol": "TagChipTheme"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "HomeViewModel"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "ResultsViewModel"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "SearchFormViewModel"
+  },
+  {
+    "detail": "class",
+    "file": "lib/ui/search_form/widgets/search_form_submit.dart",
+    "kind": "unreached_declaration",
+    "line": 21,
+    "symbol": "SearchFormSubmit"
+  },
+  {
+    "detail": "class",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 75,
+    "symbol": "Command0"
+  },
+  {
+    "detail": "class",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 88,
+    "symbol": "Command1"
+  },
+  {
+    "detail": "class",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 18,
+    "symbol": "Result"
+  },
+  {
+    "detail": "class",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 29,
+    "symbol": "Ok"
+  },
+  {
+    "detail": "class",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 40,
+    "symbol": "Error"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/data/services/api/model/booking/booking_api_model.dart",
+    "kind": "unreached_declaration",
+    "line": 33,
+    "symbol": "BookingApiModel.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/data/services/api/model/login_request/login_request.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "LoginRequest.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/data/services/api/model/login_response/login_response.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "LoginResponse.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/data/services/api/model/user/user_api_model.dart",
+    "kind": "unreached_declaration",
+    "line": 26,
+    "symbol": "UserApiModel.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/domain/models/activity/activity.dart",
+    "kind": "unreached_declaration",
+    "line": 48,
+    "symbol": "Activity.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/domain/models/booking/booking.dart",
+    "kind": "unreached_declaration",
+    "line": 33,
+    "symbol": "Booking.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/domain/models/booking/booking_summary.dart",
+    "kind": "unreached_declaration",
+    "line": 32,
+    "symbol": "BookingSummary.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/domain/models/continent/continent.dart",
+    "kind": "unreached_declaration",
+    "line": 21,
+    "symbol": "Continent.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/domain/models/destination/destination.dart",
+    "kind": "unreached_declaration",
+    "line": 36,
+    "symbol": "Destination.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/domain/models/itinerary_config/itinerary_config.dart",
+    "kind": "unreached_declaration",
+    "line": 33,
+    "symbol": "ItineraryConfig.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/domain/models/user/user.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "User.fromJson"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "BookingShareUseCase._"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "BookingShareUseCase.withSharePlus"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 24,
+    "symbol": "BookingShareUseCase.custom"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 38,
+    "symbol": "Dimens.of"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "Result.ok"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 25,
+    "symbol": "Result.error"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 30,
+    "symbol": "Ok._"
+  },
+  {
+    "detail": "constructor",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 41,
+    "symbol": "Error._"
+  },
+  {
+    "detail": "enum",
+    "file": "lib/domain/models/activity/activity.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "TimeOfDay"
+  },
+  {
+    "detail": "enum",
+    "file": "lib/ui/activities/widgets/activity_time_of_day.dart",
+    "kind": "unreached_declaration",
+    "line": 5,
+    "symbol": "ActivityTimeOfDay"
+  },
+  {
+    "detail": "field",
+    "file": "lib/config/assets.dart",
+    "kind": "unreached_declaration",
+    "line": 6,
+    "symbol": "Assets.activities"
+  },
+  {
+    "detail": "field",
+    "file": "lib/config/assets.dart",
+    "kind": "unreached_declaration",
+    "line": 7,
+    "symbol": "Assets.destinations"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/activity/activity_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "ActivityRepositoryLocal._localDataService"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/activity/activity_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "ActivityRepositoryRemote._apiClient"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/activity/activity_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "ActivityRepositoryRemote._cachedData"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 26,
+    "symbol": "AuthRepositoryRemote._authApiClient"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 27,
+    "symbol": "AuthRepositoryRemote._apiClient"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 28,
+    "symbol": "AuthRepositoryRemote._sharedPreferencesService"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 30,
+    "symbol": "AuthRepositoryRemote._isAuthenticated"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 31,
+    "symbol": "AuthRepositoryRemote._authToken"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 32,
+    "symbol": "AuthRepositoryRemote._log"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 18,
+    "symbol": "BookingRepositoryLocal._isInitialized"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "BookingRepositoryLocal._sequentialId"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "BookingRepositoryLocal._bookings"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 23,
+    "symbol": "BookingRepositoryLocal._localDataService"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/booking/booking_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 18,
+    "symbol": "BookingRepositoryRemote._apiClient"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/booking/booking_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "BookingRepositoryRemote._cachedDestinations"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/continent/continent_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 15,
+    "symbol": "ContinentRepositoryLocal._localDataService"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/continent/continent_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "ContinentRepositoryRemote._apiClient"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/continent/continent_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "ContinentRepositoryRemote._cachedData"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/destination/destination_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "DestinationRepositoryLocal._localDataService"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/destination/destination_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "DestinationRepositoryRemote._apiClient"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/destination/destination_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "DestinationRepositoryRemote._cachedData"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/itinerary_config/itinerary_config_repository_memory.dart",
+    "kind": "unreached_declaration",
+    "line": 13,
+    "symbol": "ItineraryConfigRepositoryMemory._itineraryConfig"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/user/user_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 14,
+    "symbol": "UserRepositoryLocal._localDataService"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/user/user_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 14,
+    "symbol": "UserRepositoryRemote._apiClient"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/repositories/user/user_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "UserRepositoryRemote._cachedData"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 24,
+    "symbol": "ApiClient._host"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 25,
+    "symbol": "ApiClient._port"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 26,
+    "symbol": "ApiClient._clientFactory"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 28,
+    "symbol": "ApiClient._authHeaderProvider"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/services/api/auth_api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 18,
+    "symbol": "AuthApiClient._host"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/services/api/auth_api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "AuthApiClient._port"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/services/api/auth_api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "AuthApiClient._clientFactory"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "SharedPreferencesService._tokenKey"
+  },
+  {
+    "detail": "field",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "SharedPreferencesService._log"
+  },
+  {
+    "detail": "field",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 29,
+    "symbol": "BookingCreateUseCase._destinationRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 30,
+    "symbol": "BookingCreateUseCase._activityRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 31,
+    "symbol": "BookingCreateUseCase._bookingRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 32,
+    "symbol": "BookingCreateUseCase._log"
+  },
+  {
+    "detail": "field",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 27,
+    "symbol": "BookingShareUseCase._share"
+  },
+  {
+    "detail": "field",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 28,
+    "symbol": "BookingShareUseCase._log"
+  },
+  {
+    "detail": "field",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 6,
+    "symbol": "Routes.home"
+  },
+  {
+    "detail": "field",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 7,
+    "symbol": "Routes.login"
+  },
+  {
+    "detail": "field",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 8,
+    "symbol": "Routes.search"
+  },
+  {
+    "detail": "field",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "Routes.searchRelative"
+  },
+  {
+    "detail": "field",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 10,
+    "symbol": "Routes.results"
+  },
+  {
+    "detail": "field",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "Routes.resultsRelative"
+  },
+  {
+    "detail": "field",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "Routes.activities"
+  },
+  {
+    "detail": "field",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 13,
+    "symbol": "Routes.activitiesRelative"
+  },
+  {
+    "detail": "field",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 14,
+    "symbol": "Routes.booking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 15,
+    "symbol": "Routes.bookingRelative"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 25,
+    "symbol": "ActivitiesViewModel._log"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 26,
+    "symbol": "ActivitiesViewModel._activityRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 27,
+    "symbol": "ActivitiesViewModel._itineraryConfigRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 28,
+    "symbol": "ActivitiesViewModel._daytimeActivities"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 29,
+    "symbol": "ActivitiesViewModel._eveningActivities"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 30,
+    "symbol": "ActivitiesViewModel._selectedActivities"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 42,
+    "symbol": "ActivitiesViewModel.loadActivities"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 45,
+    "symbol": "ActivitiesViewModel.saveActivities"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/widgets/activities_list.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "ActivitiesList.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/widgets/activities_list.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "ActivitiesList.activityTimeOfDay"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/widgets/activities_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 23,
+    "symbol": "ActivitiesScreen.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/widgets/activities_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 148,
+    "symbol": "_BottomArea.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/widgets/activities_title.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "ActivitiesTitle.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/widgets/activities_title.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "ActivitiesTitle.activityTimeOfDay"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/widgets/activity_entry.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "ActivityEntry.activity"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/widgets/activity_entry.dart",
+    "kind": "unreached_declaration",
+    "line": 21,
+    "symbol": "ActivityEntry.selected"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/activities/widgets/activity_entry.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "ActivityEntry.onChanged"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/view_models/login_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "LoginViewModel._authRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/view_models/login_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 18,
+    "symbol": "LoginViewModel._log"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/view_models/login_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "LoginViewModel.login"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/widgets/login_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "LoginScreen.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/widgets/login_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 24,
+    "symbol": "_LoginScreenState._email"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/widgets/login_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 27,
+    "symbol": "_LoginScreenState._password"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/widgets/tilted_cards.dart",
+    "kind": "unreached_declaration",
+    "line": 64,
+    "symbol": "_Card.tilt"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/widgets/tilted_cards.dart",
+    "kind": "unreached_declaration",
+    "line": 65,
+    "symbol": "_Card.width"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/widgets/tilted_cards.dart",
+    "kind": "unreached_declaration",
+    "line": 66,
+    "symbol": "_Card.height"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/widgets/tilted_cards.dart",
+    "kind": "unreached_declaration",
+    "line": 67,
+    "symbol": "_Card.imageUrl"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/login/widgets/tilted_cards.dart",
+    "kind": "unreached_declaration",
+    "line": 68,
+    "symbol": "_Card.showTitle"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/logout/view_models/logout_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "LogoutViewModel._authLogoutRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/logout/view_models/logout_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "LogoutViewModel._itineraryConfigRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/logout/view_models/logout_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 21,
+    "symbol": "LogoutViewModel.logout"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/auth/logout/widgets/logout_button.dart",
+    "kind": "unreached_declaration",
+    "line": 14,
+    "symbol": "LogoutButton.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 32,
+    "symbol": "BookingViewModel._createUseCase"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 33,
+    "symbol": "BookingViewModel._shareUseCase"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 34,
+    "symbol": "BookingViewModel._itineraryConfigRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 35,
+    "symbol": "BookingViewModel._bookingRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 36,
+    "symbol": "BookingViewModel._log"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 37,
+    "symbol": "BookingViewModel._booking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 43,
+    "symbol": "BookingViewModel.createBooking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 46,
+    "symbol": "BookingViewModel.loadBooking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 49,
+    "symbol": "BookingViewModel.shareBooking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/widgets/booking_body.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "BookingBody.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/widgets/booking_body.dart",
+    "kind": "unreached_declaration",
+    "line": 46,
+    "symbol": "ui/booking/widgets/booking_body#_Activity.activity"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/widgets/booking_header.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "BookingHeader.booking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/widgets/booking_header.dart",
+    "kind": "unreached_declaration",
+    "line": 53,
+    "symbol": "_Top.booking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/widgets/booking_header.dart",
+    "kind": "unreached_declaration",
+    "line": 79,
+    "symbol": "_Tags.booking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/widgets/booking_header.dart",
+    "kind": "unreached_declaration",
+    "line": 113,
+    "symbol": "_Headline.booking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/widgets/booking_header.dart",
+    "kind": "unreached_declaration",
+    "line": 145,
+    "symbol": "_HeaderImage.booking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/booking/widgets/booking_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "BookingScreen.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/colors.dart",
+    "kind": "unreached_declaration",
+    "line": 8,
+    "symbol": "AppColors.black1"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/colors.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "AppColors.white1"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/colors.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "AppColors.grey2"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/colors.dart",
+    "kind": "unreached_declaration",
+    "line": 13,
+    "symbol": "AppColors.whiteTransparent"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/colors.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "AppColors.blackTransparent"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/colors.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "AppColors.lightColorScheme"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/colors.dart",
+    "kind": "unreached_declaration",
+    "line": 31,
+    "symbol": "AppColors.darkColorScheme"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 34,
+    "symbol": "Dimens.desktop"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 35,
+    "symbol": "Dimens.mobile"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 49,
+    "symbol": "_DimensMobile.paddingScreenHorizontal"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 52,
+    "symbol": "_DimensMobile.paddingScreenVertical"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 55,
+    "symbol": "_DimensMobile.profilePictureSize"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 63,
+    "symbol": "_DimensDesktop.paddingScreenHorizontal"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 66,
+    "symbol": "_DimensDesktop.paddingScreenVertical"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 69,
+    "symbol": "_DimensDesktop.profilePictureSize"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/theme.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "AppTheme._textTheme"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/themes/theme.dart",
+    "kind": "unreached_declaration",
+    "line": 34,
+    "symbol": "AppTheme._inputDecorationTheme"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/back_button.dart",
+    "kind": "unreached_declaration",
+    "line": 15,
+    "symbol": "CustomBackButton.blur"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/back_button.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "CustomBackButton.onTap"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/custom_checkbox.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "CustomCheckbox.value"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/custom_checkbox.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "CustomCheckbox.onChanged"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/error_indicator.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "ErrorIndicator.title"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/error_indicator.dart",
+    "kind": "unreached_declaration",
+    "line": 18,
+    "symbol": "ErrorIndicator.label"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/error_indicator.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "ErrorIndicator.onPressed"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/home_button.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "HomeButton.blur"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/search_bar.dart",
+    "kind": "unreached_declaration",
+    "line": 21,
+    "symbol": "AppSearchBar.config"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/search_bar.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "AppSearchBar.onTap"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/search_bar.dart",
+    "kind": "unreached_declaration",
+    "line": 60,
+    "symbol": "_QueryText.config"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "TagChip.tag"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unreached_declaration",
+    "line": 24,
+    "symbol": "TagChip.fontSize"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unreached_declaration",
+    "line": 25,
+    "symbol": "TagChip.height"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unreached_declaration",
+    "line": 26,
+    "symbol": "TagChip.chipColor"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unreached_declaration",
+    "line": 27,
+    "symbol": "TagChip.onChipColor"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unreached_declaration",
+    "line": 116,
+    "symbol": "TagChipTheme.chipColor"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unreached_declaration",
+    "line": 117,
+    "symbol": "TagChipTheme.onChipColor"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 27,
+    "symbol": "HomeViewModel._bookingRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 28,
+    "symbol": "HomeViewModel._userRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 29,
+    "symbol": "HomeViewModel._log"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 30,
+    "symbol": "HomeViewModel._bookings"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 31,
+    "symbol": "HomeViewModel._user"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 33,
+    "symbol": "HomeViewModel.load"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 34,
+    "symbol": "HomeViewModel.deleteBooking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/widgets/home_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 23,
+    "symbol": "HomeScreen.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/widgets/home_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 158,
+    "symbol": "ui/home/widgets/home_screen#_Booking.booking"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/widgets/home_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 159,
+    "symbol": "ui/home/widgets/home_screen#_Booking.onTap"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/widgets/home_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 160,
+    "symbol": "ui/home/widgets/home_screen#_Booking.confirmDismiss"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/widgets/home_title.dart",
+    "kind": "unreached_declaration",
+    "line": 18,
+    "symbol": "HomeHeader.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/home/widgets/home_title.dart",
+    "kind": "unreached_declaration",
+    "line": 58,
+    "symbol": "_Title.text"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 27,
+    "symbol": "ResultsViewModel._log"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 29,
+    "symbol": "ResultsViewModel._destinationRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 31,
+    "symbol": "ResultsViewModel._itineraryConfigRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 34,
+    "symbol": "ResultsViewModel._destinations"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 39,
+    "symbol": "ResultsViewModel._itineraryConfig"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 45,
+    "symbol": "ResultsViewModel.search"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 48,
+    "symbol": "ResultsViewModel.updateItineraryConfig"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/widgets/result_card.dart",
+    "kind": "unreached_declaration",
+    "line": 15,
+    "symbol": "ResultCard.destination"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/widgets/result_card.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "ResultCard.onTap"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/widgets/results_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "ResultsScreen.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/widgets/results_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 121,
+    "symbol": "_AppSearchBar.widget"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/results/widgets/results_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 148,
+    "symbol": "_Grid.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 29,
+    "symbol": "SearchFormViewModel._log"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 30,
+    "symbol": "SearchFormViewModel._continentRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 31,
+    "symbol": "SearchFormViewModel._itineraryConfigRepository"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 32,
+    "symbol": "SearchFormViewModel._continents"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 33,
+    "symbol": "SearchFormViewModel._selectedContinent"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 34,
+    "symbol": "SearchFormViewModel._dateRange"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 35,
+    "symbol": "SearchFormViewModel._guests"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 85,
+    "symbol": "SearchFormViewModel.load"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 88,
+    "symbol": "SearchFormViewModel.updateItineraryConfig"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/widgets/search_form_continent.dart",
+    "kind": "unreached_declaration",
+    "line": 25,
+    "symbol": "SearchFormContinent.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/widgets/search_form_continent.dart",
+    "kind": "unreached_declaration",
+    "line": 83,
+    "symbol": "_CarouselItem.imageUrl"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/widgets/search_form_continent.dart",
+    "kind": "unreached_declaration",
+    "line": 84,
+    "symbol": "_CarouselItem.name"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/widgets/search_form_continent.dart",
+    "kind": "unreached_declaration",
+    "line": 85,
+    "symbol": "_CarouselItem.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/widgets/search_form_date.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "SearchFormDate.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/widgets/search_form_guests.dart",
+    "kind": "unreached_declaration",
+    "line": 21,
+    "symbol": "SearchFormGuests.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/widgets/search_form_guests.dart",
+    "kind": "unreached_declaration",
+    "line": 57,
+    "symbol": "_QuantitySelector.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/widgets/search_form_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 26,
+    "symbol": "SearchFormScreen.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/ui/search_form/widgets/search_form_submit.dart",
+    "kind": "unreached_declaration",
+    "line": 24,
+    "symbol": "SearchFormSubmit.viewModel"
+  },
+  {
+    "detail": "field",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 30,
+    "symbol": "Command._running"
+  },
+  {
+    "detail": "field",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 35,
+    "symbol": "Command._result"
+  },
+  {
+    "detail": "field",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 78,
+    "symbol": "Command0._action"
+  },
+  {
+    "detail": "field",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 91,
+    "symbol": "Command1._action"
+  },
+  {
+    "detail": "field",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 33,
+    "symbol": "Ok.value"
+  },
+  {
+    "detail": "field",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 44,
+    "symbol": "Error.error"
+  },
+  {
+    "detail": "function",
+    "file": "lib/ui/core/ui/date_format_start_end.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "dateFormatStartEnd"
+  },
+  {
+    "detail": "function",
+    "file": "lib/utils/image_error_listener.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "imageErrorListener"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/config/dependencies.dart",
+    "kind": "unreached_declaration",
+    "line": 54,
+    "symbol": "providersRemote"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/data/repositories/auth/auth_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "AuthRepository.isAuthenticated"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/data/repositories/auth/auth_repository_dev.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "AuthRepositoryDev.isAuthenticated"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 50,
+    "symbol": "AuthRepositoryRemote.isAuthenticated"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 30,
+    "symbol": "ApiClient.authHeaderProvider"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 33,
+    "symbol": "ActivitiesViewModel.daytimeActivities"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 36,
+    "symbol": "ActivitiesViewModel.eveningActivities"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 39,
+    "symbol": "ActivitiesViewModel.selectedActivities"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 39,
+    "symbol": "BookingViewModel.booking"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 48,
+    "symbol": "AppLocalization.activities"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 50,
+    "symbol": "AppLocalization.addDates"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 52,
+    "symbol": "AppLocalization.confirm"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 54,
+    "symbol": "AppLocalization.daytime"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 56,
+    "symbol": "AppLocalization.errorWhileLoadingActivities"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 58,
+    "symbol": "AppLocalization.errorWhileLoadingBooking"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 60,
+    "symbol": "AppLocalization.errorWhileLoadingContinents"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 62,
+    "symbol": "AppLocalization.errorWhileLoadingDestinations"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 65,
+    "symbol": "AppLocalization.errorWhileSavingActivities"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 67,
+    "symbol": "AppLocalization.errorWhileSavingItinerary"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 69,
+    "symbol": "AppLocalization.evening"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 71,
+    "symbol": "AppLocalization.search"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 73,
+    "symbol": "AppLocalization.searchDestination"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 75,
+    "symbol": "AppLocalization.shareTrip"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 77,
+    "symbol": "AppLocalization.tryAgain"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 79,
+    "symbol": "AppLocalization.yourChosenActivities"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 81,
+    "symbol": "AppLocalization.when"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 83,
+    "symbol": "AppLocalization.errorWhileLogin"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 85,
+    "symbol": "AppLocalization.login"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 87,
+    "symbol": "AppLocalization.errorWhileLogout"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 89,
+    "symbol": "AppLocalization.close"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 91,
+    "symbol": "AppLocalization.errorWhileSharing"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 93,
+    "symbol": "AppLocalization.bookNewTrip"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 95,
+    "symbol": "AppLocalization.errorWhileLoadingHome"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 97,
+    "symbol": "AppLocalization.bookingDeleted"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 99,
+    "symbol": "AppLocalization.errorWhileDeletingBooking"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "Dimens.paddingScreenHorizontal"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "Dimens.paddingScreenVertical"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "Dimens.profilePictureSize"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 25,
+    "symbol": "Dimens.edgeInsetsScreenHorizontal"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/themes/dimens.dart",
+    "kind": "unreached_declaration",
+    "line": 29,
+    "symbol": "Dimens.edgeInsetsScreenSymmetric"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/core/ui/scroll_behavior.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "AppCustomScrollBehavior.dragDevices"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 36,
+    "symbol": "HomeViewModel.bookings"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 38,
+    "symbol": "HomeViewModel.user"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 37,
+    "symbol": "ResultsViewModel.destinations"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 42,
+    "symbol": "ResultsViewModel.config"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 38,
+    "symbol": "SearchFormViewModel.valid"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 43,
+    "symbol": "SearchFormViewModel.continents"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 47,
+    "symbol": "SearchFormViewModel.selectedContinent"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 51,
+    "symbol": "SearchFormViewModel.selectedContinent"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 59,
+    "symbol": "SearchFormViewModel.dateRange"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 63,
+    "symbol": "SearchFormViewModel.dateRange"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 70,
+    "symbol": "SearchFormViewModel.guests"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 74,
+    "symbol": "SearchFormViewModel.guests"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 33,
+    "symbol": "Command.running"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 38,
+    "symbol": "Command.error"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 41,
+    "symbol": "Command.completed"
+  },
+  {
+    "detail": "getter",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 44,
+    "symbol": "Command.result"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/activity/activity_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "ActivityRepository.getByDestination"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/activity/activity_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "ActivityRepositoryLocal.getByDestination"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/activity/activity_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "ActivityRepositoryRemote.getByDestination"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/auth/auth_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 15,
+    "symbol": "AuthRepository.login"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/auth/auth_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 18,
+    "symbol": "AuthRepository.logout"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/auth/auth_repository_dev.dart",
+    "kind": "unreached_declaration",
+    "line": 15,
+    "symbol": "AuthRepositoryDev.login"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/auth/auth_repository_dev.dart",
+    "kind": "unreached_declaration",
+    "line": 24,
+    "symbol": "AuthRepositoryDev.logout"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 35,
+    "symbol": "AuthRepositoryRemote._fetch"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 61,
+    "symbol": "AuthRepositoryRemote.login"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 87,
+    "symbol": "AuthRepositoryRemote.logout"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/auth/auth_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 107,
+    "symbol": "AuthRepositoryRemote._authHeaderProvider"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "BookingRepository.getBookingsList"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 14,
+    "symbol": "BookingRepository.getBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "BookingRepository.createBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "BookingRepository.delete"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 26,
+    "symbol": "BookingRepositoryLocal.createBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 34,
+    "symbol": "BookingRepositoryLocal.getBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 43,
+    "symbol": "BookingRepositoryLocal.getBookingsList"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 53,
+    "symbol": "BookingRepositoryLocal._createSummaries"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 67,
+    "symbol": "BookingRepositoryLocal._createDefaultBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 90,
+    "symbol": "BookingRepositoryLocal.delete"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 23,
+    "symbol": "BookingRepositoryRemote.createBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 40,
+    "symbol": "BookingRepositoryRemote.getBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 95,
+    "symbol": "BookingRepositoryRemote.getBookingsList"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/booking/booking_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 122,
+    "symbol": "BookingRepositoryRemote.delete"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/continent/continent_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "ContinentRepository.getContinents"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/continent/continent_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 18,
+    "symbol": "ContinentRepositoryLocal.getContinents"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/continent/continent_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "ContinentRepositoryRemote.getContinents"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/destination/destination_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "DestinationRepository.getDestinations"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/destination/destination_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "DestinationRepositoryLocal.getDestinations"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/destination/destination_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "DestinationRepositoryRemote.getDestinations"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/itinerary_config/itinerary_config_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 12,
+    "symbol": "ItineraryConfigRepository.getItineraryConfig"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/itinerary_config/itinerary_config_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "ItineraryConfigRepository.setItineraryConfig"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/itinerary_config/itinerary_config_repository_memory.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "ItineraryConfigRepositoryMemory.getItineraryConfig"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/itinerary_config/itinerary_config_repository_memory.dart",
+    "kind": "unreached_declaration",
+    "line": 21,
+    "symbol": "ItineraryConfigRepositoryMemory.setItineraryConfig"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/user/user_repository.dart",
+    "kind": "unreached_declaration",
+    "line": 11,
+    "symbol": "UserRepository.getUser"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/user/user_repository_local.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "UserRepositoryLocal.getUser"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/repositories/user/user_repository_remote.dart",
+    "kind": "unreached_declaration",
+    "line": 19,
+    "symbol": "UserRepositoryRemote.getUser"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 34,
+    "symbol": "ApiClient._authHeader"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 41,
+    "symbol": "ApiClient.getContinents"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 63,
+    "symbol": "ApiClient.getDestinations"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 85,
+    "symbol": "ApiClient.getActivityByDestination"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 111,
+    "symbol": "ApiClient.getBookings"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 133,
+    "symbol": "ApiClient.getBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 153,
+    "symbol": "ApiClient.postBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 174,
+    "symbol": "ApiClient.getUser"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/api/api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 194,
+    "symbol": "ApiClient.deleteBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/api/auth_api_client.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "AuthApiClient.login"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "LocalDataService.getContinents"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unreached_declaration",
+    "line": 49,
+    "symbol": "LocalDataService.getActivities"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unreached_declaration",
+    "line": 54,
+    "symbol": "LocalDataService.getDestinations"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unreached_declaration",
+    "line": 59,
+    "symbol": "LocalDataService._loadStringAsset"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/local/local_data_service.dart",
+    "kind": "unreached_declaration",
+    "line": 64,
+    "symbol": "LocalDataService.getUser"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unreached_declaration",
+    "line": 14,
+    "symbol": "SharedPreferencesService.fetchToken"
+  },
+  {
+    "detail": "method",
+    "file": "lib/data/services/shared_preferences_service.dart",
+    "kind": "unreached_declaration",
+    "line": 25,
+    "symbol": "SharedPreferencesService.saveToken"
+  },
+  {
+    "detail": "method",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 35,
+    "symbol": "BookingCreateUseCase.createFrom"
+  },
+  {
+    "detail": "method",
+    "file": "lib/domain/use_cases/booking/booking_create_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 101,
+    "symbol": "BookingCreateUseCase._fetchDestination"
+  },
+  {
+    "detail": "method",
+    "file": "lib/domain/use_cases/booking/booking_share_use_case.dart",
+    "kind": "unreached_declaration",
+    "line": 30,
+    "symbol": "BookingShareUseCase.shareBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/main.dart",
+    "kind": "unreached_declaration",
+    "line": 25,
+    "symbol": "MainApp.build"
+  },
+  {
+    "detail": "method",
+    "file": "lib/routing/routes.dart",
+    "kind": "unreached_declaration",
+    "line": 16,
+    "symbol": "Routes.bookingWithId"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 47,
+    "symbol": "ActivitiesViewModel._loadActivities"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/activities/view_models/activities_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 132,
+    "symbol": "ActivitiesViewModel._saveActivities"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/activities/widgets/activities_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 26,
+    "symbol": "ActivitiesScreen.createState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/activities/widgets/activities_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 31,
+    "symbol": "_ActivitiesScreenState.initState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/activities/widgets/activities_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 37,
+    "symbol": "_ActivitiesScreenState.didUpdateWidget"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/activities/widgets/activities_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 44,
+    "symbol": "_ActivitiesScreenState.dispose"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/auth/login/view_models/login_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "LoginViewModel._login"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/auth/login/widgets/login_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "LoginScreen.createState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/auth/login/widgets/login_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 32,
+    "symbol": "_LoginScreenState.initState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/auth/login/widgets/login_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 38,
+    "symbol": "_LoginScreenState.didUpdateWidget"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/auth/login/widgets/login_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 45,
+    "symbol": "_LoginScreenState.dispose"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/auth/logout/view_models/logout_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 23,
+    "symbol": "LogoutViewModel._logout"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/auth/logout/widgets/logout_button.dart",
+    "kind": "unreached_declaration",
+    "line": 17,
+    "symbol": "LogoutButton.createState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/auth/logout/widgets/logout_button.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "_LogoutButtonState.initState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/auth/logout/widgets/logout_button.dart",
+    "kind": "unreached_declaration",
+    "line": 28,
+    "symbol": "_LogoutButtonState.didUpdateWidget"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/auth/logout/widgets/logout_button.dart",
+    "kind": "unreached_declaration",
+    "line": 35,
+    "symbol": "_LogoutButtonState.dispose"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 51,
+    "symbol": "BookingViewModel._createBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/booking/view_models/booking_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 77,
+    "symbol": "BookingViewModel._load"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/booking/widgets/booking_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 20,
+    "symbol": "BookingScreen.createState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/booking/widgets/booking_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 25,
+    "symbol": "_BookingScreenState.initState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/booking/widgets/booking_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 31,
+    "symbol": "_BookingScreenState.dispose"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "AppLocalization.of"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 45,
+    "symbol": "AppLocalization._get"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 101,
+    "symbol": "AppLocalization.nameTrips"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 103,
+    "symbol": "AppLocalization.selected"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 109,
+    "symbol": "AppLocalizationDelegate.isSupported"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 112,
+    "symbol": "AppLocalizationDelegate.load"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/core/localization/applocalization.dart",
+    "kind": "unreached_declaration",
+    "line": 117,
+    "symbol": "AppLocalizationDelegate.shouldReload"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unreached_declaration",
+    "line": 122,
+    "symbol": "TagChipTheme.copyWith"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/core/ui/tag_chip.dart",
+    "kind": "unreached_declaration",
+    "line": 133,
+    "symbol": "TagChipTheme.lerp"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 40,
+    "symbol": "HomeViewModel._load"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/home/view_models/home_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 67,
+    "symbol": "HomeViewModel._deleteBooking"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/home/widgets/home_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 26,
+    "symbol": "HomeScreen.createState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/home/widgets/home_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 31,
+    "symbol": "_HomeScreenState.initState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/home/widgets/home_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 37,
+    "symbol": "_HomeScreenState.didUpdateWidget"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/home/widgets/home_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 44,
+    "symbol": "_HomeScreenState.dispose"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 50,
+    "symbol": "ResultsViewModel._search"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/results/view_models/results_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 90,
+    "symbol": "ResultsViewModel._updateItineraryConfig"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/results/widgets/results_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 22,
+    "symbol": "ResultsScreen.createState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/results/widgets/results_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 27,
+    "symbol": "_ResultsScreenState.initState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/results/widgets/results_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 33,
+    "symbol": "_ResultsScreenState.didUpdateWidget"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/results/widgets/results_screen.dart",
+    "kind": "unreached_declaration",
+    "line": 40,
+    "symbol": "_ResultsScreenState.dispose"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 90,
+    "symbol": "SearchFormViewModel._load"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 98,
+    "symbol": "SearchFormViewModel._loadContinents"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 111,
+    "symbol": "SearchFormViewModel._loadItineraryConfig"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/search_form/view_models/search_form_viewmodel.dart",
+    "kind": "unreached_declaration",
+    "line": 133,
+    "symbol": "SearchFormViewModel._updateItineraryConfig"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/search_form/widgets/search_form_continent.dart",
+    "kind": "unreached_declaration",
+    "line": 87,
+    "symbol": "_CarouselItem._selected"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/search_form/widgets/search_form_submit.dart",
+    "kind": "unreached_declaration",
+    "line": 27,
+    "symbol": "SearchFormSubmit.createState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/search_form/widgets/search_form_submit.dart",
+    "kind": "unreached_declaration",
+    "line": 32,
+    "symbol": "_SearchFormSubmitState.initState"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/search_form/widgets/search_form_submit.dart",
+    "kind": "unreached_declaration",
+    "line": 38,
+    "symbol": "_SearchFormSubmitState.didUpdateWidget"
+  },
+  {
+    "detail": "method",
+    "file": "lib/ui/search_form/widgets/search_form_submit.dart",
+    "kind": "unreached_declaration",
+    "line": 45,
+    "symbol": "_SearchFormSubmitState.dispose"
+  },
+  {
+    "detail": "method",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 81,
+    "symbol": "Command0.execute"
+  },
+  {
+    "detail": "method",
+    "file": "lib/utils/command.dart",
+    "kind": "unreached_declaration",
+    "line": 94,
+    "symbol": "Command1.execute"
+  },
+  {
+    "detail": "method",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 36,
+    "symbol": "Ok.toString"
+  },
+  {
+    "detail": "method",
+    "file": "lib/utils/result.dart",
+    "kind": "unreached_declaration",
+    "line": 47,
+    "symbol": "Error.toString"
+  },
+  {
+    "detail": "variable",
+    "file": "lib/config/dependencies.dart",
+    "kind": "unreached_declaration",
+    "line": 36,
+    "symbol": "_sharedProviders"
+  },
+  {
+    "detail": "variable",
+    "file": "lib/ui/core/ui/blur_filter.dart",
+    "kind": "unreached_declaration",
+    "line": 7,
+    "symbol": "kBlurFilter"
+  },
+  {
+    "detail": "variable",
+    "file": "lib/ui/core/ui/date_format_start_end.dart",
+    "kind": "unreached_declaration",
+    "line": 8,
+    "symbol": "_dateFormatDay"
+  },
+  {
+    "detail": "variable",
+    "file": "lib/ui/core/ui/date_format_start_end.dart",
+    "kind": "unreached_declaration",
+    "line": 9,
+    "symbol": "_dateFormatDayMonth"
+  },
+  {
+    "detail": "variable",
+    "file": "lib/ui/results/widgets/result_card.dart",
+    "kind": "unreached_declaration",
+    "line": 64,
+    "symbol": "_cardTitleStyle"
+  },
+  {
+    "detail": "variable",
+    "file": "lib/utils/image_error_listener.dart",
+    "kind": "unreached_declaration",
+    "line": 7,
+    "symbol": "_log"
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "app": {
+    "name": "compass_app",
+    "root": ".",
+    "version": "0.1.0"
+  },
+  "counts": {
+    "edges": 86,
+    "nodes": {
+      "action": 27,
+      "condition": 51,
+      "field": 2,
+      "message": 8,
+      "route_group": 1,
+      "screen": 6,
+      "string": 28
+    },
+    "screens": {
+      "page": 6
+    }
+  },
+  "default_locale": "en",
+  "entries": [
+    "screen.home"
+  ],
+  "flows": [],
+  "gaps": {
+    "unexplained_string": 191,
+    "unreached_declaration": 442
+  },
+  "inventory": {
+    "strings": {
+      "not_explained": 191,
+      "not_ui": 20,
+      "reasons": {
+        "assert": 4,
+        "key": 10,
+        "pattern": 2,
+        "route": 4
+      },
+      "shown": 54
+    },
+    "ui": {
+      "explained": 64,
+      "linked": 64,
+      "total": 64
+    }
+  },
+  "locales": [
+    "en"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "linux",
+    "macos",
+    "web",
+    "windows"
+  ],
+  "screens": [
+    {
+      "contains": {
+        "action": 5,
+        "message": 1
+      },
+      "entry": false,
+      "id": "screen.activities",
+      "opens": [
+        "screen.booking",
+        "screen.home",
+        "screen.results"
+      ],
+      "orphan": false,
+      "routes": [
+        "/activities"
+      ],
+      "source": "lib/ui/activities/widgets/activities_screen.dart:20",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 4,
+        "message": 1
+      },
+      "entry": false,
+      "id": "screen.booking",
+      "opens": [
+        "screen.home"
+      ],
+      "orphan": false,
+      "routes": [
+        "/booking",
+        "/booking/:id"
+      ],
+      "source": "lib/ui/booking/widgets/booking_screen.dart:14",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 5,
+        "message": 3
+      },
+      "entry": true,
+      "id": "screen.home",
+      "opens": [
+        "screen.booking",
+        "screen.login",
+        "screen.search_form"
+      ],
+      "orphan": false,
+      "routes": [
+        "/"
+      ],
+      "source": "lib/ui/home/widgets/home_screen.dart:20",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1,
+        "field": 2,
+        "message": 1
+      },
+      "entry": false,
+      "id": "screen.login",
+      "opens": [
+        "screen.home"
+      ],
+      "orphan": false,
+      "routes": [
+        "/login"
+      ],
+      "source": "lib/ui/auth/login/widgets/login_screen.dart:14",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 4,
+        "message": 1
+      },
+      "entry": false,
+      "id": "screen.results",
+      "opens": [
+        "screen.activities",
+        "screen.home",
+        "screen.search_form"
+      ],
+      "orphan": false,
+      "routes": [
+        "/results"
+      ],
+      "source": "lib/ui/results/widgets/results_screen.dart:16",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 8,
+        "message": 1
+      },
+      "entry": false,
+      "id": "screen.search_form",
+      "opens": [
+        "screen.home",
+        "screen.results"
+      ],
+      "orphan": false,
+      "routes": [
+        "/search"
+      ],
+      "source": "lib/ui/search_form/widgets/search_form_screen.dart:23",
+      "title": null,
+      "type": "page"
+    }
+  ],
+  "sections": []
+}

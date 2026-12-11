@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "commit": "0aa5415d5e08a60822dde85c71855d5cc894adda",
+  "app_version": "0.1.0",
+  "docs_revision": 1,
+  "faqs": {
+    "faq.book_a_trip": {
+      "file": "16e4e3f3",
+      "facts": [
+        {"ref":"action.activities.confirm","meaning":"fab6441a","text":"acf72758"},
+        {"ref":"action.activities.on_changed","meaning":"0b0de644","text":"1d8fc6ce"},
+        {"ref":"action.home.book_new_trip","meaning":"8f58adec","text":"bdc80dab"},
+        {"ref":"action.results.button_4","meaning":"6e031b8d","text":"1d8fc6ce"},
+        {"ref":"action.search_form.add_guests","meaning":"79db37eb","text":"1d8fc6ce"},
+        {"ref":"action.search_form.button_3","meaning":"79db37eb","text":"1d8fc6ce"},
+        {"ref":"action.search_form.when","meaning":"82dcc507","text":"8c30e3b3"},
+        {"ref":"string.lit.search","meaning":"7ea0d5c0","text":"5d34810e"},
+        {"ref":"string.lit.who","meaning":"7ea0d5c0","text":"076d88bb"}
+      ],
+      "code": [
+        {"file":"lib/ui/search_form/widgets/search_form_date.dart","line":29,"end":39,"hash":"a0d16d92"}
+      ],
+      "code_deps": [
+        "lib/ui/activities/view_models/activities_viewmodel.dart#ActivitiesViewModel.addActivity",
+        "lib/ui/activities/view_models/activities_viewmodel.dart#ActivitiesViewModel.removeActivity",
+        "lib/ui/activities/widgets/activities_screen.dart#_ActivitiesScreenState.build",
+        "lib/ui/core/localization/applocalization.dart#AppLocalization._strings",
+        "lib/ui/home/widgets/home_screen.dart#_HomeScreenState.build",
+        "lib/ui/results/widgets/results_screen.dart#_Grid.build",
+        "lib/ui/search_form/widgets/search_form_date.dart#SearchFormDate.build",
+        "lib/ui/search_form/widgets/search_form_guests.dart#SearchFormGuests.build",
+        "lib/ui/search_form/widgets/search_form_screen.dart#SearchFormScreen.build",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command0.execute",
+        "lib/utils/command.dart#Command1.execute"
+      ]
+    },
+    "faq.cant_log_in": {
+      "file": "9484b103",
+      "facts": [
+        {"ref":"action.login.login","meaning":"19ce114a","text":"6175ea9f"},
+        {"ref":"message.login.error_while_trying_to_login","meaning":"9f2c4bb1","text":"a588f595"}
+      ],
+      "code": [
+        {"file":"lib/ui/auth/login/widgets/login_screen.dart","line":98,"end":108,"hash":"d817cc3e"}
+      ],
+      "code_deps": [
+        "lib/ui/auth/login/widgets/login_screen.dart#_LoginScreenState._onResult",
+        "lib/ui/auth/login/widgets/login_screen.dart#_LoginScreenState.build",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command1.execute"
+      ]
+    },
+    "faq.cant_share_trip": {
+      "file": "96c2e6c3",
+      "facts": [
+        {"ref":"action.booking.share_trip","meaning":"9a244692","text":"634dc564"},
+        {"ref":"message.booking.error_while_sharing_booking","meaning":"c379fb91","text":"b6efe38b"}
+      ],
+      "code": [
+        {"file":"lib/ui/booking/widgets/booking_screen.dart","line":48,"end":58,"hash":"6539d89e"},
+        {"file":"lib/ui/booking/widgets/booking_screen.dart","line":102,"end":112,"hash":"284e6aa7"}
+      ],
+      "code_deps": [
+        "lib/ui/booking/widgets/booking_screen.dart#_BookingScreenState._listener",
+        "lib/ui/booking/widgets/booking_screen.dart#_BookingScreenState.build",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command0.execute"
+      ]
+    },
+    "faq.cant_sign_out": {
+      "file": "cb7069c6",
+      "facts": [
+        {"ref":"action.home.button","meaning":"9b4de93f","text":"1d8fc6ce"},
+        {"ref":"message.home.error_while_trying_to_logout","meaning":"321cff67","text":"fcd018dd"}
+      ],
+      "code": [
+        {"file":"lib/ui/auth/logout/widgets/logout_button.dart","line":73,"end":83,"hash":"b91d9ec9"}
+      ],
+      "code_deps": [
+        "lib/ui/auth/logout/widgets/logout_button.dart#_LogoutButtonState._onResult",
+        "lib/ui/home/widgets/home_screen.dart#_HomeScreenState.build",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command0.execute"
+      ]
+    },
+    "faq.change_my_search": {
+      "file": "a01bacb4",
+      "facts": [
+        {"ref":"action.results.button","meaning":"a5a770da","text":"1d8fc6ce"},
+        {"ref":"string.lit.search","meaning":"7ea0d5c0","text":"5d34810e"}
+      ],
+      "code": [
+        {"file":"lib/ui/search_form/view_models/search_form_viewmodel.dart","line":111,"end":121,"hash":"ee570101"}
+      ],
+      "code_deps": [
+        "lib/ui/core/localization/applocalization.dart#AppLocalization._strings",
+        "lib/ui/results/widgets/results_screen.dart#_AppSearchBar.build",
+        "lib/ui/search_form/view_models/search_form_viewmodel.dart#SearchFormViewModel._loadItineraryConfig"
+      ]
+    },
+    "faq.confirm_button_greyed_out": {
+      "file": "112a40d1",
+      "facts": [
+        {"ref":"action.activities.confirm","meaning":"fab6441a","text":"acf72758"},
+        {"ref":"action.activities.on_changed","meaning":"0b0de644","text":"1d8fc6ce"}
+      ],
+      "code": [
+        {"file":"lib/ui/activities/widgets/activities_screen.dart","line":170,"end":180,"hash":"3be8cc02"}
+      ],
+      "code_deps": [
+        "lib/ui/activities/view_models/activities_viewmodel.dart#ActivitiesViewModel.addActivity",
+        "lib/ui/activities/view_models/activities_viewmodel.dart#ActivitiesViewModel.removeActivity",
+        "lib/ui/activities/widgets/activities_screen.dart#_ActivitiesScreenState.build",
+        "lib/ui/activities/widgets/activities_screen.dart#_BottomArea.build",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command0.execute"
+      ]
+    },
+    "faq.couldnt_save_search": {
+      "file": "91ba71d4",
+      "facts": [
+        {"ref":"action.activities.confirm","meaning":"fab6441a","text":"acf72758"},
+        {"ref":"message.activities.error_while_saving_activities","meaning":"4cea49e2","text":"1d04fd1e"},
+        {"ref":"message.search_form.error_while_saving_itinerary","meaning":"4f28ec08","text":"e92c61a2"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/ui/activities/widgets/activities_screen.dart#_ActivitiesScreenState._onResult",
+        "lib/ui/activities/widgets/activities_screen.dart#_ActivitiesScreenState.build",
+        "lib/ui/search_form/widgets/search_form_submit.dart#_SearchFormSubmitState._onResult",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command0.execute"
+      ]
+    },
+    "faq.delete_a_trip": {
+      "file": "cae9eed6",
+      "facts": [
+        {"ref":"action.home.area","meaning":"7b3ca469","text":"1d8fc6ce"},
+        {"ref":"message.home.booking_deleted","meaning":"321cff67","text":"04f19f91"}
+      ],
+      "code": [
+        {"file":"lib/ui/home/widgets/home_screen.dart","line":161,"end":171,"hash":"06d51555"}
+      ],
+      "code_deps": [
+        "lib/ui/home/widgets/home_screen.dart#_Booking.build",
+        "lib/ui/home/widgets/home_screen.dart#_HomeScreenState._onResult",
+        "lib/ui/home/widgets/home_screen.dart#_HomeScreenState.build",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command1.execute"
+      ]
+    },
+    "faq.earlier_choices_on_search_form": {
+      "file": "9d3f1ec5",
+      "facts": [
+        {"ref":"action.search_form.remove_guests","meaning":"79db37eb","text":"1d8fc6ce"}
+      ],
+      "code": [
+        {"file":"lib/ui/search_form/view_models/search_form_viewmodel.dart","line":111,"end":121,"hash":"ee570101"},
+        {"file":"lib/ui/search_form/widgets/search_form_continent.dart","line":142,"end":152,"hash":"fc06e84c"}
+      ],
+      "code_deps": [
+        "lib/ui/search_form/view_models/search_form_viewmodel.dart#SearchFormViewModel._loadItineraryConfig",
+        "lib/ui/search_form/widgets/search_form_continent.dart#_CarouselItem.build",
+        "lib/ui/search_form/widgets/search_form_screen.dart#SearchFormScreen.build"
+      ]
+    },
+    "faq.list_wont_load": {
+      "file": "29cd6e4f",
+      "facts": [
+        {"ref":"string.lit.error_while_loading_activities","meaning":"7ea0d5c0","text":"894acec2"},
+        {"ref":"string.lit.error_while_loading_continents","meaning":"7ea0d5c0","text":"ea00a090"},
+        {"ref":"string.lit.error_while_loading_destinations","meaning":"7ea0d5c0","text":"2ba9c93b"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/ui/core/localization/applocalization.dart#AppLocalization._strings"
+      ]
+    },
+    "faq.open_a_saved_trip": {
+      "file": "d3d22d18",
+      "facts": [
+        {"ref":"action.home.button_2","meaning":"96957cb2","text":"1d8fc6ce"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/routing/routes.dart#Routes.bookingWithId",
+        "lib/ui/home/widgets/home_screen.dart#_HomeScreenState.build"
+      ]
+    },
+    "faq.search_button_greyed_out": {
+      "file": "9ea8afcc",
+      "facts": [
+        {"ref":"action.search_form.add_guests","meaning":"79db37eb","text":"1d8fc6ce"},
+        {"ref":"action.search_form.button_3","meaning":"79db37eb","text":"1d8fc6ce"},
+        {"ref":"action.search_form.when","meaning":"82dcc507","text":"8c30e3b3"},
+        {"ref":"string.lit.search","meaning":"7ea0d5c0","text":"5d34810e"}
+      ],
+      "code": [
+        {"file":"lib/ui/search_form/view_models/search_form_viewmodel.dart","line":33,"end":43,"hash":"bf54f241"}
+      ],
+      "code_deps": [
+        "lib/ui/core/localization/applocalization.dart#AppLocalization._strings",
+        "lib/ui/search_form/view_models/search_form_viewmodel.dart#SearchFormViewModel.valid",
+        "lib/ui/search_form/widgets/search_form_screen.dart#SearchFormScreen.build"
+      ]
+    },
+    "faq.share_a_trip": {
+      "file": "5c184ead",
+      "facts": [
+        {"ref":"action.booking.share_trip","meaning":"9a244692","text":"634dc564"}
+      ],
+      "code": [
+        {"file":"lib/domain/use_cases/booking/booking_share_use_case.dart","line":25,"end":35,"hash":"1da27937"},
+        {"file":"lib/ui/booking/widgets/booking_screen.dart","line":48,"end":58,"hash":"6539d89e"}
+      ],
+      "code_deps": [
+        "lib/domain/use_cases/booking/booking_share_use_case.dart#BookingShareUseCase.shareBooking",
+        "lib/ui/booking/widgets/booking_screen.dart#_BookingScreenState.build",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command0.execute"
+      ]
+    },
+    "faq.sign_in": {
+      "file": "43f43ffd",
+      "facts": [
+        {"ref":"action.login.login","meaning":"19ce114a","text":"6175ea9f"}
+      ],
+      "code": [
+        {"file":"lib/ui/auth/login/widgets/login_screen.dart","line":19,"end":29,"hash":"bcfd33e5"}
+      ],
+      "code_deps": [
+        "lib/ui/auth/login/widgets/login_screen.dart#_LoginScreenState._email",
+        "lib/ui/auth/login/widgets/login_screen.dart#_LoginScreenState.build",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command1.execute"
+      ]
+    },
+    "faq.sign_out": {
+      "file": "7f844f88",
+      "facts": [
+        {"ref":"action.home.button","meaning":"9b4de93f","text":"1d8fc6ce"}
+      ],
+      "code": [
+        {"file":"lib/ui/auth/logout/view_models/logout_viewmodel.dart","line":28,"end":35,"hash":"49bfc8f7"},
+        {"file":"lib/ui/auth/logout/widgets/logout_button.dart","line":64,"end":74,"hash":"e2e9a465"}
+      ],
+      "code_deps": [
+        "lib/ui/auth/logout/view_models/logout_viewmodel.dart#LogoutViewModel._logout",
+        "lib/ui/auth/logout/widgets/logout_button.dart#_LogoutButtonState._onResult",
+        "lib/ui/home/widgets/home_screen.dart#_HomeScreenState.build",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command0.execute"
+      ]
+    },
+    "faq.trip_still_in_the_list": {
+      "file": "a63ac21e",
+      "facts": [
+        {"ref":"action.home.area","meaning":"7b3ca469","text":"1d8fc6ce"},
+        {"ref":"message.home.error_while_deleting_booking","meaning":"321cff67","text":"7b717b15"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/ui/home/widgets/home_screen.dart#_HomeScreenState._onResult",
+        "lib/ui/home/widgets/home_screen.dart#_HomeScreenState.build",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command1.execute"
+      ]
+    },
+    "faq.trip_wont_open": {
+      "file": "07606ab7",
+      "facts": [
+        {"ref":"action.booking.close","meaning":"49db2423","text":"5e10c412"},
+        {"ref":"action.booking.try_again","meaning":"4ee4afb2","text":"de51aa83"},
+        {"ref":"string.lit.error_while_loading_booking","meaning":"7ea0d5c0","text":"f3b8323a"}
+      ],
+      "code": [],
+      "code_deps": [
+        "lib/ui/booking/widgets/booking_screen.dart#_BookingScreenState.build",
+        "lib/ui/core/localization/applocalization.dart#AppLocalization._strings",
+        "lib/utils/command.dart#Command._execute",
+        "lib/utils/command.dart#Command0.execute"
+      ]
+    }
+  },
+  "fingerprints": {
+    "lib/domain/use_cases/booking/booking_share_use_case.dart#BookingShareUseCase.shareBooking": "f4907df6e7e15ef6",
+    "lib/routing/routes.dart#Routes.bookingWithId": "ccbb76ebd7eb3f67",
+    "lib/ui/activities/view_models/activities_viewmodel.dart#ActivitiesViewModel.addActivity": "ba5d9d471b632cc3",
+    "lib/ui/activities/view_models/activities_viewmodel.dart#ActivitiesViewModel.removeActivity": "f0a35354741fe252",
+    "lib/ui/activities/widgets/activities_screen.dart#_ActivitiesScreenState._onResult": "ac2783921ed300e0",
+    "lib/ui/activities/widgets/activities_screen.dart#_ActivitiesScreenState.build": "5cb315a085d3d0fc",
+    "lib/ui/activities/widgets/activities_screen.dart#_BottomArea.build": "fddd4801e1df9b45",
+    "lib/ui/auth/login/widgets/login_screen.dart#_LoginScreenState._email": "7e554ce2b466b20a",
+    "lib/ui/auth/login/widgets/login_screen.dart#_LoginScreenState._onResult": "14e3e6cafdb48c2c",
+    "lib/ui/auth/login/widgets/login_screen.dart#_LoginScreenState.build": "46de12796ec357f0",
+    "lib/ui/auth/logout/view_models/logout_viewmodel.dart#LogoutViewModel._logout": "8b144581dd38829a",
+    "lib/ui/auth/logout/widgets/logout_button.dart#_LogoutButtonState._onResult": "9704a0facf7d9802",
+    "lib/ui/booking/widgets/booking_screen.dart#_BookingScreenState._listener": "7978402bbb7d4b80",
+    "lib/ui/booking/widgets/booking_screen.dart#_BookingScreenState.build": "75a2ee1ff4acae9e",
+    "lib/ui/core/localization/applocalization.dart#AppLocalization._strings": "dfffc78b3d9a6fe5",
+    "lib/ui/home/widgets/home_screen.dart#_Booking.build": "b8262b02f212518c",
+    "lib/ui/home/widgets/home_screen.dart#_HomeScreenState._onResult": "c628bd4c32433160",
+    "lib/ui/home/widgets/home_screen.dart#_HomeScreenState.build": "d3943ff9fe5191b5",
+    "lib/ui/results/widgets/results_screen.dart#_AppSearchBar.build": "7005f0e53ffe2ef4",
+    "lib/ui/results/widgets/results_screen.dart#_Grid.build": "d2eb2aefafbcba28",
+    "lib/ui/search_form/view_models/search_form_viewmodel.dart#SearchFormViewModel._loadItineraryConfig": "aa8c76c7e7f80e68",
+    "lib/ui/search_form/view_models/search_form_viewmodel.dart#SearchFormViewModel.valid": "aab3432c797a018d",
+    "lib/ui/search_form/widgets/search_form_continent.dart#_CarouselItem.build": "5f715652845f2a55",
+    "lib/ui/search_form/widgets/search_form_date.dart#SearchFormDate.build": "88b6b38d1e0c8a29",
+    "lib/ui/search_form/widgets/search_form_guests.dart#SearchFormGuests.build": "c98bcfb7945166d4",
+    "lib/ui/search_form/widgets/search_form_screen.dart#SearchFormScreen.build": "f07cf03904175332",
+    "lib/ui/search_form/widgets/search_form_submit.dart#_SearchFormSubmitState._onResult": "16af8c862e892095",
+    "lib/utils/command.dart#Command._execute": "7f578086bf3390f6",
+    "lib/utils/command.dart#Command0.execute": "24d72d6db3dc7248",
+    "lib/utils/command.dart#Command1.execute": "dcb69cde11cd26b4"
+  }
+}

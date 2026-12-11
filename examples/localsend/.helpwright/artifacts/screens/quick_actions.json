@@ -1,0 +1,208 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "d5196be4",
+      "text": "df3e6c56"
+    },
+    "id": "screen.quick_actions",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/quick_actions_dialog.dart",
+      "line": 26,
+      "symbol": "QuickActionsDialog"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.quickActions.counter"
+      },
+      {
+        "text": "string.dialogs.quickActions.random"
+      },
+      {
+        "text": "string.dialogs.quickActions.prefix",
+        "when": [
+          "condition.opaque.quick_actions_b00f7b38"
+        ]
+      },
+      {
+        "text": "string.sanitization.invalid",
+        "when": [
+          "condition.opaque.quick_actions_b00f7b38"
+        ]
+      },
+      {
+        "text": "string.dialogs.quickActions.padZero",
+        "when": [
+          "condition.opaque.quick_actions_b00f7b38"
+        ]
+      },
+      {
+        "text": "string.dialogs.quickActions.sortBeforeCount",
+        "when": [
+          "condition.opaque.quick_actions_b00f7b38"
+        ]
+      },
+      {
+        "text": "string.lit.example_prefix_04_jpg",
+        "when": [
+          "condition.opaque.quick_actions_b00f7b38",
+          "condition.opaque.quick_actions_f8f1dad4"
+        ]
+      },
+      {
+        "text": "string.lit.example_prefix_4_jpg",
+        "when": [
+          "condition.opaque.quick_actions_62f48519",
+          "condition.opaque.quick_actions_b00f7b38"
+        ]
+      },
+      {
+        "text": "string.lit.example_randomuuid_jpg",
+        "when": [
+          "condition.opaque.quick_actions_dc1decb0"
+        ]
+      }
+    ],
+    "title": "string.dialogs.quickActions.title",
+    "type": "dialog"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "5c3eaa09",
+      "text": "5288c726"
+    },
+    "id": "action.quick_actions.general_cancel",
+    "kind": "action",
+    "label": "string.general.cancel",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/quick_actions_dialog.dart",
+      "line": 141,
+      "symbol": "_QuickActionsDialogState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "5c3eaa09",
+      "text": "acf72758"
+    },
+    "id": "action.quick_actions.general_confirm",
+    "kind": "action",
+    "label": "string.general.confirm",
+    "reaches": [
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 45,
+        "symbol": "SelectedReceivingFilesNotifier.applyRandom"
+      },
+      {
+        "file": "lib/provider/selection/selected_receiving_files_provider.dart",
+        "line": 51,
+        "symbol": "SelectedReceivingFilesNotifier.applyCounter"
+      }
+    ],
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/quick_actions_dialog.dart",
+      "line": 145,
+      "symbol": "_QuickActionsDialogState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "_QuickActionsDialogState._padZero"
+      }
+    ],
+    "element": "toggle",
+    "hash": {
+      "meaning": "778c20bf",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.quick_actions.toggle",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/widget/dialogs/quick_actions_dialog.dart",
+      "line": 115,
+      "symbol": "_QuickActionsDialogState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "_QuickActionsDialogState._sortBeforehand"
+      }
+    ],
+    "element": "toggle",
+    "hash": {
+      "meaning": "778c20bf",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.quick_actions.toggle_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/widget/dialogs/quick_actions_dialog.dart",
+      "line": 125,
+      "symbol": "_QuickActionsDialogState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "hash": {
+      "meaning": "76712920",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.quick_actions.field",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/widget/dialogs/quick_actions_dialog.dart",
+      "line": 97,
+      "symbol": "_QuickActionsDialogState.build"
+    }
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "37671e81",
+      "text": "1955e9f4"
+    },
+    "id": "screen.encryption_disabled_notice",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/encryption_disabled_notice.dart",
+      "line": 7,
+      "symbol": "EncryptionDisabledNotice"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.encryptionDisabledNotice.title"
+      },
+      {
+        "text": "string.dialogs.encryptionDisabledNotice.content",
+        "when": [
+          "condition.opaque.encryption_disabled_notice_7ae6ae1b"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "sheet"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "526ed802",
+      "text": "5e10c412"
+    },
+    "id": "action.encryption_disabled_notice.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/encryption_disabled_notice.dart",
+      "line": 32,
+      "symbol": "EncryptionDisabledNotice.build"
+    }
+  }
+]

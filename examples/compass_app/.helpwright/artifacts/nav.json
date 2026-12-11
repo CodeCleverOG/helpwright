@@ -1,0 +1,18 @@
+[
+  {
+    "hash": {
+      "meaning": "2de101f9",
+      "text": "4f53cda1"
+    },
+    "id": "route_group.booking",
+    "kind": "route_group",
+    "prefix": "/booking",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens.routes",
+      "file": "lib/routing/router.dart",
+      "line": 82,
+      "symbol": "router"
+    }
+  }
+]

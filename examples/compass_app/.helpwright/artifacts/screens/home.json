@@ -1,0 +1,302 @@
+[
+  {
+    "entry": true,
+    "hash": {
+      "meaning": "a0ecdf11",
+      "text": "196556fa"
+    },
+    "id": "screen.home",
+    "kind": "screen",
+    "routes": [
+      "/"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 20,
+      "symbol": "HomeScreen"
+    },
+    "texts": [
+      {
+        "text": "string.lit.error_while_loading_home",
+        "when": [
+          "condition.opaque.home_cf6f811d",
+          "condition.opaque.home_fe1e9964"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.home_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.delete_booking_completed"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.delete_booking_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.home_b548bcea"
+        ]
+      }
+    ],
+    "element": "area",
+    "gesture": "swipe",
+    "hash": {
+      "meaning": "7b3ca469",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.area",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 94,
+        "symbol": "Command1.execute"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.swipe",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 97,
+      "symbol": "_HomeScreenState.build"
+    }
+  },
+  {
+    "element": "fab",
+    "hash": {
+      "meaning": "8f58adec",
+      "text": "bdc80dab"
+    },
+    "icon": "add_location_outlined",
+    "id": "action.home.book_new_trip",
+    "kind": "action",
+    "label": "string.lit.book_new_trip",
+    "slot": "floatingActionButton",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.fab",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 52,
+      "symbol": "_HomeScreenState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.home_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.logout_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.home_b548bcea"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "9b4de93f",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.button",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 81,
+        "symbol": "Command0.execute"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 91,
+      "symbol": "_HomeScreenState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "96957cb2",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.home.button_2",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/routing/routes.dart",
+        "line": 16,
+        "symbol": "Routes.bookingWithId"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 97,
+      "symbol": "_HomeScreenState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.home_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.logout_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.home_b548bcea"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "44939b16",
+      "text": "de51aa83"
+    },
+    "id": "action.home.try_again",
+    "kind": "action",
+    "label": "string.lit.try_again",
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 81,
+        "symbol": "Command0.execute"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 71,
+      "symbol": "_HomeScreenState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "321cff67",
+      "text": "04f19f91"
+    },
+    "id": "message.home.booking_deleted",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 135,
+      "symbol": "_HomeScreenState._onResult"
+    },
+    "text": "string.lit.booking_deleted",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "321cff67",
+      "text": "7b717b15"
+    },
+    "id": "message.home.error_while_deleting_booking",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/ui/home/widgets/home_screen.dart",
+      "line": 142,
+      "symbol": "_HomeScreenState._onResult"
+    },
+    "text": "string.lit.error_while_deleting_booking",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "321cff67",
+      "text": "fcd018dd"
+    },
+    "id": "message.home.error_while_trying_to_logout",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/ui/auth/logout/widgets/logout_button.dart",
+      "line": 75,
+      "symbol": "_LogoutButtonState._onResult"
+    },
+    "text": "string.lit.error_while_trying_to_logout",
+    "type": "info"
+  }
+]

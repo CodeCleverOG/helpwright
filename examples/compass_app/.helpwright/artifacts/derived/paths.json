@@ -1,0 +1,135 @@
+{
+  "entries": [
+    "screen.home"
+  ],
+  "screens": [
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.book_new_trip",
+              "to": "screen.search_form"
+            },
+            {
+              "action": "action.search_form.submit_button",
+              "to": "screen.results",
+              "via": "listener"
+            },
+            {
+              "action": "action.results.button_4",
+              "to": "screen.activities",
+              "via": "listener"
+            }
+          ],
+          "start": "screen.home"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.home.book_new_trip",
+              "to": "screen.search_form"
+            },
+            {
+              "action": "action.search_form.try_again",
+              "to": "screen.results",
+              "via": "listener"
+            },
+            {
+              "action": "action.results.button_4",
+              "to": "screen.activities",
+              "via": "listener"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.activities"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.button_2",
+              "to": "screen.booking"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.booking"
+    },
+    {
+      "paths": [
+        {
+          "hops": [],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.home"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "screen.home",
+              "to": "screen.login",
+              "via": "redirect"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.login"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.book_new_trip",
+              "to": "screen.search_form"
+            },
+            {
+              "action": "action.search_form.submit_button",
+              "to": "screen.results",
+              "via": "listener"
+            }
+          ],
+          "start": "screen.home"
+        },
+        {
+          "hops": [
+            {
+              "action": "action.home.book_new_trip",
+              "to": "screen.search_form"
+            },
+            {
+              "action": "action.search_form.try_again",
+              "to": "screen.results",
+              "via": "listener"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.results"
+    },
+    {
+      "paths": [
+        {
+          "hops": [
+            {
+              "action": "action.home.book_new_trip",
+              "to": "screen.search_form"
+            }
+          ],
+          "start": "screen.home"
+        }
+      ],
+      "screen": "screen.search_form"
+    }
+  ]
+}

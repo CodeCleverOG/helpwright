@@ -1,0 +1,783 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "028f4471",
+      "text": "7ce60a78"
+    },
+    "id": "screen.progress",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/progress_page.dart",
+      "line": 38,
+      "symbol": "ProgressPage"
+    },
+    "texts": [
+      {
+        "text": "string.progressPage.titleReceiving",
+        "when": [
+          "condition.opaque.progress_82858870",
+          "condition.opaque.progress_e0ee7f6f"
+        ]
+      },
+      {
+        "text": "string.progressPage.titleSending",
+        "when": [
+          "condition.opaque.progress_587333d5",
+          "condition.opaque.progress_82858870"
+        ]
+      },
+      {
+        "text": "string.lit.value-22dd37a7",
+        "when": [
+          "condition.opaque.progress_82858870"
+        ]
+      },
+      {
+        "text": "string.progressPage.savedToGallery",
+        "when": [
+          "condition.opaque.progress_2176af1f",
+          "condition.opaque.progress_3552b217",
+          "condition.opaque.progress_82858870"
+        ]
+      },
+      {
+        "text": "string.progressPage.total.count",
+        "when": [
+          "condition.opaque.progress_82858870"
+        ]
+      },
+      {
+        "text": "string.progressPage.total.size",
+        "when": [
+          "condition.opaque.progress_82858870"
+        ]
+      },
+      {
+        "text": "string.progressPage.total.speed",
+        "when": [
+          "condition.opaque.progress_82858870",
+          "condition.opaque.progress_a9c296e4"
+        ]
+      }
+    ],
+    "title": null,
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "6d6e1221",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.progress.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/progress_page.dart",
+      "line": 421,
+      "symbol": "_ProgressPageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_a28a28f5",
+          "condition.opaque.progress_b5222348_4",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_cbbc957a",
+          "condition.opaque.progress_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_a91ddd4b",
+          "condition.opaque.progress_b5222348_4",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_cbbc957a",
+          "condition.opaque.progress_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_e3dd8c49",
+          "condition.opaque.progress_e4b13fb4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_134f0aee",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_239aa664",
+          "condition.opaque.progress_618bd8c1",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_84db4acc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_5be1ced6",
+          "condition.opaque.progress_618bd8c1",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_84db4acc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_a28a28f5",
+          "condition.opaque.progress_b5222348_4",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_cbbc957a",
+          "condition.opaque.progress_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_a91ddd4b",
+          "condition.opaque.progress_b5222348_4",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_cbbc957a",
+          "condition.opaque.progress_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_b5222348_4",
+          "condition.opaque.progress_cbbc957a",
+          "condition.opaque.progress_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_e3dd8c49",
+          "condition.opaque.progress_e4b13fb4"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_a28a28f5",
+          "condition.opaque.progress_b5222348_4",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_cbbc957a",
+          "condition.opaque.progress_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_a91ddd4b",
+          "condition.opaque.progress_b5222348_4",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_cbbc957a",
+          "condition.opaque.progress_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_b5222348_4",
+          "condition.opaque.progress_cbbc957a",
+          "condition.opaque.progress_e3dd8c49"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.progress_0809faa0",
+          "condition.opaque.progress_15c5e748",
+          "condition.opaque.progress_6fb2f6d1",
+          "condition.opaque.progress_7e7ea85f",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_e3dd8c49",
+          "condition.opaque.progress_e4b13fb4"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "d60e61c9",
+      "text": "5881362b"
+    },
+    "icon": "close",
+    "id": "action.progress.exit",
+    "kind": "action",
+    "label": "string.general.cancel",
+    "label_variants": [
+      {
+        "label": "string.general.cancel",
+        "when": [
+          "condition.opaque.progress_90e8aaa3"
+        ]
+      },
+      {
+        "label": "string.lit.done_finishcounter",
+        "when": [
+          "condition.opaque.progress_8e37aaaa",
+          "condition.opaque.progress_b25f7464"
+        ]
+      },
+      {
+        "label": "string.general.done",
+        "when": [
+          "condition.opaque.progress_0f156a71",
+          "condition.opaque.progress_b25f7464"
+        ]
+      }
+    ],
+    "reaches": [
+      {
+        "file": "lib/model/state/server/server_state.mapper.dart",
+        "line": 123,
+        "symbol": "ServerStateCopyWith.call"
+      },
+      {
+        "file": "lib/pages/progress_page.dart",
+        "line": 139,
+        "symbol": "_ProgressPageState._exit"
+      },
+      {
+        "file": "lib/pages/progress_page.dart",
+        "line": 155,
+        "symbol": "_ProgressPageState._askCancelConfirmation"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 53,
+        "symbol": "FileTransferNotifier.removeSession"
+      },
+      {
+        "file": "lib/provider/http_provider.dart",
+        "line": 33,
+        "symbol": "HttpClientCollection.pinnedTo"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 767,
+        "symbol": "SendNotifier.cancelSession"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 790,
+        "symbol": "SendNotifier._notifyReceiverCancel"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 823,
+        "symbol": "SendNotifier._cancelRunningRequests"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 839,
+        "symbol": "SendNotifier.closeSession"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 894,
+        "symbol": "provider/network/send_provider#$unnamed.removeSession"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 655,
+        "symbol": "ReceiveController.cancelSession"
+      },
+      {
+        "file": "lib/provider/network/server/controller/receive_controller.dart",
+        "line": 685,
+        "symbol": "ReceiveController.closeSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 272,
+        "symbol": "ServerService.cancelSession"
+      },
+      {
+        "file": "lib/provider/network/server/server_provider.dart",
+        "line": 277,
+        "symbol": "ServerService.closeSession"
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/progress_page.dart",
+      "line": 532,
+      "symbol": "_ProgressPageState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "_ProgressPageState._advanced"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "e32ab481",
+      "text": "1a22589a"
+    },
+    "icon": "info",
+    "id": "action.progress.hide",
+    "kind": "action",
+    "label": "string.lit.hide",
+    "label_variants": [
+      {
+        "label": "string.lit.hide",
+        "when": [
+          "condition.opaque.progress_81437477"
+        ]
+      },
+      {
+        "label": "string.general.advanced",
+        "when": [
+          "condition.opaque.progress_a80099d2"
+        ]
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/progress_page.dart",
+      "line": 524,
+      "symbol": "_ProgressPageState.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "1370a83f",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.progress.open_file",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/gen/strings_en.g.dart",
+        "line": 1539,
+        "symbol": "Translations$dialogs$cannotOpenFile$en.content"
+      },
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 67,
+        "symbol": "openContentUri"
+      },
+      {
+        "file": "lib/util/native/open_file.dart",
+        "line": 10,
+        "symbol": "openFile"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/widget/dialogs/cannot_open_file_dialog.dart",
+        "line": 12,
+        "symbol": "CannotOpenFileDialog.open"
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/progress_page.dart",
+      "line": 368,
+      "symbol": "_ProgressPageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.progress_3d352370",
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.progress",
+        "when": [
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_96971244",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.progress_3d352370",
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.progress_51af09d3",
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_96d8cc36",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransfer.status",
+        "when": [
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_0bb687ee",
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_b5222348",
+          "condition.opaque.progress_b5222348_2",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_be7cd338",
+          "condition.opaque.progress_cfe6c872",
+          "condition.opaque.progress_de9de953",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_3d352370",
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_51af09d3",
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_96971244",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_96d8cc36",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_a6da6d71",
+          "condition.opaque.progress_b5222348_3",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "FileTransferNotifier._sessionMap",
+        "when": [
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._hashCancelTokens",
+        "when": [
+          "condition.opaque.progress_0bb687ee",
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_b5222348",
+          "condition.opaque.progress_b5222348_2",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_be7cd338",
+          "condition.opaque.progress_cfe6c872",
+          "condition.opaque.progress_de9de953",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "SendNotifier._prepareUploadCancelTokens",
+        "when": [
+          "condition.opaque.progress_0bb687ee",
+          "condition.opaque.progress_92fe5e5b",
+          "condition.opaque.progress_b5222348",
+          "condition.opaque.progress_b5222348_2",
+          "condition.opaque.progress_b5222348_5",
+          "condition.opaque.progress_be7cd338",
+          "condition.opaque.progress_cfe6c872",
+          "condition.opaque.progress_de9de953",
+          "condition.opaque.progress_e920d98d",
+          "condition.opaque.progress_ef88b3bc"
+        ]
+      }
+    ],
+    "element": "icon_button",
+    "hash": {
+      "meaning": "020d8e21",
+      "text": "1d8fc6ce"
+    },
+    "icon": "refresh",
+    "id": "action.progress.refresh",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/model/state/send/send_session_state.mapper.dart",
+        "line": 183,
+        "symbol": "SendSessionStateCopyWith.call"
+      },
+      {
+        "file": "lib/model/state/send/sending_file.mapper.dart",
+        "line": 133,
+        "symbol": "SendingFileCopyWith.call"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 22,
+        "symbol": "FileTransferNotifier.setStatus"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 28,
+        "symbol": "FileTransferNotifier.setStatuses"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 36,
+        "symbol": "FileTransferNotifier.setProgress"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 41,
+        "symbol": "FileTransferNotifier.getStatus"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 45,
+        "symbol": "FileTransferNotifier.getStatuses"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 49,
+        "symbol": "FileTransferNotifier.getProgress"
+      },
+      {
+        "file": "lib/provider/file_transfer_provider.dart",
+        "line": 53,
+        "symbol": "FileTransferNotifier.removeSession"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 515,
+        "symbol": "SendNotifier._updateForegroundServiceProgress"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 562,
+        "symbol": "SendNotifier._finish"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 601,
+        "symbol": "SendNotifier.sendFile"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 650,
+        "symbol": "SendNotifier._sendFiles"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 839,
+        "symbol": "SendNotifier.closeSession"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 879,
+        "symbol": "provider/network/send_provider#$unnamed.updateSession"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 894,
+        "symbol": "provider/network/send_provider#$unnamed.removeSession"
+      },
+      {
+        "file": "lib/provider/network/send_provider.dart",
+        "line": 901,
+        "symbol": "provider/network/send_provider#$unnamed2.withFileError"
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "lib/pages/progress_page.dart",
+      "line": 440,
+      "symbol": "_ProgressPageState.build"
+    }
+  }
+]

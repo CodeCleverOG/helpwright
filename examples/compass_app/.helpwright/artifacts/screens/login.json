@@ -1,0 +1,137 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "e91071ad",
+      "text": "1d8fc6ce"
+    },
+    "id": "screen.login",
+    "kind": "screen",
+    "routes": [
+      "/login"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/ui/auth/login/widgets/login_screen.dart",
+      "line": 14,
+      "symbol": "LoginScreen"
+    },
+    "title": null,
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.opaque.login_b548bcea"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.login_completed"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._result",
+        "when": [
+          "condition.state.login_error"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "Command._running",
+        "when": [
+          "condition.opaque.login_b548bcea"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "19ce114a",
+      "text": "6175ea9f"
+    },
+    "id": "action.login.login",
+    "kind": "action",
+    "label": "string.lit.login",
+    "reaches": [
+      {
+        "file": "lib/utils/command.dart",
+        "line": 53,
+        "symbol": "Command._execute"
+      },
+      {
+        "file": "lib/utils/command.dart",
+        "line": 94,
+        "symbol": "Command1.execute"
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/ui/auth/login/widgets/login_screen.dart",
+      "line": 71,
+      "symbol": "_LoginScreenState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "cd45a7a3",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.login.field",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/ui/auth/login/widgets/login_screen.dart",
+      "line": 64,
+      "symbol": "_LoginScreenState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "a3b32013",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.login.field_2",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": true,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/ui/auth/login/widgets/login_screen.dart",
+      "line": 66,
+      "symbol": "_LoginScreenState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "9f2c4bb1",
+      "text": "a588f595"
+    },
+    "id": "message.login.error_while_trying_to_login",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/ui/auth/login/widgets/login_screen.dart",
+      "line": 100,
+      "symbol": "_LoginScreenState._onResult"
+    },
+    "text": "string.lit.error_while_trying_to_login",
+    "type": "info"
+  }
+]

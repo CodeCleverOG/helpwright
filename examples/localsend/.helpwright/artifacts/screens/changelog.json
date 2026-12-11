@@ -1,0 +1,40 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "0bfe9bb0",
+      "text": "27b740f7"
+    },
+    "id": "screen.changelog",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/changelog_page.dart",
+      "line": 9,
+      "symbol": "ChangelogPage"
+    },
+    "texts": [
+      {
+        "text": "string.lit._-5031a812",
+        "when": [
+          "condition.opaque.changelog_2fecf691",
+          "condition.opaque.changelog_7cb97cf4",
+          "condition.opaque.changelog_fc82ccdf"
+        ]
+      },
+      {
+        "text": "string.lit.breaking_change",
+        "when": [
+          "condition.opaque.changelog_2fecf691",
+          "condition.opaque.changelog_7cb97cf4",
+          "condition.opaque.changelog_868a372c",
+          "condition.opaque.changelog_fc82ccdf"
+        ]
+      }
+    ],
+    "title": "string.changelogPage.title",
+    "type": "page"
+  }
+]

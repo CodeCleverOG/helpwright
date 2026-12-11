@@ -1,0 +1,63 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "d165510a",
+      "text": "7688d266"
+    },
+    "id": "screen.device_model",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/text_field_tv.dart",
+      "line": 43,
+      "symbol": "_TextFieldTvState.build"
+    },
+    "title": "string.settingsTab.network.deviceModel",
+    "type": "dialog"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "c73c51b1",
+      "text": "acf72758"
+    },
+    "id": "action.device_model.general_confirm",
+    "kind": "action",
+    "label": "string.general.confirm",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/text_field_tv.dart",
+      "line": 53,
+      "symbol": "_TextFieldTvState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "0493cafd",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.device_model.field",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/widget/dialogs/text_field_tv.dart",
+      "line": 45,
+      "symbol": "_TextFieldTvState.build"
+    }
+  }
+]

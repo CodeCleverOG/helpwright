@@ -1,0 +1,158 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "86d265c4",
+      "text": "870c0d4e"
+    },
+    "id": "screen.troubleshoot",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/troubleshoot_page.dart",
+      "line": 15,
+      "symbol": "TroubleshootPage"
+    },
+    "texts": [
+      {
+        "text": "string.troubleshootPage.subTitle",
+        "when": [
+          "condition.opaque.troubleshoot_8c35eab6",
+          "condition.opaque.troubleshoot_a3240eac"
+        ]
+      },
+      {
+        "text": "string.troubleshootPage.firewall.symptom",
+        "when": [
+          "condition.opaque.troubleshoot_5d0ebe18",
+          "condition.opaque.troubleshoot_8c35eab6",
+          "condition.opaque.troubleshoot_a3240eac"
+        ]
+      },
+      {
+        "text": "string.troubleshootPage.solution",
+        "when": [
+          "condition.opaque.troubleshoot_8c35eab6",
+          "condition.opaque.troubleshoot_a3240eac"
+        ]
+      },
+      {
+        "text": "string.troubleshootPage.firewall.solution",
+        "when": [
+          "condition.opaque.troubleshoot_5d0ebe18",
+          "condition.opaque.troubleshoot_8c35eab6",
+          "condition.opaque.troubleshoot_a3240eac"
+        ]
+      },
+      {
+        "text": "string.troubleshootPage.noDiscovery.symptom",
+        "when": [
+          "condition.opaque.troubleshoot_8c35eab6",
+          "condition.opaque.troubleshoot_a3240eac"
+        ]
+      },
+      {
+        "text": "string.troubleshootPage.noDiscovery.solution",
+        "when": [
+          "condition.opaque.troubleshoot_8c35eab6",
+          "condition.opaque.troubleshoot_a3240eac"
+        ]
+      },
+      {
+        "text": "string.troubleshootPage.noConnection.symptom",
+        "when": [
+          "condition.opaque.troubleshoot_8c35eab6",
+          "condition.opaque.troubleshoot_a3240eac"
+        ]
+      },
+      {
+        "text": "string.troubleshootPage.noConnection.solution",
+        "when": [
+          "condition.opaque.troubleshoot_8c35eab6",
+          "condition.opaque.troubleshoot_a3240eac"
+        ]
+      }
+    ],
+    "title": "string.troubleshootPage.title",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "_TroubleshootItemState._showCommands"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "7ea95e22",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.troubleshoot.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/troubleshoot_page.dart",
+      "line": 117,
+      "symbol": "_TroubleshootItemState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "efc75af4",
+      "text": "3739c174"
+    },
+    "id": "action.troubleshoot.fix_button",
+    "kind": "action",
+    "label": "string.troubleshootPage.fixButton",
+    "reaches": [
+      {
+        "file": "lib/pages/troubleshoot_page.dart",
+        "line": 185,
+        "symbol": "_FixAction.runFix"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/troubleshoot_page.dart",
+      "line": 25,
+      "symbol": "TroubleshootPage.build"
+    }
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "7ff6b2c1",
+      "text": "ab1be74e"
+    },
+    "id": "action.troubleshoot.open_firewall",
+    "kind": "action",
+    "label": "string.troubleshootPage.firewall.openFirewall",
+    "reaches": [
+      {
+        "file": "lib/pages/troubleshoot_page.dart",
+        "line": 185,
+        "symbol": "_FixAction.runFix"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/troubleshoot_page.dart",
+      "line": 25,
+      "symbol": "TroubleshootPage.build"
+    }
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "e98dd807",
+      "text": "dfb2b68f"
+    },
+    "id": "screen.verify",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/verify_page.dart",
+      "line": 36,
+      "symbol": "VerifyPage"
+    },
+    "texts": [
+      {
+        "text": "string.verifyPage.question",
+        "when": [
+          "condition.opaque.verify_8c35eab6",
+          "condition.opaque.verify_a3240eac"
+        ]
+      }
+    ],
+    "title": "string.verifyPage.title",
+    "type": "page"
+  },
+  {
+    "element": "tab",
+    "hash": {
+      "meaning": "573eb486",
+      "text": "063736b6"
+    },
+    "id": "action.verify.icons",
+    "kind": "action",
+    "label": "string.verifyPage.icons",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.tab",
+      "file": "lib/pages/verify_page.dart",
+      "line": 60,
+      "symbol": "_VerifyPageState.build"
+    }
+  },
+  {
+    "element": "tab",
+    "hash": {
+      "meaning": "f762ce59",
+      "text": "e86cc434"
+    },
+    "id": "action.verify.verify_page_text",
+    "kind": "action",
+    "label": "string.verifyPage.text",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.tab",
+      "file": "lib/pages/verify_page.dart",
+      "line": 61,
+      "symbol": "_VerifyPageState.build"
+    }
+  }
+]

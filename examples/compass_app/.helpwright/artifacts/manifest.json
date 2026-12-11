@@ -1,0 +1,85 @@
+{
+  "app": {
+    "name": "compass_app",
+    "root": ".",
+    "version": "0.1.0"
+  },
+  "coverage": {
+    "actions_labeled": 11,
+    "confidence": {
+      "exact": 129,
+      "inferred": 24,
+      "traced": 18
+    },
+    "edges": 86,
+    "inventory": {
+      "strings": {
+        "not_explained": 191,
+        "not_ui": 20,
+        "reasons": {
+          "assert": 4,
+          "key": 10,
+          "pattern": 2,
+          "route": 4
+        },
+        "shown": 54
+      },
+      "ui": {
+        "explained": 64,
+        "linked": 64,
+        "total": 64
+      }
+    },
+    "nodes": {
+      "action": 27,
+      "condition": 51,
+      "field": 2,
+      "message": 8,
+      "route_group": 1,
+      "screen": 6,
+      "string": 28
+    },
+    "opaque_conditions": 41,
+    "opaque_ui": 0,
+    "orphan_screens": 0,
+    "packages_without_profile": [
+      "cached_network_image",
+      "flutter_svg",
+      "logging",
+      "octo_image"
+    ],
+    "unresolved_effects": 0,
+    "unresolved_strings": 0
+  },
+  "default_locale": "en",
+  "locales": [
+    "en"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "linux",
+    "macos",
+    "web",
+    "windows"
+  ],
+  "profiles": [
+    "flutter/core",
+    "flutter/gen_l10n",
+    "flutter/go_router",
+    "flutter/share_plus"
+  ],
+  "schema_version": 1,
+  "stack": {
+    "framework": "flutter",
+    "language": "dart"
+  },
+  "tool": {
+    "name": "helpwright",
+    "version": "0.1.0"
+  },
+  "toolchain": {
+    "dart": "3.11.5",
+    "flutter": "3.41.8"
+  }
+}

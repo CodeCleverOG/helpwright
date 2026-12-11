@@ -1,0 +1,181 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "7e9c51fd",
+      "text": "1ec70613"
+    },
+    "id": "screen.file_name_input",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/file_name_input_dialog.dart",
+      "line": 8,
+      "symbol": "FileNameInputDialog"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.fileNameInput.original"
+      }
+    ],
+    "title": "string.dialogs.fileNameInput.title",
+    "type": "dialog"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "985effce",
+      "text": "5288c726"
+    },
+    "id": "action.file_name_input.general_cancel",
+    "kind": "action",
+    "label": "string.general.cancel",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/file_name_input_dialog.dart",
+      "line": 100,
+      "symbol": "_FileNameInputDialogState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "_FileNameInputDialogState._errorMessage",
+        "when": [
+          "condition.opaque.file_name_input_1c8745e2",
+          "condition.opaque.file_name_input_2a006a2e",
+          "condition.opaque.file_name_input_920d0000"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_FileNameInputDialogState._errorMessage",
+        "when": [
+          "condition.opaque.file_name_input_1c8745e2",
+          "condition.opaque.file_name_input_919b5c68"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_FileNameInputDialogState._errorMessage",
+        "when": [
+          "condition.opaque.file_name_input_9ef6c9ec"
+        ]
+      },
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.file_name_input_080b5262"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "26d567f6",
+      "text": "acf72758"
+    },
+    "id": "action.file_name_input.general_confirm",
+    "kind": "action",
+    "label": "string.general.confirm",
+    "reaches": [
+      {
+        "file": "lib/widget/dialogs/file_name_input_dialog.dart",
+        "line": 31,
+        "symbol": "_FileNameInputDialogState._validate"
+      },
+      {
+        "file": "lib/widget/dialogs/file_name_input_dialog.dart",
+        "line": 55,
+        "symbol": "_FileNameInputDialogState._submit"
+      }
+    ],
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/file_name_input_dialog.dart",
+      "line": 104,
+      "symbol": "_FileNameInputDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c3c011d7",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.file_name_input.submit",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/widget/dialogs/file_name_input_dialog.dart",
+      "line": 81,
+      "symbol": "_FileNameInputDialogState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "4e3621de",
+      "text": "58970c9d"
+    },
+    "id": "message.file_name_input.invalid",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/engine:effects.change",
+      "file": "lib/widget/dialogs/file_name_input_dialog.dart",
+      "line": 41,
+      "symbol": "_FileNameInputDialogState._validate"
+    },
+    "text": "string.sanitization.invalid",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "fcdf797f",
+      "text": "1d8fc6ce"
+    },
+    "id": "message.file_name_input.message",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/engine:effects.change",
+      "file": "lib/widget/dialogs/file_name_input_dialog.dart",
+      "line": 48,
+      "symbol": "_FileNameInputDialogState._validate"
+    },
+    "text": null,
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "4e3621de",
+      "text": "3b96d8f4"
+    },
+    "id": "message.file_name_input.sanitization_empty",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/engine:effects.change",
+      "file": "lib/widget/dialogs/file_name_input_dialog.dart",
+      "line": 34,
+      "symbol": "_FileNameInputDialogState._validate"
+    },
+    "text": "string.sanitization.empty",
+    "type": "info"
+  }
+]

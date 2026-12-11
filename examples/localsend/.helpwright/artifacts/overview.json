@@ -1,0 +1,987 @@
+{
+  "app": {
+    "name": "localsend_app",
+    "root": ".",
+    "version": "1.19.0+65"
+  },
+  "counts": {
+    "edges": 647,
+    "nodes": {
+      "action": 196,
+      "condition": 448,
+      "field": 17,
+      "message": 25,
+      "permission": 16,
+      "screen": 58,
+      "string": 435
+    },
+    "screens": {
+      "dialog": 22,
+      "page": 28,
+      "sheet": 6,
+      "tab": 2
+    }
+  },
+  "default_locale": "en",
+  "entries": [
+    "screen.build",
+    "screen.home"
+  ],
+  "flows": [],
+  "gaps": {
+    "opaque_ui": 3,
+    "orphan_screen": 26,
+    "unexplained_string": 663,
+    "unreached_declaration": 1595,
+    "unreached_ui": 24,
+    "unresolved_effect": 68
+  },
+  "inventory": {
+    "strings": {
+      "not_explained": 663,
+      "not_ui": 74,
+      "reasons": {
+        "assert": 1,
+        "key": 43,
+        "log": 5,
+        "path": 3,
+        "pattern": 6,
+        "throw": 5,
+        "url": 11
+      },
+      "shown": 122
+    },
+    "ui": {
+      "explained": 388,
+      "linked": 99,
+      "total": 412
+    }
+  },
+  "locales": [
+    "ar",
+    "az",
+    "be",
+    "bg",
+    "bn",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "en",
+    "en-IN",
+    "es-ES",
+    "et",
+    "eu",
+    "fa",
+    "fi",
+    "fil-PH",
+    "fr",
+    "ga",
+    "gl",
+    "gu",
+    "he",
+    "hi",
+    "hu",
+    "hy",
+    "id",
+    "it",
+    "ja",
+    "km",
+    "ko",
+    "ky",
+    "lo",
+    "ml",
+    "mn",
+    "ms",
+    "ne",
+    "nl",
+    "pl",
+    "pt-BR",
+    "pt-PT",
+    "ro",
+    "ru",
+    "si",
+    "sk",
+    "sl",
+    "sr",
+    "sr-Cyrl",
+    "sv",
+    "ta",
+    "th",
+    "tr",
+    "uk",
+    "ur",
+    "uz",
+    "vi",
+    "zh-CN",
+    "zh-HK",
+    "zh-TW"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "linux",
+    "macos",
+    "web",
+    "windows"
+  ],
+  "roots": [
+    "screen.about",
+    "screen.address_input",
+    "screen.apk_picker",
+    "screen.changelog",
+    "screen.custom_color",
+    "screen.debug",
+    "screen.device_details",
+    "screen.discovery_debug",
+    "screen.favorites",
+    "screen.file_info",
+    "screen.http_logs",
+    "screen.language",
+    "screen.network_interfaces",
+    "screen.no_permission",
+    "screen.progress",
+    "screen.receive",
+    "screen.receive_history",
+    "screen.receive_options",
+    "screen.security_debug",
+    "screen.selected_files",
+    "screen.send",
+    "screen.send_mode_help",
+    "screen.troubleshoot",
+    "screen.verify",
+    "screen.web_share",
+    "screen.whats_new"
+  ],
+  "screens": [
+    {
+      "contains": {
+        "action": 7
+      },
+      "entry": false,
+      "id": "screen.about",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/about/about_page.dart:20",
+      "title": "About LocalSend",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 2
+      },
+      "entry": false,
+      "id": "screen.add_file_title",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/add_file_dialog.dart:20",
+      "title": "Add to selection",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 3,
+        "field": 1
+      },
+      "entry": false,
+      "id": "screen.address_input",
+      "opens": [
+        "screen.error"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/widget/dialogs/address_input_dialog.dart:35",
+      "title": "Enter address",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 4,
+        "field": 1
+      },
+      "entry": false,
+      "id": "screen.apk_picker",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/apk_picker_page.dart:16",
+      "title": "Apps (APK)",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "field": 1
+      },
+      "entry": true,
+      "id": "screen.build",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/config/init_error.dart:68",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.cannot_open_file",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/cannot_open_file_dialog.dart:7",
+      "title": null,
+      "type": "sheet"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.cannot_open_file_title",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/cannot_open_file_dialog.dart:16",
+      "title": "Cannot open file",
+      "type": "dialog"
+    },
+    {
+      "contains": {},
+      "entry": false,
+      "id": "screen.changelog",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/changelog_page.dart:9",
+      "title": "Changelog",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.custom_bottom",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/custom_bottom_sheet.dart:4",
+      "title": null,
+      "type": "sheet"
+    },
+    {
+      "contains": {
+        "action": 11,
+        "field": 1,
+        "message": 1
+      },
+      "entry": false,
+      "id": "screen.custom_color",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/widget/dialogs/custom_color_dialog.dart:10",
+      "title": "Custom",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 12,
+        "message": 7
+      },
+      "entry": false,
+      "id": "screen.debug",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/debug/debug_page.dart:16",
+      "title": "Debugging",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 4,
+        "message": 2
+      },
+      "entry": false,
+      "id": "screen.device_details",
+      "opens": [
+        "screen.favorite_delete",
+        "screen.favorite_edit",
+        "screen.http_channels"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/device_details_page.dart:23",
+      "title": "Device Details",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1,
+        "field": 1
+      },
+      "entry": false,
+      "id": "screen.device_model",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/text_field_tv.dart:43",
+      "title": "Device model",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 4,
+        "message": 3
+      },
+      "entry": false,
+      "id": "screen.discovery_debug",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/debug/discovery_debug_page.dart:13",
+      "title": "Discovery Debugging",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1,
+        "field": 1
+      },
+      "entry": false,
+      "id": "screen.discovery_timeout",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/text_field_tv.dart:43",
+      "title": "Discovery Timeout",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.encryption_disabled_notice",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/encryption_disabled_notice.dart:7",
+      "title": null,
+      "type": "sheet"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.encryption_disabled_notice_title",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/encryption_disabled_notice.dart:14",
+      "title": "Encryption disabled",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.error",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/error_dialog.dart:5",
+      "title": "Error",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 2
+      },
+      "entry": false,
+      "id": "screen.favorite_delete",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/favorite_delete_dialog.dart:6",
+      "title": "Delete from favorites",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 4,
+        "field": 3
+      },
+      "entry": false,
+      "id": "screen.favorite_edit",
+      "opens": [
+        "screen.error",
+        "screen.favorite_delete"
+      ],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/favorite_edit_dialog.dart:18",
+      "title": "Settings",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 5
+      },
+      "entry": false,
+      "id": "screen.favorites",
+      "opens": [
+        "screen.error",
+        "screen.favorite_edit"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/widget/dialogs/favorite_dialog.dart:17",
+      "title": "Favorites",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.file_info",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/widget/dialogs/file_info_dialog.dart:7",
+      "title": "File information",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 2,
+        "field": 1,
+        "message": 3
+      },
+      "entry": false,
+      "id": "screen.file_name_input",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/file_name_input_dialog.dart:8",
+      "title": "Enter file name",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 2
+      },
+      "entry": false,
+      "id": "screen.history_clear",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/history_clear_dialog.dart:5",
+      "title": "Clear history",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 44,
+        "field": 1
+      },
+      "entry": true,
+      "id": "screen.home",
+      "opens": [
+        "screen.add_file_title",
+        "screen.custom_bottom",
+        "screen.device_model",
+        "screen.discovery_timeout",
+        "screen.encryption_disabled_notice",
+        "screen.encryption_disabled_notice_title",
+        "screen.multicast_group",
+        "screen.network_alias",
+        "screen.network_port",
+        "screen.open_file",
+        "screen.pin",
+        "screen.quick_save_from_favorites_notice",
+        "screen.quick_save_from_favorites_notice_title",
+        "screen.quick_save_notice",
+        "screen.quick_save_notice_title"
+      ],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/pages/home_page.dart:39",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {},
+      "entry": false,
+      "id": "screen.http_channels",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/pages/device_details_page.dart:267",
+      "title": null,
+      "type": "sheet"
+    },
+    {
+      "contains": {
+        "action": 3,
+        "message": 3
+      },
+      "entry": false,
+      "id": "screen.http_logs",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/debug/http_logs_page.dart:12",
+      "title": "HTTP Logs",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.language",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/language_page.dart:8",
+      "title": "Language",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 2,
+        "field": 1
+      },
+      "entry": false,
+      "id": "screen.message_input",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/message_input_dialog.dart:5",
+      "title": "Type message",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 1,
+        "field": 1
+      },
+      "entry": false,
+      "id": "screen.multicast_group",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/text_field_tv.dart:43",
+      "title": "Multicast address",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 4,
+        "field": 1
+      },
+      "entry": false,
+      "id": "screen.network_alias",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/text_field_with_actions.dart:47",
+      "title": "Device name",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 3
+      },
+      "entry": false,
+      "id": "screen.network_interfaces",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/settings/network_interfaces_page.dart:14",
+      "title": "Network Interfaces",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1,
+        "field": 1
+      },
+      "entry": false,
+      "id": "screen.network_port",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/text_field_tv.dart:43",
+      "title": "Port",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.no_permission",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/widget/dialogs/no_permission_dialog.dart:5",
+      "title": "No permission",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.not_available_on_platform",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/not_available_on_platform_dialog.dart:6",
+      "title": "Not available",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 3
+      },
+      "entry": false,
+      "id": "screen.open_file",
+      "opens": [
+        "screen.cannot_open_file",
+        "screen.cannot_open_file_title"
+      ],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/open_file_dialog.dart:14",
+      "title": "Open file",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 2,
+        "field": 1
+      },
+      "entry": false,
+      "id": "screen.pin",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/pin_dialog.dart:7",
+      "title": "Enter PIN",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 5
+      },
+      "entry": false,
+      "id": "screen.progress",
+      "opens": [
+        "screen.cannot_open_file",
+        "screen.cannot_open_file_title",
+        "screen.error"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/progress_page.dart:38",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.qr",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/qr_dialog.dart:10",
+      "title": "QR Code",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 4,
+        "field": 1
+      },
+      "entry": false,
+      "id": "screen.quick_actions",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/quick_actions_dialog.dart:26",
+      "title": "Quick Actions",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.quick_save_from_favorites_notice",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/quick_save_from_favorites_notice.dart:7",
+      "title": null,
+      "type": "sheet"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.quick_save_from_favorites_notice_title",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/quick_save_from_favorites_notice.dart:14",
+      "title": "Quick Save for \"Favorites\"",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.quick_save_notice",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/quick_save_notice.dart:7",
+      "title": null,
+      "type": "sheet"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.quick_save_notice_title",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/quick_save_notice.dart:14",
+      "title": "Quick Save",
+      "type": "dialog"
+    },
+    {
+      "contains": {
+        "action": 9,
+        "message": 1
+      },
+      "entry": false,
+      "id": "screen.receive",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/receive_page.dart:54",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 3
+      },
+      "entry": false,
+      "id": "screen.receive_history",
+      "opens": [
+        "screen.cannot_open_file",
+        "screen.cannot_open_file_title",
+        "screen.history_clear"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/receive_history_page.dart:45",
+      "title": "History",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 5
+      },
+      "entry": false,
+      "id": "screen.receive_options",
+      "opens": [
+        "screen.file_name_input",
+        "screen.quick_actions"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/receive_options_page.dart:17",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 2,
+        "message": 4
+      },
+      "entry": false,
+      "id": "screen.security_debug",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/debug/security_debug_page.dart:7",
+      "title": "Security Debugging",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 4
+      },
+      "entry": false,
+      "id": "screen.selected_files",
+      "opens": [
+        "screen.cannot_open_file",
+        "screen.cannot_open_file_title",
+        "screen.message_input"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/selected_files_page.dart:17",
+      "title": "Selection",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 4
+      },
+      "entry": false,
+      "id": "screen.send",
+      "opens": [
+        "screen.error"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/send_page.dart:25",
+      "title": null,
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.send_mode_help",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/widget/dialogs/send_mode_help_dialog.dart:5",
+      "title": "Send modes",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 3
+      },
+      "entry": false,
+      "id": "screen.troubleshoot",
+      "opens": [
+        "screen.not_available_on_platform"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/troubleshoot_page.dart:15",
+      "title": "Troubleshoot",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 2
+      },
+      "entry": false,
+      "id": "screen.verify",
+      "opens": [
+        "screen.verify_icons",
+        "screen.verify_verify_page_text"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/verify_page.dart:36",
+      "title": "Verify",
+      "type": "page"
+    },
+    {
+      "contains": {},
+      "entry": false,
+      "id": "screen.verify_icons",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/pages/verify_page.dart:100",
+      "title": null,
+      "type": "tab"
+    },
+    {
+      "contains": {},
+      "entry": false,
+      "id": "screen.verify_verify_page_text",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/pages/verify_page.dart:115",
+      "title": null,
+      "type": "tab"
+    },
+    {
+      "contains": {
+        "action": 8,
+        "message": 1
+      },
+      "entry": false,
+      "id": "screen.web_share",
+      "opens": [
+        "screen.open_file",
+        "screen.pin",
+        "screen.qr",
+        "screen.zoom"
+      ],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/web_share_page.dart:30",
+      "title": "Share via link",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 3
+      },
+      "entry": false,
+      "id": "screen.whats_new",
+      "opens": [],
+      "orphan": true,
+      "routes": [],
+      "source": "lib/pages/whats_new_page.dart:7",
+      "title": "What's new in {version}",
+      "type": "page"
+    },
+    {
+      "contains": {
+        "action": 1
+      },
+      "entry": false,
+      "id": "screen.zoom",
+      "opens": [],
+      "orphan": false,
+      "routes": [],
+      "source": "lib/widget/dialogs/zoom_dialog.dart:9",
+      "title": "URL",
+      "type": "dialog"
+    }
+  ],
+  "sections": []
+}

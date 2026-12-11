@@ -1,0 +1,64 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "4fcf8930",
+      "text": "4b6b0dae"
+    },
+    "id": "screen.send_mode_help",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/send_mode_help_dialog.dart",
+      "line": 5,
+      "symbol": "SendModeHelpDialog"
+    },
+    "texts": [
+      {
+        "text": "string.sendTab.sendModes.single"
+      },
+      {
+        "text": "string.dialogs.sendModeHelp.single"
+      },
+      {
+        "text": "string.sendTab.sendModes.multiple"
+      },
+      {
+        "text": "string.dialogs.sendModeHelp.multiple"
+      },
+      {
+        "text": "string.sendTab.sendModes.link"
+      },
+      {
+        "text": "string.dialogs.sendModeHelp.link"
+      }
+    ],
+    "title": "string.dialogs.sendModeHelp.title",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "114a4e91",
+      "text": "5e10c412"
+    },
+    "id": "action.send_mode_help.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/send_mode_help_dialog.dart",
+      "line": 33,
+      "symbol": "SendModeHelpDialog.build"
+    }
+  }
+]

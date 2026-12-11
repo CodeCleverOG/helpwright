@@ -8,6 +8,8 @@ analyzers/
 schemas/*/*.json
 # Fixture apps: their files are referenced by line number from the golden artifacts
 fixtures/
+# Examples: Helpwright's own output for two apps, kept exactly as it wrote it
+examples/
 # The website has its own toolchain (website/package.json)
 website/
 

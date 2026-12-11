@@ -1,0 +1,171 @@
+{
+  "app": {
+    "name": "localsend_app",
+    "root": ".",
+    "version": "1.19.0+65"
+  },
+  "coverage": {
+    "actions_labeled": 103,
+    "confidence": {
+      "exact": 1465,
+      "inferred": 139,
+      "traced": 0
+    },
+    "edges": 647,
+    "inventory": {
+      "strings": {
+        "not_explained": 663,
+        "not_ui": 74,
+        "reasons": {
+          "assert": 1,
+          "key": 43,
+          "log": 5,
+          "path": 3,
+          "pattern": 6,
+          "throw": 5,
+          "url": 11
+        },
+        "shown": 122
+      },
+      "ui": {
+        "explained": 388,
+        "linked": 99,
+        "total": 412
+      }
+    },
+    "nodes": {
+      "action": 196,
+      "condition": 448,
+      "field": 17,
+      "message": 25,
+      "permission": 16,
+      "screen": 58,
+      "string": 435
+    },
+    "opaque_conditions": 446,
+    "opaque_ui": 3,
+    "orphan_screens": 26,
+    "packages_without_profile": [
+      "collection",
+      "desktop_drop",
+      "file_selector",
+      "file_selector_platform_interface",
+      "flex_color_picker",
+      "flutter_foreground_task",
+      "local_hero",
+      "localsend_isolates",
+      "logging",
+      "nanoid2",
+      "open_file",
+      "open_file_platform_interface",
+      "path",
+      "path_provider",
+      "path_provider_platform_interface",
+      "photo_manager_image_provider",
+      "refena",
+      "refena_flutter",
+      "routerino",
+      "shared_preferences",
+      "shared_preferences_platform_interface",
+      "slang_flutter",
+      "uuid",
+      "wakelock_plus",
+      "wakelock_plus_platform_interface",
+      "window_manager"
+    ],
+    "unresolved_effects": 68,
+    "unresolved_strings": 0
+  },
+  "default_locale": "en",
+  "locales": [
+    "ar",
+    "az",
+    "be",
+    "bg",
+    "bn",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "en",
+    "en-IN",
+    "es-ES",
+    "et",
+    "eu",
+    "fa",
+    "fi",
+    "fil-PH",
+    "fr",
+    "ga",
+    "gl",
+    "gu",
+    "he",
+    "hi",
+    "hu",
+    "hy",
+    "id",
+    "it",
+    "ja",
+    "km",
+    "ko",
+    "ky",
+    "lo",
+    "ml",
+    "mn",
+    "ms",
+    "ne",
+    "nl",
+    "pl",
+    "pt-BR",
+    "pt-PT",
+    "ro",
+    "ru",
+    "si",
+    "sk",
+    "sl",
+    "sr",
+    "sr-Cyrl",
+    "sv",
+    "ta",
+    "th",
+    "tr",
+    "uk",
+    "ur",
+    "uz",
+    "vi",
+    "zh-CN",
+    "zh-HK",
+    "zh-TW"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "linux",
+    "macos",
+    "web",
+    "windows"
+  ],
+  "profiles": [
+    "flutter/core",
+    "flutter/file_picker",
+    "flutter/gen_l10n",
+    "flutter/image_picker",
+    "flutter/permission_handler",
+    "flutter/slang",
+    "flutter/url_launcher"
+  ],
+  "schema_version": 1,
+  "stack": {
+    "framework": "flutter",
+    "language": "dart"
+  },
+  "tool": {
+    "name": "helpwright",
+    "version": "0.1.0"
+  },
+  "toolchain": {
+    "dart": "3.11.5",
+    "flutter": "3.41.8"
+  }
+}

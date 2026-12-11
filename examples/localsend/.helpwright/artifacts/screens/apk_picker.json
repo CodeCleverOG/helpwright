@@ -1,0 +1,243 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "33b81c1d",
+      "text": "2b5bcc95"
+    },
+    "id": "screen.apk_picker",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/apk_picker_page.dart",
+      "line": 16,
+      "symbol": "ApkPickerPage"
+    },
+    "texts": [
+      {
+        "text": "string.apkPickerPage.excludeSystemApps"
+      },
+      {
+        "text": "string.apkPickerPage.excludeAppsWithoutLaunchIntent"
+      },
+      {
+        "text": "string.lit.add_length_value",
+        "when": [
+          "condition.opaque.apk_picker_928d2a5b"
+        ]
+      },
+      {
+        "text": "string.apkPickerPage.apps",
+        "when": [
+          "condition.opaque.apk_picker_1b135eac",
+          "condition.opaque.apk_picker_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.select_multiple_apps",
+        "when": [
+          "condition.opaque.apk_picker_1b135eac",
+          "condition.opaque.apk_picker_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.value_value-854c76e7",
+        "when": [
+          "condition.opaque.apk_picker_1b135eac",
+          "condition.opaque.apk_picker_a3240eac"
+        ]
+      },
+      {
+        "text": "string.lit.error_e_st",
+        "when": [
+          "condition.opaque.apk_picker_1b135eac",
+          "condition.opaque.apk_picker_a3240eac"
+        ]
+      }
+    ],
+    "title": "string.apkPickerPage.title",
+    "type": "page"
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "_ApkPickerPageState._selectedApps",
+        "when": [
+          "condition.opaque.apk_picker_7a57fb28",
+          "condition.opaque.apk_picker_9cd622b1"
+        ]
+      },
+      {
+        "kind": "change",
+        "target": "_ApkPickerPageState._selectedApps",
+        "when": [
+          "condition.opaque.apk_picker_9b386e0f",
+          "condition.opaque.apk_picker_9cd622b1"
+        ]
+      },
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.apk_picker_fc79decd"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "a32553e9",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.apk_picker.button",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/pages/apk_picker_page.dart",
+        "line": 27,
+        "symbol": "_ApkPickerPageState._pickApp"
+      },
+      {
+        "file": "lib/pages/apk_picker_page.dart",
+        "line": 68,
+        "symbol": "_ApkPickerPageState._appSelection"
+      },
+      {
+        "file": "lib/util/native/cross_file_converters.dart",
+        "line": 94,
+        "symbol": "CrossFileConverters.convertApplication"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/apk_picker_page.dart",
+      "line": 127,
+      "symbol": "_ApkPickerPageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "icon_button",
+    "hash": {
+      "meaning": "f316e02d",
+      "text": "1d8fc6ce"
+    },
+    "icon": "clear",
+    "id": "action.apk_picker.clear",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "lib/pages/apk_picker_page.dart",
+      "line": 127,
+      "symbol": "_ApkPickerPageState.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/apk_picker_page.dart",
+        "line": 157,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "flutter#TextEditingController.clear"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "fab",
+    "hash": {
+      "meaning": "f6b50a1f",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.apk_picker.pick_apps",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/pages/apk_picker_page.dart",
+        "line": 42,
+        "symbol": "_ApkPickerPageState._pickApps"
+      },
+      {
+        "file": "lib/util/native/cross_file_converters.dart",
+        "line": 94,
+        "symbol": "CrossFileConverters.convertApplication"
+      }
+    ],
+    "slot": "floatingActionButton",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.fab",
+      "file": "lib/pages/apk_picker_page.dart",
+      "line": 117,
+      "symbol": "_ApkPickerPageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "change",
+        "target": "ApkProviderParam.selectMultipleApps"
+      }
+    ],
+    "element": "toggle",
+    "hash": {
+      "meaning": "08bd81a2",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.apk_picker.toggle",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.toggle",
+      "file": "lib/pages/apk_picker_page.dart",
+      "line": 127,
+      "symbol": "_ApkPickerPageState.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "hash": {
+      "meaning": "cbcc31b7",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.apk_picker.field",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/pages/apk_picker_page.dart",
+      "line": 127,
+      "symbol": "_ApkPickerPageState.build"
+    }
+  }
+]

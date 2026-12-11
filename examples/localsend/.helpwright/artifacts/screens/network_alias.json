@@ -1,0 +1,162 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "d165510a",
+      "text": "12b4f524"
+    },
+    "id": "screen.network_alias",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/text_field_with_actions.dart",
+      "line": 47,
+      "symbol": "_TextFieldWithActionsState.build"
+    },
+    "title": "string.settingsTab.network.alias",
+    "type": "dialog"
+  },
+  {
+    "element": "icon_button",
+    "hash": {
+      "meaning": "b9c3b744",
+      "text": "1d8fc6ce"
+    },
+    "icon": "casino",
+    "id": "action.network_alias.casino",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/gen/strings_en.g.dart",
+        "line": 749,
+        "symbol": "Translations$aliasGenerator$en.combination"
+      },
+      {
+        "file": "lib/util/alias_generator.dart",
+        "line": 5,
+        "symbol": "generateRandomAlias"
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 388,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/util/alias_generator.dart",
+        "line": 6,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:math#Random"
+      }
+    ]
+  },
+  {
+    "element": "icon_button",
+    "hash": {
+      "meaning": "43895716",
+      "text": "1d8fc6ce"
+    },
+    "icon": "desktop_windows_rounded",
+    "id": "action.network_alias.desktop_windows_rounded",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/native/device_info_helper.dart",
+        "line": 71,
+        "symbol": "getDeviceName"
+      }
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "lib/pages/tabs/settings_tab.dart",
+      "line": 399,
+      "symbol": "SettingsTab.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/util/native/device_info_helper.dart",
+        "line": 75,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#String.trim"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "af791957",
+      "text": "5288c726"
+    },
+    "id": "action.network_alias.general_cancel",
+    "kind": "action",
+    "label": "string.general.cancel",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/text_field_with_actions.dart",
+      "line": 72,
+      "symbol": "_TextFieldWithActionsState.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "close",
+        "when": [
+          "condition.opaque.network_alias_7b872d10"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "cab853ec",
+      "text": "acf72758"
+    },
+    "id": "action.network_alias.general_confirm",
+    "kind": "action",
+    "label": "string.general.confirm",
+    "slot": "actions.builder",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/text_field_with_actions.dart",
+      "line": 78,
+      "symbol": "_TextFieldWithActionsState.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "00c11c48",
+      "text": "1d8fc6ce"
+    },
+    "id": "field.network_alias.field",
+    "input_type": "text",
+    "kind": "field",
+    "label": null,
+    "required": false,
+    "secure": false,
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.field",
+      "file": "lib/widget/dialogs/text_field_with_actions.dart",
+      "line": 58,
+      "symbol": "_TextFieldWithActionsState.build"
+    }
+  }
+]

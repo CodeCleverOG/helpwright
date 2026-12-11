@@ -1,0 +1,11 @@
+# helpwright configuration. Commit this file.
+extends: flutter
+
+# Language of the UI text written directly in code (apps without localization files).
+default_locale: en
+
+exclude:
+  # Globs relative to the app root: never analyzed (e.g. "lib/generated/**").
+  paths: []
+  # Screens never documented: file globs or class names (e.g. "lib/debug/**", "DevMenuScreen").
+  screens: []

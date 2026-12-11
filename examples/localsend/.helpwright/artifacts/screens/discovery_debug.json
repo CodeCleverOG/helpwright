@@ -1,0 +1,194 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "37e6ed13",
+      "text": "ea70b968"
+    },
+    "id": "screen.discovery_debug",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 13,
+      "symbol": "DiscoveryDebugPage"
+    },
+    "title": "string.lit.discovery_debugging",
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "5fbcea7d",
+      "text": "a51e0ac2"
+    },
+    "id": "action.discovery_debug.announce",
+    "kind": "action",
+    "label": "string.lit.announce",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 48,
+      "symbol": "DiscoveryDebugPage.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/debug/discovery_debug_page.dart",
+        "line": 54,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Type.toString"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.discovery_debug_25b6c8d8"
+        ]
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "affe517f",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.discovery_debug.button",
+    "kind": "action",
+    "label": null,
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 48,
+      "symbol": "DiscoveryDebugPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "5e3752c6",
+      "text": "05cb6510"
+    },
+    "id": "action.discovery_debug.clear",
+    "kind": "action",
+    "label": "string.lit.clear",
+    "reaches": [
+      {
+        "file": "lib/provider/logging/discovery_logs_provider.dart",
+        "line": 28,
+        "symbol": "DiscoveryLogger.clear"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 48,
+      "symbol": "DiscoveryDebugPage.build"
+    }
+  },
+  {
+    "effects": [
+      {
+        "kind": "copy",
+        "when": [
+          "condition.opaque.discovery_debug_f7f4f08c"
+        ]
+      }
+    ],
+    "element": "icon_button",
+    "hash": {
+      "meaning": "29a0472f",
+      "text": "09cd2ed4"
+    },
+    "icon": "copy",
+    "id": "action.discovery_debug.copy_all_logs",
+    "kind": "action",
+    "label": "string.lit.copy_all_logs",
+    "reaches": [
+      {
+        "file": "lib/util/ui/snackbar.dart",
+        "line": 4,
+        "symbol": "SnackbarExt.showSnackBar"
+      }
+    ],
+    "slot": "appBar.actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.icon_button",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 24,
+      "symbol": "DiscoveryDebugPage.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "c602a2f1",
+      "text": "47fe0560"
+    },
+    "id": "message.discovery_debug.copied_discovery_logs_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 37,
+      "symbol": "DiscoveryDebugPage.build"
+    },
+    "text": "string.lit.copied_discovery_logs_to_clipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "c602a2f1",
+      "text": "49a7e30a"
+    },
+    "id": "message.discovery_debug.copied_log_log_to_clipboard",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/widget/copyable_text.dart",
+      "line": 24,
+      "symbol": "CopyableText.build"
+    },
+    "text": "string.lit.copied_log_to_clipboard",
+    "type": "info"
+  },
+  {
+    "hash": {
+      "meaning": "1561eaff",
+      "text": "6db6c15f"
+    },
+    "id": "message.discovery_debug.failed_to_copy_logs_e",
+    "kind": "message",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:effects.message",
+      "file": "lib/pages/debug/discovery_debug_page.dart",
+      "line": 41,
+      "symbol": "DiscoveryDebugPage.build"
+    },
+    "text": "string.lit.failed_to_copy_logs_e",
+    "type": "error"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "5889cac5",
+      "text": "62e224af"
+    },
+    "id": "screen.not_available_on_platform",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/not_available_on_platform_dialog.dart",
+      "line": 6,
+      "symbol": "NotAvailableOnPlatformDialog"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.notAvailableOnPlatform.content"
+      },
+      {
+        "text": "string.lit.humanname"
+      }
+    ],
+    "title": "string.dialogs.notAvailableOnPlatform.title",
+    "type": "dialog"
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "1b472f45",
+      "text": "5e10c412"
+    },
+    "id": "action.not_available_on_platform.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/not_available_on_platform_dialog.dart",
+      "line": 27,
+      "symbol": "NotAvailableOnPlatformDialog.build"
+    }
+  }
+]

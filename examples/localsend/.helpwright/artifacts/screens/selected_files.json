@@ -1,0 +1,165 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "0ff18bce",
+      "text": "e32fc764"
+    },
+    "id": "screen.selected_files",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/pages/selected_files_page.dart",
+      "line": 17,
+      "symbol": "SelectedFilesPage"
+    },
+    "texts": [
+      {
+        "text": "string.sendTab.selection.files",
+        "when": [
+          "condition.opaque.selected_files_1b135eac",
+          "condition.opaque.selected_files_a3240eac"
+        ]
+      },
+      {
+        "text": "string.sendTab.selection.size",
+        "when": [
+          "condition.opaque.selected_files_1b135eac",
+          "condition.opaque.selected_files_a3240eac"
+        ]
+      }
+    ],
+    "title": "string.sendTab.selection.title",
+    "type": "page"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "5d18a690",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.selected_files.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/selected_files_page.dart",
+      "line": 29,
+      "symbol": "SelectedFilesPage.build"
+    },
+    "unresolved": [
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "4901e7f1",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.selected_files.button_2",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/selected_files_page.dart",
+      "line": 29,
+      "symbol": "SelectedFilesPage.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/selected_files_page.dart",
+        "line": 126,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Type.toString"
+      },
+      {
+        "part": "label",
+        "reason": "not_found"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "41c374a3",
+      "text": "5e5f5d69"
+    },
+    "id": "action.selected_files.delete_all",
+    "kind": "action",
+    "label": "string.selectedFilesPage.deleteAll",
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/selected_files_page.dart",
+      "line": 29,
+      "symbol": "SelectedFilesPage.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/pages/selected_files_page.dart",
+        "line": 52,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Type.toString"
+      }
+    ]
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "5400a0a0",
+      "text": "ee5a044d"
+    },
+    "id": "action.selected_files.open_file",
+    "kind": "action",
+    "label": "string.lit.value-8863c9dc",
+    "reaches": [
+      {
+        "file": "lib/gen/strings_en.g.dart",
+        "line": 1539,
+        "symbol": "Translations$dialogs$cannotOpenFile$en.content"
+      },
+      {
+        "file": "lib/util/native/channel/android_channel.dart",
+        "line": 67,
+        "symbol": "openContentUri"
+      },
+      {
+        "file": "lib/util/native/open_file.dart",
+        "line": 10,
+        "symbol": "openFile"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 16,
+        "symbol": "checkPlatform"
+      },
+      {
+        "file": "lib/util/native/platform_check.dart",
+        "line": 28,
+        "symbol": "checkPlatformIsDesktop"
+      },
+      {
+        "file": "lib/widget/dialogs/cannot_open_file_dialog.dart",
+        "line": 12,
+        "symbol": "CannotOpenFileDialog.open"
+      }
+    ],
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/pages/selected_files_page.dart",
+      "line": 29,
+      "symbol": "SelectedFilesPage.build"
+    }
+  }
+]

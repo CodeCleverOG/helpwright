@@ -1,0 +1,455 @@
+[
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "8d0206fe"
+    },
+    "id": "string.lit.activities",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 14,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "b006edab"
+    },
+    "id": "string.lit.add_dates",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 15,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "e0dfd885"
+    },
+    "id": "string.lit.book_new_trip",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 17,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "554c5e52"
+    },
+    "id": "string.lit.booking_deleted",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 16,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "25cb6862"
+    },
+    "id": "string.lit.close",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 18,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "d451ce84"
+    },
+    "id": "string.lit.confirm",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 19,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "157164e8"
+    },
+    "id": "string.lit.continent_value_guests_guests",
+    "key": null,
+    "kind": "string",
+    "params": [
+      "continent",
+      "guests",
+      "value"
+    ],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/ui/search_bar.dart",
+      "line": 77,
+      "symbol": "_QueryText.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "eef42939"
+    },
+    "id": "string.lit.daytime",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 20,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "cebed906"
+    },
+    "id": "string.lit.error_while_deleting_booking",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 21,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "894acec2"
+    },
+    "id": "string.lit.error_while_loading_activities",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 22,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "f3b8323a"
+    },
+    "id": "string.lit.error_while_loading_booking",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 23,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "ea00a090"
+    },
+    "id": "string.lit.error_while_loading_continents",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 24,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "2ba9c93b"
+    },
+    "id": "string.lit.error_while_loading_destinations",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 25,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "e65dd8ed"
+    },
+    "id": "string.lit.error_while_loading_home",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 26,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "025b46f9"
+    },
+    "id": "string.lit.error_while_saving_activities",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 29,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "e74dac46"
+    },
+    "id": "string.lit.error_while_saving_itinerary",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 30,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "8074d197"
+    },
+    "id": "string.lit.error_while_sharing_booking",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 31,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "5b0443b2"
+    },
+    "id": "string.lit.error_while_trying_to_login",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 27,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "3d6dfe55"
+    },
+    "id": "string.lit.error_while_trying_to_logout",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 28,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "c4c7d7fc"
+    },
+    "id": "string.lit.evening",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 32,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "cc662651"
+    },
+    "id": "string.lit.login",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 33,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "5d34810e"
+    },
+    "id": "string.lit.search",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 35,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "65f5b029"
+    },
+    "id": "string.lit.search_destination",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 36,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "e1d70734"
+    },
+    "id": "string.lit.share_trip",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 38,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "f3948f90"
+    },
+    "id": "string.lit.try_again",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 39,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "70130ba5"
+    },
+    "id": "string.lit.when",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 41,
+      "symbol": "AppLocalization._strings"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "076d88bb"
+    },
+    "id": "string.lit.who",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/search_form/widgets/search_form_guests.dart",
+      "line": 44,
+      "symbol": "SearchFormGuests.build"
+    }
+  },
+  {
+    "hash": {
+      "meaning": "7ea0d5c0",
+      "text": "01f255de"
+    },
+    "id": "string.lit.your_chosen_activities",
+    "key": null,
+    "kind": "string",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/text:literal",
+      "file": "lib/ui/core/localization/applocalization.dart",
+      "line": 40,
+      "symbol": "AppLocalization._strings"
+    }
+  }
+]

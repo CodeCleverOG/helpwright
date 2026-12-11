@@ -1,0 +1,79 @@
+[
+  {
+    "entry": false,
+    "hash": {
+      "meaning": "7e9c51fd",
+      "text": "c71522bc"
+    },
+    "id": "screen.add_file_title",
+    "kind": "screen",
+    "routes": [],
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/screens",
+      "file": "lib/widget/dialogs/add_file_dialog.dart",
+      "line": 20,
+      "symbol": "AddFileDialog.open"
+    },
+    "texts": [
+      {
+        "text": "string.dialogs.addFile.content"
+      }
+    ],
+    "title": "string.dialogs.addFile.title",
+    "type": "dialog"
+  },
+  {
+    "element": "button",
+    "hash": {
+      "meaning": "4970c8e7",
+      "text": "1d8fc6ce"
+    },
+    "id": "action.add_file_title.button",
+    "kind": "action",
+    "label": null,
+    "source": {
+      "confidence": "inferred",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/add_file_dialog.dart",
+      "line": 62,
+      "symbol": "AddFileDialog.build"
+    },
+    "unresolved": [
+      {
+        "file": "lib/widget/dialogs/add_file_dialog.dart",
+        "line": 68,
+        "part": "effect",
+        "reason": "not_found",
+        "symbol": "dart:core#Type.toString"
+      },
+      {
+        "part": "label",
+        "reason": "runtime_value"
+      }
+    ]
+  },
+  {
+    "effects": [
+      {
+        "kind": "close"
+      }
+    ],
+    "element": "button",
+    "hash": {
+      "meaning": "ead674d0",
+      "text": "5e10c412"
+    },
+    "id": "action.add_file_title.general_close",
+    "kind": "action",
+    "label": "string.general.close",
+    "slot": "actions",
+    "source": {
+      "confidence": "exact",
+      "extractor": "dart/flutter/core:roles.button",
+      "file": "lib/widget/dialogs/add_file_dialog.dart",
+      "line": 35,
+      "symbol": "AddFileDialog.open"
+    }
+  }
+]
