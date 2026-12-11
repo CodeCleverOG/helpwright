@@ -48,8 +48,6 @@ When the code changes, Helpwright finds the pages and FAQs the change touched, a
 That's the whole interface. Type it in your agent, and Helpwright does what your app needs next.
 
 > **Tested on 19 real Flutter apps.** 98% of the facts we checked by hand were right, and every user-visible change was caught in update tests. [See the results →](#test-results)
->
-> **See real output.** The full knowledge base, FAQs and exports Helpwright made for two open-source apps, Compass and LocalSend, are in [examples/](examples/).
 
 <br>
 
@@ -331,6 +329,8 @@ We tested Helpwright on **19 real Flutter apps** (15 open source), from a handfu
 |  | Full run (scan, knowledge base, FAQs) | 10 to 30 minutes |
 
 <sub>Prepared questions were written from each app's code before the run. "Wrong" means the code says otherwise; a few more answers were true but too broad. Numbers from tests run in November–December 2026; re-measured for each release.</sub>
+
+**See real output.** The full knowledge base, FAQs and exports Helpwright made for two open-source apps, Compass and LocalSend, are in [examples/](examples/).
 
 <br>
 
