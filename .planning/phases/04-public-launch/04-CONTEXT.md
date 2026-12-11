@@ -77,4 +77,6 @@ These replace the matching parts of D-08, D-11 and D-13 above.
 - **D-18:** The diagram's update line says "only what it touched is rewritten" (`helpwright diff` finds it; the agent rewrites). The knowledge base line says "every fact cited and checked".
 - **D-19:** "Who it's for" stays as it is: the README's existing one is not renamed and the website's section is not added to the README (replaces D-11).
 - **D-20:** The social preview image drops "Beta" from its label line; there is no "Beta results" text in it.
+- **D-21:** No website banner for now (the maintainer): criterion 6 is met by dropping "beta" everywhere; no new banner component.
+- **D-22:** The maintainer turns on GitHub Pages (Source: GitHub Actions) before the Phase 4 pull request merges.
 </decisions_after_research>
