@@ -21,13 +21,13 @@
     {
       "number": "4",
       "name": "Public launch",
-      "status": "pending"
+      "status": "complete"
     }
   ],
   "next": {
-    "command": "/gsd-progress --next",
-    "label": "Advance to the next step (plan phase 4)",
-    "reason": "Phase 4 of 4 — needs a plan"
+    "command": "/gsd-new-milestone",
+    "label": "Start a new milestone",
+    "reason": "All phases complete — start a new milestone"
   },
-  "updated_at": "2026-12-11T10:15:29.780Z"
+  "updated_at": "2026-12-11T15:56:16.876Z"
 }
