@@ -1,0 +1,3061 @@
+{
+  "files": [
+    "lib/main.dart",
+    "lib/pages.dart",
+    "lib/prefs.dart"
+  ],
+  "declarations": {
+    "lib/main.dart": [
+      {
+        "decl": "package:nav_nested/main.dart#main",
+        "symbol": "nav_nested#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#NotesApp",
+        "symbol": "nav_nested#NotesApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 14
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#NotesApp.build",
+        "symbol": "nav_nested#NotesApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 18
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#StartNavigator",
+        "symbol": "nav_nested#StartNavigator",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "introSeen",
+            "field": "nav_nested#StartNavigator.introSeen"
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 49
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#StartNavigator.introSeen",
+        "symbol": "nav_nested#StartNavigator.introSeen",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 52
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#StartNavigator.build",
+        "symbol": "nav_nested#StartNavigator.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 55
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#BackGuard",
+        "symbol": "nav_nested#BackGuard",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "child",
+            "field": "nav_nested#BackGuard.child"
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 67
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#BackGuard.child",
+        "symbol": "nav_nested#BackGuard.child",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 70
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#BackGuard.build",
+        "symbol": "nav_nested#BackGuard.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 73
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#StatusStrip",
+        "symbol": "nav_nested#StatusStrip",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 79
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#StatusStrip.build",
+        "symbol": "nav_nested#StatusStrip.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 83
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#SidePanel",
+        "symbol": "nav_nested#SidePanel",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 92
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#SidePanel.build",
+        "symbol": "nav_nested#SidePanel.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 96
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#Routes",
+        "symbol": "nav_nested#Routes",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 101
+        }
+      },
+      {
+        "decl": "package:nav_nested/main.dart#Routes.fade",
+        "symbol": "nav_nested#Routes.fade",
+        "kind": "method",
+        "supertypes": [],
+        "params": [
+          {
+            "name": "page",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 102
+        }
+      }
+    ],
+    "lib/pages.dart": [
+      {
+        "decl": "package:nav_nested/pages.dart#IntroPage",
+        "symbol": "nav_nested#IntroPage",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/pages.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:nav_nested/pages.dart#IntroPage.build",
+        "symbol": "nav_nested#IntroPage.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:nav_nested/pages.dart#NotesPage",
+        "symbol": "nav_nested#NotesPage",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/pages.dart",
+          "line": 24
+        }
+      },
+      {
+        "decl": "package:nav_nested/pages.dart#NotesPage.build",
+        "symbol": "nav_nested#NotesPage.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages.dart",
+          "line": 28
+        }
+      },
+      {
+        "decl": "package:nav_nested/pages.dart#ColorSheet",
+        "symbol": "nav_nested#ColorSheet",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/pages.dart",
+          "line": 46
+        }
+      },
+      {
+        "decl": "package:nav_nested/pages.dart#ColorSheet.build",
+        "symbol": "nav_nested#ColorSheet.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages.dart",
+          "line": 50
+        }
+      },
+      {
+        "decl": "package:nav_nested/pages.dart#ColorList",
+        "symbol": "nav_nested#ColorList",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/pages.dart",
+          "line": 58
+        }
+      },
+      {
+        "decl": "package:nav_nested/pages.dart#ColorList.build",
+        "symbol": "nav_nested#ColorList.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages.dart",
+          "line": 62
+        }
+      },
+      {
+        "decl": "package:nav_nested/pages.dart#ShadesPage",
+        "symbol": "nav_nested#ShadesPage",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/pages.dart",
+          "line": 79
+        }
+      },
+      {
+        "decl": "package:nav_nested/pages.dart#ShadesPage.build",
+        "symbol": "nav_nested#ShadesPage.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages.dart",
+          "line": 83
+        }
+      }
+    ],
+    "lib/prefs.dart": [
+      {
+        "decl": "package:nav_nested/prefs.dart#Prefs",
+        "symbol": "nav_nested#Prefs",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/prefs.dart",
+          "line": 2
+        }
+      },
+      {
+        "decl": "package:nav_nested/prefs.dart#Prefs.introSeen",
+        "symbol": "nav_nested#Prefs.introSeen",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": false
+        },
+        "span": {
+          "file": "lib/prefs.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:nav_nested/prefs.dart#Prefs.load",
+        "symbol": "nav_nested#Prefs.load",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/prefs.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:nav_nested/prefs.dart#Prefs._read",
+        "symbol": "nav_nested#Prefs._read",
+        "kind": "method",
+        "supertypes": [],
+        "params": [
+          {
+            "name": "key",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/prefs.dart",
+          "line": 9
+        }
+      }
+    ]
+  },
+  "types": {
+    "nav_nested#main": "dart:async#Future",
+    "nav_nested#NotesApp": "nav_nested#NotesApp",
+    "nav_nested#NotesApp.build": "flutter#Widget",
+    "nav_nested#StartNavigator": "nav_nested#StartNavigator",
+    "nav_nested#StartNavigator.introSeen": "dart:core#bool",
+    "nav_nested#StartNavigator.build": "flutter#Widget",
+    "nav_nested#BackGuard": "nav_nested#BackGuard",
+    "nav_nested#BackGuard.child": "flutter#Widget",
+    "nav_nested#BackGuard.build": "flutter#Widget",
+    "nav_nested#StatusStrip": "nav_nested#StatusStrip",
+    "nav_nested#StatusStrip.build": "flutter#Widget",
+    "nav_nested#SidePanel": "nav_nested#SidePanel",
+    "nav_nested#SidePanel.build": "flutter#Widget",
+    "nav_nested#Routes": "nav_nested#Routes",
+    "nav_nested#Routes.fade": "flutter#Route",
+    "nav_nested#IntroPage": "nav_nested#IntroPage",
+    "nav_nested#IntroPage.build": "flutter#Widget",
+    "nav_nested#NotesPage": "nav_nested#NotesPage",
+    "nav_nested#NotesPage.build": "flutter#Widget",
+    "nav_nested#ColorSheet": "nav_nested#ColorSheet",
+    "nav_nested#ColorSheet.build": "flutter#Widget",
+    "nav_nested#ColorList": "nav_nested#ColorList",
+    "nav_nested#ColorList.build": "flutter#Widget",
+    "nav_nested#ShadesPage": "nav_nested#ShadesPage",
+    "nav_nested#ShadesPage.build": "flutter#Widget",
+    "nav_nested#Prefs": "nav_nested#Prefs",
+    "nav_nested#Prefs.introSeen": "dart:core#bool",
+    "nav_nested#Prefs.load": "dart:async#Future",
+    "nav_nested#Prefs._read": "dart:async#Future"
+  },
+  "trees": {
+    "nav_nested#NotesApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "title": {
+          "t": "literal",
+          "value": "Notes",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 21
+          }
+        },
+        "home": {
+          "t": "invoke",
+          "symbol": "nav_nested#BackGuard",
+          "decl": "package:nav_nested/main.dart#BackGuard",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Builder",
+              "decl": "package:flutter/src/widgets/basic.dart#Builder",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:24:20",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "conditional",
+                      "cond": {
+                        "op": "gt",
+                        "left": {
+                          "t": "expr",
+                          "source": "MediaQuery.sizeOf(context).width",
+                          "symbol": "dart:ui#Size.width",
+                          "decl": "dart:ui#Size.width",
+                          "type": "dart:core#double"
+                        },
+                        "right": {
+                          "t": "literal",
+                          "value": 900
+                        }
+                      },
+                      "source": "MediaQuery.sizeOf(context).width > 900",
+                      "then": {
+                        "t": "invoke",
+                        "symbol": "flutter#Row",
+                        "decl": "package:flutter/src/widgets/basic.dart#Row",
+                        "args": {
+                          "children": {
+                            "t": "list",
+                            "items": [
+                              {
+                                "t": "invoke",
+                                "symbol": "nav_nested#SidePanel",
+                                "decl": "package:nav_nested/main.dart#SidePanel",
+                                "args": {},
+                                "span": {
+                                  "file": "lib/main.dart",
+                                  "line": 35
+                                }
+                              },
+                              {
+                                "t": "invoke",
+                                "symbol": "flutter#Expanded",
+                                "decl": "package:flutter/src/widgets/basic.dart#Expanded",
+                                "args": {
+                                  "child": {
+                                    "t": "invoke",
+                                    "symbol": "flutter#Stack",
+                                    "decl": "package:flutter/src/widgets/basic.dart#Stack",
+                                    "args": {
+                                      "children": {
+                                        "t": "list",
+                                        "items": [
+                                          {
+                                            "t": "invoke",
+                                            "symbol": "nav_nested#StartNavigator",
+                                            "decl": "package:nav_nested/main.dart#StartNavigator",
+                                            "args": {
+                                              "introSeen": {
+                                                "t": "expr",
+                                                "source": "Prefs.introSeen",
+                                                "symbol": "nav_nested#Prefs.introSeen",
+                                                "decl": "package:nav_nested/prefs.dart#Prefs.introSeen",
+                                                "type": "dart:core#bool"
+                                              }
+                                            },
+                                            "span": {
+                                              "file": "lib/main.dart",
+                                              "line": 27
+                                            }
+                                          },
+                                          {
+                                            "t": "invoke",
+                                            "symbol": "nav_nested#StatusStrip",
+                                            "decl": "package:nav_nested/main.dart#StatusStrip",
+                                            "args": {},
+                                            "span": {
+                                              "file": "lib/main.dart",
+                                              "line": 28
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    "span": {
+                                      "file": "lib/main.dart",
+                                      "line": 25
+                                    }
+                                  }
+                                },
+                                "span": {
+                                  "file": "lib/main.dart",
+                                  "line": 36
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "span": {
+                          "file": "lib/main.dart",
+                          "line": 33
+                        }
+                      },
+                      "else": {
+                        "t": "invoke",
+                        "symbol": "flutter#Stack",
+                        "decl": "package:flutter/src/widgets/basic.dart#Stack",
+                        "args": {
+                          "children": {
+                            "t": "list",
+                            "items": [
+                              {
+                                "t": "invoke",
+                                "symbol": "nav_nested#StartNavigator",
+                                "decl": "package:nav_nested/main.dart#StartNavigator",
+                                "args": {
+                                  "introSeen": {
+                                    "t": "expr",
+                                    "source": "Prefs.introSeen",
+                                    "symbol": "nav_nested#Prefs.introSeen",
+                                    "decl": "package:nav_nested/prefs.dart#Prefs.introSeen",
+                                    "type": "dart:core#bool"
+                                  }
+                                },
+                                "span": {
+                                  "file": "lib/main.dart",
+                                  "line": 27
+                                }
+                              },
+                              {
+                                "t": "invoke",
+                                "symbol": "nav_nested#StatusStrip",
+                                "decl": "package:nav_nested/main.dart#StatusStrip",
+                                "args": {},
+                                "span": {
+                                  "file": "lib/main.dart",
+                                  "line": 28
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "span": {
+                          "file": "lib/main.dart",
+                          "line": 25
+                        }
+                      },
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 32
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 23
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 22
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 20
+      }
+    },
+    "nav_nested#NotesApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "title": {
+          "t": "literal",
+          "value": "Notes",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 21
+          }
+        },
+        "home": {
+          "t": "invoke",
+          "symbol": "nav_nested#BackGuard",
+          "decl": "package:nav_nested/main.dart#BackGuard",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Builder",
+              "decl": "package:flutter/src/widgets/basic.dart#Builder",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:24:20",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "conditional",
+                      "cond": {
+                        "op": "gt",
+                        "left": {
+                          "t": "expr",
+                          "source": "MediaQuery.sizeOf(context).width",
+                          "symbol": "dart:ui#Size.width",
+                          "decl": "dart:ui#Size.width",
+                          "type": "dart:core#double"
+                        },
+                        "right": {
+                          "t": "literal",
+                          "value": 900
+                        }
+                      },
+                      "source": "MediaQuery.sizeOf(context).width > 900",
+                      "then": {
+                        "t": "invoke",
+                        "symbol": "flutter#Row",
+                        "decl": "package:flutter/src/widgets/basic.dart#Row",
+                        "args": {
+                          "children": {
+                            "t": "list",
+                            "items": [
+                              {
+                                "t": "invoke",
+                                "symbol": "nav_nested#SidePanel",
+                                "decl": "package:nav_nested/main.dart#SidePanel",
+                                "args": {},
+                                "span": {
+                                  "file": "lib/main.dart",
+                                  "line": 35
+                                }
+                              },
+                              {
+                                "t": "invoke",
+                                "symbol": "flutter#Expanded",
+                                "decl": "package:flutter/src/widgets/basic.dart#Expanded",
+                                "args": {
+                                  "child": {
+                                    "t": "invoke",
+                                    "symbol": "flutter#Stack",
+                                    "decl": "package:flutter/src/widgets/basic.dart#Stack",
+                                    "args": {
+                                      "children": {
+                                        "t": "list",
+                                        "items": [
+                                          {
+                                            "t": "invoke",
+                                            "symbol": "nav_nested#StartNavigator",
+                                            "decl": "package:nav_nested/main.dart#StartNavigator",
+                                            "args": {
+                                              "introSeen": {
+                                                "t": "expr",
+                                                "source": "Prefs.introSeen",
+                                                "symbol": "nav_nested#Prefs.introSeen",
+                                                "decl": "package:nav_nested/prefs.dart#Prefs.introSeen",
+                                                "type": "dart:core#bool"
+                                              }
+                                            },
+                                            "span": {
+                                              "file": "lib/main.dart",
+                                              "line": 27
+                                            }
+                                          },
+                                          {
+                                            "t": "invoke",
+                                            "symbol": "nav_nested#StatusStrip",
+                                            "decl": "package:nav_nested/main.dart#StatusStrip",
+                                            "args": {},
+                                            "span": {
+                                              "file": "lib/main.dart",
+                                              "line": 28
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    "span": {
+                                      "file": "lib/main.dart",
+                                      "line": 25
+                                    }
+                                  }
+                                },
+                                "span": {
+                                  "file": "lib/main.dart",
+                                  "line": 36
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "span": {
+                          "file": "lib/main.dart",
+                          "line": 33
+                        }
+                      },
+                      "else": {
+                        "t": "invoke",
+                        "symbol": "flutter#Stack",
+                        "decl": "package:flutter/src/widgets/basic.dart#Stack",
+                        "args": {
+                          "children": {
+                            "t": "list",
+                            "items": [
+                              {
+                                "t": "invoke",
+                                "symbol": "nav_nested#StartNavigator",
+                                "decl": "package:nav_nested/main.dart#StartNavigator",
+                                "args": {
+                                  "introSeen": {
+                                    "t": "expr",
+                                    "source": "Prefs.introSeen",
+                                    "symbol": "nav_nested#Prefs.introSeen",
+                                    "decl": "package:nav_nested/prefs.dart#Prefs.introSeen",
+                                    "type": "dart:core#bool"
+                                  }
+                                },
+                                "span": {
+                                  "file": "lib/main.dart",
+                                  "line": 27
+                                }
+                              },
+                              {
+                                "t": "invoke",
+                                "symbol": "nav_nested#StatusStrip",
+                                "decl": "package:nav_nested/main.dart#StatusStrip",
+                                "args": {},
+                                "span": {
+                                  "file": "lib/main.dart",
+                                  "line": 28
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "span": {
+                          "file": "lib/main.dart",
+                          "line": 25
+                        }
+                      },
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 32
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 23
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 22
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 20
+      }
+    },
+    "nav_nested#StartNavigator": {
+      "t": "invoke",
+      "symbol": "flutter#HeroControllerScope",
+      "decl": "package:flutter/src/widgets/navigator.dart#HeroControllerScope",
+      "args": {
+        "controller": {
+          "t": "invoke",
+          "symbol": "flutter#MaterialApp.createMaterialHeroController",
+          "decl": "package:flutter/src/material/app.dart#MaterialApp.createMaterialHeroController",
+          "args": {},
+          "type": "flutter#HeroController",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 57
+          }
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator",
+          "args": {
+            "onGenerateRoute": {
+              "t": "closure",
+              "handle": "closure:lib/main.dart:59:26",
+              "params": [
+                "settings"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "nav_nested#Routes.fade",
+                  "decl": "package:nav_nested/main.dart#Routes.fade",
+                  "args": {
+                    "0": {
+                      "t": "conditional",
+                      "cond": {
+                        "op": "test",
+                        "value": {
+                          "t": "expr",
+                          "source": "introSeen",
+                          "symbol": "nav_nested#StartNavigator.introSeen",
+                          "decl": "package:nav_nested/main.dart#StartNavigator.introSeen",
+                          "type": "dart:core#bool"
+                        }
+                      },
+                      "source": "introSeen",
+                      "then": {
+                        "t": "invoke",
+                        "symbol": "nav_nested#NotesPage",
+                        "decl": "package:nav_nested/pages.dart#NotesPage",
+                        "args": {},
+                        "span": {
+                          "file": "lib/main.dart",
+                          "line": 60
+                        }
+                      },
+                      "else": {
+                        "t": "invoke",
+                        "symbol": "nav_nested#IntroPage",
+                        "decl": "package:nav_nested/pages.dart#IntroPage",
+                        "args": {},
+                        "span": {
+                          "file": "lib/main.dart",
+                          "line": 60
+                        }
+                      },
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 60
+                      }
+                    }
+                  },
+                  "type": "flutter#Route",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 60
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 58
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 56
+      }
+    },
+    "nav_nested#StartNavigator.build": {
+      "t": "invoke",
+      "symbol": "flutter#HeroControllerScope",
+      "decl": "package:flutter/src/widgets/navigator.dart#HeroControllerScope",
+      "args": {
+        "controller": {
+          "t": "invoke",
+          "symbol": "flutter#MaterialApp.createMaterialHeroController",
+          "decl": "package:flutter/src/material/app.dart#MaterialApp.createMaterialHeroController",
+          "args": {},
+          "type": "flutter#HeroController",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 57
+          }
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator",
+          "args": {
+            "onGenerateRoute": {
+              "t": "closure",
+              "handle": "closure:lib/main.dart:59:26",
+              "params": [
+                "settings"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "nav_nested#Routes.fade",
+                  "decl": "package:nav_nested/main.dart#Routes.fade",
+                  "args": {
+                    "0": {
+                      "t": "conditional",
+                      "cond": {
+                        "op": "test",
+                        "value": {
+                          "t": "expr",
+                          "source": "introSeen",
+                          "symbol": "nav_nested#StartNavigator.introSeen",
+                          "decl": "package:nav_nested/main.dart#StartNavigator.introSeen",
+                          "type": "dart:core#bool"
+                        }
+                      },
+                      "source": "introSeen",
+                      "then": {
+                        "t": "invoke",
+                        "symbol": "nav_nested#NotesPage",
+                        "decl": "package:nav_nested/pages.dart#NotesPage",
+                        "args": {},
+                        "span": {
+                          "file": "lib/main.dart",
+                          "line": 60
+                        }
+                      },
+                      "else": {
+                        "t": "invoke",
+                        "symbol": "nav_nested#IntroPage",
+                        "decl": "package:nav_nested/pages.dart#IntroPage",
+                        "args": {},
+                        "span": {
+                          "file": "lib/main.dart",
+                          "line": 60
+                        }
+                      },
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 60
+                      }
+                    }
+                  },
+                  "type": "flutter#Route",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 60
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 58
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 56
+      }
+    },
+    "nav_nested#BackGuard": {
+      "t": "invoke",
+      "symbol": "flutter#PopScope",
+      "decl": "package:flutter/src/widgets/pop_scope.dart#PopScope",
+      "args": {
+        "canPop": {
+          "t": "literal",
+          "value": false
+        },
+        "child": {
+          "t": "expr",
+          "source": "child",
+          "symbol": "nav_nested#BackGuard.child",
+          "decl": "package:nav_nested/main.dart#BackGuard.child",
+          "type": "flutter#Widget"
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 74
+      }
+    },
+    "nav_nested#BackGuard.build": {
+      "t": "invoke",
+      "symbol": "flutter#PopScope",
+      "decl": "package:flutter/src/widgets/pop_scope.dart#PopScope",
+      "args": {
+        "canPop": {
+          "t": "literal",
+          "value": false
+        },
+        "child": {
+          "t": "expr",
+          "source": "child",
+          "symbol": "nav_nested#BackGuard.child",
+          "decl": "package:nav_nested/main.dart#BackGuard.child",
+          "type": "flutter#Widget"
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 74
+      }
+    },
+    "nav_nested#StatusStrip": {
+      "t": "invoke",
+      "symbol": "flutter#Align",
+      "decl": "package:flutter/src/widgets/basic.dart#Align",
+      "args": {
+        "alignment": {
+          "t": "const",
+          "symbol": "flutter#Alignment.topCenter",
+          "value": {
+            "t": "expr",
+            "source": "Alignment.topCenter"
+          },
+          "span": {
+            "file": "package:flutter/src/painting/alignment.dart",
+            "line": 349
+          }
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#SizedBox",
+          "decl": "package:flutter/src/widgets/basic.dart#SizedBox",
+          "args": {
+            "height": {
+              "t": "literal",
+              "value": 2
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 86
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 84
+      }
+    },
+    "nav_nested#StatusStrip.build": {
+      "t": "invoke",
+      "symbol": "flutter#Align",
+      "decl": "package:flutter/src/widgets/basic.dart#Align",
+      "args": {
+        "alignment": {
+          "t": "const",
+          "symbol": "flutter#Alignment.topCenter",
+          "value": {
+            "t": "expr",
+            "source": "Alignment.topCenter"
+          },
+          "span": {
+            "file": "package:flutter/src/painting/alignment.dart",
+            "line": 349
+          }
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#SizedBox",
+          "decl": "package:flutter/src/widgets/basic.dart#SizedBox",
+          "args": {
+            "height": {
+              "t": "literal",
+              "value": 2
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 86
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 84
+      }
+    },
+    "nav_nested#SidePanel": {
+      "t": "invoke",
+      "symbol": "flutter#SizedBox",
+      "decl": "package:flutter/src/widgets/basic.dart#SizedBox",
+      "args": {
+        "width": {
+          "t": "literal",
+          "value": 240
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Shortcuts",
+              "span": {
+                "file": "lib/main.dart",
+                "line": 97
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 97
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 97
+      }
+    },
+    "nav_nested#SidePanel.build": {
+      "t": "invoke",
+      "symbol": "flutter#SizedBox",
+      "decl": "package:flutter/src/widgets/basic.dart#SizedBox",
+      "args": {
+        "width": {
+          "t": "literal",
+          "value": 240
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Shortcuts",
+              "span": {
+                "file": "lib/main.dart",
+                "line": 97
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 97
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 97
+      }
+    },
+    "nav_nested#Routes.fade": {
+      "t": "invoke",
+      "symbol": "flutter#PageRouteBuilder",
+      "decl": "package:flutter/src/widgets/pages.dart#PageRouteBuilder",
+      "args": {
+        "transitionDuration": {
+          "t": "invoke",
+          "symbol": "dart:core#Duration",
+          "decl": "dart:core#Duration",
+          "args": {
+            "milliseconds": {
+              "t": "literal",
+              "value": 300
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 104
+          }
+        },
+        "pageBuilder": {
+          "t": "closure",
+          "handle": "closure:lib/main.dart:105:20",
+          "params": [
+            "context",
+            "animation",
+            "secondary"
+          ],
+          "returns": [
+            {
+              "t": "expr",
+              "source": "page",
+              "type": "flutter#Widget",
+              "param": "page"
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 103
+      }
+    },
+    "nav_nested#IntroPage": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Welcome",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 11
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 11
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 11
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#ElevatedButton",
+              "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/pages.dart:14:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#NavigatorState.pushReplacement",
+                      "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.pushReplacement",
+                      "receiver": {
+                        "t": "invoke",
+                        "symbol": "flutter#Navigator.of",
+                        "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+                        "args": {
+                          "0": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext",
+                            "param": "context"
+                          }
+                        },
+                        "type": "flutter#NavigatorState",
+                        "span": {
+                          "file": "lib/pages.dart",
+                          "line": 14
+                        }
+                      },
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "nav_nested#Routes.fade",
+                          "decl": "package:nav_nested/main.dart#Routes.fade",
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_nested#NotesPage",
+                              "decl": "package:nav_nested/pages.dart#NotesPage",
+                              "args": {},
+                              "span": {
+                                "file": "lib/pages.dart",
+                                "line": 16
+                              }
+                            }
+                          },
+                          "type": "flutter#Route",
+                          "span": {
+                            "file": "lib/pages.dart",
+                            "line": 16
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "type_args": [
+                        null,
+                        "dart:core#Object"
+                      ],
+                      "span": {
+                        "file": "lib/pages.dart",
+                        "line": 16
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Get started",
+                      "span": {
+                        "file": "lib/pages.dart",
+                        "line": 17
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 17
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 13
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages.dart",
+        "line": 10
+      }
+    },
+    "nav_nested#IntroPage.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Welcome",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 11
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 11
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 11
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#ElevatedButton",
+              "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/pages.dart:14:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#NavigatorState.pushReplacement",
+                      "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.pushReplacement",
+                      "receiver": {
+                        "t": "invoke",
+                        "symbol": "flutter#Navigator.of",
+                        "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+                        "args": {
+                          "0": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext",
+                            "param": "context"
+                          }
+                        },
+                        "type": "flutter#NavigatorState",
+                        "span": {
+                          "file": "lib/pages.dart",
+                          "line": 14
+                        }
+                      },
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "nav_nested#Routes.fade",
+                          "decl": "package:nav_nested/main.dart#Routes.fade",
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_nested#NotesPage",
+                              "decl": "package:nav_nested/pages.dart#NotesPage",
+                              "args": {},
+                              "span": {
+                                "file": "lib/pages.dart",
+                                "line": 16
+                              }
+                            }
+                          },
+                          "type": "flutter#Route",
+                          "span": {
+                            "file": "lib/pages.dart",
+                            "line": 16
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "type_args": [
+                        null,
+                        "dart:core#Object"
+                      ],
+                      "span": {
+                        "file": "lib/pages.dart",
+                        "line": 16
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Get started",
+                      "span": {
+                        "file": "lib/pages.dart",
+                        "line": 17
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 17
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 13
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages.dart",
+        "line": 10
+      }
+    },
+    "nav_nested#NotesPage": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Notes",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 30
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 30
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 30
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "No notes yet",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 31
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 31
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 31
+          }
+        },
+        "floatingActionButton": {
+          "t": "invoke",
+          "symbol": "flutter#FloatingActionButton",
+          "decl": "package:flutter/src/material/floating_action_button.dart#FloatingActionButton",
+          "args": {
+            "tooltip": {
+              "t": "literal",
+              "value": "Pick a color",
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 33
+              }
+            },
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/pages.dart:34:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#showModalBottomSheet",
+                  "decl": "package:flutter/src/material/bottom_sheet.dart#showModalBottomSheet",
+                  "args": {
+                    "context": {
+                      "t": "expr",
+                      "source": "context",
+                      "type": "flutter#BuildContext",
+                      "param": "context"
+                    },
+                    "builder": {
+                      "t": "closure",
+                      "handle": "closure:lib/pages.dart:36:20",
+                      "params": [
+                        "_"
+                      ],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "nav_nested#ColorSheet",
+                          "decl": "package:nav_nested/pages.dart#ColorSheet",
+                          "args": {},
+                          "span": {
+                            "file": "lib/pages.dart",
+                            "line": 36
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 34
+                  }
+                }
+              ]
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Icon",
+              "decl": "package:flutter/src/widgets/icon.dart#Icon",
+              "args": {
+                "0": {
+                  "t": "const",
+                  "symbol": "flutter#Icons.palette",
+                  "value": {
+                    "t": "expr",
+                    "source": "Icons.palette"
+                  },
+                  "span": {
+                    "file": "package:flutter/src/material/icons.dart",
+                    "line": 18332
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 38
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 32
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages.dart",
+        "line": 29
+      }
+    },
+    "nav_nested#NotesPage.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Notes",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 30
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 30
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 30
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "No notes yet",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 31
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 31
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 31
+          }
+        },
+        "floatingActionButton": {
+          "t": "invoke",
+          "symbol": "flutter#FloatingActionButton",
+          "decl": "package:flutter/src/material/floating_action_button.dart#FloatingActionButton",
+          "args": {
+            "tooltip": {
+              "t": "literal",
+              "value": "Pick a color",
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 33
+              }
+            },
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/pages.dart:34:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#showModalBottomSheet",
+                  "decl": "package:flutter/src/material/bottom_sheet.dart#showModalBottomSheet",
+                  "args": {
+                    "context": {
+                      "t": "expr",
+                      "source": "context",
+                      "type": "flutter#BuildContext",
+                      "param": "context"
+                    },
+                    "builder": {
+                      "t": "closure",
+                      "handle": "closure:lib/pages.dart:36:20",
+                      "params": [
+                        "_"
+                      ],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "nav_nested#ColorSheet",
+                          "decl": "package:nav_nested/pages.dart#ColorSheet",
+                          "args": {},
+                          "span": {
+                            "file": "lib/pages.dart",
+                            "line": 36
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 34
+                  }
+                }
+              ]
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Icon",
+              "decl": "package:flutter/src/widgets/icon.dart#Icon",
+              "args": {
+                "0": {
+                  "t": "const",
+                  "symbol": "flutter#Icons.palette",
+                  "value": {
+                    "t": "expr",
+                    "source": "Icons.palette"
+                  },
+                  "span": {
+                    "file": "package:flutter/src/material/icons.dart",
+                    "line": 18332
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 38
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 32
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages.dart",
+        "line": 29
+      }
+    },
+    "nav_nested#ColorSheet": {
+      "t": "invoke",
+      "symbol": "flutter#Navigator",
+      "decl": "package:flutter/src/widgets/navigator.dart#Navigator",
+      "args": {
+        "onDidRemovePage": {
+          "t": "closure",
+          "handle": "closure:lib/pages.dart:52:24",
+          "params": [
+            "page"
+          ],
+          "returns": []
+        },
+        "pages": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPage",
+              "decl": "package:flutter/src/material/page.dart#MaterialPage",
+              "args": {
+                "child": {
+                  "t": "invoke",
+                  "symbol": "nav_nested#ColorList",
+                  "decl": "package:nav_nested/pages.dart#ColorList",
+                  "args": {},
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 53
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 53
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/pages.dart",
+        "line": 51
+      }
+    },
+    "nav_nested#ColorSheet.build": {
+      "t": "invoke",
+      "symbol": "flutter#Navigator",
+      "decl": "package:flutter/src/widgets/navigator.dart#Navigator",
+      "args": {
+        "onDidRemovePage": {
+          "t": "closure",
+          "handle": "closure:lib/pages.dart:52:24",
+          "params": [
+            "page"
+          ],
+          "returns": []
+        },
+        "pages": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPage",
+              "decl": "package:flutter/src/material/page.dart#MaterialPage",
+              "args": {
+                "child": {
+                  "t": "invoke",
+                  "symbol": "nav_nested#ColorList",
+                  "decl": "package:nav_nested/pages.dart#ColorList",
+                  "args": {},
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 53
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 53
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/pages.dart",
+        "line": 51
+      }
+    },
+    "nav_nested#ColorList": {
+      "t": "invoke",
+      "symbol": "flutter#Material",
+      "decl": "package:flutter/src/material/material.dart#Material",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#ListView",
+          "decl": "package:flutter/src/widgets/scroll_view.dart#ListView",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ListTile",
+                  "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Note color",
+                          "span": {
+                            "file": "lib/pages.dart",
+                            "line": 66
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/pages.dart",
+                        "line": 66
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 66
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ListTile",
+                  "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Blue",
+                          "span": {
+                            "file": "lib/pages.dart",
+                            "line": 68
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/pages.dart",
+                        "line": 68
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/pages.dart:69:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#NavigatorState.push",
+                          "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.push",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter#Navigator.of",
+                            "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "context",
+                                "type": "flutter#BuildContext",
+                                "param": "context"
+                              }
+                            },
+                            "type": "flutter#NavigatorState",
+                            "span": {
+                              "file": "lib/pages.dart",
+                              "line": 69
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "flutter#MaterialPageRoute",
+                              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                              "args": {
+                                "builder": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/pages.dart:71:53",
+                                  "params": [
+                                    "_"
+                                  ],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "nav_nested#ShadesPage",
+                                      "decl": "package:nav_nested/pages.dart#ShadesPage",
+                                      "args": {},
+                                      "span": {
+                                        "file": "lib/pages.dart",
+                                        "line": 71
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              "span": {
+                                "file": "lib/pages.dart",
+                                "line": 71
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/pages.dart",
+                            "line": 71
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 67
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 64
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages.dart",
+        "line": 63
+      }
+    },
+    "nav_nested#ColorList.build": {
+      "t": "invoke",
+      "symbol": "flutter#Material",
+      "decl": "package:flutter/src/material/material.dart#Material",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#ListView",
+          "decl": "package:flutter/src/widgets/scroll_view.dart#ListView",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ListTile",
+                  "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Note color",
+                          "span": {
+                            "file": "lib/pages.dart",
+                            "line": 66
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/pages.dart",
+                        "line": 66
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 66
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ListTile",
+                  "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Blue",
+                          "span": {
+                            "file": "lib/pages.dart",
+                            "line": 68
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/pages.dart",
+                        "line": 68
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/pages.dart:69:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#NavigatorState.push",
+                          "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.push",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter#Navigator.of",
+                            "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "context",
+                                "type": "flutter#BuildContext",
+                                "param": "context"
+                              }
+                            },
+                            "type": "flutter#NavigatorState",
+                            "span": {
+                              "file": "lib/pages.dart",
+                              "line": 69
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "flutter#MaterialPageRoute",
+                              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                              "args": {
+                                "builder": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/pages.dart:71:53",
+                                  "params": [
+                                    "_"
+                                  ],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "nav_nested#ShadesPage",
+                                      "decl": "package:nav_nested/pages.dart#ShadesPage",
+                                      "args": {},
+                                      "span": {
+                                        "file": "lib/pages.dart",
+                                        "line": 71
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              "span": {
+                                "file": "lib/pages.dart",
+                                "line": 71
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/pages.dart",
+                            "line": 71
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 67
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 64
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages.dart",
+        "line": 63
+      }
+    },
+    "nav_nested#ShadesPage": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Shades",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 85
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 85
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 85
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Light blue",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 86
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 86
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 86
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages.dart",
+        "line": 84
+      }
+    },
+    "nav_nested#ShadesPage.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Shades",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 85
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 85
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 85
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Light blue",
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 86
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 86
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 86
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages.dart",
+        "line": 84
+      }
+    },
+    "nav_nested#Prefs._read": {
+      "t": "literal",
+      "value": null
+    }
+  },
+  "values": {},
+  "constructors": {},
+  "calls": {
+    "closure:lib/main.dart:105:20": [],
+    "closure:lib/main.dart:24:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Stack",
+          "decl": "package:flutter/src/widgets/basic.dart#Stack",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "nav_nested#StartNavigator",
+                  "decl": "package:nav_nested/main.dart#StartNavigator",
+                  "args": {
+                    "introSeen": {
+                      "t": "expr",
+                      "source": "Prefs.introSeen",
+                      "symbol": "nav_nested#Prefs.introSeen",
+                      "decl": "package:nav_nested/prefs.dart#Prefs.introSeen",
+                      "type": "dart:core#bool"
+                    }
+                  },
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 27
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "nav_nested#StatusStrip",
+                  "decl": "package:nav_nested/main.dart#StatusStrip",
+                  "args": {},
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 28
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 25
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#MediaQuery.sizeOf",
+          "decl": "package:flutter/src/widgets/media_query.dart#MediaQuery.sizeOf",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext"
+            }
+          },
+          "type": "dart:ui#Size",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 32
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Row",
+          "decl": "package:flutter/src/widgets/basic.dart#Row",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "nav_nested#SidePanel",
+                  "decl": "package:nav_nested/main.dart#SidePanel",
+                  "args": {},
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 35
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#Expanded",
+                  "decl": "package:flutter/src/widgets/basic.dart#Expanded",
+                  "args": {
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Stack",
+                      "decl": "package:flutter/src/widgets/basic.dart#Stack",
+                      "args": {
+                        "children": {
+                          "t": "list",
+                          "items": [
+                            {
+                              "t": "invoke",
+                              "symbol": "nav_nested#StartNavigator",
+                              "decl": "package:nav_nested/main.dart#StartNavigator",
+                              "args": {
+                                "introSeen": {
+                                  "t": "expr",
+                                  "source": "Prefs.introSeen",
+                                  "symbol": "nav_nested#Prefs.introSeen",
+                                  "decl": "package:nav_nested/prefs.dart#Prefs.introSeen",
+                                  "type": "dart:core#bool"
+                                }
+                              },
+                              "span": {
+                                "file": "lib/main.dart",
+                                "line": 27
+                              }
+                            },
+                            {
+                              "t": "invoke",
+                              "symbol": "nav_nested#StatusStrip",
+                              "decl": "package:nav_nested/main.dart#StatusStrip",
+                              "args": {},
+                              "span": {
+                                "file": "lib/main.dart",
+                                "line": 28
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 25
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 36
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 33
+          }
+        },
+        "conditions": [
+          {
+            "op": "gt",
+            "left": {
+              "t": "expr",
+              "source": "MediaQuery.sizeOf(context).width",
+              "symbol": "dart:ui#Size.width",
+              "decl": "dart:ui#Size.width",
+              "type": "dart:core#double"
+            },
+            "right": {
+              "t": "literal",
+              "value": 900
+            },
+            "span": {
+              "file": "lib/main.dart",
+              "line": 32
+            }
+          }
+        ]
+      }
+    ],
+    "closure:lib/main.dart:59:26": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_nested#Routes.fade",
+          "decl": "package:nav_nested/main.dart#Routes.fade",
+          "args": {
+            "0": {
+              "t": "conditional",
+              "cond": {
+                "op": "test",
+                "value": {
+                  "t": "expr",
+                  "source": "introSeen",
+                  "symbol": "nav_nested#StartNavigator.introSeen",
+                  "decl": "package:nav_nested/main.dart#StartNavigator.introSeen",
+                  "type": "dart:core#bool"
+                }
+              },
+              "source": "introSeen",
+              "then": {
+                "t": "invoke",
+                "symbol": "nav_nested#NotesPage",
+                "decl": "package:nav_nested/pages.dart#NotesPage",
+                "args": {},
+                "span": {
+                  "file": "lib/main.dart",
+                  "line": 60
+                }
+              },
+              "else": {
+                "t": "invoke",
+                "symbol": "nav_nested#IntroPage",
+                "decl": "package:nav_nested/pages.dart#IntroPage",
+                "args": {},
+                "span": {
+                  "file": "lib/main.dart",
+                  "line": 60
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 60
+              }
+            }
+          },
+          "type": "flutter#Route",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 60
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/pages.dart:14:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator.of",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            }
+          },
+          "type": "flutter#NavigatorState",
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 14
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_nested#Routes.fade",
+          "decl": "package:nav_nested/main.dart#Routes.fade",
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "nav_nested#NotesPage",
+              "decl": "package:nav_nested/pages.dart#NotesPage",
+              "args": {},
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 16
+              }
+            }
+          },
+          "type": "flutter#Route",
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 16
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#NavigatorState.pushReplacement",
+          "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.pushReplacement",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#Navigator.of",
+            "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext",
+                "param": "context"
+              }
+            },
+            "type": "flutter#NavigatorState",
+            "span": {
+              "file": "lib/pages.dart",
+              "line": 14
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "nav_nested#Routes.fade",
+              "decl": "package:nav_nested/main.dart#Routes.fade",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "nav_nested#NotesPage",
+                  "decl": "package:nav_nested/pages.dart#NotesPage",
+                  "args": {},
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 16
+                  }
+                }
+              },
+              "type": "flutter#Route",
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 16
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            null,
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 16
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/pages.dart:34:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#showModalBottomSheet",
+          "decl": "package:flutter/src/material/bottom_sheet.dart#showModalBottomSheet",
+          "args": {
+            "context": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "builder": {
+              "t": "closure",
+              "handle": "closure:lib/pages.dart:36:20",
+              "params": [
+                "_"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "nav_nested#ColorSheet",
+                  "decl": "package:nav_nested/pages.dart#ColorSheet",
+                  "args": {},
+                  "span": {
+                    "file": "lib/pages.dart",
+                    "line": 36
+                  }
+                }
+              ]
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 34
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/pages.dart:36:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_nested#ColorSheet",
+          "decl": "package:nav_nested/pages.dart#ColorSheet",
+          "args": {},
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 36
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/pages.dart:52:24": [],
+    "closure:lib/pages.dart:69:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator.of",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            }
+          },
+          "type": "flutter#NavigatorState",
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 69
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#NavigatorState.push",
+          "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.push",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#Navigator.of",
+            "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext",
+                "param": "context"
+              }
+            },
+            "type": "flutter#NavigatorState",
+            "span": {
+              "file": "lib/pages.dart",
+              "line": 69
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPageRoute",
+              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/pages.dart:71:53",
+                  "params": [
+                    "_"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_nested#ShadesPage",
+                      "decl": "package:nav_nested/pages.dart#ShadesPage",
+                      "args": {},
+                      "span": {
+                        "file": "lib/pages.dart",
+                        "line": 71
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/pages.dart",
+                "line": 71
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 71
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/pages.dart:71:53": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_nested#ShadesPage",
+          "decl": "package:nav_nested/pages.dart#ShadesPage",
+          "args": {},
+          "span": {
+            "file": "lib/pages.dart",
+            "line": 71
+          }
+        },
+        "conditions": []
+      }
+    ]
+  }
+}

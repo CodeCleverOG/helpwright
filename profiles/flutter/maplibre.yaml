@@ -1,0 +1,19 @@
+# maplibre (the newer MapLibre package): one onEvent callback receives every event;
+# a click handler asks which features of some layers were tapped with featuresAtPoint.
+# Layers are added on the style (StyleController.addLayer(CircleStyleLayer(id: …))).
+# Fixture: maps (ParksMapScreen).
+activate_when: { package: maplibre }
+
+maps:
+  widgets:
+    - invoke: maplibre_platform_interface#MapLibreMap
+      handle: arg.onMapCreated
+      events: arg.onEvent
+  tap_events: maplibre_platform_interface#MapEventClick
+  long_press_events: maplibre_platform_interface#MapEventLongClick
+  features:
+    - call: maplibre_platform_interface#StyleController.addLayer
+      id: arg.0.arg.id
+  queries:
+    - call: maplibre_platform_interface#MapController.featuresAtPoint
+      layers: arg.layerIds

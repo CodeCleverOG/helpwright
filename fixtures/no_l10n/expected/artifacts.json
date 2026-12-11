@@ -1,0 +1,557 @@
+{
+  "nodes": [
+    {
+      "id": "action.home.account_button",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 37,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "runtime_value"
+        }
+      ]
+    },
+    {
+      "id": "action.home.delete_account",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 42,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.delete_account"
+    },
+    {
+      "id": "action.home.save",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 31,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.save"
+    },
+    {
+      "id": "action.home.share",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 26,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "share",
+      "slot": "appBar.actions"
+    },
+    {
+      "id": "action.home.扫描",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 18,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.lit.扫描",
+      "icon": "qr_code_scanner",
+      "slot": "appBar.actions"
+    },
+    {
+      "id": "action.scan.help",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 28,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.help"
+    },
+    {
+      "id": "action.scan.扫描二维码",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 34,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.扫描二维码"
+    },
+    {
+      "id": "condition.opaque.scan_0f8f5b88",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 15,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "codes.isEmpty"
+    },
+    {
+      "id": "condition.opaque.scan_42fb8d3a",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 19,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!(codes.length > 3)"
+    },
+    {
+      "id": "condition.opaque.scan_96561ea5",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 19,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "codes.length > 3"
+    },
+    {
+      "id": "message.home.it_s_saved",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 34,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.it_s_saved"
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 6,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.hello_name",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.scan",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 3,
+        "symbol": "ScanScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.扫描二维码",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.point_at_a_code"
+        },
+        {
+          "text": "string.lit.hold_the_code_inside_the_frame"
+        },
+        {
+          "text": "string.lit.no_codes_scanned_yet",
+          "when": [
+            "condition.opaque.scan_0f8f5b88"
+          ]
+        },
+        {
+          "text": "string.lit.many_codes",
+          "when": [
+            "condition.opaque.scan_96561ea5"
+          ]
+        },
+        {
+          "text": "string.lit.a_few_codes",
+          "when": [
+            "condition.opaque.scan_42fb8d3a"
+          ]
+        },
+        {
+          "text": "string.lit.length_codes"
+        },
+        {
+          "text": "string.lit.tips_for_scanning"
+        }
+      ]
+    },
+    {
+      "id": "string.lit.a_few_codes",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 19,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "A few codes"
+      }
+    },
+    {
+      "id": "string.lit.delete_account",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 45,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Delete account"
+      }
+    },
+    {
+      "id": "string.lit.hello_name",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 16,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Hello, {name}"
+      },
+      "params": [
+        "name"
+      ]
+    },
+    {
+      "id": "string.lit.help",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 31,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Help"
+      }
+    },
+    {
+      "id": "string.lit.hold_the_code_inside_the_frame",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 14,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Hold the code inside the frame."
+      }
+    },
+    {
+      "id": "string.lit.it_s_saved",
+      "kind": "string",
+      "source": {
+        "file": "lib/labels.dart",
+        "line": 3,
+        "symbol": "Labels.savedMessage",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "It's saved"
+      }
+    },
+    {
+      "id": "string.lit.length_codes",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 20,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "{length} codes"
+      },
+      "params": [
+        "length"
+      ]
+    },
+    {
+      "id": "string.lit.many_codes",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 19,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Many codes"
+      }
+    },
+    {
+      "id": "string.lit.no_codes_scanned_yet",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 16,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "No codes scanned yet"
+      }
+    },
+    {
+      "id": "string.lit.point_at_a_code",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 13,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "POINT AT A CODE"
+      }
+    },
+    {
+      "id": "string.lit.save",
+      "kind": "string",
+      "source": {
+        "file": "lib/labels.dart",
+        "line": 2,
+        "symbol": "Labels.save",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Save"
+      }
+    },
+    {
+      "id": "string.lit.tips_for_scanning",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 31,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Tips for scanning"
+      }
+    },
+    {
+      "id": "string.lit.扫描",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 19,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "扫描"
+      }
+    },
+    {
+      "id": "string.lit.扫描二维码",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/scan_screen.dart",
+        "line": 24,
+        "symbol": "ScanScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "扫描二维码"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.home.save",
+      "type": "triggers",
+      "to": "message.home.it_s_saved",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 34,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.扫描",
+      "type": "navigates_to",
+      "to": "screen.scan",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 21,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.account_button"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.delete_account"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.save"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.share"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.扫描"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "message.home.it_s_saved"
+    },
+    {
+      "from": "screen.scan",
+      "type": "contains",
+      "to": "action.scan.help"
+    },
+    {
+      "from": "screen.scan",
+      "type": "contains",
+      "to": "action.scan.扫描二维码"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home"
+      ],
+      "screens": [
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.scan",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.扫描",
+                  "to": "screen.scan"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "ProfileApp.build",
+        "texts": [
+          "Ana"
+        ],
+        "file": "lib/main.dart",
+        "line": 13
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "ProfileApp.build",
+        "texts": [
+          "ana@example.com"
+        ],
+        "file": "lib/main.dart",
+        "line": 13
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "HomeScreen.name",
+        "file": "lib/screens/home_screen.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "HomeScreen.email",
+        "file": "lib/screens/home_screen.dart",
+        "line": 10
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_Heading.title",
+        "file": "lib/screens/scan_screen.dart",
+        "line": 44
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ProfileApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "home": {
+    "title": "Accueil",
+    "add": "Ajouter un élément",
+    "language": "Langue"
+  },
+  "add": {
+    "title": "Nouvel élément",
+    "save": "Enregistrer",
+    "saved": "{name} enregistré"
+  }
+}

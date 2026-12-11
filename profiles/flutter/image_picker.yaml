@@ -1,0 +1,11 @@
+# image_picker: the photo and video picker. Fixture: effects.
+activate_when: { package: image_picker }
+
+effects:
+  pick_file:
+    - call:
+        - image_picker#ImagePicker.pickImage
+        - image_picker#ImagePicker.pickMultiImage
+        - image_picker#ImagePicker.pickVideo
+        - image_picker#ImagePicker.pickMedia
+        - image_picker#ImagePicker.pickMultipleMedia

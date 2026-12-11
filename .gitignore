@@ -1,0 +1,25 @@
+.DS_Store
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Dart
+.dart_tool/
+analyzers/dart/build/
+
+# Code generated in the fixture apps (scripts/check-fixtures.sh regenerates it)
+fixtures/*/lib/**/*.gr.dart
+fixtures/*/lib/**/*.g.dart
+fixtures/l10n_gen/lib/l10n/app_localizations*.dart
+
+# Helpwright caches in any project (the artifacts in .helpwright/artifacts/ are committed)
+**/.helpwright/cache/
+
+# Written by `flutter pub get` / gen-l10n in the fixture apps (machine-specific paths)
+fixtures/*/build/
+fixtures/*/.flutter-plugins-dependencies
+fixtures/*/android/local.properties
+fixtures/*/android/app/src/main/java/io/flutter/plugins/
+fixtures/*/ios/Flutter/
+fixtures/*/ios/Runner/GeneratedPluginRegistrant.*

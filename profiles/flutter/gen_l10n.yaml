@@ -1,0 +1,15 @@
+# gen-l10n (the plan's intl.yaml): the class `flutter gen-l10n` generates from the .arb files
+# (AppLocalizations, or l10n.yaml's output-class). Every getter and method of it is a key named
+# like the member, however it's reached: AppLocalizations.of(context).signIn, a `context.l10n`
+# extension, or a local variable. A method's arguments fill the placeholders in order.
+# Fixture: l10n_gen.
+# Active when the app has an l10n.yaml (gen-l10n's own switch), or depends directly on
+# flutter_localizations (gen-l10n with its defaults). An app can have the first without the
+# second, getting flutter_localizations through another package (a held-out app). Without
+# .arb files (an easy_localization app that lists flutter_localizations) there is no table, and
+# the rule finds nothing.
+detect: { file: l10n.yaml }
+activate_when: { package: flutter_localizations, direct: true }
+
+strings:
+  - { accessors_of: arb }

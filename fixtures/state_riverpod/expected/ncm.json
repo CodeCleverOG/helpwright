@@ -1,0 +1,2278 @@
+{
+  "files": [
+    "lib/auth.dart",
+    "lib/favorites.dart",
+    "lib/favorites.g.dart",
+    "lib/home_screen.dart",
+    "lib/login_screen.dart",
+    "lib/main.dart",
+    "lib/messenger.dart"
+  ],
+  "declarations": {
+    "lib/auth.dart": [
+      {
+        "decl": "package:state_riverpod/auth.dart#AuthState",
+        "symbol": "state_riverpod#AuthState",
+        "kind": "enum",
+        "supertypes": [
+          "dart:core#Enum",
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:state_riverpod/auth.dart#AuthNotifier",
+        "symbol": "state_riverpod#AuthNotifier",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "riverpod#BuildlessNotifier",
+          "riverpod#Notifier",
+          "riverpod#NotifierBase"
+        ],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:state_riverpod/auth.dart#AuthNotifier.build",
+        "symbol": "state_riverpod#AuthNotifier.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:state_riverpod/auth.dart#AuthNotifier.signIn",
+        "symbol": "state_riverpod#AuthNotifier.signIn",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:state_riverpod/auth.dart#AuthNotifier.signOut",
+        "symbol": "state_riverpod#AuthNotifier.signOut",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 11
+        }
+      },
+      {
+        "decl": "package:state_riverpod/auth.dart#authProvider",
+        "symbol": "state_riverpod#authProvider",
+        "kind": "variable",
+        "supertypes": [],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 14
+        }
+      },
+      {
+        "decl": "package:state_riverpod/auth.dart#VisitsNotifier",
+        "symbol": "state_riverpod#VisitsNotifier",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "riverpod#BuildlessNotifier",
+          "riverpod#Notifier",
+          "riverpod#NotifierBase"
+        ],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 18
+        }
+      },
+      {
+        "decl": "package:state_riverpod/auth.dart#VisitsNotifier.build",
+        "symbol": "state_riverpod#VisitsNotifier.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 20
+        }
+      },
+      {
+        "decl": "package:state_riverpod/auth.dart#VisitsNotifier.increment",
+        "symbol": "state_riverpod#VisitsNotifier.increment",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 22
+        }
+      },
+      {
+        "decl": "package:state_riverpod/auth.dart#visitsProvider",
+        "symbol": "state_riverpod#visitsProvider",
+        "kind": "variable",
+        "supertypes": [],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 25
+        }
+      }
+    ],
+    "lib/favorites.dart": [
+      {
+        "decl": "package:state_riverpod/favorites.dart#Favorites",
+        "symbol": "state_riverpod#Favorites",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "riverpod#AutoDisposeNotifier",
+          "riverpod#BuildlessAutoDisposeNotifier",
+          "riverpod#NotifierBase"
+        ],
+        "annotations": [
+          "riverpod_annotation#riverpod"
+        ],
+        "span": {
+          "file": "lib/favorites.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:state_riverpod/favorites.dart#Favorites.build",
+        "symbol": "state_riverpod#Favorites.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/favorites.dart",
+          "line": 11
+        }
+      },
+      {
+        "decl": "package:state_riverpod/favorites.dart#Favorites.add",
+        "symbol": "state_riverpod#Favorites.add",
+        "kind": "method",
+        "supertypes": [],
+        "params": [
+          {
+            "name": "item",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/favorites.dart",
+          "line": 13
+        }
+      }
+    ],
+    "lib/favorites.g.dart": [
+      {
+        "decl": "package:state_riverpod/favorites.dart#_$favoritesHash",
+        "symbol": "state_riverpod#_$favoritesHash",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/favorites.g.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:state_riverpod/favorites.dart#favoritesProvider",
+        "symbol": "state_riverpod#favoritesProvider",
+        "kind": "variable",
+        "supertypes": [],
+        "annotations": [
+          "riverpod_annotation#ProviderFor"
+        ],
+        "span": {
+          "file": "lib/favorites.g.dart",
+          "line": 13
+        }
+      }
+    ],
+    "lib/home_screen.dart": [
+      {
+        "decl": "package:state_riverpod/home_screen.dart#HomeScreen",
+        "symbol": "state_riverpod#HomeScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatefulWidget",
+          "flutter#Widget",
+          "flutter_riverpod#ConsumerStatefulWidget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/home_screen.dart",
+          "line": 8
+        }
+      },
+      {
+        "decl": "package:state_riverpod/home_screen.dart#HomeScreen.createState",
+        "symbol": "state_riverpod#HomeScreen.createState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/home_screen.dart",
+          "line": 12
+        }
+      },
+      {
+        "decl": "package:state_riverpod/home_screen.dart#_HomeScreenState",
+        "symbol": "state_riverpod#_HomeScreenState",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#State",
+          "flutter_riverpod#ConsumerState"
+        ],
+        "span": {
+          "file": "lib/home_screen.dart",
+          "line": 15
+        }
+      },
+      {
+        "decl": "package:state_riverpod/home_screen.dart#_HomeScreenState.build",
+        "symbol": "state_riverpod#_HomeScreenState.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/home_screen.dart",
+          "line": 17
+        }
+      }
+    ],
+    "lib/login_screen.dart": [
+      {
+        "decl": "package:state_riverpod/login_screen.dart#LoginScreen",
+        "symbol": "state_riverpod#LoginScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatefulWidget",
+          "flutter#Widget",
+          "flutter_riverpod#ConsumerStatefulWidget",
+          "flutter_riverpod#ConsumerWidget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/login_screen.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:state_riverpod/login_screen.dart#LoginScreen.build",
+        "symbol": "state_riverpod#LoginScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          },
+          {
+            "name": "ref",
+            "index": 1
+          }
+        ],
+        "span": {
+          "file": "lib/login_screen.dart",
+          "line": 11
+        }
+      }
+    ],
+    "lib/main.dart": [
+      {
+        "decl": "package:state_riverpod/main.dart#main",
+        "symbol": "state_riverpod#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:state_riverpod/main.dart#AuthApp",
+        "symbol": "state_riverpod#AuthApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:state_riverpod/main.dart#AuthApp.build",
+        "symbol": "state_riverpod#AuthApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 13
+        }
+      }
+    ],
+    "lib/messenger.dart": [
+      {
+        "decl": "package:state_riverpod/messenger.dart#messengerKey",
+        "symbol": "state_riverpod#messengerKey",
+        "kind": "variable",
+        "supertypes": [],
+        "span": {
+          "file": "lib/messenger.dart",
+          "line": 3
+        }
+      }
+    ]
+  },
+  "types": {
+    "state_riverpod#AuthState": "state_riverpod#AuthState",
+    "state_riverpod#AuthNotifier": "state_riverpod#AuthNotifier",
+    "state_riverpod#AuthNotifier.build": "state_riverpod#AuthState",
+    "state_riverpod#AuthNotifier.signIn": null,
+    "state_riverpod#AuthNotifier.signOut": null,
+    "state_riverpod#authProvider": "riverpod#NotifierProviderImpl",
+    "state_riverpod#VisitsNotifier": "state_riverpod#VisitsNotifier",
+    "state_riverpod#VisitsNotifier.build": "dart:core#int",
+    "state_riverpod#VisitsNotifier.increment": null,
+    "state_riverpod#visitsProvider": "riverpod#NotifierProviderImpl",
+    "state_riverpod#Favorites": "state_riverpod#Favorites",
+    "state_riverpod#Favorites.build": "dart:core#List",
+    "state_riverpod#Favorites.add": null,
+    "state_riverpod#_$favoritesHash": "dart:core#String",
+    "state_riverpod#favoritesProvider": "riverpod#AutoDisposeNotifierProviderImpl",
+    "state_riverpod#HomeScreen": "state_riverpod#HomeScreen",
+    "state_riverpod#HomeScreen.createState": "flutter_riverpod#ConsumerState",
+    "state_riverpod#_HomeScreenState": "state_riverpod#_HomeScreenState",
+    "state_riverpod#_HomeScreenState.build": "flutter#Widget",
+    "state_riverpod#LoginScreen": "state_riverpod#LoginScreen",
+    "state_riverpod#LoginScreen.build": "flutter#Widget",
+    "state_riverpod#main": null,
+    "state_riverpod#AuthApp": "state_riverpod#AuthApp",
+    "state_riverpod#AuthApp.build": "flutter#Widget",
+    "state_riverpod#messengerKey": "flutter#GlobalKey"
+  },
+  "trees": {
+    "state_riverpod#AuthNotifier": {
+      "t": "const",
+      "symbol": "state_riverpod#AuthState.signedOut",
+      "value": {
+        "t": "invoke",
+        "symbol": "state_riverpod#AuthState",
+        "decl": "package:state_riverpod/auth.dart#AuthState",
+        "args": {},
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 3
+        }
+      },
+      "span": {
+        "file": "lib/auth.dart",
+        "line": 3
+      }
+    },
+    "state_riverpod#AuthNotifier.build": {
+      "t": "const",
+      "symbol": "state_riverpod#AuthState.signedOut",
+      "value": {
+        "t": "invoke",
+        "symbol": "state_riverpod#AuthState",
+        "decl": "package:state_riverpod/auth.dart#AuthState",
+        "args": {},
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 3
+        }
+      },
+      "span": {
+        "file": "lib/auth.dart",
+        "line": 3
+      }
+    },
+    "state_riverpod#AuthNotifier.signIn": {
+      "t": "expr",
+      "source": "state = AuthState.signedIn",
+      "type": "state_riverpod#AuthState"
+    },
+    "state_riverpod#AuthNotifier.signOut": {
+      "t": "expr",
+      "source": "state = AuthState.signedOut",
+      "type": "state_riverpod#AuthState"
+    },
+    "state_riverpod#VisitsNotifier": {
+      "t": "literal",
+      "value": 0
+    },
+    "state_riverpod#VisitsNotifier.build": {
+      "t": "literal",
+      "value": 0
+    },
+    "state_riverpod#VisitsNotifier.increment": {
+      "t": "expr",
+      "source": "state++",
+      "type": "dart:core#int"
+    },
+    "state_riverpod#Favorites": {
+      "t": "list",
+      "items": []
+    },
+    "state_riverpod#Favorites.build": {
+      "t": "list",
+      "items": []
+    },
+    "state_riverpod#_$favoritesHash": {
+      "t": "literal",
+      "value": "81cd2e339db204b5cba07943aea040e980a8804f",
+      "span": {
+        "file": "lib/favorites.g.dart",
+        "line": 9
+      }
+    },
+    "state_riverpod#HomeScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Home",
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 28
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/home_screen.dart",
+                "line": 28
+              }
+            },
+            "actions": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IconButton",
+                  "decl": "package:flutter/src/material/icon_button.dart#IconButton",
+                  "args": {
+                    "tooltip": {
+                      "t": "literal",
+                      "value": "Sign out",
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 31
+                      }
+                    },
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.logout",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.logout"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 15417
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 32
+                      }
+                    },
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_screen.dart:33:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_riverpod#AuthNotifier.signOut",
+                          "decl": "package:state_riverpod/auth.dart#AuthNotifier.signOut",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter_riverpod#WidgetRef.read",
+                            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "ref",
+                              "symbol": "flutter_riverpod#ConsumerState.ref",
+                              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+                              "type": "flutter_riverpod#WidgetRef"
+                            },
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "authProvider.notifier",
+                                "symbol": "riverpod#NotifierProviderImpl.notifier",
+                                "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                                "type": "riverpod#AlwaysAliveRefreshable"
+                              }
+                            },
+                            "type": "state_riverpod#AuthNotifier",
+                            "type_args": [
+                              "state_riverpod#AuthNotifier"
+                            ],
+                            "span": {
+                              "file": "lib/home_screen.dart",
+                              "line": 33
+                            }
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 33
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 30
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 27
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_screen.dart:40:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_riverpod#VisitsNotifier.increment",
+                          "decl": "package:state_riverpod/auth.dart#VisitsNotifier.increment",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter_riverpod#WidgetRef.read",
+                            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "ref",
+                              "symbol": "flutter_riverpod#ConsumerState.ref",
+                              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+                              "type": "flutter_riverpod#WidgetRef"
+                            },
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "visitsProvider.notifier",
+                                "symbol": "riverpod#NotifierProviderImpl.notifier",
+                                "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                                "type": "riverpod#AlwaysAliveRefreshable"
+                              }
+                            },
+                            "type": "state_riverpod#VisitsNotifier",
+                            "type_args": [
+                              "state_riverpod#VisitsNotifier"
+                            ],
+                            "span": {
+                              "file": "lib/home_screen.dart",
+                              "line": 40
+                            }
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 40
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Count visit",
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 41
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 41
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 39
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_screen.dart:44:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_riverpod#Favorites.add",
+                          "decl": "package:state_riverpod/favorites.dart#Favorites.add",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter_riverpod#WidgetRef.read",
+                            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "ref",
+                              "symbol": "flutter_riverpod#ConsumerState.ref",
+                              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+                              "type": "flutter_riverpod#WidgetRef"
+                            },
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "favoritesProvider.notifier",
+                                "symbol": "riverpod#AutoDisposeNotifierProviderImpl.notifier",
+                                "decl": "package:riverpod/src/notifier.dart#AutoDisposeNotifierProviderImpl.notifier",
+                                "type": "riverpod#Refreshable"
+                              }
+                            },
+                            "type": "state_riverpod#Favorites",
+                            "type_args": [
+                              "state_riverpod#Favorites"
+                            ],
+                            "span": {
+                              "file": "lib/home_screen.dart",
+                              "line": 44
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "home",
+                              "span": {
+                                "file": "lib/home_screen.dart",
+                                "line": 44
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 44
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Save to favorites",
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 45
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 45
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 43
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 37
+          }
+        }
+      },
+      "span": {
+        "file": "lib/home_screen.dart",
+        "line": 26
+      }
+    },
+    "state_riverpod#HomeScreen.createState": {
+      "t": "invoke",
+      "symbol": "state_riverpod#_HomeScreenState",
+      "decl": "package:state_riverpod/home_screen.dart#_HomeScreenState",
+      "args": {},
+      "span": {
+        "file": "lib/home_screen.dart",
+        "line": 12
+      }
+    },
+    "state_riverpod#_HomeScreenState": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Home",
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 28
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/home_screen.dart",
+                "line": 28
+              }
+            },
+            "actions": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IconButton",
+                  "decl": "package:flutter/src/material/icon_button.dart#IconButton",
+                  "args": {
+                    "tooltip": {
+                      "t": "literal",
+                      "value": "Sign out",
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 31
+                      }
+                    },
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.logout",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.logout"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 15417
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 32
+                      }
+                    },
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_screen.dart:33:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_riverpod#AuthNotifier.signOut",
+                          "decl": "package:state_riverpod/auth.dart#AuthNotifier.signOut",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter_riverpod#WidgetRef.read",
+                            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "ref",
+                              "symbol": "flutter_riverpod#ConsumerState.ref",
+                              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+                              "type": "flutter_riverpod#WidgetRef"
+                            },
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "authProvider.notifier",
+                                "symbol": "riverpod#NotifierProviderImpl.notifier",
+                                "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                                "type": "riverpod#AlwaysAliveRefreshable"
+                              }
+                            },
+                            "type": "state_riverpod#AuthNotifier",
+                            "type_args": [
+                              "state_riverpod#AuthNotifier"
+                            ],
+                            "span": {
+                              "file": "lib/home_screen.dart",
+                              "line": 33
+                            }
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 33
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 30
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 27
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_screen.dart:40:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_riverpod#VisitsNotifier.increment",
+                          "decl": "package:state_riverpod/auth.dart#VisitsNotifier.increment",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter_riverpod#WidgetRef.read",
+                            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "ref",
+                              "symbol": "flutter_riverpod#ConsumerState.ref",
+                              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+                              "type": "flutter_riverpod#WidgetRef"
+                            },
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "visitsProvider.notifier",
+                                "symbol": "riverpod#NotifierProviderImpl.notifier",
+                                "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                                "type": "riverpod#AlwaysAliveRefreshable"
+                              }
+                            },
+                            "type": "state_riverpod#VisitsNotifier",
+                            "type_args": [
+                              "state_riverpod#VisitsNotifier"
+                            ],
+                            "span": {
+                              "file": "lib/home_screen.dart",
+                              "line": 40
+                            }
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 40
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Count visit",
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 41
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 41
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 39
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_screen.dart:44:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_riverpod#Favorites.add",
+                          "decl": "package:state_riverpod/favorites.dart#Favorites.add",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter_riverpod#WidgetRef.read",
+                            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "ref",
+                              "symbol": "flutter_riverpod#ConsumerState.ref",
+                              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+                              "type": "flutter_riverpod#WidgetRef"
+                            },
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "favoritesProvider.notifier",
+                                "symbol": "riverpod#AutoDisposeNotifierProviderImpl.notifier",
+                                "decl": "package:riverpod/src/notifier.dart#AutoDisposeNotifierProviderImpl.notifier",
+                                "type": "riverpod#Refreshable"
+                              }
+                            },
+                            "type": "state_riverpod#Favorites",
+                            "type_args": [
+                              "state_riverpod#Favorites"
+                            ],
+                            "span": {
+                              "file": "lib/home_screen.dart",
+                              "line": 44
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "home",
+                              "span": {
+                                "file": "lib/home_screen.dart",
+                                "line": 44
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 44
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Save to favorites",
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 45
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 45
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 43
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 37
+          }
+        }
+      },
+      "span": {
+        "file": "lib/home_screen.dart",
+        "line": 26
+      }
+    },
+    "state_riverpod#_HomeScreenState.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Home",
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 28
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/home_screen.dart",
+                "line": 28
+              }
+            },
+            "actions": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IconButton",
+                  "decl": "package:flutter/src/material/icon_button.dart#IconButton",
+                  "args": {
+                    "tooltip": {
+                      "t": "literal",
+                      "value": "Sign out",
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 31
+                      }
+                    },
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.logout",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.logout"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 15417
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 32
+                      }
+                    },
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_screen.dart:33:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_riverpod#AuthNotifier.signOut",
+                          "decl": "package:state_riverpod/auth.dart#AuthNotifier.signOut",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter_riverpod#WidgetRef.read",
+                            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "ref",
+                              "symbol": "flutter_riverpod#ConsumerState.ref",
+                              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+                              "type": "flutter_riverpod#WidgetRef"
+                            },
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "authProvider.notifier",
+                                "symbol": "riverpod#NotifierProviderImpl.notifier",
+                                "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                                "type": "riverpod#AlwaysAliveRefreshable"
+                              }
+                            },
+                            "type": "state_riverpod#AuthNotifier",
+                            "type_args": [
+                              "state_riverpod#AuthNotifier"
+                            ],
+                            "span": {
+                              "file": "lib/home_screen.dart",
+                              "line": 33
+                            }
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 33
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 30
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 27
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_screen.dart:40:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_riverpod#VisitsNotifier.increment",
+                          "decl": "package:state_riverpod/auth.dart#VisitsNotifier.increment",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter_riverpod#WidgetRef.read",
+                            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "ref",
+                              "symbol": "flutter_riverpod#ConsumerState.ref",
+                              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+                              "type": "flutter_riverpod#WidgetRef"
+                            },
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "visitsProvider.notifier",
+                                "symbol": "riverpod#NotifierProviderImpl.notifier",
+                                "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                                "type": "riverpod#AlwaysAliveRefreshable"
+                              }
+                            },
+                            "type": "state_riverpod#VisitsNotifier",
+                            "type_args": [
+                              "state_riverpod#VisitsNotifier"
+                            ],
+                            "span": {
+                              "file": "lib/home_screen.dart",
+                              "line": 40
+                            }
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 40
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Count visit",
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 41
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 41
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 39
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_screen.dart:44:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_riverpod#Favorites.add",
+                          "decl": "package:state_riverpod/favorites.dart#Favorites.add",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter_riverpod#WidgetRef.read",
+                            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "ref",
+                              "symbol": "flutter_riverpod#ConsumerState.ref",
+                              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+                              "type": "flutter_riverpod#WidgetRef"
+                            },
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "favoritesProvider.notifier",
+                                "symbol": "riverpod#AutoDisposeNotifierProviderImpl.notifier",
+                                "decl": "package:riverpod/src/notifier.dart#AutoDisposeNotifierProviderImpl.notifier",
+                                "type": "riverpod#Refreshable"
+                              }
+                            },
+                            "type": "state_riverpod#Favorites",
+                            "type_args": [
+                              "state_riverpod#Favorites"
+                            ],
+                            "span": {
+                              "file": "lib/home_screen.dart",
+                              "line": 44
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "home",
+                              "span": {
+                                "file": "lib/home_screen.dart",
+                                "line": 44
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 44
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Save to favorites",
+                          "span": {
+                            "file": "lib/home_screen.dart",
+                            "line": 45
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_screen.dart",
+                        "line": 45
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_screen.dart",
+                    "line": 43
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 37
+          }
+        }
+      },
+      "span": {
+        "file": "lib/home_screen.dart",
+        "line": 26
+      }
+    },
+    "state_riverpod#LoginScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Sign in",
+                  "span": {
+                    "file": "lib/login_screen.dart",
+                    "line": 21
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/login_screen.dart",
+                "line": 21
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login_screen.dart",
+            "line": 21
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#FilledButton",
+              "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/login_screen.dart:24:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "state_riverpod#AuthNotifier.signIn",
+                      "decl": "package:state_riverpod/auth.dart#AuthNotifier.signIn",
+                      "receiver": {
+                        "t": "invoke",
+                        "symbol": "flutter_riverpod#WidgetRef.read",
+                        "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                        "receiver": {
+                          "t": "expr",
+                          "source": "ref",
+                          "type": "flutter_riverpod#WidgetRef",
+                          "param": "ref"
+                        },
+                        "args": {
+                          "0": {
+                            "t": "expr",
+                            "source": "authProvider.notifier",
+                            "symbol": "riverpod#NotifierProviderImpl.notifier",
+                            "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                            "type": "riverpod#AlwaysAliveRefreshable"
+                          }
+                        },
+                        "type": "state_riverpod#AuthNotifier",
+                        "type_args": [
+                          "state_riverpod#AuthNotifier"
+                        ],
+                        "span": {
+                          "file": "lib/login_screen.dart",
+                          "line": 24
+                        }
+                      },
+                      "args": {},
+                      "span": {
+                        "file": "lib/login_screen.dart",
+                        "line": 24
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Sign in",
+                      "span": {
+                        "file": "lib/login_screen.dart",
+                        "line": 25
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/login_screen.dart",
+                    "line": 25
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/login_screen.dart",
+                "line": 23
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login_screen.dart",
+            "line": 22
+          }
+        }
+      },
+      "span": {
+        "file": "lib/login_screen.dart",
+        "line": 20
+      }
+    },
+    "state_riverpod#LoginScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Sign in",
+                  "span": {
+                    "file": "lib/login_screen.dart",
+                    "line": 21
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/login_screen.dart",
+                "line": 21
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login_screen.dart",
+            "line": 21
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#FilledButton",
+              "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/login_screen.dart:24:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "state_riverpod#AuthNotifier.signIn",
+                      "decl": "package:state_riverpod/auth.dart#AuthNotifier.signIn",
+                      "receiver": {
+                        "t": "invoke",
+                        "symbol": "flutter_riverpod#WidgetRef.read",
+                        "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+                        "receiver": {
+                          "t": "expr",
+                          "source": "ref",
+                          "type": "flutter_riverpod#WidgetRef",
+                          "param": "ref"
+                        },
+                        "args": {
+                          "0": {
+                            "t": "expr",
+                            "source": "authProvider.notifier",
+                            "symbol": "riverpod#NotifierProviderImpl.notifier",
+                            "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                            "type": "riverpod#AlwaysAliveRefreshable"
+                          }
+                        },
+                        "type": "state_riverpod#AuthNotifier",
+                        "type_args": [
+                          "state_riverpod#AuthNotifier"
+                        ],
+                        "span": {
+                          "file": "lib/login_screen.dart",
+                          "line": 24
+                        }
+                      },
+                      "args": {},
+                      "span": {
+                        "file": "lib/login_screen.dart",
+                        "line": 24
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Sign in",
+                      "span": {
+                        "file": "lib/login_screen.dart",
+                        "line": 25
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/login_screen.dart",
+                    "line": 25
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/login_screen.dart",
+                "line": 23
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login_screen.dart",
+            "line": 22
+          }
+        }
+      },
+      "span": {
+        "file": "lib/login_screen.dart",
+        "line": 20
+      }
+    },
+    "state_riverpod#main": {
+      "t": "invoke",
+      "symbol": "flutter#runApp",
+      "decl": "package:flutter/src/widgets/binding.dart#runApp",
+      "args": {
+        "0": {
+          "t": "invoke",
+          "symbol": "flutter_riverpod#ProviderScope",
+          "decl": "package:flutter_riverpod/src/framework.dart#ProviderScope",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "state_riverpod#AuthApp",
+              "decl": "package:state_riverpod/main.dart#AuthApp",
+              "args": {},
+              "span": {
+                "file": "lib/main.dart",
+                "line": 7
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 7
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 7
+      }
+    },
+    "state_riverpod#AuthApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "scaffoldMessengerKey": {
+          "t": "expr",
+          "source": "messengerKey",
+          "symbol": "state_riverpod#messengerKey",
+          "decl": "package:state_riverpod/messenger.dart#messengerKey",
+          "type": "flutter#GlobalKey"
+        },
+        "home": {
+          "t": "invoke",
+          "symbol": "state_riverpod#LoginScreen",
+          "decl": "package:state_riverpod/login_screen.dart#LoginScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 16
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 14
+      }
+    },
+    "state_riverpod#AuthApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "scaffoldMessengerKey": {
+          "t": "expr",
+          "source": "messengerKey",
+          "symbol": "state_riverpod#messengerKey",
+          "decl": "package:state_riverpod/messenger.dart#messengerKey",
+          "type": "flutter#GlobalKey"
+        },
+        "home": {
+          "t": "invoke",
+          "symbol": "state_riverpod#LoginScreen",
+          "decl": "package:state_riverpod/login_screen.dart#LoginScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 16
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 14
+      }
+    }
+  },
+  "values": {
+    "state_riverpod#authProvider": {
+      "t": "const",
+      "symbol": "state_riverpod#authProvider",
+      "value": {
+        "t": "invoke",
+        "symbol": "riverpod#NotifierProviderImpl",
+        "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl",
+        "args": {
+          "0": {
+            "t": "expr",
+            "source": "AuthNotifier.new"
+          }
+        },
+        "type_args": [
+          "state_riverpod#AuthNotifier",
+          "state_riverpod#AuthState"
+        ],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 14
+        }
+      },
+      "span": {
+        "file": "lib/auth.dart",
+        "line": 14
+      }
+    },
+    "state_riverpod#visitsProvider": {
+      "t": "const",
+      "symbol": "state_riverpod#visitsProvider",
+      "value": {
+        "t": "invoke",
+        "symbol": "riverpod#NotifierProviderImpl",
+        "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl",
+        "args": {
+          "0": {
+            "t": "expr",
+            "source": "VisitsNotifier.new"
+          }
+        },
+        "type_args": [
+          "state_riverpod#VisitsNotifier",
+          "dart:core#int"
+        ],
+        "span": {
+          "file": "lib/auth.dart",
+          "line": 25
+        }
+      },
+      "span": {
+        "file": "lib/auth.dart",
+        "line": 25
+      }
+    },
+    "state_riverpod#favoritesProvider": {
+      "t": "const",
+      "symbol": "state_riverpod#favoritesProvider",
+      "value": {
+        "t": "invoke",
+        "symbol": "riverpod#AutoDisposeNotifierProviderImpl.internal",
+        "decl": "package:riverpod/src/notifier.dart#AutoDisposeNotifierProviderImpl",
+        "args": {
+          "0": {
+            "t": "expr",
+            "source": "Favorites.new"
+          },
+          "name": {
+            "t": "literal",
+            "value": "favoritesProvider",
+            "span": {
+              "file": "lib/favorites.g.dart",
+              "line": 16
+            }
+          },
+          "debugGetCreateSourceHash": {
+            "t": "conditional",
+            "cond": {
+              "op": "test",
+              "value": {
+                "t": "invoke",
+                "symbol": "dart:core#bool.fromEnvironment",
+                "decl": "dart:core#bool",
+                "args": {
+                  "0": {
+                    "t": "literal",
+                    "value": "dart.vm.product",
+                    "span": {
+                      "file": "lib/favorites.g.dart",
+                      "line": 17
+                    }
+                  }
+                },
+                "span": {
+                  "file": "lib/favorites.g.dart",
+                  "line": 17
+                }
+              }
+            },
+            "source": "const bool.fromEnvironment('dart.vm.product')",
+            "then": {
+              "t": "literal",
+              "value": null
+            },
+            "else": {
+              "t": "closure",
+              "handle": "package:state_riverpod/favorites.dart#_$favoritesHash",
+              "symbol": "state_riverpod#_$favoritesHash",
+              "decl": "package:state_riverpod/favorites.dart#_$favoritesHash",
+              "params": [],
+              "returns": [
+                {
+                  "t": "literal",
+                  "value": "81cd2e339db204b5cba07943aea040e980a8804f",
+                  "span": {
+                    "file": "lib/favorites.g.dart",
+                    "line": 9
+                  }
+                }
+              ]
+            },
+            "span": {
+              "file": "lib/favorites.g.dart",
+              "line": 17
+            }
+          },
+          "dependencies": {
+            "t": "literal",
+            "value": null
+          },
+          "allTransitiveDependencies": {
+            "t": "literal",
+            "value": null
+          }
+        },
+        "type_args": [
+          "state_riverpod#Favorites",
+          "dart:core#List"
+        ],
+        "span": {
+          "file": "lib/favorites.g.dart",
+          "line": 14
+        }
+      },
+      "span": {
+        "file": "lib/favorites.g.dart",
+        "line": 13
+      }
+    },
+    "state_riverpod#messengerKey": {
+      "t": "const",
+      "symbol": "state_riverpod#messengerKey",
+      "value": {
+        "t": "invoke",
+        "symbol": "flutter#GlobalKey",
+        "decl": "package:flutter/src/widgets/framework.dart#GlobalKey",
+        "args": {},
+        "type_args": [
+          "flutter#ScaffoldMessengerState"
+        ],
+        "span": {
+          "file": "lib/messenger.dart",
+          "line": 3
+        }
+      },
+      "span": {
+        "file": "lib/messenger.dart",
+        "line": 3
+      }
+    }
+  },
+  "constructors": {},
+  "calls": {
+    "closure:lib/home_screen.dart:33:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter_riverpod#WidgetRef.read",
+          "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+          "receiver": {
+            "t": "expr",
+            "source": "ref",
+            "symbol": "flutter_riverpod#ConsumerState.ref",
+            "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+            "type": "flutter_riverpod#WidgetRef"
+          },
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "authProvider.notifier",
+              "symbol": "riverpod#NotifierProviderImpl.notifier",
+              "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+              "type": "riverpod#AlwaysAliveRefreshable"
+            }
+          },
+          "type": "state_riverpod#AuthNotifier",
+          "type_args": [
+            "state_riverpod#AuthNotifier"
+          ],
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 33
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_riverpod#AuthNotifier.signOut",
+          "decl": "package:state_riverpod/auth.dart#AuthNotifier.signOut",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter_riverpod#WidgetRef.read",
+            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+            "receiver": {
+              "t": "expr",
+              "source": "ref",
+              "symbol": "flutter_riverpod#ConsumerState.ref",
+              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+              "type": "flutter_riverpod#WidgetRef"
+            },
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "authProvider.notifier",
+                "symbol": "riverpod#NotifierProviderImpl.notifier",
+                "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                "type": "riverpod#AlwaysAliveRefreshable"
+              }
+            },
+            "type": "state_riverpod#AuthNotifier",
+            "type_args": [
+              "state_riverpod#AuthNotifier"
+            ],
+            "span": {
+              "file": "lib/home_screen.dart",
+              "line": 33
+            }
+          },
+          "args": {},
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 33
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/home_screen.dart:40:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter_riverpod#WidgetRef.read",
+          "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+          "receiver": {
+            "t": "expr",
+            "source": "ref",
+            "symbol": "flutter_riverpod#ConsumerState.ref",
+            "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+            "type": "flutter_riverpod#WidgetRef"
+          },
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "visitsProvider.notifier",
+              "symbol": "riverpod#NotifierProviderImpl.notifier",
+              "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+              "type": "riverpod#AlwaysAliveRefreshable"
+            }
+          },
+          "type": "state_riverpod#VisitsNotifier",
+          "type_args": [
+            "state_riverpod#VisitsNotifier"
+          ],
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 40
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_riverpod#VisitsNotifier.increment",
+          "decl": "package:state_riverpod/auth.dart#VisitsNotifier.increment",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter_riverpod#WidgetRef.read",
+            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+            "receiver": {
+              "t": "expr",
+              "source": "ref",
+              "symbol": "flutter_riverpod#ConsumerState.ref",
+              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+              "type": "flutter_riverpod#WidgetRef"
+            },
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "visitsProvider.notifier",
+                "symbol": "riverpod#NotifierProviderImpl.notifier",
+                "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                "type": "riverpod#AlwaysAliveRefreshable"
+              }
+            },
+            "type": "state_riverpod#VisitsNotifier",
+            "type_args": [
+              "state_riverpod#VisitsNotifier"
+            ],
+            "span": {
+              "file": "lib/home_screen.dart",
+              "line": 40
+            }
+          },
+          "args": {},
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 40
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/home_screen.dart:44:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter_riverpod#WidgetRef.read",
+          "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+          "receiver": {
+            "t": "expr",
+            "source": "ref",
+            "symbol": "flutter_riverpod#ConsumerState.ref",
+            "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+            "type": "flutter_riverpod#WidgetRef"
+          },
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "favoritesProvider.notifier",
+              "symbol": "riverpod#AutoDisposeNotifierProviderImpl.notifier",
+              "decl": "package:riverpod/src/notifier.dart#AutoDisposeNotifierProviderImpl.notifier",
+              "type": "riverpod#Refreshable"
+            }
+          },
+          "type": "state_riverpod#Favorites",
+          "type_args": [
+            "state_riverpod#Favorites"
+          ],
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 44
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_riverpod#Favorites.add",
+          "decl": "package:state_riverpod/favorites.dart#Favorites.add",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter_riverpod#WidgetRef.read",
+            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+            "receiver": {
+              "t": "expr",
+              "source": "ref",
+              "symbol": "flutter_riverpod#ConsumerState.ref",
+              "decl": "package:flutter_riverpod/src/consumer.dart#ConsumerState.ref",
+              "type": "flutter_riverpod#WidgetRef"
+            },
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "favoritesProvider.notifier",
+                "symbol": "riverpod#AutoDisposeNotifierProviderImpl.notifier",
+                "decl": "package:riverpod/src/notifier.dart#AutoDisposeNotifierProviderImpl.notifier",
+                "type": "riverpod#Refreshable"
+              }
+            },
+            "type": "state_riverpod#Favorites",
+            "type_args": [
+              "state_riverpod#Favorites"
+            ],
+            "span": {
+              "file": "lib/home_screen.dart",
+              "line": 44
+            }
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "home",
+              "span": {
+                "file": "lib/home_screen.dart",
+                "line": 44
+              }
+            }
+          },
+          "span": {
+            "file": "lib/home_screen.dart",
+            "line": 44
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/login_screen.dart:24:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter_riverpod#WidgetRef.read",
+          "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+          "receiver": {
+            "t": "expr",
+            "source": "ref",
+            "type": "flutter_riverpod#WidgetRef",
+            "param": "ref"
+          },
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "authProvider.notifier",
+              "symbol": "riverpod#NotifierProviderImpl.notifier",
+              "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+              "type": "riverpod#AlwaysAliveRefreshable"
+            }
+          },
+          "type": "state_riverpod#AuthNotifier",
+          "type_args": [
+            "state_riverpod#AuthNotifier"
+          ],
+          "span": {
+            "file": "lib/login_screen.dart",
+            "line": 24
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_riverpod#AuthNotifier.signIn",
+          "decl": "package:state_riverpod/auth.dart#AuthNotifier.signIn",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter_riverpod#WidgetRef.read",
+            "decl": "package:flutter_riverpod/src/consumer.dart#WidgetRef.read",
+            "receiver": {
+              "t": "expr",
+              "source": "ref",
+              "type": "flutter_riverpod#WidgetRef",
+              "param": "ref"
+            },
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "authProvider.notifier",
+                "symbol": "riverpod#NotifierProviderImpl.notifier",
+                "decl": "package:riverpod/src/notifier.dart#NotifierProviderImpl.notifier",
+                "type": "riverpod#AlwaysAliveRefreshable"
+              }
+            },
+            "type": "state_riverpod#AuthNotifier",
+            "type_args": [
+              "state_riverpod#AuthNotifier"
+            ],
+            "span": {
+              "file": "lib/login_screen.dart",
+              "line": 24
+            }
+          },
+          "args": {},
+          "span": {
+            "file": "lib/login_screen.dart",
+            "line": 24
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "package:state_riverpod/favorites.dart#_$favoritesHash": []
+  }
+}

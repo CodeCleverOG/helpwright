@@ -1,0 +1,12 @@
+name: permissions_links
+description: Helpwright fixture. Permissions and deep links declared in platform files (Info.plist usage texts, URL schemes, associated domains, AndroidManifest permissions and intent filters).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.4.0

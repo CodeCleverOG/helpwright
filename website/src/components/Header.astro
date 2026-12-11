@@ -1,0 +1,46 @@
+---
+import Wordmark from './Wordmark.astro';
+import ThemeToggle from './ThemeToggle.astro';
+import { repoUrl, withBase } from '../site.config';
+---
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <Wordmark href={withBase('/')} />
+    <nav class="site-header__nav" aria-label="Main">
+      <a href={withBase('/docs/')}>Docs</a>
+      <a href={withBase('/docs/changelog/')}>Changelog</a>
+      {repoUrl && <a href={repoUrl}>GitHub</a>}
+      <ThemeToggle />
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    border-bottom: var(--hairline);
+  }
+  .site-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 4rem;
+  }
+  .site-header__nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.75rem, 2vw, 1.75rem);
+    font-size: 0.9375rem;
+  }
+  .site-header__nav a {
+    color: var(--ink);
+    text-decoration: none;
+    padding: 0.25rem 0;
+  }
+  .site-header__nav a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+</style>

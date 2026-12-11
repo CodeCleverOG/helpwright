@@ -1,0 +1,72 @@
+name: Bug report
+description: Something Helpwright did wrong, or a fact it got wrong or missed
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. [Troubleshooting](https://codecleverog.github.io/helpwright/docs/help/troubleshooting/) has the fixes for common problems.
+
+        Please don't paste private code, keys or tokens. A small app that shows the same pattern is the most useful thing you can send.
+  - type: input
+    id: version
+    attributes:
+      label: Helpwright version
+      description: The output of `helpwright --version`.
+      placeholder: helpwright 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: What you ran
+      description: The command, or the prompt you gave your agent and which agent it was.
+      placeholder: helpwright scan
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: The output or the error message. Take out anything private first.
+    validations:
+      required: true
+  - type: textarea
+    id: fact
+    attributes:
+      label: For a wrong or missing fact, the screen or widget and its file:line
+      description: Where in your app the fact comes from, if you can share it.
+      placeholder: 'The Save button on the profile screen, lib/profile/profile_page.dart:42'
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Linux
+        - Windows
+    validations:
+      required: true
+  - type: input
+    id: flutter
+    attributes:
+      label: Flutter version
+      description: The first line of `flutter --version`, for a problem with a scan or `helpwright prepare`.
+  - type: input
+    id: repro
+    attributes:
+      label: A small app that shows it
+      description: A link to a public repository with the smallest app that shows the same pattern, if you have one.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send
+      options:
+        - label: I haven't pasted private code, keys or tokens into this issue.
+          required: true

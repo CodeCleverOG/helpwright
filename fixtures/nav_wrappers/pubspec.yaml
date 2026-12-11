@@ -1,0 +1,12 @@
+name: nav_wrappers
+description: Helpwright fixture. The app's own classes around framework ones - a route subclass, a router passed through the app's own app widget, and a start page whose content its opener hands in as a builder.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^17.5.0

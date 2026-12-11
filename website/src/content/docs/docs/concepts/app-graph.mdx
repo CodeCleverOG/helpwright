@@ -1,0 +1,50 @@
+---
+title: The app graph and gaps
+description: "What helpwright scan records about your app, why the same code always gives the same graph, and what a gap is."
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+`helpwright scan` reads your Flutter app's code **without running it and without AI**, and writes the **app graph**: a map of everything users can see and do. The app graph is what your agent writes the manual from.
+
+It reads your code with the language's own compiler tools (for Flutter, Dart's analyzer), so every name means exactly what it means to the compiler.
+
+## What the scan records
+
+The app graph holds your app's **screens, actions, texts, forms, messages, navigation, conditions and permissions**, plus everything the scan couldn't work out, with the file and line. In plain words: every screen, button, text and path users can see.
+
+It writes them to `.helpwright/artifacts/`. Never edit that folder: every scan rewrites it.
+
+## Same code, same graph
+
+The scan is deterministic: **the same code always gives the same files**, byte for byte. No AI decides what is on a screen. In the beta, every one of 19 apps scanned twice gave byte-identical graphs ([results](../../reference/beta-results/)).
+
+## Gaps
+
+Anything the scan can't work out is written down as a **gap**, with the file and the line. Nothing is guessed. Your agent reads the code at those places when it matters to users, and the run report (`.helpwright/kb/_report.md`) lists what it read.
+
+## Before the scan: the preflight
+
+Helpwright checks that your app builds before it reads it: dependencies installed, generated code up to date, no analyzer errors. When something is off, the scan stops (exit code 4) and prints the exact command that fixes it.
+
+```bash
+helpwright prepare     # fetches dependencies and generates code, so the app can be scanned
+helpwright scan
+```
+
+`helpwright prepare` runs the usual commands (`flutter pub get`, code generation). Helpwright never installs anything without being asked.
+
+<Aside>
+`helpwright init` finds the apps in the folder and writes `.helpwright/helpwright.yaml`. You rarely need it: the agent sets things up.
+</Aside>
+
+## Look at the app graph yourself
+
+```bash
+helpwright status                 # what the app graph covers and where its gaps are
+helpwright show --screens         # all screens
+helpwright show --flows           # all flows
+helpwright show action.new_habit.save   # one node: its edges, paths, conditions, texts and source
+```
+
+See all options in the [CLI reference](../../reference/cli/#helpwright-show).

@@ -1,0 +1,19 @@
+# Abridged flutter/get profile module.
+activate_when: { package: get }
+
+screens:
+  routes:
+    - { invoke: get#GetPage, path: arg.name, target: arg.page.returns }
+
+effects:
+  navigate:
+    - { call: get#GetNavigation.to, to: arg.0.returns }
+    - { call: get#GetNavigation.toNamed, route: arg.0 }
+    - { call: get#GetNavigation.offAllNamed, route: arg.0, mode: replace }
+  message:
+    - { call: get#GetNavigation.snackbar, text: arg.1 }
+  dialog:
+    - { call: get#GetNavigation.defaultDialog, content: arg.content }
+
+strings:
+  - { call: get#Trans.tr, key: receiver, table: getx_translations }

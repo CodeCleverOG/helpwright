@@ -1,0 +1,11 @@
+# slang: translations generated into Dart classes. Every text
+# is a member path below the generated translations class: `t.home.addItem`, `context.t.home…`,
+# `Translations.of(context).home…`, with the class and variable named as the app configures
+# (`class_name`, `translate_var`). The class is found by its slang supertype, never by its name;
+# the classes below it by what its members create. The texts in every locale come from slang's
+# translation files (`slang.yaml` or `build.yaml`, resources/slang.ts); a path those files lack
+# keeps the text the generated getter returns. Fixture: l10n_slang.
+activate_when: { package: slang }
+
+strings:
+  - { accessors_of: 'slang#BaseTranslations' }

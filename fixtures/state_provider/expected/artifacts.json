@@ -1,0 +1,1053 @@
+{
+  "nodes": [
+    {
+      "id": "action.cart.add_pear",
+      "kind": "action",
+      "source": {
+        "file": "lib/cart_screen.dart",
+        "line": 14,
+        "symbol": "CartScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.add_pear",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "Cart.items"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "Cart.add",
+          "file": "lib/models.dart",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "action.checkout.pay",
+      "kind": "action",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 51,
+        "symbol": "_CheckoutScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.pay",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "Task.failed"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "Task.run",
+          "file": "lib/checkout_screen.dart",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "id": "action.checkout.ship",
+      "kind": "action",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 55,
+        "symbol": "_CheckoutScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.ship",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "Task.failed"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "Task.run",
+          "file": "lib/checkout_screen.dart",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "id": "action.order.place_order",
+      "kind": "action",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 45,
+        "symbol": "OrderScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.place_order",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "Command.completed"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "Command.execute",
+          "file": "lib/order_screen.dart",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "id": "action.shop.add_apple",
+      "kind": "action",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 56,
+        "symbol": "_ShopScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.add_apple",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "Cart.items"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "Cart.add",
+          "file": "lib/models.dart",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "action.shop.cart",
+      "kind": "action",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 47,
+        "symbol": "_ShopScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.lit.cart",
+      "icon": "shopping_cart",
+      "slot": "appBar.actions",
+      "reaches": [
+        {
+          "symbol": "Cart.open",
+          "file": "lib/models.dart",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "id": "action.shop.order",
+      "kind": "action",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 60,
+        "symbol": "_ShopScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.order"
+    },
+    {
+      "id": "action.shop.sign_out",
+      "kind": "action",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 69,
+        "symbol": "_ShopScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.sign_out",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "Session.signedIn"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "Session.signOut",
+          "file": "lib/models.dart",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "id": "condition.state.completed",
+      "kind": "condition",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 74,
+        "symbol": "_PlaceBarState._onPlaced",
+        "confidence": "exact"
+      },
+      "type": "state",
+      "expression": "widget.model.place.completed"
+    },
+    {
+      "id": "condition.state.not_signed_in",
+      "kind": "condition",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 32,
+        "symbol": "_ShopScreenState._onSessionChanged",
+        "confidence": "exact"
+      },
+      "type": "state",
+      "expression": "!_session.signedIn"
+    },
+    {
+      "id": "condition.state.payment_failed",
+      "kind": "condition",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 33,
+        "symbol": "_CheckoutScreenState._onChanged",
+        "confidence": "exact"
+      },
+      "type": "state",
+      "expression": "_payment.failed"
+    },
+    {
+      "id": "condition.state.shipping_failed",
+      "kind": "condition",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 38,
+        "symbol": "_CheckoutScreenState._onChanged",
+        "confidence": "exact"
+      },
+      "type": "state",
+      "expression": "_shipping.failed"
+    },
+    {
+      "id": "message.checkout.payment_failed",
+      "kind": "message",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 36,
+        "symbol": "_CheckoutScreenState._onChanged",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.payment_failed"
+    },
+    {
+      "id": "message.checkout.shipping_failed",
+      "kind": "message",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 41,
+        "symbol": "_CheckoutScreenState._onChanged",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.shipping_failed"
+    },
+    {
+      "id": "screen.cart",
+      "kind": "screen",
+      "source": {
+        "file": "lib/cart_screen.dart",
+        "line": 6,
+        "symbol": "CartScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.cart",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.checkout",
+      "kind": "screen",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 14,
+        "symbol": "CheckoutScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.checkout",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.goodbye",
+      "kind": "screen",
+      "source": {
+        "file": "lib/goodbye_screen.dart",
+        "line": 3,
+        "symbol": "GoodbyeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.signed_out",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.leave_without_ordering",
+      "kind": "screen",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 39,
+        "symbol": "OrderScreen.build",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.lit.leave_without_ordering",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.order",
+      "kind": "screen",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 24,
+        "symbol": "OrderScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.order",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.receipt",
+      "kind": "screen",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 91,
+        "symbol": "ReceiptScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.receipt",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.shop",
+      "kind": "screen",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 8,
+        "symbol": "ShopScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.shop",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "string.lit.add_apple",
+      "kind": "string",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 58,
+        "symbol": "_ShopScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Add apple"
+      }
+    },
+    {
+      "id": "string.lit.add_pear",
+      "kind": "string",
+      "source": {
+        "file": "lib/cart_screen.dart",
+        "line": 16,
+        "symbol": "CartScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Add pear"
+      }
+    },
+    {
+      "id": "string.lit.cart",
+      "kind": "string",
+      "source": {
+        "file": "lib/cart_screen.dart",
+        "line": 12,
+        "symbol": "CartScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Cart"
+      }
+    },
+    {
+      "id": "string.lit.checkout",
+      "kind": "string",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 48,
+        "symbol": "_CheckoutScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Checkout"
+      }
+    },
+    {
+      "id": "string.lit.leave_without_ordering",
+      "kind": "string",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 39,
+        "symbol": "OrderScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Leave without ordering?"
+      }
+    },
+    {
+      "id": "string.lit.order",
+      "kind": "string",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 44,
+        "symbol": "OrderScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Order"
+      }
+    },
+    {
+      "id": "string.lit.pay",
+      "kind": "string",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 53,
+        "symbol": "_CheckoutScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Pay"
+      }
+    },
+    {
+      "id": "string.lit.payment_failed",
+      "kind": "string",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 36,
+        "symbol": "_CheckoutScreenState._onChanged",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Payment failed"
+      }
+    },
+    {
+      "id": "string.lit.place_order",
+      "kind": "string",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 86,
+        "symbol": "_PlaceBarState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Place order"
+      }
+    },
+    {
+      "id": "string.lit.receipt",
+      "kind": "string",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 96,
+        "symbol": "ReceiptScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Receipt"
+      }
+    },
+    {
+      "id": "string.lit.ship",
+      "kind": "string",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 57,
+        "symbol": "_CheckoutScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Ship"
+      }
+    },
+    {
+      "id": "string.lit.shipping_failed",
+      "kind": "string",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 41,
+        "symbol": "_CheckoutScreenState._onChanged",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Shipping failed"
+      }
+    },
+    {
+      "id": "string.lit.shop",
+      "kind": "string",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 45,
+        "symbol": "_ShopScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Shop"
+      }
+    },
+    {
+      "id": "string.lit.sign_out",
+      "kind": "string",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 72,
+        "symbol": "_ShopScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign out"
+      }
+    },
+    {
+      "id": "string.lit.signed_out",
+      "kind": "string",
+      "source": {
+        "file": "lib/goodbye_screen.dart",
+        "line": 8,
+        "symbol": "GoodbyeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Signed out"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.checkout.pay",
+      "type": "triggers",
+      "to": "message.checkout.payment_failed",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 36,
+        "symbol": "_CheckoutScreenState._onChanged",
+        "confidence": "traced"
+      },
+      "when": [
+        "condition.state.payment_failed"
+      ]
+    },
+    {
+      "from": "action.checkout.pay",
+      "type": "triggers",
+      "to": "message.checkout.shipping_failed",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 41,
+        "symbol": "_CheckoutScreenState._onChanged",
+        "confidence": "traced"
+      },
+      "when": [
+        "condition.state.shipping_failed"
+      ]
+    },
+    {
+      "from": "action.checkout.ship",
+      "type": "triggers",
+      "to": "message.checkout.payment_failed",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 36,
+        "symbol": "_CheckoutScreenState._onChanged",
+        "confidence": "traced"
+      },
+      "when": [
+        "condition.state.payment_failed"
+      ]
+    },
+    {
+      "from": "action.checkout.ship",
+      "type": "triggers",
+      "to": "message.checkout.shipping_failed",
+      "source": {
+        "file": "lib/checkout_screen.dart",
+        "line": 41,
+        "symbol": "_CheckoutScreenState._onChanged",
+        "confidence": "traced"
+      },
+      "when": [
+        "condition.state.shipping_failed"
+      ]
+    },
+    {
+      "from": "action.order.place_order",
+      "type": "navigates_to",
+      "to": "screen.receipt",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 75,
+        "symbol": "_PlaceBarState._onPlaced",
+        "confidence": "traced"
+      },
+      "mode": "push",
+      "via": "listener",
+      "when": [
+        "condition.state.completed"
+      ]
+    },
+    {
+      "from": "action.shop.cart",
+      "type": "navigates_to",
+      "to": "screen.cart",
+      "source": {
+        "file": "lib/models.dart",
+        "line": 25,
+        "symbol": "Cart.open",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.shop.order",
+      "type": "navigates_to",
+      "to": "screen.order",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 61,
+        "symbol": "_ShopScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.shop.sign_out",
+      "type": "navigates_to",
+      "to": "screen.goodbye",
+      "source": {
+        "file": "lib/shop_screen.dart",
+        "line": 33,
+        "symbol": "_ShopScreenState._onSessionChanged",
+        "confidence": "traced"
+      },
+      "mode": "replace",
+      "via": "listener",
+      "when": [
+        "condition.state.not_signed_in"
+      ]
+    },
+    {
+      "from": "screen.cart",
+      "type": "contains",
+      "to": "action.cart.add_pear"
+    },
+    {
+      "from": "screen.checkout",
+      "type": "contains",
+      "to": "action.checkout.pay"
+    },
+    {
+      "from": "screen.checkout",
+      "type": "contains",
+      "to": "action.checkout.ship"
+    },
+    {
+      "from": "screen.checkout",
+      "type": "contains",
+      "to": "message.checkout.payment_failed"
+    },
+    {
+      "from": "screen.checkout",
+      "type": "contains",
+      "to": "message.checkout.shipping_failed"
+    },
+    {
+      "from": "screen.order",
+      "type": "contains",
+      "to": "action.order.place_order"
+    },
+    {
+      "from": "screen.order",
+      "type": "navigates_to",
+      "to": "screen.leave_without_ordering",
+      "source": {
+        "file": "lib/order_screen.dart",
+        "line": 36,
+        "symbol": "OrderScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "dialog",
+      "via": "back"
+    },
+    {
+      "from": "screen.shop",
+      "type": "contains",
+      "to": "action.shop.add_apple"
+    },
+    {
+      "from": "screen.shop",
+      "type": "contains",
+      "to": "action.shop.cart"
+    },
+    {
+      "from": "screen.shop",
+      "type": "contains",
+      "to": "action.shop.order"
+    },
+    {
+      "from": "screen.shop",
+      "type": "contains",
+      "to": "action.shop.sign_out"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.shop"
+      ],
+      "roots": [
+        "screen.checkout"
+      ],
+      "screens": [
+        {
+          "screen": "screen.cart",
+          "paths": [
+            {
+              "start": "screen.shop",
+              "hops": [
+                {
+                  "action": "action.shop.cart",
+                  "to": "screen.cart"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.checkout",
+          "paths": [
+            {
+              "start": "screen.checkout",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.goodbye",
+          "paths": [
+            {
+              "start": "screen.shop",
+              "hops": [
+                {
+                  "action": "action.shop.sign_out",
+                  "to": "screen.goodbye",
+                  "via": "listener"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.leave_without_ordering",
+          "paths": [
+            {
+              "start": "screen.shop",
+              "hops": [
+                {
+                  "action": "action.shop.order",
+                  "to": "screen.order"
+                },
+                {
+                  "action": "screen.order",
+                  "to": "screen.leave_without_ordering",
+                  "via": "back"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.order",
+          "paths": [
+            {
+              "start": "screen.shop",
+              "hops": [
+                {
+                  "action": "action.shop.order",
+                  "to": "screen.order"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.receipt",
+          "paths": [
+            {
+              "start": "screen.shop",
+              "hops": [
+                {
+                  "action": "action.shop.order",
+                  "to": "screen.order"
+                },
+                {
+                  "action": "action.order.place_order",
+                  "to": "screen.receipt",
+                  "via": "listener"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.shop",
+          "paths": [
+            {
+              "start": "screen.shop",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.checkout",
+        "file": "lib/checkout_screen.dart",
+        "line": 14
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "CartScreen.build",
+        "texts": [
+          "pear"
+        ],
+        "file": "lib/cart_screen.dart",
+        "line": 15
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ShopScreenState.build",
+        "texts": [
+          "apple"
+        ],
+        "file": "lib/shop_screen.dart",
+        "line": 57
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "OrderModel",
+        "file": "lib/order_screen.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "_PlaceBar",
+        "file": "lib/order_screen.dart",
+        "line": 51
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Task.failed",
+        "file": "lib/checkout_screen.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_CheckoutScreenState._payment",
+        "file": "lib/checkout_screen.dart",
+        "line": 22
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_CheckoutScreenState._shipping",
+        "file": "lib/checkout_screen.dart",
+        "line": 23
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Session.signedIn",
+        "file": "lib/models.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Cart.items",
+        "file": "lib/models.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Command._action",
+        "file": "lib/order_screen.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Command.completed",
+        "file": "lib/order_screen.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "OrderModel.place",
+        "file": "lib/order_screen.dart",
+        "line": 19
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "OrderScreen.model",
+        "file": "lib/order_screen.dart",
+        "line": 27
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_PlaceBar.model",
+        "file": "lib/order_screen.dart",
+        "line": 54
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ShopScreenState._session",
+        "file": "lib/shop_screen.dart",
+        "line": 16
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "CheckoutScreen.createState",
+        "file": "lib/checkout_screen.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_CheckoutScreenState.initState",
+        "file": "lib/checkout_screen.dart",
+        "line": 26
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ShopApp.build",
+        "file": "lib/main.dart",
+        "line": 13
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "OrderModel._place",
+        "file": "lib/order_screen.dart",
+        "line": 21
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_PlaceBar.createState",
+        "file": "lib/order_screen.dart",
+        "line": 57
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_PlaceBarState.initState",
+        "file": "lib/order_screen.dart",
+        "line": 62
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_PlaceBarState.dispose",
+        "file": "lib/order_screen.dart",
+        "line": 68
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ShopScreen.createState",
+        "file": "lib/shop_screen.dart",
+        "line": 12
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_ShopScreenState.initState",
+        "file": "lib/shop_screen.dart",
+        "line": 19
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_ShopScreenState.dispose",
+        "file": "lib/shop_screen.dart",
+        "line": 26
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "navigatorKey",
+        "file": "lib/models.dart",
+        "line": 5
+      }
+    ]
+  }
+}

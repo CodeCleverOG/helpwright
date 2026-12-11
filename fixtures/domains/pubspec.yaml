@@ -1,0 +1,11 @@
+name: domains
+description: Helpwright fixture. Value domains and menus from lists of maps. A menu page looked up in a map by a field, a drawer opened after that field is set, and tiles built from lists of maps.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

@@ -1,0 +1,73 @@
+---
+/** A titled feature: title + one or two lines. Icon: a named inline stroke icon (1.5px, currentColor). */
+interface Props {
+  title: string;
+  icon?: 'map' | 'cite' | 'diff' | 'none';
+}
+const { title, icon = 'none' } = Astro.props;
+---
+
+<article class="feature">
+  {
+    icon !== 'none' && (
+      <svg class="feature__icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        {icon === 'map' && (
+          <>
+            <path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z" />
+            <path d="M9 4v13.5M15 6.5V20" />
+          </>
+        )}
+        {icon === 'cite' && (
+          <>
+            <path d="M5 3.5h10l4 4V20.5H5Z" />
+            <path d="M15 3.5v4h4" />
+            <path d="M8 11h8M8 14.5h5" />
+            <path d="M8 17.5h8" style="stroke: var(--accent)" stroke-width="2" />
+          </>
+        )}
+        {icon === 'diff' && (
+          <>
+            <path d="M6 4v10M6 18v2" />
+            <circle cx="6" cy="16" r="2" />
+            <path d="M18 20V10M18 6V4" />
+            <circle cx="18" cy="8" r="2" />
+            <path d="M10 8h4M12 6v4" style="stroke: var(--accent)" />
+            <path d="M10 16h4" />
+          </>
+        )}
+      </svg>
+    )
+  }
+  <h3 class="feature__title">{title}</h3>
+  <p class="feature__body"><slot /></p>
+</article>
+
+<style>
+  .feature {
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+  }
+  .feature__icon {
+    color: var(--ink);
+    margin-bottom: 0.9rem;
+  }
+  .feature__title {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.6rem;
+    color: var(--ink);
+  }
+  .feature__body {
+    margin: 0;
+    color: var(--ink-muted);
+    line-height: 1.6;
+  }
+  .feature__body :global(code) {
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+    color: var(--ink);
+  }
+</style>

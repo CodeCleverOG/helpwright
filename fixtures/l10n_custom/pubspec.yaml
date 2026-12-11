@@ -1,0 +1,12 @@
+name: l10n_custom
+description: Helpwright fixture. Text held in the app's own code. easy_localization reading a generated CodegenLoader (no translation folder in the app), a hand-written strings class (a constant map behind getters), Text('key').tr().
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  easy_localization: ^3.0.8
+  flutter:
+    sdk: flutter

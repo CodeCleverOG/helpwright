@@ -1,0 +1,2759 @@
+{
+  "files": [
+    "lib/compose_screen.dart",
+    "lib/inbox_screen.dart",
+    "lib/main.dart"
+  ],
+  "declarations": {
+    "lib/compose_screen.dart": [
+      {
+        "decl": "package:package_widgets/compose_screen.dart#ComposeScreen",
+        "symbol": "package_widgets#ComposeScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/compose_screen.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:package_widgets/compose_screen.dart#ComposeScreen.build",
+        "symbol": "package_widgets#ComposeScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/compose_screen.dart",
+          "line": 8
+        }
+      }
+    ],
+    "lib/inbox_screen.dart": [
+      {
+        "decl": "package:package_widgets/inbox_screen.dart#onSynced",
+        "symbol": "package_widgets#onSynced",
+        "kind": "variable",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": null
+        },
+        "span": {
+          "file": "lib/inbox_screen.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:package_widgets/inbox_screen.dart#InboxScreen",
+        "symbol": "package_widgets#InboxScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "isAdmin",
+            "field": "package_widgets#InboxScreen.isAdmin",
+            "default": {
+              "t": "literal",
+              "value": false
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/inbox_screen.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:package_widgets/inbox_screen.dart#InboxScreen.isAdmin",
+        "symbol": "package_widgets#InboxScreen.isAdmin",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/inbox_screen.dart",
+          "line": 12
+        }
+      },
+      {
+        "decl": "package:package_widgets/inbox_screen.dart#InboxScreen.build",
+        "symbol": "package_widgets#InboxScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/inbox_screen.dart",
+          "line": 15
+        }
+      }
+    ],
+    "lib/main.dart": [
+      {
+        "decl": "package:package_widgets/main.dart#main",
+        "symbol": "package_widgets#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:package_widgets/main.dart#MailApp",
+        "symbol": "package_widgets#MailApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:package_widgets/main.dart#MailApp.build",
+        "symbol": "package_widgets#MailApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 11
+        }
+      }
+    ]
+  },
+  "types": {
+    "package_widgets#ComposeScreen": "package_widgets#ComposeScreen",
+    "package_widgets#ComposeScreen.build": "flutter#Widget",
+    "package_widgets#onSynced": null,
+    "package_widgets#InboxScreen": "package_widgets#InboxScreen",
+    "package_widgets#InboxScreen.isAdmin": "dart:core#bool",
+    "package_widgets#InboxScreen.build": "flutter#Widget",
+    "package_widgets#main": null,
+    "package_widgets#MailApp": "package_widgets#MailApp",
+    "package_widgets#MailApp.build": "flutter#Widget"
+  },
+  "trees": {
+    "package_widgets#ComposeScreen": {
+      "t": "invoke",
+      "symbol": "fancy_ui#FancyGate",
+      "decl": "package:fancy_ui/src/gate.dart#FancyGate",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Scaffold",
+          "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+          "args": {
+            "appBar": {
+              "t": "invoke",
+              "symbol": "flutter#AppBar",
+              "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+              "args": {
+                "title": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Compose",
+                      "span": {
+                        "file": "lib/compose_screen.dart",
+                        "line": 11
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/compose_screen.dart",
+                    "line": 11
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/compose_screen.dart",
+                "line": 11
+              }
+            },
+            "body": {
+              "t": "invoke",
+              "symbol": "flutter#FilledButton",
+              "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/compose_screen.dart:12:39",
+                  "params": [],
+                  "returns": []
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Send",
+                      "span": {
+                        "file": "lib/compose_screen.dart",
+                        "line": 12
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/compose_screen.dart",
+                    "line": 12
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/compose_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/compose_screen.dart",
+            "line": 10
+          }
+        }
+      },
+      "span": {
+        "file": "lib/compose_screen.dart",
+        "line": 9
+      }
+    },
+    "package_widgets#ComposeScreen.build": {
+      "t": "invoke",
+      "symbol": "fancy_ui#FancyGate",
+      "decl": "package:fancy_ui/src/gate.dart#FancyGate",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Scaffold",
+          "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+          "args": {
+            "appBar": {
+              "t": "invoke",
+              "symbol": "flutter#AppBar",
+              "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+              "args": {
+                "title": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Compose",
+                      "span": {
+                        "file": "lib/compose_screen.dart",
+                        "line": 11
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/compose_screen.dart",
+                    "line": 11
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/compose_screen.dart",
+                "line": 11
+              }
+            },
+            "body": {
+              "t": "invoke",
+              "symbol": "flutter#FilledButton",
+              "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/compose_screen.dart:12:39",
+                  "params": [],
+                  "returns": []
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Send",
+                      "span": {
+                        "file": "lib/compose_screen.dart",
+                        "line": 12
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/compose_screen.dart",
+                    "line": 12
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/compose_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/compose_screen.dart",
+            "line": 10
+          }
+        }
+      },
+      "span": {
+        "file": "lib/compose_screen.dart",
+        "line": 9
+      }
+    },
+    "package_widgets#InboxScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Inbox",
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 17
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 17
+              }
+            }
+          },
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 17
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Compose",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 21
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:22:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#Navigator.push",
+                          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.push",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "1": {
+                              "t": "invoke",
+                              "symbol": "flutter#MaterialPageRoute",
+                              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                              "args": {
+                                "builder": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/inbox_screen.dart:25:26",
+                                  "params": [
+                                    "context"
+                                  ],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "package_widgets#ComposeScreen",
+                                      "decl": "package:package_widgets/compose_screen.dart#ComposeScreen",
+                                      "args": {},
+                                      "span": {
+                                        "file": "lib/inbox_screen.dart",
+                                        "line": 25
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 24
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 22
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 20
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Clear",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 30
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:31:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "fancy_ui#FancyDialog.confirm",
+                          "decl": "package:fancy_ui/src/dialogs.dart#FancyDialog.confirm",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "title": {
+                              "t": "literal",
+                              "value": "Clear inbox?",
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 31
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 31
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 29
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Report",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 34
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:35:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "fancy_ui#FancyDialog.confirm",
+                          "decl": "package:fancy_ui/src/dialogs.dart#FancyDialog.confirm",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "title": {
+                              "t": "literal",
+                              "value": "Report?",
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 36
+                              }
+                            },
+                            "danger": {
+                              "t": "literal",
+                              "value": true
+                            }
+                          },
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 36
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 33
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Block",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 39
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:40:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "fancy_ui#FancyDialog.confirm",
+                          "decl": "package:fancy_ui/src/dialogs.dart#FancyDialog.confirm",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "title": {
+                              "t": "literal",
+                              "value": "Block?",
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 41
+                              }
+                            },
+                            "danger": {
+                              "t": "expr",
+                              "source": "isAdmin",
+                              "symbol": "package_widgets#InboxScreen.isAdmin",
+                              "decl": "package:package_widgets/inbox_screen.dart#InboxScreen.isAdmin",
+                              "type": "dart:core#bool"
+                            }
+                          },
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 41
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 38
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Share",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 43
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:43:46",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "fancy_ui#FancyShare.share",
+                          "decl": "package:fancy_ui/src/share.dart#FancyShare.share",
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "Inbox",
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 43
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 43
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 43
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#PillButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#PillButton",
+                  "args": {
+                    "text": {
+                      "t": "literal",
+                      "value": "Starred",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 44
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:44:46",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 44
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#NativeBadge",
+                  "decl": "package:fancy_ui/src/buttons.dart#NativeBadge",
+                  "args": {
+                    "text": {
+                      "t": "literal",
+                      "value": "Archive",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 46
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:47:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+                          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter#ScaffoldMessenger.of",
+                            "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "context",
+                                "type": "flutter#BuildContext",
+                                "param": "context"
+                              }
+                            },
+                            "type": "flutter#ScaffoldMessengerState",
+                            "span": {
+                              "file": "lib/inbox_screen.dart",
+                              "line": 47
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "flutter#SnackBar",
+                              "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+                              "args": {
+                                "content": {
+                                  "t": "invoke",
+                                  "symbol": "flutter#Text",
+                                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                                  "args": {
+                                    "0": {
+                                      "t": "literal",
+                                      "value": "Archived",
+                                      "span": {
+                                        "file": "lib/inbox_screen.dart",
+                                        "line": 49
+                                      }
+                                    }
+                                  },
+                                  "span": {
+                                    "file": "lib/inbox_screen.dart",
+                                    "line": 49
+                                  }
+                                }
+                              },
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 49
+                              }
+                            }
+                          },
+                          "type": "flutter#ScaffoldFeatureController",
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 49
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 45
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyCard",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyCard",
+                  "args": {
+                    "title": {
+                      "t": "literal",
+                      "value": "Tips",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 51
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 51
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Sign out",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 53
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:54:20",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 52
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Sync",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 77
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:78:20",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 76
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Check in",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 92
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:93:20",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 91
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 18
+          }
+        }
+      },
+      "span": {
+        "file": "lib/inbox_screen.dart",
+        "line": 16
+      }
+    },
+    "package_widgets#InboxScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Inbox",
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 17
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 17
+              }
+            }
+          },
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 17
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Compose",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 21
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:22:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#Navigator.push",
+                          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.push",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "1": {
+                              "t": "invoke",
+                              "symbol": "flutter#MaterialPageRoute",
+                              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                              "args": {
+                                "builder": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/inbox_screen.dart:25:26",
+                                  "params": [
+                                    "context"
+                                  ],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "package_widgets#ComposeScreen",
+                                      "decl": "package:package_widgets/compose_screen.dart#ComposeScreen",
+                                      "args": {},
+                                      "span": {
+                                        "file": "lib/inbox_screen.dart",
+                                        "line": 25
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 24
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 22
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 20
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Clear",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 30
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:31:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "fancy_ui#FancyDialog.confirm",
+                          "decl": "package:fancy_ui/src/dialogs.dart#FancyDialog.confirm",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "title": {
+                              "t": "literal",
+                              "value": "Clear inbox?",
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 31
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 31
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 29
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Report",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 34
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:35:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "fancy_ui#FancyDialog.confirm",
+                          "decl": "package:fancy_ui/src/dialogs.dart#FancyDialog.confirm",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "title": {
+                              "t": "literal",
+                              "value": "Report?",
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 36
+                              }
+                            },
+                            "danger": {
+                              "t": "literal",
+                              "value": true
+                            }
+                          },
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 36
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 33
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Block",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 39
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:40:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "fancy_ui#FancyDialog.confirm",
+                          "decl": "package:fancy_ui/src/dialogs.dart#FancyDialog.confirm",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "title": {
+                              "t": "literal",
+                              "value": "Block?",
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 41
+                              }
+                            },
+                            "danger": {
+                              "t": "expr",
+                              "source": "isAdmin",
+                              "symbol": "package_widgets#InboxScreen.isAdmin",
+                              "decl": "package:package_widgets/inbox_screen.dart#InboxScreen.isAdmin",
+                              "type": "dart:core#bool"
+                            }
+                          },
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 41
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 38
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Share",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 43
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:43:46",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "fancy_ui#FancyShare.share",
+                          "decl": "package:fancy_ui/src/share.dart#FancyShare.share",
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "Inbox",
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 43
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 43
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 43
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#PillButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#PillButton",
+                  "args": {
+                    "text": {
+                      "t": "literal",
+                      "value": "Starred",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 44
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:44:46",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 44
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#NativeBadge",
+                  "decl": "package:fancy_ui/src/buttons.dart#NativeBadge",
+                  "args": {
+                    "text": {
+                      "t": "literal",
+                      "value": "Archive",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 46
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:47:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+                          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "flutter#ScaffoldMessenger.of",
+                            "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "context",
+                                "type": "flutter#BuildContext",
+                                "param": "context"
+                              }
+                            },
+                            "type": "flutter#ScaffoldMessengerState",
+                            "span": {
+                              "file": "lib/inbox_screen.dart",
+                              "line": 47
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "flutter#SnackBar",
+                              "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+                              "args": {
+                                "content": {
+                                  "t": "invoke",
+                                  "symbol": "flutter#Text",
+                                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                                  "args": {
+                                    "0": {
+                                      "t": "literal",
+                                      "value": "Archived",
+                                      "span": {
+                                        "file": "lib/inbox_screen.dart",
+                                        "line": 49
+                                      }
+                                    }
+                                  },
+                                  "span": {
+                                    "file": "lib/inbox_screen.dart",
+                                    "line": 49
+                                  }
+                                }
+                              },
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 49
+                              }
+                            }
+                          },
+                          "type": "flutter#ScaffoldFeatureController",
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 49
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 45
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyCard",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyCard",
+                  "args": {
+                    "title": {
+                      "t": "literal",
+                      "value": "Tips",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 51
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 51
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Sign out",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 53
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:54:20",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 52
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Sync",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 77
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:78:20",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 76
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "fancy_ui#FancyButton",
+                  "decl": "package:fancy_ui/src/buttons.dart#FancyButton",
+                  "args": {
+                    "label": {
+                      "t": "literal",
+                      "value": "Check in",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 92
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:93:20",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 91
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 18
+          }
+        }
+      },
+      "span": {
+        "file": "lib/inbox_screen.dart",
+        "line": 16
+      }
+    },
+    "package_widgets#main": {
+      "t": "invoke",
+      "symbol": "flutter#runApp",
+      "decl": "package:flutter/src/widgets/binding.dart#runApp",
+      "args": {
+        "0": {
+          "t": "invoke",
+          "symbol": "package_widgets#MailApp",
+          "decl": "package:package_widgets/main.dart#MailApp",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 5
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 5
+      }
+    },
+    "package_widgets#MailApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "home": {
+          "t": "invoke",
+          "symbol": "package_widgets#InboxScreen",
+          "decl": "package:package_widgets/inbox_screen.dart#InboxScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    },
+    "package_widgets#MailApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "home": {
+          "t": "invoke",
+          "symbol": "package_widgets#InboxScreen",
+          "decl": "package:package_widgets/inbox_screen.dart#InboxScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    }
+  },
+  "values": {
+    "package_widgets#onSynced": {
+      "t": "expr",
+      "source": "onSynced",
+      "symbol": "package_widgets#onSynced",
+      "decl": "package:package_widgets/inbox_screen.dart#onSynced"
+    }
+  },
+  "constructors": {},
+  "calls": {
+    "closure:lib/compose_screen.dart:12:39": [],
+    "closure:lib/inbox_screen.dart:100:17": [],
+    "closure:lib/inbox_screen.dart:22:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator.push",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.push",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "1": {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPageRoute",
+              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/inbox_screen.dart:25:26",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "package_widgets#ComposeScreen",
+                      "decl": "package:package_widgets/compose_screen.dart#ComposeScreen",
+                      "args": {},
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 25
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 24
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 22
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:25:26": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "package_widgets#ComposeScreen",
+          "decl": "package:package_widgets/compose_screen.dart#ComposeScreen",
+          "args": {},
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 25
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:31:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fancy_ui#FancyDialog.confirm",
+          "decl": "package:fancy_ui/src/dialogs.dart#FancyDialog.confirm",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "title": {
+              "t": "literal",
+              "value": "Clear inbox?",
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 31
+              }
+            }
+          },
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 31
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:35:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fancy_ui#FancyDialog.confirm",
+          "decl": "package:fancy_ui/src/dialogs.dart#FancyDialog.confirm",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "title": {
+              "t": "literal",
+              "value": "Report?",
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 36
+              }
+            },
+            "danger": {
+              "t": "literal",
+              "value": true
+            }
+          },
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 36
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:40:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fancy_ui#FancyDialog.confirm",
+          "decl": "package:fancy_ui/src/dialogs.dart#FancyDialog.confirm",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "title": {
+              "t": "literal",
+              "value": "Block?",
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 41
+              }
+            },
+            "danger": {
+              "t": "expr",
+              "source": "isAdmin",
+              "symbol": "package_widgets#InboxScreen.isAdmin",
+              "decl": "package:package_widgets/inbox_screen.dart#InboxScreen.isAdmin",
+              "type": "dart:core#bool"
+            }
+          },
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 41
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:43:46": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fancy_ui#FancyShare.share",
+          "decl": "package:fancy_ui/src/share.dart#FancyShare.share",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Inbox",
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 43
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 43
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:44:46": [],
+    "closure:lib/inbox_screen.dart:47:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessenger.of",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            }
+          },
+          "type": "flutter#ScaffoldMessengerState",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 47
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#ScaffoldMessenger.of",
+            "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext",
+                "param": "context"
+              }
+            },
+            "type": "flutter#ScaffoldMessengerState",
+            "span": {
+              "file": "lib/inbox_screen.dart",
+              "line": 47
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#SnackBar",
+              "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+              "args": {
+                "content": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Archived",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 49
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 49
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 49
+              }
+            }
+          },
+          "type": "flutter#ScaffoldFeatureController",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 49
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:54:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fancy_ui#FancyAuth.signOut",
+          "decl": "package:fancy_ui/src/outcome.dart#FancyAuth.signOut",
+          "args": {},
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 56
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fancy_ui#Outcome.fold",
+          "decl": "package:fancy_ui/src/outcome.dart#Outcome.fold",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "fancy_ui#FancyAuth.signOut",
+            "decl": "package:fancy_ui/src/outcome.dart#FancyAuth.signOut",
+            "args": {},
+            "type": "dart:async#Future",
+            "span": {
+              "file": "lib/inbox_screen.dart",
+              "line": 56
+            }
+          },
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:lib/inbox_screen.dart:59:19",
+              "params": [
+                "failure"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+                  "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+                  "receiver": {
+                    "t": "invoke",
+                    "symbol": "flutter#ScaffoldMessenger.of",
+                    "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+                    "args": {
+                      "0": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      }
+                    },
+                    "type": "flutter#ScaffoldMessengerState",
+                    "span": {
+                      "file": "lib/inbox_screen.dart",
+                      "line": 59
+                    }
+                  },
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "flutter#SnackBar",
+                      "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+                      "args": {
+                        "content": {
+                          "t": "invoke",
+                          "symbol": "flutter#Text",
+                          "decl": "package:flutter/src/widgets/text.dart#Text",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "failure",
+                              "type": "dart:core#String"
+                            }
+                          },
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 61
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 61
+                      }
+                    }
+                  },
+                  "type": "flutter#ScaffoldFeatureController",
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 61
+                  }
+                }
+              ]
+            },
+            "1": {
+              "t": "closure",
+              "handle": "closure:lib/inbox_screen.dart:62:19",
+              "params": [
+                "_"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#Navigator.pushReplacement",
+                  "decl": "package:flutter/src/widgets/navigator.dart#Navigator.pushReplacement",
+                  "args": {
+                    "0": {
+                      "t": "expr",
+                      "source": "context",
+                      "type": "flutter#BuildContext",
+                      "param": "context"
+                    },
+                    "1": {
+                      "t": "invoke",
+                      "symbol": "flutter#MaterialPageRoute",
+                      "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                      "args": {
+                        "builder": {
+                          "t": "closure",
+                          "handle": "closure:lib/inbox_screen.dart:65:32",
+                          "params": [
+                            "context"
+                          ],
+                          "returns": [
+                            {
+                              "t": "invoke",
+                              "symbol": "package_widgets#ComposeScreen",
+                              "decl": "package:package_widgets/compose_screen.dart#ComposeScreen",
+                              "args": {},
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 65
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 64
+                      }
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "type_args": [
+                    null,
+                    "dart:core#Object"
+                  ],
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 62
+                  }
+                }
+              ]
+            }
+          },
+          "type": "dart:core#Object",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 58
+          }
+        },
+        "conditions": [
+          {
+            "op": "test",
+            "value": {
+              "t": "expr",
+              "source": "context.mounted",
+              "symbol": "flutter#BuildContext.mounted",
+              "decl": "package:flutter/src/widgets/framework.dart#BuildContext.mounted",
+              "type": "dart:core#bool"
+            },
+            "span": {
+              "file": "lib/inbox_screen.dart",
+              "line": 57
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessenger.of",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            }
+          },
+          "type": "flutter#ScaffoldMessengerState",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 70
+          }
+        },
+        "conditions": [],
+        "in_catch": true
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "dart:core#Object.toString",
+          "decl": "dart:core#Object.toString",
+          "receiver": {
+            "t": "expr",
+            "source": "e",
+            "type": "dart:core#Object"
+          },
+          "args": {},
+          "type": "dart:core#String",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 72
+          }
+        },
+        "conditions": [],
+        "in_catch": true
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#ScaffoldMessenger.of",
+            "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext",
+                "param": "context"
+              }
+            },
+            "type": "flutter#ScaffoldMessengerState",
+            "span": {
+              "file": "lib/inbox_screen.dart",
+              "line": 70
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#SnackBar",
+              "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+              "args": {
+                "content": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "dart:core#Object.toString",
+                      "decl": "dart:core#Object.toString",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "e",
+                        "type": "dart:core#Object"
+                      },
+                      "args": {},
+                      "type": "dart:core#String",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 72
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 72
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 72
+              }
+            }
+          },
+          "type": "flutter#ScaffoldFeatureController",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 72
+          }
+        },
+        "conditions": [],
+        "in_catch": true
+      }
+    ],
+    "closure:lib/inbox_screen.dart:59:19": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessenger.of",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            }
+          },
+          "type": "flutter#ScaffoldMessengerState",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 59
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#ScaffoldMessenger.of",
+            "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext",
+                "param": "context"
+              }
+            },
+            "type": "flutter#ScaffoldMessengerState",
+            "span": {
+              "file": "lib/inbox_screen.dart",
+              "line": 59
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#SnackBar",
+              "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+              "args": {
+                "content": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "expr",
+                      "source": "failure",
+                      "type": "dart:core#String"
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 61
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 61
+              }
+            }
+          },
+          "type": "flutter#ScaffoldFeatureController",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 61
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:62:19": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator.pushReplacement",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.pushReplacement",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "1": {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPageRoute",
+              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/inbox_screen.dart:65:32",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "package_widgets#ComposeScreen",
+                      "decl": "package:package_widgets/compose_screen.dart#ComposeScreen",
+                      "args": {},
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 65
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 64
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            null,
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 62
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:65:32": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "package_widgets#ComposeScreen",
+          "decl": "package:package_widgets/compose_screen.dart#ComposeScreen",
+          "args": {},
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 65
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:78:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fancy_ui#FancyAuth.signOut",
+          "decl": "package:fancy_ui/src/outcome.dart#FancyAuth.signOut",
+          "args": {},
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 79
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fancy_ui#Outcome.resolve",
+          "decl": "package:fancy_ui/src/outcome.dart#Outcome.resolve",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "fancy_ui#FancyAuth.signOut",
+            "decl": "package:fancy_ui/src/outcome.dart#FancyAuth.signOut",
+            "args": {},
+            "type": "dart:async#Future",
+            "span": {
+              "file": "lib/inbox_screen.dart",
+              "line": 79
+            }
+          },
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:lib/inbox_screen.dart:82:17",
+              "params": [
+                "failure"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#showDialog",
+                  "decl": "package:flutter/src/material/dialog.dart#showDialog",
+                  "args": {
+                    "context": {
+                      "t": "expr",
+                      "source": "context",
+                      "type": "flutter#BuildContext",
+                      "param": "context"
+                    },
+                    "builder": {
+                      "t": "closure",
+                      "handle": "closure:lib/inbox_screen.dart:84:28",
+                      "params": [
+                        "context"
+                      ],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#AlertDialog",
+                          "decl": "package:flutter/src/material/dialog.dart#AlertDialog",
+                          "args": {
+                            "title": {
+                              "t": "invoke",
+                              "symbol": "flutter#Text",
+                              "decl": "package:flutter/src/widgets/text.dart#Text",
+                              "args": {
+                                "0": {
+                                  "t": "literal",
+                                  "value": "Sync failed",
+                                  "span": {
+                                    "file": "lib/inbox_screen.dart",
+                                    "line": 85
+                                  }
+                                }
+                              },
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 85
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 85
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 82
+                  }
+                }
+              ]
+            },
+            "1": {
+              "t": "closure",
+              "handle": "closure:lib/inbox_screen.dart:87:17",
+              "params": [
+                "_"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "package_widgets#onSynced",
+                  "decl": "package:package_widgets/inbox_screen.dart#onSynced",
+                  "args": {},
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 87
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 81
+          }
+        },
+        "conditions": [
+          {
+            "op": "test",
+            "value": {
+              "t": "expr",
+              "source": "context.mounted",
+              "symbol": "flutter#BuildContext.mounted",
+              "decl": "package:flutter/src/widgets/framework.dart#BuildContext.mounted",
+              "type": "dart:core#bool"
+            },
+            "span": {
+              "file": "lib/inbox_screen.dart",
+              "line": 80
+            }
+          }
+        ]
+      }
+    ],
+    "closure:lib/inbox_screen.dart:82:17": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#showDialog",
+          "decl": "package:flutter/src/material/dialog.dart#showDialog",
+          "args": {
+            "context": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "builder": {
+              "t": "closure",
+              "handle": "closure:lib/inbox_screen.dart:84:28",
+              "params": [
+                "context"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#AlertDialog",
+                  "decl": "package:flutter/src/material/dialog.dart#AlertDialog",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Sync failed",
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 85
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 85
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 85
+                  }
+                }
+              ]
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 82
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:84:28": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#AlertDialog",
+          "decl": "package:flutter/src/material/dialog.dart#AlertDialog",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Sync failed",
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 85
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 85
+              }
+            }
+          },
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 85
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:87:17": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "package_widgets#onSynced",
+          "decl": "package:package_widgets/inbox_screen.dart#onSynced",
+          "args": {},
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 87
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/inbox_screen.dart:93:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fancy_ui#FancyAuth.signOut",
+          "decl": "package:fancy_ui/src/outcome.dart#FancyAuth.signOut",
+          "args": {},
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 94
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fancy_ui#Outcome.fold",
+          "decl": "package:fancy_ui/src/outcome.dart#Outcome.fold",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "fancy_ui#FancyAuth.signOut",
+            "decl": "package:fancy_ui/src/outcome.dart#FancyAuth.signOut",
+            "args": {},
+            "type": "dart:async#Future",
+            "span": {
+              "file": "lib/inbox_screen.dart",
+              "line": 94
+            }
+          },
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:lib/inbox_screen.dart:97:17",
+              "params": [
+                "failure"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+                  "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+                  "receiver": {
+                    "t": "invoke",
+                    "symbol": "flutter#ScaffoldMessenger.of",
+                    "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+                    "args": {
+                      "0": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      }
+                    },
+                    "type": "flutter#ScaffoldMessengerState",
+                    "span": {
+                      "file": "lib/inbox_screen.dart",
+                      "line": 97
+                    }
+                  },
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "flutter#SnackBar",
+                      "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+                      "args": {
+                        "content": {
+                          "t": "invoke",
+                          "symbol": "flutter#Text",
+                          "decl": "package:flutter/src/widgets/text.dart#Text",
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "Not checked in",
+                              "span": {
+                                "file": "lib/inbox_screen.dart",
+                                "line": 99
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/inbox_screen.dart",
+                            "line": 99
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 99
+                      }
+                    }
+                  },
+                  "type": "flutter#ScaffoldFeatureController",
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 99
+                  }
+                }
+              ]
+            },
+            "1": {
+              "t": "closure",
+              "handle": "closure:lib/inbox_screen.dart:100:17",
+              "params": [
+                "_"
+              ],
+              "returns": []
+            }
+          },
+          "type": "flutter#ScaffoldFeatureController",
+          "type_args": [
+            "flutter#ScaffoldFeatureController"
+          ],
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 96
+          }
+        },
+        "conditions": [
+          {
+            "op": "test",
+            "value": {
+              "t": "expr",
+              "source": "context.mounted",
+              "symbol": "flutter#BuildContext.mounted",
+              "decl": "package:flutter/src/widgets/framework.dart#BuildContext.mounted",
+              "type": "dart:core#bool"
+            },
+            "span": {
+              "file": "lib/inbox_screen.dart",
+              "line": 95
+            }
+          }
+        ]
+      }
+    ],
+    "closure:lib/inbox_screen.dart:97:17": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessenger.of",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            }
+          },
+          "type": "flutter#ScaffoldMessengerState",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 97
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#ScaffoldMessenger.of",
+            "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext",
+                "param": "context"
+              }
+            },
+            "type": "flutter#ScaffoldMessengerState",
+            "span": {
+              "file": "lib/inbox_screen.dart",
+              "line": 97
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#SnackBar",
+              "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+              "args": {
+                "content": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Not checked in",
+                      "span": {
+                        "file": "lib/inbox_screen.dart",
+                        "line": 99
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/inbox_screen.dart",
+                    "line": 99
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/inbox_screen.dart",
+                "line": 99
+              }
+            }
+          },
+          "type": "flutter#ScaffoldFeatureController",
+          "span": {
+            "file": "lib/inbox_screen.dart",
+            "line": 99
+          }
+        },
+        "conditions": []
+      }
+    ]
+  }
+}

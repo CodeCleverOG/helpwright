@@ -1,0 +1,12 @@
+{
+  "home": {
+    "title": "Home",
+    "add": "Add item",
+    "language": "Language"
+  },
+  "add": {
+    "title": "New item",
+    "save": "Save",
+    "saved": "Saved {name}"
+  }
+}

@@ -1,0 +1,29 @@
+# mapbox_maps_flutter (Mapbox's SDK): layers are added on the style, and taps on them
+# are interactions registered on the map with the layer's id. Annotations are created on an
+# annotation manager, which receives their taps. Fixture: maps (StationsMapScreen).
+activate_when: { package: mapbox_maps_flutter }
+
+maps:
+  widgets:
+    - invoke: mapbox_maps_flutter#MapWidget
+      handle: arg.onMapCreated
+      tap: arg.onTapListener
+      long_press: arg.onLongTapListener
+  features:
+    - call: mapbox_maps_flutter#StyleLayer.addLayer
+      id: arg.0.arg.id
+    - call:
+        - mapbox_maps_flutter#PointAnnotationManager.create
+        - mapbox_maps_flutter#PointAnnotationManager.createMulti
+      label: arg.0.arg.textField
+  handlers:
+    # addInteraction(TapInteraction(FeaturesetDescriptor(layerId: 'x'), (feature, context) {…}))
+    - call: mapbox_maps_flutter#MapboxMap.addInteraction
+      handler: arg.0 > mapbox_maps_flutter#TapInteraction.arg.1
+      layers: arg.0.arg.0.arg.layerId
+    - call: mapbox_maps_flutter#MapboxMap.addInteraction
+      handler: arg.0 > mapbox_maps_flutter#LongTapInteraction.arg.1
+      layers: arg.0.arg.0.arg.layerId
+      gesture: long_press
+    - call: mapbox_maps_flutter#PointAnnotationManager.tapEvents
+      handler: arg.onTap

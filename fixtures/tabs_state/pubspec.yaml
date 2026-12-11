@@ -1,0 +1,11 @@
+name: tabs_state
+description: Helpwright fixture. Tabs switched by a state value without a router (a Stack of pages shown by index, a bottom bar component built from a data list), and lists built from constants (an enum's values with a label field, a constant list mapped to tiles), and tabs inside a page (a `TabBar` in a component sharing the page's controller with a `TabBarView`).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

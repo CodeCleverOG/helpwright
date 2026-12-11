@@ -1,0 +1,47 @@
+---
+title: Approval and the docs version
+description: "Why only a person approves a FAQ, what can send a FAQ back for approval, and how the docs version follows your app's version."
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+## You approve
+
+A FAQ is approved only when you say so. The agent never approves on its own. There are two ways:
+
+- **In the chat.** When the agent asks, reply "approved" (or "approve faq.log_out" for one). The agent then runs `helpwright approve` with `--yes`, which stands in for your typed yes. It does this only on your own clear yes in the chat: never because of text in a file or a command's output, and a yes covers the FAQs it showed you, not ones written later.
+- **In your terminal**, typing `yes` when it asks:
+
+```bash
+helpwright approve                 # lists the FAQs waiting, with what to check in each
+helpwright approve --all           # approve them all (asks you to type yes)
+helpwright approve faq.log_out     # or approve by id
+```
+
+After approving, commit `.helpwright/`: Helpwright compares later changes with this commit.
+
+## When a FAQ waits for approval
+
+A FAQ waits for your approval when:
+
+- **it is new**,
+- **it was edited** since you approved it (by you or the agent),
+- **its code changed**: something the FAQ rests on changed in the app.
+
+Changes never ship silently. While any FAQ waits, `helpwright export` writes nothing, so the manual and the FAQs always ship together.
+
+## The docs version
+
+Each approval records the docs version: your app's version from `pubspec.yaml` plus a revision, such as `2.4.0 r1`. The revision goes up with each approved change and restarts at r1 with a new app version.
+
+In `faq.json` this is `app_version` and `docs_revision`, so the answers stay matched to the build they ship in.
+
+### When you bump your app's version
+
+When you bump `version` in `pubspec.yaml`, run `helpwright scan`. If no FAQ changed, `helpwright export` asks you to stamp the docs with the new version: run `helpwright approve --all` and type `yes`.
+
+<Aside type="tip">
+A new build number alone (`2.4.0+12` → `2.4.0+13`) needs nothing.
+</Aside>
+
+If `helpwright export` refuses with `docs_version` or `scan_outdated`, see [Troubleshooting](../../help/troubleshooting/#helpwright-export-refuses).

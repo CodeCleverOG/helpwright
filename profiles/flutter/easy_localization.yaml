@@ -1,0 +1,29 @@
+# easy_localization: 'key'.tr(), tr('key'), context.tr('key'), plurals, and where the
+# translation files are (EasyLocalization(path:)), or the app's generated loader that holds them
+# (assetLoader: CodegenLoader()). Fixture: l10n_easy.
+activate_when: { package: easy_localization }
+
+strings:
+  - invoke: easy_localization#EasyLocalization
+    folder: arg.path
+    loader: arg.assetLoader
+    table: easy_localization
+  - call:
+      [
+        easy_localization#StringTranslateExtension.tr,
+        easy_localization#StringTranslateExtension.plural,
+      ]
+    key: receiver
+    table: easy_localization
+  # Text('key').tr(): the key is the Text's own string.
+  - call:
+      [easy_localization#TextTranslateExtension.tr, easy_localization#TextTranslateExtension.plural]
+    key: receiver.arg.0
+    table: easy_localization
+  - call:
+      - easy_localization#tr
+      - easy_localization#plural
+      - easy_localization#BuildContextEasyLocalizationExtension.tr
+      - easy_localization#BuildContextEasyLocalizationExtension.plural
+    key: arg.0
+    table: easy_localization

@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artifacts-paths.json",
+  "type": "object",
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(?:screen|nav_section)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+      }
+    },
+    "roots": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(?:screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+      }
+    },
+    "screens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "screen": {
+            "type": "string",
+            "pattern": "^(?:screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+          },
+          "paths": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "string",
+                  "pattern": "^(?:screen|nav_section)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+                },
+                "hops": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "action": {
+                        "type": "string",
+                        "pattern": "^(?:action|screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+                      },
+                      "to": {
+                        "type": "string",
+                        "pattern": "^(?:screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+                      },
+                      "via": {
+                        "type": "string",
+                        "enum": [
+                          "listener",
+                          "back",
+                          "redirect",
+                          "app_event"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "action",
+                      "to"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "start",
+                "hops"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "screen",
+          "paths"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "entries",
+    "screens"
+  ],
+  "additionalProperties": false
+}

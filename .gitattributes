@@ -1,0 +1,4 @@
+# Helpwright's own files keep LF line ends on every system (a Windows checkout would
+# otherwise turn them into CRLF and break the bash scripts and the golden files).
+* text=auto eol=lf
+*.ps1 text eol=crlf

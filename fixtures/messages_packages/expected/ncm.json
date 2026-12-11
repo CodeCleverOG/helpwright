@@ -1,0 +1,1215 @@
+{
+  "files": [
+    "lib/main.dart",
+    "lib/sync_screen.dart",
+    "lib/utils.dart"
+  ],
+  "declarations": {
+    "lib/main.dart": [
+      {
+        "decl": "package:messages_packages/main.dart#main",
+        "symbol": "messages_packages#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:messages_packages/main.dart#SyncApp",
+        "symbol": "messages_packages#SyncApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 8
+        }
+      },
+      {
+        "decl": "package:messages_packages/main.dart#SyncApp.build",
+        "symbol": "messages_packages#SyncApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 12
+        }
+      }
+    ],
+    "lib/sync_screen.dart": [
+      {
+        "decl": "package:messages_packages/sync_screen.dart#SyncScreen",
+        "symbol": "messages_packages#SyncScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/sync_screen.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:messages_packages/sync_screen.dart#SyncScreen._sync",
+        "symbol": "messages_packages#SyncScreen._sync",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/sync_screen.dart",
+          "line": 10
+        }
+      },
+      {
+        "decl": "package:messages_packages/sync_screen.dart#SyncScreen.build",
+        "symbol": "messages_packages#SyncScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/sync_screen.dart",
+          "line": 20
+        }
+      },
+      {
+        "decl": "package:messages_packages/sync_screen.dart#AboutDialogBox",
+        "symbol": "messages_packages#AboutDialogBox",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/sync_screen.dart",
+          "line": 48
+        }
+      },
+      {
+        "decl": "package:messages_packages/sync_screen.dart#AboutDialogBox.build",
+        "symbol": "messages_packages#AboutDialogBox.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/sync_screen.dart",
+          "line": 52
+        }
+      }
+    ],
+    "lib/utils.dart": [
+      {
+        "decl": "package:messages_packages/utils.dart#Utils",
+        "symbol": "messages_packages#Utils",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/utils.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:messages_packages/utils.dart#Utils.showErrorToast",
+        "symbol": "messages_packages#Utils.showErrorToast",
+        "kind": "method",
+        "supertypes": [],
+        "params": [
+          {
+            "name": "message",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/utils.dart",
+          "line": 5
+        }
+      }
+    ]
+  },
+  "types": {
+    "messages_packages#main": null,
+    "messages_packages#SyncApp": "messages_packages#SyncApp",
+    "messages_packages#SyncApp.build": "flutter#Widget",
+    "messages_packages#SyncScreen": "messages_packages#SyncScreen",
+    "messages_packages#SyncScreen._sync": "dart:async#Future",
+    "messages_packages#SyncScreen.build": "flutter#Widget",
+    "messages_packages#AboutDialogBox": "messages_packages#AboutDialogBox",
+    "messages_packages#AboutDialogBox.build": "flutter#Widget",
+    "messages_packages#Utils": "messages_packages#Utils",
+    "messages_packages#Utils.showErrorToast": null
+  },
+  "trees": {
+    "messages_packages#main": {
+      "t": "invoke",
+      "symbol": "flutter#runApp",
+      "decl": "package:flutter/src/widgets/binding.dart#runApp",
+      "args": {
+        "0": {
+          "t": "invoke",
+          "symbol": "messages_packages#SyncApp",
+          "decl": "package:messages_packages/main.dart#SyncApp",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 6
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 6
+      }
+    },
+    "messages_packages#SyncApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "home": {
+          "t": "invoke",
+          "symbol": "messages_packages#SyncScreen",
+          "decl": "package:messages_packages/sync_screen.dart#SyncScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 14
+          }
+        },
+        "navigatorObservers": {
+          "t": "list",
+          "items": [
+            {
+              "t": "expr",
+              "source": "FlutterSmartDialog.observer",
+              "symbol": "flutter_smart_dialog#FlutterSmartDialog.observer",
+              "decl": "package:flutter_smart_dialog/src/init_dialog.dart#FlutterSmartDialog.observer",
+              "type": "flutter_smart_dialog#SmartNavigatorObserver"
+            }
+          ]
+        },
+        "builder": {
+          "t": "invoke",
+          "symbol": "flutter_smart_dialog#FlutterSmartDialog.init",
+          "decl": "package:flutter_smart_dialog/src/init_dialog.dart#FlutterSmartDialog.init",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 16
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 13
+      }
+    },
+    "messages_packages#SyncApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "home": {
+          "t": "invoke",
+          "symbol": "messages_packages#SyncScreen",
+          "decl": "package:messages_packages/sync_screen.dart#SyncScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 14
+          }
+        },
+        "navigatorObservers": {
+          "t": "list",
+          "items": [
+            {
+              "t": "expr",
+              "source": "FlutterSmartDialog.observer",
+              "symbol": "flutter_smart_dialog#FlutterSmartDialog.observer",
+              "decl": "package:flutter_smart_dialog/src/init_dialog.dart#FlutterSmartDialog.observer",
+              "type": "flutter_smart_dialog#SmartNavigatorObserver"
+            }
+          ]
+        },
+        "builder": {
+          "t": "invoke",
+          "symbol": "flutter_smart_dialog#FlutterSmartDialog.init",
+          "decl": "package:flutter_smart_dialog/src/init_dialog.dart#FlutterSmartDialog.init",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 16
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 13
+      }
+    },
+    "messages_packages#SyncScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Sync",
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 22
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/sync_screen.dart",
+                "line": 22
+              }
+            }
+          },
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 22
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "package:messages_packages/sync_screen.dart#SyncScreen._sync",
+                      "symbol": "messages_packages#SyncScreen._sync",
+                      "decl": "package:messages_packages/sync_screen.dart#SyncScreen._sync",
+                      "params": [],
+                      "returns": []
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Sync now",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 25
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/sync_screen.dart",
+                        "line": 25
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 25
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/sync_screen.dart:27:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter_smart_dialog#SmartDialog.showToast",
+                          "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.showToast",
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "Link copied",
+                              "span": {
+                                "file": "lib/sync_screen.dart",
+                                "line": 27
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 27
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Copy link",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 28
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/sync_screen.dart",
+                        "line": 28
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 26
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/sync_screen.dart:31:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter_smart_dialog#SmartDialog.showNotify",
+                          "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.showNotify",
+                          "args": {
+                            "msg": {
+                              "t": "literal",
+                              "value": "Report sent",
+                              "span": {
+                                "file": "lib/sync_screen.dart",
+                                "line": 32
+                              }
+                            },
+                            "notifyType": {
+                              "t": "const",
+                              "symbol": "flutter_smart_dialog#NotifyType.success",
+                              "value": {
+                                "t": "invoke",
+                                "symbol": "flutter_smart_dialog#NotifyType",
+                                "decl": "package:flutter_smart_dialog/src/config/enum_config.dart#NotifyType",
+                                "args": {},
+                                "span": {
+                                  "file": "package:flutter_smart_dialog/src/config/enum_config.dart",
+                                  "line": 296
+                                }
+                              },
+                              "span": {
+                                "file": "package:flutter_smart_dialog/src/config/enum_config.dart",
+                                "line": 296
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 31
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Send report",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 35
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/sync_screen.dart",
+                        "line": 35
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 30
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/sync_screen.dart:38:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter_smart_dialog#SmartDialog.show",
+                          "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.show",
+                          "args": {
+                            "builder": {
+                              "t": "closure",
+                              "handle": "closure:lib/sync_screen.dart:39:43",
+                              "params": [
+                                "_"
+                              ],
+                              "returns": [
+                                {
+                                  "t": "invoke",
+                                  "symbol": "messages_packages#AboutDialogBox",
+                                  "decl": "package:messages_packages/sync_screen.dart#AboutDialogBox",
+                                  "args": {},
+                                  "span": {
+                                    "file": "lib/sync_screen.dart",
+                                    "line": 39
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 39
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "About",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 40
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/sync_screen.dart",
+                        "line": 40
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 37
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 23
+          }
+        }
+      },
+      "span": {
+        "file": "lib/sync_screen.dart",
+        "line": 21
+      }
+    },
+    "messages_packages#SyncScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Sync",
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 22
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/sync_screen.dart",
+                "line": 22
+              }
+            }
+          },
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 22
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "package:messages_packages/sync_screen.dart#SyncScreen._sync",
+                      "symbol": "messages_packages#SyncScreen._sync",
+                      "decl": "package:messages_packages/sync_screen.dart#SyncScreen._sync",
+                      "params": [],
+                      "returns": []
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Sync now",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 25
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/sync_screen.dart",
+                        "line": 25
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 25
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/sync_screen.dart:27:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter_smart_dialog#SmartDialog.showToast",
+                          "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.showToast",
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "Link copied",
+                              "span": {
+                                "file": "lib/sync_screen.dart",
+                                "line": 27
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 27
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Copy link",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 28
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/sync_screen.dart",
+                        "line": 28
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 26
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/sync_screen.dart:31:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter_smart_dialog#SmartDialog.showNotify",
+                          "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.showNotify",
+                          "args": {
+                            "msg": {
+                              "t": "literal",
+                              "value": "Report sent",
+                              "span": {
+                                "file": "lib/sync_screen.dart",
+                                "line": 32
+                              }
+                            },
+                            "notifyType": {
+                              "t": "const",
+                              "symbol": "flutter_smart_dialog#NotifyType.success",
+                              "value": {
+                                "t": "invoke",
+                                "symbol": "flutter_smart_dialog#NotifyType",
+                                "decl": "package:flutter_smart_dialog/src/config/enum_config.dart#NotifyType",
+                                "args": {},
+                                "span": {
+                                  "file": "package:flutter_smart_dialog/src/config/enum_config.dart",
+                                  "line": 296
+                                }
+                              },
+                              "span": {
+                                "file": "package:flutter_smart_dialog/src/config/enum_config.dart",
+                                "line": 296
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 31
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Send report",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 35
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/sync_screen.dart",
+                        "line": 35
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 30
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/sync_screen.dart:38:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter_smart_dialog#SmartDialog.show",
+                          "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.show",
+                          "args": {
+                            "builder": {
+                              "t": "closure",
+                              "handle": "closure:lib/sync_screen.dart:39:43",
+                              "params": [
+                                "_"
+                              ],
+                              "returns": [
+                                {
+                                  "t": "invoke",
+                                  "symbol": "messages_packages#AboutDialogBox",
+                                  "decl": "package:messages_packages/sync_screen.dart#AboutDialogBox",
+                                  "args": {},
+                                  "span": {
+                                    "file": "lib/sync_screen.dart",
+                                    "line": 39
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 39
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "About",
+                          "span": {
+                            "file": "lib/sync_screen.dart",
+                            "line": 40
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/sync_screen.dart",
+                        "line": 40
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 37
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 23
+          }
+        }
+      },
+      "span": {
+        "file": "lib/sync_screen.dart",
+        "line": 21
+      }
+    },
+    "messages_packages#AboutDialogBox": {
+      "t": "invoke",
+      "symbol": "flutter#TextButton",
+      "decl": "package:flutter/src/material/text_button.dart#TextButton",
+      "args": {
+        "onPressed": {
+          "t": "closure",
+          "handle": "closure:lib/sync_screen.dart:54:18",
+          "params": [],
+          "returns": [
+            {
+              "t": "invoke",
+              "symbol": "flutter_smart_dialog#SmartDialog.dismiss",
+              "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.dismiss",
+              "args": {},
+              "type": "dart:async#Future",
+              "span": {
+                "file": "lib/sync_screen.dart",
+                "line": 54
+              }
+            }
+          ]
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Close",
+              "span": {
+                "file": "lib/sync_screen.dart",
+                "line": 55
+              }
+            }
+          },
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 55
+          }
+        }
+      },
+      "span": {
+        "file": "lib/sync_screen.dart",
+        "line": 53
+      }
+    },
+    "messages_packages#AboutDialogBox.build": {
+      "t": "invoke",
+      "symbol": "flutter#TextButton",
+      "decl": "package:flutter/src/material/text_button.dart#TextButton",
+      "args": {
+        "onPressed": {
+          "t": "closure",
+          "handle": "closure:lib/sync_screen.dart:54:18",
+          "params": [],
+          "returns": [
+            {
+              "t": "invoke",
+              "symbol": "flutter_smart_dialog#SmartDialog.dismiss",
+              "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.dismiss",
+              "args": {},
+              "type": "dart:async#Future",
+              "span": {
+                "file": "lib/sync_screen.dart",
+                "line": 54
+              }
+            }
+          ]
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Close",
+              "span": {
+                "file": "lib/sync_screen.dart",
+                "line": 55
+              }
+            }
+          },
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 55
+          }
+        }
+      },
+      "span": {
+        "file": "lib/sync_screen.dart",
+        "line": 53
+      }
+    }
+  },
+  "values": {},
+  "constructors": {},
+  "calls": {
+    "closure:lib/sync_screen.dart:27:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter_smart_dialog#SmartDialog.showToast",
+          "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.showToast",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Link copied",
+              "span": {
+                "file": "lib/sync_screen.dart",
+                "line": 27
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 27
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/sync_screen.dart:31:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter_smart_dialog#SmartDialog.showNotify",
+          "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.showNotify",
+          "args": {
+            "msg": {
+              "t": "literal",
+              "value": "Report sent",
+              "span": {
+                "file": "lib/sync_screen.dart",
+                "line": 32
+              }
+            },
+            "notifyType": {
+              "t": "const",
+              "symbol": "flutter_smart_dialog#NotifyType.success",
+              "value": {
+                "t": "invoke",
+                "symbol": "flutter_smart_dialog#NotifyType",
+                "decl": "package:flutter_smart_dialog/src/config/enum_config.dart#NotifyType",
+                "args": {},
+                "span": {
+                  "file": "package:flutter_smart_dialog/src/config/enum_config.dart",
+                  "line": 296
+                }
+              },
+              "span": {
+                "file": "package:flutter_smart_dialog/src/config/enum_config.dart",
+                "line": 296
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 31
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/sync_screen.dart:38:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter_smart_dialog#SmartDialog.show",
+          "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.show",
+          "args": {
+            "builder": {
+              "t": "closure",
+              "handle": "closure:lib/sync_screen.dart:39:43",
+              "params": [
+                "_"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "messages_packages#AboutDialogBox",
+                  "decl": "package:messages_packages/sync_screen.dart#AboutDialogBox",
+                  "args": {},
+                  "span": {
+                    "file": "lib/sync_screen.dart",
+                    "line": 39
+                  }
+                }
+              ]
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 39
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/sync_screen.dart:39:43": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "messages_packages#AboutDialogBox",
+          "decl": "package:messages_packages/sync_screen.dart#AboutDialogBox",
+          "args": {},
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 39
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/sync_screen.dart:54:18": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter_smart_dialog#SmartDialog.dismiss",
+          "decl": "package:flutter_smart_dialog/src/smart_dialog.dart#SmartDialog.dismiss",
+          "args": {},
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 54
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "package:messages_packages/sync_screen.dart#SyncScreen._sync": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "dart:async#Future.delayed",
+          "decl": "dart:async#Future",
+          "args": {
+            "0": {
+              "t": "const",
+              "symbol": "dart:core#Duration.zero",
+              "value": {
+                "t": "expr",
+                "source": "Duration.zero"
+              },
+              "span": {
+                "file": "dart:core/duration.dart",
+                "line": 146
+              }
+            }
+          },
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 12
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "fluttertoast#Fluttertoast.showToast",
+          "decl": "package:fluttertoast/fluttertoast.dart#Fluttertoast.showToast",
+          "args": {
+            "msg": {
+              "t": "literal",
+              "value": "Synced",
+              "span": {
+                "file": "lib/sync_screen.dart",
+                "line": 13
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 13
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "messages_packages#Utils.showErrorToast",
+          "decl": "package:messages_packages/utils.dart#Utils.showErrorToast",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Could not sync",
+              "span": {
+                "file": "lib/sync_screen.dart",
+                "line": 15
+              }
+            }
+          },
+          "span": {
+            "file": "lib/sync_screen.dart",
+            "line": 15
+          }
+        },
+        "conditions": [],
+        "in_catch": true
+      }
+    ]
+  }
+}

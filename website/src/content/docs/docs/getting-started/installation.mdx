@@ -1,0 +1,91 @@
+---
+title: Requirements and installation
+description: "What Helpwright needs, what the installer does, how to install the skill with it, and how to update or uninstall Helpwright."
+---
+
+import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
+import InstallCommand from '~/components/InstallCommand.astro';
+
+## Requirements
+
+- macOS, Linux, or Windows 10 and later
+- A Flutter app that builds, with its Flutter version on your `PATH` (or `FLUTTER_ROOT`, or FVM)
+- git: Helpwright uses your history to find what changed
+- Claude Code, Cursor or Codex
+
+No Node.js, no API key, no account.
+
+## Install Helpwright
+
+<Tabs syncKey="os">
+  <TabItem label="macOS / Linux"><InstallCommand os="unix" /></TabItem>
+  <TabItem label="Windows (PowerShell)"><InstallCommand os="windows" /></TabItem>
+</Tabs>
+
+Then check it with `helpwright --version`. **Restart your agent's app** afterwards, so it finds `helpwright`.
+
+### What the installer does
+
+The installer downloads `helpwright` and `helpwright_dart_helper` (Helpwright's helper, which reads Dart code with Dart's analyzer), checks them against the release's checksums, and puts them in `~/.local/bin` (Windows: `%LOCALAPPDATA%\Programs\helpwright`, added to your `Path`). The archive it downloads also holds `LICENSE`, `NOTICE` and `THIRD-PARTY-NOTICES` (the license of each package and runtime built into the two programs); the installer doesn't copy them, so they stay in the archive on the Releases page.
+
+If that folder isn't on your `PATH`, it prints the line to add to `~/.zshrc` and `~/.zshenv`. Desktop apps read `PATH` only when they start; the Codex CLI reads it from the terminal you start it in.
+
+## Install the skill too
+
+The installer can also install the Helpwright skill for your agents, for every project (`--global`) or into apps by path (`--project`, repeatable):
+
+<Tabs syncKey="os">
+  <TabItem label="macOS / Linux"><InstallCommand os="unix" skill agents="claude,codex" note={false} /></TabItem>
+  <TabItem label="Windows (PowerShell)"><InstallCommand os="windows" skill agents="claude,codex" note={false} /></TabItem>
+</Tabs>
+
+| Option | What it does |
+|---|---|
+| `--skill` (`-Skill`) | The agents to install the skill for: `claude`, `cursor` and/or `codex`, separated by commas |
+| `--global` (`-Global`) | Installs the skill for every project |
+| `--project <path>` (`-Project`) | Installs the skill into that app's folder (the one with `pubspec.yaml`), to commit with it. For several apps, repeat it (Windows: separate the paths with commas) |
+
+Use `--global`, `--project`, or both. Wrong options stop the installer before anything is downloaded.
+
+The same options work as environment variables: `HELPWRIGHT_SKILL`, `HELPWRIGHT_SKILL_GLOBAL=1`, `HELPWRIGHT_PROJECT`.
+
+## Check a download
+
+Every release archive has a GitHub build attestation. Download the archive for your platform from the [Releases page](https://github.com/CodeCleverOG/helpwright/releases), then run this with the GitHub CLI (`gh`) signed in:
+
+```bash
+gh attestation verify helpwright-macos-arm64.tar.gz --repo CodeCleverOG/helpwright --signer-workflow CodeCleverOG/helpwright/.github/workflows/release.yml
+```
+
+Another platform's archive works the same way. A pass means the file was built by Helpwright's release workflow (`.github/workflows/release.yml` in `CodeCleverOG/helpwright`), and it hasn't changed since. It proves where the file came from. It doesn't mean the code has been audited or has no bugs. The installer already checks every download against the release's checksums.
+
+The archive names carry no version, so that check passes for any release's archive. To make sure the file is the version you meant to download, add its tag:
+
+```bash
+gh attestation verify helpwright-macos-arm64.tar.gz --repo CodeCleverOG/helpwright --signer-workflow CodeCleverOG/helpwright/.github/workflows/release.yml --source-ref refs/tags/v0.1.0
+```
+
+## Update
+
+Run the same command again. With the same skill options, it updates the skills too. For a given version, set `HELPWRIGHT_VERSION=0.1.0`. A pre-release (a version like `0.2.0-beta.1`) installs only that way, because the installer takes the latest stable release.
+
+After an update, run `helpwright skill install` again in each app where you installed the skill without the installer.
+
+## Uninstall
+
+```bash
+helpwright uninstall              # add --skills to remove the skills installed with --global too
+```
+
+It shows what it will remove and asks you to type `yes` (`--yes` skips the question). On Windows it also takes Helpwright's folder off your user `Path`. Your apps' `.helpwright/` folders and the skills inside your apps stay.
+
+If `helpwright` itself no longer runs, the install script can remove it:
+
+<Tabs syncKey="os">
+  <TabItem label="macOS / Linux"><InstallCommand os="unix" uninstall note={false} /></TabItem>
+  <TabItem label="Windows (PowerShell)"><InstallCommand os="windows" uninstall note={false} /></TabItem>
+</Tabs>
+
+<Aside>
+To remove Helpwright from one app, delete its `.helpwright/` folder and the skill folder. See [The .helpwright/ folder](../../reference/helpwright-folder/).
+</Aside>

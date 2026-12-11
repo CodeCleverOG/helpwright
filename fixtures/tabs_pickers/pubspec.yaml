@@ -1,0 +1,11 @@
+name: tabs_pickers
+description: Helpwright fixture. Views picked by a selector and shown by a switcher that share a controller or an app field - a segmented button and a `switch` on its value, a sliding segmented control and an `IndexedStack`, a `CupertinoTabScaffold`, a `PageView` moved by the app's own buttons - and a flag a button sets that stays a condition.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

@@ -1,0 +1,154 @@
+/* Docs (Starlight) in Helpwright's style: editorial headings, hairlines, calm surfaces. */
+
+:root {
+  --sl-text-body: var(--text-body);
+  --sl-line-height: 1.65;
+  --sl-content-width: 46rem;
+}
+
+.sl-markdown-content h1,
+.sl-markdown-content h2,
+.sl-markdown-content h3,
+h1#_top {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--sl-color-white);
+}
+h1#_top {
+  font-size: clamp(2rem, 1.5rem + 2vw, 2.75rem);
+  line-height: 1.1;
+}
+.sl-markdown-content h2 {
+  font-size: var(--text-h2);
+  padding-top: 0.5rem;
+  border-top: var(--hairline);
+  margin-top: 2.5rem;
+}
+.sl-markdown-content h3 {
+  font-size: 1.375rem;
+}
+.sl-markdown-content h4 {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Site title: the wordmark in the display face. */
+.site-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 560;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  gap: 0.5rem;
+}
+.site-title img {
+  height: 1.75rem;
+  width: auto;
+}
+
+/* Header and sidebars: hairlines, no fills. */
+header.header {
+  border-bottom: var(--hairline);
+}
+.sidebar-pane {
+  border-inline-end: var(--hairline);
+}
+nav.sidebar a[aria-current='page'],
+nav.sidebar a[aria-current='page']:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+nav.sidebar .group-label .large {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 560;
+  color: var(--ink);
+}
+
+/* Tables: ruled, like a printed manual. */
+.sl-markdown-content table {
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  display: table;
+  width: 100%;
+}
+.sl-markdown-content :is(th, td) {
+  border: none;
+  border-bottom: var(--hairline);
+  padding: 0.6rem 0.75rem 0.6rem 0;
+  vertical-align: top;
+  background: transparent;
+}
+.sl-markdown-content th {
+  text-align: start;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
+}
+.sl-markdown-content tr:nth-child(2n) {
+  background: transparent;
+}
+.sl-markdown-content .table-wrap {
+  overflow-x: auto;
+}
+
+/* Inline code */
+.sl-markdown-content :not(pre) > code {
+  font-size: 0.875em;
+  border: var(--hairline);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}
+
+/* Links */
+.sl-markdown-content a {
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+.sl-markdown-content a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Citations in code samples (CodeWindow inside docs) */
+.sl-markdown-content .cite {
+  color: var(--accent);
+}
+
+/* Asides: quiet, ruled */
+.starlight-aside {
+  border-radius: var(--radius);
+}
+
+/* Cards used on the docs introduction */
+.sl-markdown-content .card-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+
+/* The release note under install commands */
+.release-note {
+  font-size: var(--text-small);
+  color: var(--ink-muted);
+}
+
+/* Pagination cards */
+.pagination-links a {
+  border: var(--hairline);
+  box-shadow: none;
+}
+.pagination-links a:hover {
+  border-color: var(--accent);
+}
+
+/* Command names as headings (CLI reference): no chip around the code. */
+.sl-markdown-content :is(h2, h3) code {
+  border: none;
+  background: none;
+  padding: 0;
+  font-size: 0.8em;
+  font-weight: 500;
+}

@@ -1,0 +1,2451 @@
+{
+  "files": [
+    "lib/api.dart",
+    "lib/main.dart",
+    "lib/screens/sign_up_screen.dart",
+    "lib/screens/welcome_screen.dart",
+    "lib/validators.dart"
+  ],
+  "declarations": {
+    "lib/api.dart": [
+      {
+        "decl": "package:forms/api.dart#Api",
+        "symbol": "forms#Api",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/api.dart",
+          "line": 1
+        }
+      },
+      {
+        "decl": "package:forms/api.dart#Api.register",
+        "symbol": "forms#Api.register",
+        "kind": "method",
+        "supertypes": [],
+        "params": [
+          {
+            "name": "email",
+            "index": 0
+          },
+          {
+            "name": "password",
+            "index": 1
+          }
+        ],
+        "span": {
+          "file": "lib/api.dart",
+          "line": 2
+        }
+      }
+    ],
+    "lib/main.dart": [
+      {
+        "decl": "package:forms/main.dart#main",
+        "symbol": "forms#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:forms/main.dart#FormsApp",
+        "symbol": "forms#FormsApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:forms/main.dart#FormsApp.build",
+        "symbol": "forms#FormsApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 11
+        }
+      }
+    ],
+    "lib/screens/sign_up_screen.dart": [
+      {
+        "decl": "package:forms/screens/sign_up_screen.dart#SignUpScreen",
+        "symbol": "forms#SignUpScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatefulWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/sign_up_screen.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:forms/screens/sign_up_screen.dart#SignUpScreen.createState",
+        "symbol": "forms#SignUpScreen.createState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/screens/sign_up_screen.dart",
+          "line": 11
+        }
+      },
+      {
+        "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState",
+        "symbol": "forms#_SignUpScreenState",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#State"
+        ],
+        "span": {
+          "file": "lib/screens/sign_up_screen.dart",
+          "line": 14
+        }
+      },
+      {
+        "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._formKey",
+        "symbol": "forms#_SignUpScreenState._formKey",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/screens/sign_up_screen.dart",
+          "line": 15
+        }
+      },
+      {
+        "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._email",
+        "symbol": "forms#_SignUpScreenState._email",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/screens/sign_up_screen.dart",
+          "line": 16
+        }
+      },
+      {
+        "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._password",
+        "symbol": "forms#_SignUpScreenState._password",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/screens/sign_up_screen.dart",
+          "line": 17
+        }
+      },
+      {
+        "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._api",
+        "symbol": "forms#_SignUpScreenState._api",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/screens/sign_up_screen.dart",
+          "line": 18
+        }
+      },
+      {
+        "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._submit",
+        "symbol": "forms#_SignUpScreenState._submit",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/screens/sign_up_screen.dart",
+          "line": 20
+        }
+      },
+      {
+        "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState.build",
+        "symbol": "forms#_SignUpScreenState.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/sign_up_screen.dart",
+          "line": 38
+        }
+      }
+    ],
+    "lib/screens/welcome_screen.dart": [
+      {
+        "decl": "package:forms/screens/welcome_screen.dart#WelcomeScreen",
+        "symbol": "forms#WelcomeScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/welcome_screen.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:forms/screens/welcome_screen.dart#WelcomeScreen.build",
+        "symbol": "forms#WelcomeScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/welcome_screen.dart",
+          "line": 7
+        }
+      }
+    ],
+    "lib/validators.dart": [
+      {
+        "decl": "package:forms/validators.dart#Validators",
+        "symbol": "forms#Validators",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/validators.dart",
+          "line": 1
+        }
+      },
+      {
+        "decl": "package:forms/validators.dart#Validators.required",
+        "symbol": "forms#Validators.required",
+        "kind": "method",
+        "supertypes": [],
+        "params": [
+          {
+            "name": "value",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/validators.dart",
+          "line": 2
+        }
+      }
+    ]
+  },
+  "types": {
+    "forms#Api": "forms#Api",
+    "forms#Api.register": "dart:async#Future",
+    "forms#main": null,
+    "forms#FormsApp": "forms#FormsApp",
+    "forms#FormsApp.build": "flutter#Widget",
+    "forms#SignUpScreen": "forms#SignUpScreen",
+    "forms#SignUpScreen.createState": "flutter#State",
+    "forms#_SignUpScreenState": "forms#_SignUpScreenState",
+    "forms#_SignUpScreenState._formKey": "flutter#GlobalKey",
+    "forms#_SignUpScreenState._email": "flutter#TextEditingController",
+    "forms#_SignUpScreenState._password": "flutter#TextEditingController",
+    "forms#_SignUpScreenState._api": "forms#Api",
+    "forms#_SignUpScreenState._submit": "dart:async#Future",
+    "forms#_SignUpScreenState.build": "flutter#Widget",
+    "forms#WelcomeScreen": "forms#WelcomeScreen",
+    "forms#WelcomeScreen.build": "flutter#Widget",
+    "forms#Validators": "forms#Validators",
+    "forms#Validators.required": "dart:core#String"
+  },
+  "trees": {
+    "forms#main": {
+      "t": "invoke",
+      "symbol": "flutter#runApp",
+      "decl": "package:flutter/src/widgets/binding.dart#runApp",
+      "args": {
+        "0": {
+          "t": "invoke",
+          "symbol": "forms#FormsApp",
+          "decl": "package:forms/main.dart#FormsApp",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 5
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 5
+      }
+    },
+    "forms#FormsApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "home": {
+          "t": "invoke",
+          "symbol": "forms#SignUpScreen",
+          "decl": "package:forms/screens/sign_up_screen.dart#SignUpScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    },
+    "forms#FormsApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "home": {
+          "t": "invoke",
+          "symbol": "forms#SignUpScreen",
+          "decl": "package:forms/screens/sign_up_screen.dart#SignUpScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    },
+    "forms#SignUpScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Create account",
+                  "span": {
+                    "file": "lib/screens/sign_up_screen.dart",
+                    "line": 40
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 40
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 40
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Form",
+          "decl": "package:flutter/src/widgets/form.dart#Form",
+          "args": {
+            "key": {
+              "t": "expr",
+              "source": "_formKey",
+              "symbol": "forms#_SignUpScreenState._formKey",
+              "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._formKey",
+              "type": "flutter#GlobalKey"
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#ListView",
+              "decl": "package:flutter/src/widgets/scroll_view.dart#ListView",
+              "args": {
+                "children": {
+                  "t": "list",
+                  "items": [
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Name",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 46
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 46
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.name",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.name"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 184
+                          }
+                        },
+                        "validator": {
+                          "t": "closure",
+                          "handle": "package:forms/validators.dart#Validators.required",
+                          "symbol": "forms#Validators.required",
+                          "decl": "package:forms/validators.dart#Validators.required",
+                          "params": [
+                            "value"
+                          ],
+                          "returns": []
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 45
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "controller": {
+                          "t": "expr",
+                          "source": "_email",
+                          "symbol": "forms#_SignUpScreenState._email",
+                          "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._email",
+                          "type": "flutter#TextEditingController"
+                        },
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Email",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 53
+                              }
+                            },
+                            "hintText": {
+                              "t": "literal",
+                              "value": "you@example.com",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 54
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 52
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.emailAddress",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.emailAddress"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 163
+                          }
+                        },
+                        "validator": {
+                          "t": "closure",
+                          "handle": "closure:lib/screens/sign_up_screen.dart:57:26",
+                          "params": [
+                            "value"
+                          ],
+                          "returns": [
+                            {
+                              "t": "conditional",
+                              "cond": {
+                                "op": "or",
+                                "args": [
+                                  {
+                                    "op": "eq",
+                                    "left": {
+                                      "t": "expr",
+                                      "source": "value",
+                                      "type": "dart:core#String"
+                                    },
+                                    "right": {
+                                      "t": "literal",
+                                      "value": null
+                                    }
+                                  },
+                                  {
+                                    "op": "test",
+                                    "value": {
+                                      "t": "expr",
+                                      "source": "value.isEmpty",
+                                      "symbol": "dart:core#String.isEmpty",
+                                      "decl": "dart:core#String.isEmpty",
+                                      "type": "dart:core#bool"
+                                    }
+                                  }
+                                ]
+                              },
+                              "source": "value == null || value.isEmpty",
+                              "then": {
+                                "t": "literal",
+                                "value": "Enter your email",
+                                "span": {
+                                  "file": "lib/screens/sign_up_screen.dart",
+                                  "line": 58
+                                }
+                              },
+                              "else": {
+                                "t": "conditional",
+                                "cond": {
+                                  "op": "not",
+                                  "arg": {
+                                    "op": "test",
+                                    "value": {
+                                      "t": "invoke",
+                                      "symbol": "dart:core#String.contains",
+                                      "decl": "dart:core#String.contains",
+                                      "receiver": {
+                                        "t": "expr",
+                                        "source": "value",
+                                        "type": "dart:core#String"
+                                      },
+                                      "args": {
+                                        "0": {
+                                          "t": "literal",
+                                          "value": "@",
+                                          "span": {
+                                            "file": "lib/screens/sign_up_screen.dart",
+                                            "line": 59
+                                          }
+                                        }
+                                      },
+                                      "type": "dart:core#bool",
+                                      "span": {
+                                        "file": "lib/screens/sign_up_screen.dart",
+                                        "line": 59
+                                      }
+                                    }
+                                  }
+                                },
+                                "source": "!value.contains('@')",
+                                "then": {
+                                  "t": "literal",
+                                  "value": "Enter a valid email",
+                                  "span": {
+                                    "file": "lib/screens/sign_up_screen.dart",
+                                    "line": 59
+                                  }
+                                },
+                                "else": {
+                                  "t": "literal",
+                                  "value": null
+                                },
+                                "span": {
+                                  "file": "lib/screens/sign_up_screen.dart",
+                                  "line": 59
+                                }
+                              },
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 58
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 50
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "controller": {
+                          "t": "expr",
+                          "source": "_password",
+                          "symbol": "forms#_SignUpScreenState._password",
+                          "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._password",
+                          "type": "flutter#TextEditingController"
+                        },
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Password",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 65
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 65
+                          }
+                        },
+                        "obscureText": {
+                          "t": "literal",
+                          "value": true
+                        },
+                        "validator": {
+                          "t": "closure",
+                          "handle": "closure:lib/screens/sign_up_screen.dart:67:26",
+                          "params": [
+                            "value"
+                          ],
+                          "returns": [
+                            {
+                              "t": "conditional",
+                              "cond": {
+                                "op": "lt",
+                                "left": {
+                                  "t": "expr",
+                                  "source": "(value ?? '').length",
+                                  "symbol": "dart:core#String.length",
+                                  "decl": "dart:core#String.length",
+                                  "type": "dart:core#int"
+                                },
+                                "right": {
+                                  "t": "literal",
+                                  "value": 8
+                                }
+                              },
+                              "source": "(value ?? '').length < 8",
+                              "then": {
+                                "t": "literal",
+                                "value": "Use at least 8 characters",
+                                "span": {
+                                  "file": "lib/screens/sign_up_screen.dart",
+                                  "line": 68
+                                }
+                              },
+                              "else": {
+                                "t": "literal",
+                                "value": null
+                              },
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 68
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 63
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "About you",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 71
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 71
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.multiline",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.multiline"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 138
+                          }
+                        },
+                        "maxLines": {
+                          "t": "literal",
+                          "value": null
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 70
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Phone (optional)",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 76
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 76
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.phone",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.phone"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 150
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 75
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#FilledButton",
+                      "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+                      "args": {
+                        "onPressed": {
+                          "t": "closure",
+                          "handle": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._submit",
+                          "symbol": "forms#_SignUpScreenState._submit",
+                          "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._submit",
+                          "params": [],
+                          "returns": []
+                        },
+                        "child": {
+                          "t": "invoke",
+                          "symbol": "flutter#Text",
+                          "decl": "package:flutter/src/widgets/text.dart#Text",
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "Create account",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 81
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 81
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 79
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 43
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 41
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 39
+      }
+    },
+    "forms#SignUpScreen.createState": {
+      "t": "invoke",
+      "symbol": "forms#_SignUpScreenState",
+      "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState",
+      "args": {},
+      "span": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 11
+      }
+    },
+    "forms#_SignUpScreenState": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Create account",
+                  "span": {
+                    "file": "lib/screens/sign_up_screen.dart",
+                    "line": 40
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 40
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 40
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Form",
+          "decl": "package:flutter/src/widgets/form.dart#Form",
+          "args": {
+            "key": {
+              "t": "expr",
+              "source": "_formKey",
+              "symbol": "forms#_SignUpScreenState._formKey",
+              "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._formKey",
+              "type": "flutter#GlobalKey"
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#ListView",
+              "decl": "package:flutter/src/widgets/scroll_view.dart#ListView",
+              "args": {
+                "children": {
+                  "t": "list",
+                  "items": [
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Name",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 46
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 46
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.name",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.name"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 184
+                          }
+                        },
+                        "validator": {
+                          "t": "closure",
+                          "handle": "package:forms/validators.dart#Validators.required",
+                          "symbol": "forms#Validators.required",
+                          "decl": "package:forms/validators.dart#Validators.required",
+                          "params": [
+                            "value"
+                          ],
+                          "returns": []
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 45
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "controller": {
+                          "t": "expr",
+                          "source": "_email",
+                          "symbol": "forms#_SignUpScreenState._email",
+                          "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._email",
+                          "type": "flutter#TextEditingController"
+                        },
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Email",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 53
+                              }
+                            },
+                            "hintText": {
+                              "t": "literal",
+                              "value": "you@example.com",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 54
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 52
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.emailAddress",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.emailAddress"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 163
+                          }
+                        },
+                        "validator": {
+                          "t": "closure",
+                          "handle": "closure:lib/screens/sign_up_screen.dart:57:26",
+                          "params": [
+                            "value"
+                          ],
+                          "returns": [
+                            {
+                              "t": "conditional",
+                              "cond": {
+                                "op": "or",
+                                "args": [
+                                  {
+                                    "op": "eq",
+                                    "left": {
+                                      "t": "expr",
+                                      "source": "value",
+                                      "type": "dart:core#String"
+                                    },
+                                    "right": {
+                                      "t": "literal",
+                                      "value": null
+                                    }
+                                  },
+                                  {
+                                    "op": "test",
+                                    "value": {
+                                      "t": "expr",
+                                      "source": "value.isEmpty",
+                                      "symbol": "dart:core#String.isEmpty",
+                                      "decl": "dart:core#String.isEmpty",
+                                      "type": "dart:core#bool"
+                                    }
+                                  }
+                                ]
+                              },
+                              "source": "value == null || value.isEmpty",
+                              "then": {
+                                "t": "literal",
+                                "value": "Enter your email",
+                                "span": {
+                                  "file": "lib/screens/sign_up_screen.dart",
+                                  "line": 58
+                                }
+                              },
+                              "else": {
+                                "t": "conditional",
+                                "cond": {
+                                  "op": "not",
+                                  "arg": {
+                                    "op": "test",
+                                    "value": {
+                                      "t": "invoke",
+                                      "symbol": "dart:core#String.contains",
+                                      "decl": "dart:core#String.contains",
+                                      "receiver": {
+                                        "t": "expr",
+                                        "source": "value",
+                                        "type": "dart:core#String"
+                                      },
+                                      "args": {
+                                        "0": {
+                                          "t": "literal",
+                                          "value": "@",
+                                          "span": {
+                                            "file": "lib/screens/sign_up_screen.dart",
+                                            "line": 59
+                                          }
+                                        }
+                                      },
+                                      "type": "dart:core#bool",
+                                      "span": {
+                                        "file": "lib/screens/sign_up_screen.dart",
+                                        "line": 59
+                                      }
+                                    }
+                                  }
+                                },
+                                "source": "!value.contains('@')",
+                                "then": {
+                                  "t": "literal",
+                                  "value": "Enter a valid email",
+                                  "span": {
+                                    "file": "lib/screens/sign_up_screen.dart",
+                                    "line": 59
+                                  }
+                                },
+                                "else": {
+                                  "t": "literal",
+                                  "value": null
+                                },
+                                "span": {
+                                  "file": "lib/screens/sign_up_screen.dart",
+                                  "line": 59
+                                }
+                              },
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 58
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 50
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "controller": {
+                          "t": "expr",
+                          "source": "_password",
+                          "symbol": "forms#_SignUpScreenState._password",
+                          "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._password",
+                          "type": "flutter#TextEditingController"
+                        },
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Password",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 65
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 65
+                          }
+                        },
+                        "obscureText": {
+                          "t": "literal",
+                          "value": true
+                        },
+                        "validator": {
+                          "t": "closure",
+                          "handle": "closure:lib/screens/sign_up_screen.dart:67:26",
+                          "params": [
+                            "value"
+                          ],
+                          "returns": [
+                            {
+                              "t": "conditional",
+                              "cond": {
+                                "op": "lt",
+                                "left": {
+                                  "t": "expr",
+                                  "source": "(value ?? '').length",
+                                  "symbol": "dart:core#String.length",
+                                  "decl": "dart:core#String.length",
+                                  "type": "dart:core#int"
+                                },
+                                "right": {
+                                  "t": "literal",
+                                  "value": 8
+                                }
+                              },
+                              "source": "(value ?? '').length < 8",
+                              "then": {
+                                "t": "literal",
+                                "value": "Use at least 8 characters",
+                                "span": {
+                                  "file": "lib/screens/sign_up_screen.dart",
+                                  "line": 68
+                                }
+                              },
+                              "else": {
+                                "t": "literal",
+                                "value": null
+                              },
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 68
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 63
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "About you",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 71
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 71
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.multiline",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.multiline"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 138
+                          }
+                        },
+                        "maxLines": {
+                          "t": "literal",
+                          "value": null
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 70
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Phone (optional)",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 76
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 76
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.phone",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.phone"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 150
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 75
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#FilledButton",
+                      "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+                      "args": {
+                        "onPressed": {
+                          "t": "closure",
+                          "handle": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._submit",
+                          "symbol": "forms#_SignUpScreenState._submit",
+                          "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._submit",
+                          "params": [],
+                          "returns": []
+                        },
+                        "child": {
+                          "t": "invoke",
+                          "symbol": "flutter#Text",
+                          "decl": "package:flutter/src/widgets/text.dart#Text",
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "Create account",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 81
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 81
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 79
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 43
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 41
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 39
+      }
+    },
+    "forms#_SignUpScreenState.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Create account",
+                  "span": {
+                    "file": "lib/screens/sign_up_screen.dart",
+                    "line": 40
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 40
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 40
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Form",
+          "decl": "package:flutter/src/widgets/form.dart#Form",
+          "args": {
+            "key": {
+              "t": "expr",
+              "source": "_formKey",
+              "symbol": "forms#_SignUpScreenState._formKey",
+              "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._formKey",
+              "type": "flutter#GlobalKey"
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#ListView",
+              "decl": "package:flutter/src/widgets/scroll_view.dart#ListView",
+              "args": {
+                "children": {
+                  "t": "list",
+                  "items": [
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Name",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 46
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 46
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.name",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.name"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 184
+                          }
+                        },
+                        "validator": {
+                          "t": "closure",
+                          "handle": "package:forms/validators.dart#Validators.required",
+                          "symbol": "forms#Validators.required",
+                          "decl": "package:forms/validators.dart#Validators.required",
+                          "params": [
+                            "value"
+                          ],
+                          "returns": []
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 45
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "controller": {
+                          "t": "expr",
+                          "source": "_email",
+                          "symbol": "forms#_SignUpScreenState._email",
+                          "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._email",
+                          "type": "flutter#TextEditingController"
+                        },
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Email",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 53
+                              }
+                            },
+                            "hintText": {
+                              "t": "literal",
+                              "value": "you@example.com",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 54
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 52
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.emailAddress",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.emailAddress"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 163
+                          }
+                        },
+                        "validator": {
+                          "t": "closure",
+                          "handle": "closure:lib/screens/sign_up_screen.dart:57:26",
+                          "params": [
+                            "value"
+                          ],
+                          "returns": [
+                            {
+                              "t": "conditional",
+                              "cond": {
+                                "op": "or",
+                                "args": [
+                                  {
+                                    "op": "eq",
+                                    "left": {
+                                      "t": "expr",
+                                      "source": "value",
+                                      "type": "dart:core#String"
+                                    },
+                                    "right": {
+                                      "t": "literal",
+                                      "value": null
+                                    }
+                                  },
+                                  {
+                                    "op": "test",
+                                    "value": {
+                                      "t": "expr",
+                                      "source": "value.isEmpty",
+                                      "symbol": "dart:core#String.isEmpty",
+                                      "decl": "dart:core#String.isEmpty",
+                                      "type": "dart:core#bool"
+                                    }
+                                  }
+                                ]
+                              },
+                              "source": "value == null || value.isEmpty",
+                              "then": {
+                                "t": "literal",
+                                "value": "Enter your email",
+                                "span": {
+                                  "file": "lib/screens/sign_up_screen.dart",
+                                  "line": 58
+                                }
+                              },
+                              "else": {
+                                "t": "conditional",
+                                "cond": {
+                                  "op": "not",
+                                  "arg": {
+                                    "op": "test",
+                                    "value": {
+                                      "t": "invoke",
+                                      "symbol": "dart:core#String.contains",
+                                      "decl": "dart:core#String.contains",
+                                      "receiver": {
+                                        "t": "expr",
+                                        "source": "value",
+                                        "type": "dart:core#String"
+                                      },
+                                      "args": {
+                                        "0": {
+                                          "t": "literal",
+                                          "value": "@",
+                                          "span": {
+                                            "file": "lib/screens/sign_up_screen.dart",
+                                            "line": 59
+                                          }
+                                        }
+                                      },
+                                      "type": "dart:core#bool",
+                                      "span": {
+                                        "file": "lib/screens/sign_up_screen.dart",
+                                        "line": 59
+                                      }
+                                    }
+                                  }
+                                },
+                                "source": "!value.contains('@')",
+                                "then": {
+                                  "t": "literal",
+                                  "value": "Enter a valid email",
+                                  "span": {
+                                    "file": "lib/screens/sign_up_screen.dart",
+                                    "line": 59
+                                  }
+                                },
+                                "else": {
+                                  "t": "literal",
+                                  "value": null
+                                },
+                                "span": {
+                                  "file": "lib/screens/sign_up_screen.dart",
+                                  "line": 59
+                                }
+                              },
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 58
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 50
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "controller": {
+                          "t": "expr",
+                          "source": "_password",
+                          "symbol": "forms#_SignUpScreenState._password",
+                          "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._password",
+                          "type": "flutter#TextEditingController"
+                        },
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Password",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 65
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 65
+                          }
+                        },
+                        "obscureText": {
+                          "t": "literal",
+                          "value": true
+                        },
+                        "validator": {
+                          "t": "closure",
+                          "handle": "closure:lib/screens/sign_up_screen.dart:67:26",
+                          "params": [
+                            "value"
+                          ],
+                          "returns": [
+                            {
+                              "t": "conditional",
+                              "cond": {
+                                "op": "lt",
+                                "left": {
+                                  "t": "expr",
+                                  "source": "(value ?? '').length",
+                                  "symbol": "dart:core#String.length",
+                                  "decl": "dart:core#String.length",
+                                  "type": "dart:core#int"
+                                },
+                                "right": {
+                                  "t": "literal",
+                                  "value": 8
+                                }
+                              },
+                              "source": "(value ?? '').length < 8",
+                              "then": {
+                                "t": "literal",
+                                "value": "Use at least 8 characters",
+                                "span": {
+                                  "file": "lib/screens/sign_up_screen.dart",
+                                  "line": 68
+                                }
+                              },
+                              "else": {
+                                "t": "literal",
+                                "value": null
+                              },
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 68
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 63
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "About you",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 71
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 71
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.multiline",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.multiline"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 138
+                          }
+                        },
+                        "maxLines": {
+                          "t": "literal",
+                          "value": null
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 70
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#TextFormField",
+                      "decl": "package:flutter/src/material/text_form_field.dart#TextFormField",
+                      "args": {
+                        "decoration": {
+                          "t": "invoke",
+                          "symbol": "flutter#InputDecoration",
+                          "decl": "package:flutter/src/material/input_decorator.dart#InputDecoration",
+                          "args": {
+                            "labelText": {
+                              "t": "literal",
+                              "value": "Phone (optional)",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 76
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 76
+                          }
+                        },
+                        "keyboardType": {
+                          "t": "const",
+                          "symbol": "flutter#TextInputType.phone",
+                          "value": {
+                            "t": "expr",
+                            "source": "TextInputType.phone"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/services/text_input.dart",
+                            "line": 150
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 75
+                      }
+                    },
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#FilledButton",
+                      "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+                      "args": {
+                        "onPressed": {
+                          "t": "closure",
+                          "handle": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._submit",
+                          "symbol": "forms#_SignUpScreenState._submit",
+                          "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._submit",
+                          "params": [],
+                          "returns": []
+                        },
+                        "child": {
+                          "t": "invoke",
+                          "symbol": "flutter#Text",
+                          "decl": "package:flutter/src/widgets/text.dart#Text",
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "Create account",
+                              "span": {
+                                "file": "lib/screens/sign_up_screen.dart",
+                                "line": 81
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/sign_up_screen.dart",
+                            "line": 81
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 79
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 43
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 41
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 39
+      }
+    },
+    "forms#WelcomeScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Welcome",
+                  "span": {
+                    "file": "lib/screens/welcome_screen.dart",
+                    "line": 8
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/welcome_screen.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/welcome_screen.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/welcome_screen.dart",
+        "line": 8
+      }
+    },
+    "forms#WelcomeScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Welcome",
+                  "span": {
+                    "file": "lib/screens/welcome_screen.dart",
+                    "line": 8
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/welcome_screen.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/welcome_screen.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/welcome_screen.dart",
+        "line": 8
+      }
+    },
+    "forms#Validators.required": {
+      "t": "conditional",
+      "cond": {
+        "op": "or",
+        "args": [
+          {
+            "op": "eq",
+            "left": {
+              "t": "expr",
+              "source": "value",
+              "type": "dart:core#String",
+              "param": "value"
+            },
+            "right": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "op": "test",
+            "value": {
+              "t": "expr",
+              "source": "value.isEmpty",
+              "symbol": "dart:core#String.isEmpty",
+              "decl": "dart:core#String.isEmpty",
+              "type": "dart:core#bool"
+            }
+          }
+        ]
+      },
+      "source": "(value == null || value.isEmpty)",
+      "then": {
+        "t": "literal",
+        "value": "This field is required",
+        "span": {
+          "file": "lib/validators.dart",
+          "line": 3
+        }
+      },
+      "else": {
+        "t": "literal",
+        "value": null
+      },
+      "span": {
+        "file": "lib/validators.dart",
+        "line": 3
+      }
+    }
+  },
+  "values": {},
+  "constructors": {},
+  "calls": {
+    "closure:lib/screens/sign_up_screen.dart:27:42": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "forms#WelcomeScreen",
+          "decl": "package:forms/screens/welcome_screen.dart#WelcomeScreen",
+          "args": {},
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 27
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/sign_up_screen.dart:57:26": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "dart:core#String.contains",
+          "decl": "dart:core#String.contains",
+          "receiver": {
+            "t": "expr",
+            "source": "value",
+            "type": "dart:core#String"
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "@",
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 59
+              }
+            }
+          },
+          "type": "dart:core#bool",
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 59
+          }
+        },
+        "conditions": [
+          {
+            "op": "not",
+            "arg": {
+              "op": "or",
+              "args": [
+                {
+                  "op": "eq",
+                  "left": {
+                    "t": "expr",
+                    "source": "value",
+                    "type": "dart:core#String"
+                  },
+                  "right": {
+                    "t": "literal",
+                    "value": null
+                  }
+                },
+                {
+                  "op": "test",
+                  "value": {
+                    "t": "expr",
+                    "source": "value.isEmpty",
+                    "symbol": "dart:core#String.isEmpty",
+                    "decl": "dart:core#String.isEmpty",
+                    "type": "dart:core#bool"
+                  }
+                }
+              ]
+            },
+            "span": {
+              "file": "lib/screens/sign_up_screen.dart",
+              "line": 58
+            }
+          }
+        ]
+      }
+    ],
+    "closure:lib/screens/sign_up_screen.dart:67:26": [],
+    "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._submit": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#FormState.validate",
+          "decl": "package:flutter/src/widgets/form.dart#FormState.validate",
+          "receiver": {
+            "t": "expr",
+            "source": "_formKey.currentState",
+            "symbol": "flutter#GlobalKey.currentState",
+            "decl": "package:flutter/src/widgets/framework.dart#GlobalKey.currentState",
+            "type": "flutter#FormState"
+          },
+          "args": {},
+          "type": "dart:core#bool",
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 21
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "forms#Api.register",
+          "decl": "package:forms/api.dart#Api.register",
+          "receiver": {
+            "t": "expr",
+            "source": "_api",
+            "symbol": "forms#_SignUpScreenState._api",
+            "decl": "package:forms/screens/sign_up_screen.dart#_SignUpScreenState._api",
+            "type": "forms#Api"
+          },
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "_email.text",
+              "symbol": "flutter#TextEditingController.text",
+              "decl": "package:flutter/src/widgets/editable_text.dart#TextEditingController.text",
+              "type": "dart:core#String"
+            },
+            "1": {
+              "t": "expr",
+              "source": "_password.text",
+              "symbol": "flutter#TextEditingController.text",
+              "decl": "package:flutter/src/widgets/editable_text.dart#TextEditingController.text",
+              "type": "dart:core#String"
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 23
+          }
+        },
+        "conditions": [
+          {
+            "op": "test",
+            "value": {
+              "t": "invoke",
+              "symbol": "flutter#FormState.validate",
+              "decl": "package:flutter/src/widgets/form.dart#FormState.validate",
+              "receiver": {
+                "t": "expr",
+                "source": "_formKey.currentState",
+                "symbol": "flutter#GlobalKey.currentState",
+                "decl": "package:flutter/src/widgets/framework.dart#GlobalKey.currentState",
+                "type": "flutter#FormState"
+              },
+              "args": {},
+              "type": "dart:core#bool",
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 21
+              }
+            },
+            "span": {
+              "file": "lib/screens/sign_up_screen.dart",
+              "line": 21
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator.pushReplacement",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.pushReplacement",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "symbol": "flutter#State.context",
+              "decl": "package:flutter/src/widgets/framework.dart#State.context",
+              "type": "flutter#BuildContext"
+            },
+            "1": {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPageRoute",
+              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/sign_up_screen.dart:27:42",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "forms#WelcomeScreen",
+                      "decl": "package:forms/screens/welcome_screen.dart#WelcomeScreen",
+                      "args": {},
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 27
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 27
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            null,
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 25
+          }
+        },
+        "conditions": [
+          {
+            "op": "test",
+            "value": {
+              "t": "invoke",
+              "symbol": "flutter#FormState.validate",
+              "decl": "package:flutter/src/widgets/form.dart#FormState.validate",
+              "receiver": {
+                "t": "expr",
+                "source": "_formKey.currentState",
+                "symbol": "flutter#GlobalKey.currentState",
+                "decl": "package:flutter/src/widgets/framework.dart#GlobalKey.currentState",
+                "type": "flutter#FormState"
+              },
+              "args": {},
+              "type": "dart:core#bool",
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 21
+              }
+            },
+            "span": {
+              "file": "lib/screens/sign_up_screen.dart",
+              "line": 21
+            }
+          },
+          {
+            "op": "test",
+            "value": {
+              "t": "expr",
+              "source": "mounted",
+              "symbol": "flutter#State.mounted",
+              "decl": "package:flutter/src/widgets/framework.dart#State.mounted",
+              "type": "dart:core#bool"
+            },
+            "span": {
+              "file": "lib/screens/sign_up_screen.dart",
+              "line": 24
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessenger.of",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "symbol": "flutter#State.context",
+              "decl": "package:flutter/src/widgets/framework.dart#State.context",
+              "type": "flutter#BuildContext"
+            }
+          },
+          "type": "flutter#ScaffoldMessengerState",
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 31
+          }
+        },
+        "conditions": [
+          {
+            "op": "test",
+            "value": {
+              "t": "invoke",
+              "symbol": "flutter#FormState.validate",
+              "decl": "package:flutter/src/widgets/form.dart#FormState.validate",
+              "receiver": {
+                "t": "expr",
+                "source": "_formKey.currentState",
+                "symbol": "flutter#GlobalKey.currentState",
+                "decl": "package:flutter/src/widgets/framework.dart#GlobalKey.currentState",
+                "type": "flutter#FormState"
+              },
+              "args": {},
+              "type": "dart:core#bool",
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 21
+              }
+            },
+            "span": {
+              "file": "lib/screens/sign_up_screen.dart",
+              "line": 21
+            }
+          },
+          {
+            "op": "test",
+            "value": {
+              "t": "expr",
+              "source": "mounted",
+              "symbol": "flutter#State.mounted",
+              "decl": "package:flutter/src/widgets/framework.dart#State.mounted",
+              "type": "dart:core#bool"
+            },
+            "span": {
+              "file": "lib/screens/sign_up_screen.dart",
+              "line": 30
+            }
+          }
+        ],
+        "in_catch": true
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#ScaffoldMessenger.of",
+            "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "symbol": "flutter#State.context",
+                "decl": "package:flutter/src/widgets/framework.dart#State.context",
+                "type": "flutter#BuildContext"
+              }
+            },
+            "type": "flutter#ScaffoldMessengerState",
+            "span": {
+              "file": "lib/screens/sign_up_screen.dart",
+              "line": 31
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#SnackBar",
+              "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+              "args": {
+                "content": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Could not create account",
+                      "span": {
+                        "file": "lib/screens/sign_up_screen.dart",
+                        "line": 33
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/sign_up_screen.dart",
+                    "line": 33
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 33
+              }
+            }
+          },
+          "type": "flutter#ScaffoldFeatureController",
+          "span": {
+            "file": "lib/screens/sign_up_screen.dart",
+            "line": 33
+          }
+        },
+        "conditions": [
+          {
+            "op": "test",
+            "value": {
+              "t": "invoke",
+              "symbol": "flutter#FormState.validate",
+              "decl": "package:flutter/src/widgets/form.dart#FormState.validate",
+              "receiver": {
+                "t": "expr",
+                "source": "_formKey.currentState",
+                "symbol": "flutter#GlobalKey.currentState",
+                "decl": "package:flutter/src/widgets/framework.dart#GlobalKey.currentState",
+                "type": "flutter#FormState"
+              },
+              "args": {},
+              "type": "dart:core#bool",
+              "span": {
+                "file": "lib/screens/sign_up_screen.dart",
+                "line": 21
+              }
+            },
+            "span": {
+              "file": "lib/screens/sign_up_screen.dart",
+              "line": 21
+            }
+          },
+          {
+            "op": "test",
+            "value": {
+              "t": "expr",
+              "source": "mounted",
+              "symbol": "flutter#State.mounted",
+              "decl": "package:flutter/src/widgets/framework.dart#State.mounted",
+              "type": "dart:core#bool"
+            },
+            "span": {
+              "file": "lib/screens/sign_up_screen.dart",
+              "line": 30
+            }
+          }
+        ],
+        "in_catch": true
+      }
+    ],
+    "package:forms/validators.dart#Validators.required": []
+  }
+}

@@ -1,0 +1,17 @@
+name: maps
+description: Helpwright fixture. Maps. Declarative markers (google_maps_flutter, flutter_map), imperative maplibre_gl layers and tap callbacks, a controller in a static field, a map inside a tab.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.3.2
+  google_maps_flutter: ^2.18.1
+  latlong2: ^0.10.1
+  mapbox_maps_flutter: ^2.25.1
+  maplibre: ^0.3.5
+  maplibre_gl: ^0.27.1

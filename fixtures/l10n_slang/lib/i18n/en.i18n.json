@@ -1,0 +1,26 @@
+{
+  "home": {
+    "title": "Shopping list",
+    "add_item": "Add item",
+    "greeting(param=name)": "Hello, {name}",
+    "items": {
+      "one": "{n} item",
+      "other": "{n} items"
+    },
+    "empty": "@:home.title is empty"
+  },
+  "add": {
+    "title": "New item",
+    "save": "Save",
+    "saved": "Saved {item}",
+    "invalid": "Name is not valid",
+    "check": "Check"
+  },
+  "@comment": "not a text",
+  "dialogs": {
+    "remove": {
+      "title": "Remove item?",
+      "confirm": "Remove"
+    }
+  }
+}

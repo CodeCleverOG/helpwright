@@ -1,0 +1,36 @@
+---
+title: Troubleshooting
+description: "What to do when the scan stops, the agent can't find helpwright, validation fails, or export refuses."
+---
+
+## The scan stops (exit code 4)
+
+Helpwright checks that your app builds before it reads it: dependencies installed, generated code up to date, no analyzer errors. When something is off, it stops and prints the exact command that fixes it.
+
+Run that command, or `helpwright prepare` to run the usual ones (`flutter pub get`, code generation), then scan again. Helpwright never installs anything without being asked.
+
+## The agent says it can't find `helpwright`
+
+Check `helpwright --version` in a terminal.
+
+- **If it works there**, restart the agent app: desktop apps read `PATH` only when they start.
+- **If it doesn't**, the folder the installer used (`~/.local/bin`, Windows: `%LOCALAPPDATA%\Programs\helpwright`) isn't on your `PATH`: add the line the installer printed to `~/.zshrc` and `~/.zshenv`, then open a new terminal.
+
+## `helpwright validate` fails (exit code 3)
+
+Each error names the file, the line and how to fix it: a citation that doesn't match the code, a broken link, or something users can see that no section covers. Ask your agent to fix the errors, then validate again.
+
+## `helpwright export` refuses
+
+It names the reason:
+
+| Reason | What to do |
+|---|---|
+| `approval_pending` | A FAQ is new, edited, or its code changed. Run `helpwright approve` to see which, read them, and approve them. |
+| `docs_version` | The app's version changed since the FAQs were approved. If nothing else changed, run `helpwright approve --all` and type `yes` to stamp them with the new version. |
+| `scan_outdated` | The app's version is newer than the last scan. Run `helpwright scan`. |
+| Validation errors | Fix them first (see above). |
+
+## Still stuck?
+
+Run the command with `--verbose` (or set `HELPWRIGHT_DEBUG=1`) to see debug logs. Every exit code is in the [CLI reference](../../reference/cli/#exit-codes).

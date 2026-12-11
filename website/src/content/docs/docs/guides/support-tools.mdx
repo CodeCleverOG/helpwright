@@ -1,0 +1,54 @@
+---
+title: Use your docs with support tools
+description: "Give your support platform's AI agent the whole manual and every approved FAQ, as Word or Markdown files."
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+Your support platform's AI agent answers from what you give it. Give it the whole manual and every approved FAQ:
+
+```bash
+helpwright export
+```
+
+Or just ask your agent: "Export the docs". It runs the command and tells you which file goes where. If FAQs still wait for your approval, it gives you the command to approve them first, and exports once you tell it you approved.
+
+## What one export writes
+
+| File | For |
+|---|---|
+| `.helpwright/export/faq.json` | **Your app.** It bundles the file and shows the FAQs offline ([how](../flutter-app/)) |
+| `.helpwright/export/support/kb.docx`, `faq.docx` | **Support platforms.** Word documents are the one format all of them take |
+| `.helpwright/export/support/kb.md`, `faq.md` | **Other tools:** AI tools that read Markdown, file syncs, and your own chatbot |
+
+`--support-out <folder>` writes the support files elsewhere; `--app-out <file>` writes `faq.json` elsewhere.
+
+### The knowledge base files
+
+`kb.docx` and `kb.md` start with your app's name, its version and a contents list by area. Each section is its title, a one-line summary, the manual's text and the questions it answers, so the AI finds it by the words users type. Citations and notes about what isn't known are left out.
+
+### The FAQ files
+
+`faq.docx` and `faq.md` hold the same answers as `faq.json`, word for word, grouped into how-tos, troubleshooting and good-to-know. Each FAQ is its question, its answer, and the other ways users ask it.
+
+## Where to add them
+
+From each platform's help pages, December 2026:
+
+| Platform | Where |
+|---|---|
+| **Intercom Fin** | Fin's content: upload `kb.docx` and `faq.docx` (PDF or DOCX, up to 100 documents per workspace) |
+| **Freshdesk Freddy** | The AI agent's knowledge sources: upload `kb.docx` and `faq.docx` (PDF, DOCX or TXT, up to 35 MB) |
+| **Gorgias AI Agent** | Knowledge, External documents: upload `kb.docx` and `faq.docx` (up to 10 files) |
+| **HubSpot customer agent** | The agent's knowledge sources: upload the `.docx` or the `.md` files |
+| **Zendesk AI agents** | No file upload: add the FAQs and the sections you need as help center articles, copying them from `faq.md` and `kb.md` |
+| **Help Scout AI Answers** | No file upload: add them as Docs articles, copying them from `faq.md` and `kb.md` |
+| **Any other AI tool** | `kb.md` and `faq.md` |
+
+## When export writes nothing
+
+Before you have FAQs, `helpwright export` writes the manual alone. Once there are FAQs, it writes nothing while one waits for your approval, so the manual and the FAQs always ship together. It also stops if `helpwright validate` finds errors in the manual: ask your agent to fix them first. See [`helpwright export` refuses](../../help/troubleshooting/#helpwright-export-refuses).
+
+<Aside type="tip" title="After an update">
+After the app changes and the agent updates the docs, export again and replace the files you uploaded.
+</Aside>

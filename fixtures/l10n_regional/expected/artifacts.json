@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "id": "action.books.add",
+      "kind": "action",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 39,
+        "symbol": "BooksScreen.build",
+        "confidence": "exact"
+      },
+      "element": "fab",
+      "label": "string.add",
+      "slot": "floatingActionButton"
+    },
+    {
+      "id": "message.books.not_yet",
+      "kind": "message",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 42,
+        "symbol": "BooksScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.not_yet"
+    },
+    {
+      "id": "screen.books",
+      "kind": "screen",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 31,
+        "symbol": "BooksScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.title",
+      "routes": [],
+      "entry": true,
+      "texts": [
+        {
+          "text": "string.lit.version_2"
+        }
+      ]
+    },
+    {
+      "id": "string.add",
+      "kind": "string",
+      "source": {
+        "file": "assets/translations/en-US.json",
+        "line": 3,
+        "confidence": "exact"
+      },
+      "key": "add",
+      "values": {
+        "de-DE": "Buch hinzufügen",
+        "en-US": "Add book"
+      }
+    },
+    {
+      "id": "string.lit.not_yet",
+      "kind": "string",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 42,
+        "symbol": "BooksScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en-US": "Not yet"
+      }
+    },
+    {
+      "id": "string.lit.version_2",
+      "kind": "string",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 38,
+        "symbol": "BooksScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en-US": "Version 2"
+      }
+    },
+    {
+      "id": "string.title",
+      "kind": "string",
+      "source": {
+        "file": "assets/translations/en-US.json",
+        "line": 2,
+        "confidence": "exact"
+      },
+      "key": "title",
+      "values": {
+        "de-DE": "Meine Bücher",
+        "en-US": "My books"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.books.add",
+      "type": "triggers",
+      "to": "message.books.not_yet",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 42,
+        "symbol": "BooksScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.books",
+      "type": "contains",
+      "to": "action.books.add"
+    },
+    {
+      "from": "screen.books",
+      "type": "contains",
+      "to": "message.books.not_yet"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.books"
+      ],
+      "screens": [
+        {
+          "screen": "screen.books",
+          "paths": [
+            {
+              "start": "screen.books",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "DE"
+        ],
+        "file": "lib/main.dart",
+        "line": 9
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "US"
+        ],
+        "file": "lib/main.dart",
+        "line": 9
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "de"
+        ],
+        "file": "lib/main.dart",
+        "line": 9
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "en"
+        ],
+        "file": "lib/main.dart",
+        "line": 9
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "assets/translations"
+        ],
+        "file": "lib/main.dart",
+        "line": 10
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "US"
+        ],
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "en"
+        ],
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "BooksApp.build",
+        "file": "lib/main.dart",
+        "line": 21
+      }
+    ]
+  }
+}

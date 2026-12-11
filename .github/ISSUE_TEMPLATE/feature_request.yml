@@ -1,0 +1,44 @@
+name: Feature or package request
+description: A feature you need, or support for a Flutter package
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a package, give its name and version and a small example of how an app uses it. [profiles/README.md](https://github.com/CodeCleverOG/helpwright/blob/main/profiles/README.md) explains how Helpwright reads packages.
+
+        Please don't paste private code, keys or tokens.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What you're asking for
+      options:
+        - A feature
+        - Support for a Flutter package
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What it's for
+      description: What you want to do, and what Helpwright does today instead.
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Package name and version
+      description: For a package request, its name on pub.dev and the version your app uses.
+      placeholder: package_name 1.2.3
+  - type: textarea
+    id: example
+    attributes:
+      label: A small example
+      description: A few lines from a small app, not a private one, that use the widget, the call or the feature.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send
+      options:
+        - label: I haven't pasted private code, keys or tokens into this issue.
+          required: true

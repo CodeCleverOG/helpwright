@@ -1,0 +1,8 @@
+---
+// Preload the two fonts every page uses above the fold (body + headings), from the site itself.
+import inter from '../assets/fonts/inter.woff2?url';
+import newsreader from '../assets/fonts/newsreader.woff2?url';
+---
+
+<link rel="preload" href={inter} as="font" type="font/woff2" crossorigin />
+<link rel="preload" href={newsreader} as="font" type="font/woff2" crossorigin />

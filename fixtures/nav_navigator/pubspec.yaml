@@ -1,0 +1,11 @@
+name: nav_navigator
+description: Helpwright fixture. Navigator 1.0 navigation (named routes, push, replace, dialog, sheet, pop).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

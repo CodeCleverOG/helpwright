@@ -1,0 +1,67 @@
+---
+title: Quickstart
+description: "Install Helpwright, add the skill to your agent, type /helpwright, then export the FAQs, approving them when the agent asks."
+---
+
+import { Steps, Tabs, TabItem, Aside } from '@astrojs/starlight/components';
+import InstallCommand from '~/components/InstallCommand.astro';
+
+From nothing to an approved set of FAQs. You need a Flutter app that builds, git, and Claude Code, Cursor or Codex ([full requirements](../installation/#requirements)).
+
+<Steps>
+
+1. **Install Helpwright**
+
+   No Node.js, no API key, no account. One command gets the right build for your system:
+
+   <Tabs syncKey="os">
+     <TabItem label="macOS / Linux"><InstallCommand os="unix" /></TabItem>
+     <TabItem label="Windows (PowerShell)"><InstallCommand os="windows" /></TabItem>
+   </Tabs>
+
+   It puts `helpwright` and its Dart helper on your `PATH`, checked against the release's checksums. **Restart your agent's app afterwards** so it finds `helpwright`.
+
+   Or install Helpwright **and** the skill for your agent in one go (then skip step 2):
+
+   <Tabs syncKey="os">
+     <TabItem label="macOS / Linux"><InstallCommand os="unix" skill note={false} /></TabItem>
+     <TabItem label="Windows (PowerShell)"><InstallCommand os="windows" skill note={false} /></TabItem>
+   </Tabs>
+
+   All the options are in [Requirements and installation](../installation/).
+
+2. **Add the skill to your agent**
+
+   ```bash
+   helpwright skill install claude --global      # or cursor, codex
+   ```
+
+   The skill is the instructions your agent follows. `--global` makes it work in every project. Without it, the skill goes into the app you're in, so you can commit it for your team.
+
+3. **Type `/helpwright` in your app**
+
+   Open your Flutter app in Claude Code, Cursor or Codex and type:
+
+   ```text
+   /helpwright
+   ```
+
+   The agent scans the app, writes the knowledge base and the FAQs, and checks them. It takes 10 to 30 minutes. In Cursor, type `@helpwright`; in Codex, `$helpwright`.
+
+4. **Export**
+
+   ```text
+   Export the docs
+   ```
+
+   Say this to your agent. FAQs ship only once you approve them, so it asks you first. Read the FAQs, then reply "approved": the agent approves them for you and finishes the export. Or approve them yourself in your terminal (`helpwright approve --all`, or `helpwright approve <id>` one at a time, typing `yes`) and tell the agent "done". The export writes `faq.json` for your app to show, and the knowledge base and the FAQs as Word and Markdown files for your support platform. You can run `helpwright approve` and `helpwright export` yourself too.
+
+5. **Stay up to date**
+
+   After a code change, type `/helpwright` again. Helpwright finds what changed, and only those pages and FAQs are rewritten. **Your docs never drift from your code.**
+
+</Steps>
+
+<Aside type="tip" title="Next">
+Walk through the first run in more detail in [Your first knowledge base](../first-knowledge-base/).
+</Aside>

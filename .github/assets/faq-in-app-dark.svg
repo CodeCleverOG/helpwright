@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 680" width="760" height="680" role="img" aria-labelledby="t d">
+<title id="t">Example: faq.json on a Help screen</title>
+<desc id="d">An example Help screen in an app: a search box and the approved FAQs grouped into how to, troubleshooting and good to know; tapping a question opens its answer, with related questions below.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Helvetica,Arial,sans-serif;fill:#f5f5f7}
+.m{fill:#98989f}.acc{fill:#f0a66b}.fill{fill:#f5f5f7}
+.body{fill:#3a3f46;stroke:#6e7681;stroke-width:1.5}.btn{fill:#545b64}
+.bezel{fill:#0b0b0c}.screen{fill:#000000}.card{fill:#1c1c1e}
+.field{fill:#1c1c1e}.hl{fill:#2a1e15}.island{fill:#000}
+.sep{stroke:#38383a;stroke-width:1}
+.ic{stroke:#f5f5f7;stroke-width:1.8;fill:none;stroke-linecap:round}
+.icm{stroke:#98989f;stroke-width:1.8;fill:none;stroke-linecap:round}
+.batt{stroke:#f5f5f7;stroke-opacity:.45;stroke-width:1.2;fill:none}
+.chev{stroke:#98989f;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+.chevacc{stroke:#f0a66b;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect class="btn" x="46" y="128" width="5" height="26" rx="2"/>
+<rect class="btn" x="46" y="172" width="5" height="46" rx="2"/>
+<rect class="btn" x="46" y="228" width="5" height="46" rx="2"/>
+<rect class="btn" x="349" y="190" width="5" height="74" rx="2"/>
+<rect class="body" x="50" y="20" width="300" height="640" rx="54"/>
+<rect class="bezel" x="55" y="25" width="290" height="630" rx="49"/>
+<rect class="screen" x="60" y="30" width="280" height="620" rx="44"/>
+<rect class="island" x="160" y="41" width="80" height="25" rx="12.5"/>
+<text x="98" y="60" text-anchor="middle" font-size="15" font-weight="600">9:41</text>
+<rect class="fill" x="252.0" y="57" width="3.2" height="4" rx="0.8"/>
+<rect class="fill" x="256.6" y="55" width="3.2" height="6" rx="0.8"/>
+<rect class="fill" x="261.2" y="53" width="3.2" height="8" rx="0.8"/>
+<rect class="fill" x="265.8" y="50.5" width="3.2" height="10.5" rx="0.8"/>
+<path class="ic" d="M273.5 54.6a10 10 0 0 1 14 0M276.3 57.4a6 6 0 0 1 8.4 0"/>
+<circle class="fill" cx="280.5" cy="60.2" r="1.6"/>
+<rect class="batt" x="295" y="50.5" width="23" height="11.5" rx="3.2"/>
+<rect class="fill" x="297" y="52.5" width="17" height="7.5" rx="1.6"/>
+<rect class="fill" x="319.3" y="54.3" width="1.8" height="4" rx="0.9" opacity=".45"/>
+<rect class="fill" x="140" y="634" width="120" height="5" rx="2.5"/>
+<text x="78" y="122" font-size="32" font-weight="700">Help</text>
+<rect class="field" x="72" y="136" width="256" height="38" rx="11"/>
+<circle class="icm" cx="91" cy="154" r="6"/><path class="icm" d="M95.5 158.5L100 163"/>
+<text x="108" y="160" font-size="16" class="m">Search help</text>
+<text x="88" y="206" font-size="12" class="m" letter-spacing=".4">HOW TO</text>
+<rect class="card" x="72" y="214" width="256" height="132" rx="12"/>
+<path class="hl" d="M72 226a12 12 0 0 1 12-12h232a12 12 0 0 1 12 12v32h-256z"/>
+<text x="88" y="242" font-size="15" class="">How do I add a habit?</text>
+<path class="chev" d="M310 231l5 5-5 5"/>
+<path class="sep" d="M88 258H328"/>
+<text x="88" y="286" font-size="15" class="">How do I set a reminder?</text>
+<path class="chev" d="M310 275l5 5-5 5"/>
+<path class="sep" d="M88 302H328"/>
+<text x="88" y="330" font-size="15" class="">Can I change its colour?</text>
+<path class="chev" d="M310 319l5 5-5 5"/>
+<text x="88" y="370" font-size="12" class="m" letter-spacing=".4">TROUBLESHOOTING</text>
+<rect class="card" x="72" y="378" width="256" height="88" rx="12"/>
+<text x="88" y="406" font-size="15" class="">Why is Save greyed out?</text>
+<path class="chev" d="M310 395l5 5-5 5"/>
+<path class="sep" d="M88 422H328"/>
+<text x="88" y="450" font-size="15" class="">Why don't I get reminders?</text>
+<path class="chev" d="M310 439l5 5-5 5"/>
+<text x="88" y="490" font-size="12" class="m" letter-spacing=".4">GOOD TO KNOW</text>
+<rect class="card" x="72" y="498" width="256" height="88" rx="12"/>
+<text x="88" y="526" font-size="15" class="">Does it work offline?</text>
+<path class="chev" d="M310 515l5 5-5 5"/>
+<path class="sep" d="M88 542H328"/>
+<text x="88" y="570" font-size="15" class="">Is my data kept if I sign out?</text>
+<path class="chev" d="M310 559l5 5-5 5"/>
+<text x="200" y="612" text-anchor="middle" font-size="12" class="m">Answers for version 2.4.0</text>
+<rect class="btn" x="406" y="128" width="5" height="26" rx="2"/>
+<rect class="btn" x="406" y="172" width="5" height="46" rx="2"/>
+<rect class="btn" x="406" y="228" width="5" height="46" rx="2"/>
+<rect class="btn" x="709" y="190" width="5" height="74" rx="2"/>
+<rect class="body" x="410" y="20" width="300" height="640" rx="54"/>
+<rect class="bezel" x="415" y="25" width="290" height="630" rx="49"/>
+<rect class="screen" x="420" y="30" width="280" height="620" rx="44"/>
+<rect class="island" x="520" y="41" width="80" height="25" rx="12.5"/>
+<text x="458" y="60" text-anchor="middle" font-size="15" font-weight="600">9:41</text>
+<rect class="fill" x="612.0" y="57" width="3.2" height="4" rx="0.8"/>
+<rect class="fill" x="616.6" y="55" width="3.2" height="6" rx="0.8"/>
+<rect class="fill" x="621.2" y="53" width="3.2" height="8" rx="0.8"/>
+<rect class="fill" x="625.8" y="50.5" width="3.2" height="10.5" rx="0.8"/>
+<path class="ic" d="M633.5 54.6a10 10 0 0 1 14 0M636.3 57.4a6 6 0 0 1 8.4 0"/>
+<circle class="fill" cx="640.5" cy="60.2" r="1.6"/>
+<rect class="batt" x="655" y="50.5" width="23" height="11.5" rx="3.2"/>
+<rect class="fill" x="657" y="52.5" width="17" height="7.5" rx="1.6"/>
+<rect class="fill" x="679.3" y="54.3" width="1.8" height="4" rx="0.9" opacity=".45"/>
+<rect class="fill" x="500" y="634" width="120" height="5" rx="2.5"/>
+<path class="chevacc" d="M440 92l-6 7 6 7"/>
+<text x="446" y="105" font-size="17" class="acc">Help</text>
+<text x="438" y="148" font-size="26" font-weight="700">How do I add a</text>
+<text x="438" y="178" font-size="26" font-weight="700">habit?</text>
+<rect class="card" x="432" y="198" width="256" height="226" rx="12"/>
+<g font-size="15">
+<text x="448" y="230">1.</text>
+<text x="466" y="230">On the <tspan font-weight="700">Habits</tspan> tab, tap the</text>
+<text x="466" y="252">plus (+) button.</text>
+<text x="448" y="284">2.</text>
+<text x="466" y="284">Type a <tspan font-weight="700">Name</tspan> and tap <tspan font-weight="700">Save</tspan>.</text>
+<text x="448" y="320">The habit appears on the</text>
+<text x="448" y="342"><tspan font-weight="700">Habits</tspan> tab.</text>
+</g>
+<text x="448" y="378" font-size="14" class="m">Save stays greyed out until</text>
+<text x="448" y="398" font-size="14" class="m">the habit has a name.</text>
+<text x="448" y="456" font-size="12" class="m" letter-spacing=".4">SEE ALSO</text>
+<rect class="card" x="432" y="464" width="256" height="88" rx="12"/>
+<text x="448" y="492" font-size="15" class="acc">How do I set a reminder?</text>
+<path class="chevacc" d="M670 481l5 5-5 5"/>
+<path class="sep" d="M448 508H688"/>
+<text x="448" y="536" font-size="15" class="acc">Why is Save greyed out?</text>
+<path class="chevacc" d="M670 525l5 5-5 5"/>
+<text x="560" y="612" text-anchor="middle" font-size="12" class="m">Answers for version 2.4.0</text>
+</svg>

@@ -1,0 +1,357 @@
+[
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "initialize",
+      "params": {
+        "protocol_version": 0,
+        "root": "/home/dev/shoply",
+        "sdk_path": null,
+        "exclude": ["lib/debug/**"]
+      }
+    },
+    "result": {
+      "protocol_version": 0,
+      "analyzer": {
+        "name": "helpwright_dart_helper",
+        "version": "0.1.0"
+      },
+      "toolchain": {
+        "dart": "3.11.5",
+        "flutter": "3.41.8"
+      }
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "diagnostics",
+      "params": {}
+    },
+    "result": {
+      "diagnostics": [
+        {
+          "file": "lib/http/interceptor.dart",
+          "line": 40,
+          "severity": "error",
+          "code": "non_exhaustive_switch_statement",
+          "message": "The type 'DioExceptionType' is not exhaustively matched by the switch cases."
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "files",
+      "params": {}
+    },
+    "result": {
+      "files": [
+        "lib/features/auth/login_screen.dart",
+        "lib/features/settings/settings_screen.dart",
+        "lib/main.dart"
+      ]
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "declarations",
+      "params": {
+        "file": "lib/features/settings/settings_screen.dart"
+      }
+    },
+    "result": {
+      "declarations": [
+        {
+          "decl": "package:shoply/features/settings/settings_screen.dart#SettingsScreen",
+          "symbol": "shoply#SettingsScreen",
+          "kind": "class",
+          "supertypes": [
+            "dart:core#Object",
+            "flutter#Diagnosticable",
+            "flutter#StatelessWidget",
+            "flutter#Widget"
+          ],
+          "span": {
+            "file": "lib/features/settings/settings_screen.dart",
+            "line": 9
+          }
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "uiTree",
+      "params": {
+        "decl": "package:shoply/features/settings/settings_screen.dart#SettingsScreen"
+      }
+    },
+    "result": {
+      "tree": {
+        "t": "invoke",
+        "symbol": "flutter#Scaffold",
+        "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+        "args": {},
+        "span": {
+          "file": "lib/features/settings/settings_screen.dart",
+          "line": 12
+        }
+      }
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "method": "resolve",
+      "params": {
+        "symbol": "shoply#Routes.forgot"
+      }
+    },
+    "result": {
+      "declaration": {
+        "decl": "package:shoply/routes.dart#Routes.forgot",
+        "symbol": "shoply#Routes.forgot",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/routes.dart",
+          "line": 2
+        }
+      }
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "method": "typeOf",
+      "params": {
+        "decl": "package:shoply/routes.dart#Routes.forgot"
+      }
+    },
+    "result": {
+      "type": "dart:core#String"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 8,
+      "method": "isSubtype",
+      "params": {
+        "type": "shoply#PrimaryButton",
+        "of": "flutter#Widget"
+      }
+    },
+    "result": {
+      "subtype": true
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 9,
+      "method": "constValue",
+      "params": {
+        "decl": "package:shoply/router.dart#routes"
+      }
+    },
+    "result": {
+      "value": {
+        "t": "const",
+        "symbol": "shoply#routes",
+        "value": {
+          "t": "map",
+          "entries": [
+            {
+              "key": {
+                "t": "literal",
+                "value": "/"
+              },
+              "value": {
+                "t": "expr",
+                "source": "(context) => const HomeScreen()"
+              },
+              "span": {
+                "file": "lib/router.dart",
+                "line": 4
+              }
+            },
+            {
+              "key": {
+                "t": "literal",
+                "value": "/settings"
+              },
+              "value": {
+                "t": "expr",
+                "source": "(context) => const SettingsScreen()"
+              },
+              "span": {
+                "file": "lib/router.dart",
+                "line": 5
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 10,
+      "method": "calls",
+      "params": {
+        "closure": "closure:lib/app.dart:31"
+      }
+    },
+    "result": {
+      "calls": [
+        {
+          "call": {
+            "t": "invoke",
+            "symbol": "go_router#GoRouterHelper.go",
+            "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.go",
+            "receiver": {
+              "t": "expr",
+              "source": "ctx",
+              "type": "flutter#BuildContext"
+            },
+            "args": {
+              "0": {
+                "t": "literal",
+                "value": "/login"
+              }
+            },
+            "span": {
+              "file": "lib/app.dart",
+              "line": 33
+            }
+          },
+          "conditions": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "is",
+                  "value": {
+                    "t": "expr",
+                    "source": "state",
+                    "type": "shoply#AuthState"
+                  },
+                  "type": "shoply#SignedOut"
+                },
+                {
+                  "op": "eq",
+                  "left": {
+                    "t": "expr",
+                    "source": "state.reason",
+                    "type": "shoply#SignOutReason"
+                  },
+                  "right": {
+                    "t": "const",
+                    "symbol": "shoply#SignOutReason.user",
+                    "value": {
+                      "t": "expr",
+                      "source": "SignOutReason.user"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 12,
+      "method": "strings",
+      "params": {
+        "decl": "package:shoply/lib/api.dart#load"
+      }
+    },
+    "result": {
+      "strings": [
+        {
+          "value": {
+            "t": "literal",
+            "value": "https://example.com/help",
+            "span": {
+              "file": "lib/api.dart",
+              "line": 4
+            }
+          },
+          "to": [
+            {
+              "kind": "arg",
+              "symbol": "dart:core#Uri.parse",
+              "decl": null,
+              "name": "0"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 12,
+      "method": "fingerprints",
+      "params": {
+        "files": [
+          {
+            "file": "lib/main.dart",
+            "content": "void main() => runApp(const App());\n"
+          },
+          {
+            "file": "lib/broken.dart",
+            "content": "class A {"
+          }
+        ]
+      }
+    },
+    "result": {
+      "files": [
+        {
+          "file": "lib/main.dart",
+          "declarations": [
+            {
+              "symbol": "shoply#main",
+              "kind": "function",
+              "line": 1,
+              "end": 1,
+              "fingerprint": "3f9a0c2d71be4e58"
+            }
+          ]
+        },
+        {
+          "file": "lib/broken.dart",
+          "error": "line 1: Expected to find '}'."
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 11,
+      "method": "shutdown",
+      "params": {}
+    },
+    "result": null
+  }
+]

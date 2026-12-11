@@ -1,0 +1,43 @@
+---
+title: Keeping docs up to date
+description: "After a code change, helpwright diff finds the pages and FAQs it touched, and only those are rewritten."
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+When the code changes, Helpwright finds the pages and FAQs the change touched, and only those are rewritten. Everything else stays word for word, and stays approved.
+
+## After a code change
+
+<Steps>
+
+1. **Commit the change.**
+
+2. **Type `/helpwright` again** (or `/helpwright Update the docs`). The agent scans the app and runs `helpwright diff`.
+
+3. **The agent rewrites only what the change touched**, and checks it with `helpwright validate`.
+
+4. **Say "Export the docs".** The agent asks you to approve the changed FAQs (`helpwright approve`) and exports once you tell it you approved.
+
+</Steps>
+
+## What `helpwright diff` reports
+
+After `helpwright scan`, `helpwright diff` compares your code with the commit the FAQs were approved at and lists the knowledge base sections and FAQs a change made **stale**, those **to check**, and what is **new**:
+
+- **Stale:** the change made them out of date: the agent rewrites them.
+- **To check:** code behind them changed. The agent reads the change, and edits them only if what users see or do changed.
+- **New:** something users can see that the docs don't cover yet: the agent documents it.
+
+It exits with code 2 when there are docs to update, and 0 when the docs match the code.
+
+```bash
+helpwright diff                    # compare with the commit the FAQs were approved at
+helpwright diff --base main        # or with another git ref
+```
+
+To see what a change touched without editing anything, ask your agent "What changed?".
+
+## In the beta
+
+Seven planted changes (a renamed button, a new page, a removed button, a new error, …) were all found and rewritten; on months of real commit history, every user-visible change was caught. See [Beta results](../../reference/beta-results/).

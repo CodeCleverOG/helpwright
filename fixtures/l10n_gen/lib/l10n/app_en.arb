@@ -1,0 +1,19 @@
+{
+  "@@locale": "en",
+  "appTitle": "Notes",
+  "newNote": "New note",
+  "settings": "Settings",
+  "deleteAll": "Delete all",
+  "notesDeleted": "{count, plural, =1{1 note deleted} other{{count} notes deleted}}",
+  "@notesDeleted": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "signOutAs": "Sign out ({name})",
+  "@signOutAs": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  }
+}

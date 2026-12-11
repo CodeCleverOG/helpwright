@@ -1,0 +1,8 @@
+# url_launcher: opening a link outside the app. It ends in native code, so only the
+# profile can say what it does. Fixture: effects.
+activate_when: { package: url_launcher }
+
+effects:
+  open_url:
+    - { call: url_launcher#launchUrl, url: arg.0 }
+    - { call: [url_launcher#launchUrlString, url_launcher#launch], url: arg.0 }

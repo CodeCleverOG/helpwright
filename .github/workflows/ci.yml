@@ -1,0 +1,141 @@
+# Checks every pull request, and every push to main, with the repository's own scripts.
+#
+#   check     lint, types and the unit tests            (pnpm lint, typecheck, test)
+#   fixtures  the Flutter fixture apps, golden files    (pnpm test:fixtures)
+#   dart      the Dart helper: format, analyze, tests,  (pnpm test:dart, pnpm notices)
+#             and the third-party notices
+#   website   the site's build, link and content checks (pnpm run check in website/), only when
+#             website/ changed
+#
+# Read-only: no secrets, no `pull_request_target`, so a pull request from a fork runs the same checks
+# with the same read-only token. Runs only on Linux; release.yml builds the other platforms.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  # A newer push to a pull request replaces its older run. Every push to main has a group of its
+  # own (its commit), so each one gets a run: a shared group would drop a pending run.
+  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    name: Lint, types and unit tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+      # pnpm itself, at the version package.json pins (packageManager).
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+
+  fixtures:
+    name: Flutter fixtures
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Before pnpm install: the pub cache key hashes every pubspec.lock under the checkout, and
+      # node_modules would make that slow.
+      # Flutter 3.41.8 is Dart 3.11.5, the SDK release.yml builds the helper with.
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          channel: stable
+          flutter-version: 3.41.8
+          cache: true
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+      # pnpm itself, at the version package.json pins (packageManager).
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test:fixtures
+
+  dart:
+    name: Dart helper
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # The Dart SDK of Flutter 3.41.8, as in release.yml.
+      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1.8.2
+        with:
+          sdk: '3.11.5'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+      # pnpm itself, at the version package.json pins (packageManager).
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test:dart
+      # The same step the release build runs. It bundles the CLI with esbuild (so the workspace is
+      # installed), downloads the pinned Node once for its license, and fails the pull request if a
+      # bundled package has no license file.
+      - run: pnpm notices
+
+  changes:
+    name: Which parts changed
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      website: ${{ steps.filter.outputs.website }}
+    steps:
+      # On a pull request, HEAD is the merge of the pull request into its base: its first parent is
+      # the base, so the diff HEAD^1..HEAD is what the pull request changes.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      # The diff goes into a variable of its own, so a failing `git diff` (a checkout too shallow
+      # to have HEAD^1, say) fails the job instead of reading as "nothing changed".
+      - id: filter
+        run: |
+          website=true
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            changed="$(git diff --name-only HEAD^1 HEAD -- website .github/workflows/ci.yml)"
+            [ -n "$changed" ] || website=false
+          fi
+          echo "website=$website" >> "$GITHUB_OUTPUT"
+
+  website:
+    name: Website
+    needs: changes
+    if: needs.changes.outputs.website == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: website/.node-version
+      # pnpm itself, at the version website/package.json pins (packageManager). The input is
+      # relative to the repository root, not to the job's working directory.
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: website/package.json
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run check

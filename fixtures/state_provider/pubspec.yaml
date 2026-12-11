@@ -1,0 +1,12 @@
+name: state_provider
+description: Helpwright fixture. provider + ChangeNotifier (a method that navigates, a listener added and removed by a screen, one notifier on two screens).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.5

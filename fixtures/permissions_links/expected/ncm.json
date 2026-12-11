@@ -1,0 +1,909 @@
+{
+  "files": [
+    "lib/main.dart",
+    "lib/screens/home_screen.dart",
+    "lib/screens/settings_screen.dart"
+  ],
+  "declarations": {
+    "lib/main.dart": [
+      {
+        "decl": "package:permissions_links/main.dart#main",
+        "symbol": "permissions_links#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:permissions_links/main.dart#NotesApp",
+        "symbol": "permissions_links#NotesApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 8
+        }
+      },
+      {
+        "decl": "package:permissions_links/main.dart#NotesApp.build",
+        "symbol": "permissions_links#NotesApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 12
+        }
+      }
+    ],
+    "lib/screens/home_screen.dart": [
+      {
+        "decl": "package:permissions_links/screens/home_screen.dart#HomeScreen",
+        "symbol": "permissions_links#HomeScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/home_screen.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:permissions_links/screens/home_screen.dart#HomeScreen.build",
+        "symbol": "permissions_links#HomeScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/home_screen.dart",
+          "line": 7
+        }
+      }
+    ],
+    "lib/screens/settings_screen.dart": [
+      {
+        "decl": "package:permissions_links/screens/settings_screen.dart#SettingsScreen",
+        "symbol": "permissions_links#SettingsScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/settings_screen.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:permissions_links/screens/settings_screen.dart#SettingsScreen.build",
+        "symbol": "permissions_links#SettingsScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/settings_screen.dart",
+          "line": 8
+        }
+      }
+    ]
+  },
+  "types": {
+    "permissions_links#main": null,
+    "permissions_links#NotesApp": "permissions_links#NotesApp",
+    "permissions_links#NotesApp.build": "flutter#Widget",
+    "permissions_links#HomeScreen": "permissions_links#HomeScreen",
+    "permissions_links#HomeScreen.build": "flutter#Widget",
+    "permissions_links#SettingsScreen": "permissions_links#SettingsScreen",
+    "permissions_links#SettingsScreen.build": "flutter#Widget"
+  },
+  "trees": {
+    "permissions_links#main": {
+      "t": "invoke",
+      "symbol": "flutter#runApp",
+      "decl": "package:flutter/src/widgets/binding.dart#runApp",
+      "args": {
+        "0": {
+          "t": "invoke",
+          "symbol": "permissions_links#NotesApp",
+          "decl": "package:permissions_links/main.dart#NotesApp",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 6
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 6
+      }
+    },
+    "permissions_links#NotesApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "routes": {
+          "t": "map",
+          "entries": [
+            {
+              "key": {
+                "t": "literal",
+                "value": "/",
+                "span": {
+                  "file": "lib/main.dart",
+                  "line": 15
+                }
+              },
+              "value": {
+                "t": "closure",
+                "handle": "closure:lib/main.dart:15:14",
+                "params": [
+                  "context"
+                ],
+                "returns": [
+                  {
+                    "t": "invoke",
+                    "symbol": "permissions_links#HomeScreen",
+                    "decl": "package:permissions_links/screens/home_screen.dart#HomeScreen",
+                    "args": {},
+                    "span": {
+                      "file": "lib/main.dart",
+                      "line": 15
+                    }
+                  }
+                ]
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 15
+              }
+            },
+            {
+              "key": {
+                "t": "literal",
+                "value": "/settings",
+                "span": {
+                  "file": "lib/main.dart",
+                  "line": 16
+                }
+              },
+              "value": {
+                "t": "closure",
+                "handle": "closure:lib/main.dart:16:22",
+                "params": [
+                  "context"
+                ],
+                "returns": [
+                  {
+                    "t": "invoke",
+                    "symbol": "permissions_links#SettingsScreen",
+                    "decl": "package:permissions_links/screens/settings_screen.dart#SettingsScreen",
+                    "args": {},
+                    "span": {
+                      "file": "lib/main.dart",
+                      "line": 16
+                    }
+                  }
+                ]
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 16
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 13
+      }
+    },
+    "permissions_links#NotesApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "routes": {
+          "t": "map",
+          "entries": [
+            {
+              "key": {
+                "t": "literal",
+                "value": "/",
+                "span": {
+                  "file": "lib/main.dart",
+                  "line": 15
+                }
+              },
+              "value": {
+                "t": "closure",
+                "handle": "closure:lib/main.dart:15:14",
+                "params": [
+                  "context"
+                ],
+                "returns": [
+                  {
+                    "t": "invoke",
+                    "symbol": "permissions_links#HomeScreen",
+                    "decl": "package:permissions_links/screens/home_screen.dart#HomeScreen",
+                    "args": {},
+                    "span": {
+                      "file": "lib/main.dart",
+                      "line": 15
+                    }
+                  }
+                ]
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 15
+              }
+            },
+            {
+              "key": {
+                "t": "literal",
+                "value": "/settings",
+                "span": {
+                  "file": "lib/main.dart",
+                  "line": 16
+                }
+              },
+              "value": {
+                "t": "closure",
+                "handle": "closure:lib/main.dart:16:22",
+                "params": [
+                  "context"
+                ],
+                "returns": [
+                  {
+                    "t": "invoke",
+                    "symbol": "permissions_links#SettingsScreen",
+                    "decl": "package:permissions_links/screens/settings_screen.dart#SettingsScreen",
+                    "args": {},
+                    "span": {
+                      "file": "lib/main.dart",
+                      "line": 16
+                    }
+                  }
+                ]
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 16
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 13
+      }
+    },
+    "permissions_links#HomeScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Notes",
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 9
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 9
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 9
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/home_screen.dart:12:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#Navigator.pushNamed",
+                      "decl": "package:flutter/src/widgets/navigator.dart#Navigator.pushNamed",
+                      "args": {
+                        "0": {
+                          "t": "expr",
+                          "source": "context",
+                          "type": "flutter#BuildContext",
+                          "param": "context"
+                        },
+                        "1": {
+                          "t": "literal",
+                          "value": "/settings",
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 12
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "type_args": [
+                        "dart:core#Object"
+                      ],
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 12
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Settings",
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 13
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 13
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 11
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 10
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 8
+      }
+    },
+    "permissions_links#HomeScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Notes",
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 9
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 9
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 9
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/home_screen.dart:12:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#Navigator.pushNamed",
+                      "decl": "package:flutter/src/widgets/navigator.dart#Navigator.pushNamed",
+                      "args": {
+                        "0": {
+                          "t": "expr",
+                          "source": "context",
+                          "type": "flutter#BuildContext",
+                          "param": "context"
+                        },
+                        "1": {
+                          "t": "literal",
+                          "value": "/settings",
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 12
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "type_args": [
+                        "dart:core#Object"
+                      ],
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 12
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Settings",
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 13
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 13
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 11
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 10
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 8
+      }
+    },
+    "permissions_links#SettingsScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Settings",
+                  "span": {
+                    "file": "lib/screens/settings_screen.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/settings_screen.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#FilledButton",
+              "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/settings_screen.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "permission_handler#PermissionActions.request",
+                      "decl": "package:permission_handler/permission_handler.dart#PermissionActions.request",
+                      "receiver": {
+                        "t": "const",
+                        "symbol": "permission_handler_platform_interface#Permission.camera",
+                        "value": {
+                          "t": "expr",
+                          "source": "Permission.camera"
+                        },
+                        "span": {
+                          "file": "package:permission_handler_platform_interface/src/permissions.dart",
+                          "line": 39
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:async#Future",
+                      "span": {
+                        "file": "lib/screens/settings_screen.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Attach photos",
+                      "span": {
+                        "file": "lib/screens/settings_screen.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/settings_screen.dart",
+                    "line": 14
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/settings_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 9
+      }
+    },
+    "permissions_links#SettingsScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Settings",
+                  "span": {
+                    "file": "lib/screens/settings_screen.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/settings_screen.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#FilledButton",
+              "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/settings_screen.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "permission_handler#PermissionActions.request",
+                      "decl": "package:permission_handler/permission_handler.dart#PermissionActions.request",
+                      "receiver": {
+                        "t": "const",
+                        "symbol": "permission_handler_platform_interface#Permission.camera",
+                        "value": {
+                          "t": "expr",
+                          "source": "Permission.camera"
+                        },
+                        "span": {
+                          "file": "package:permission_handler_platform_interface/src/permissions.dart",
+                          "line": 39
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:async#Future",
+                      "span": {
+                        "file": "lib/screens/settings_screen.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Attach photos",
+                      "span": {
+                        "file": "lib/screens/settings_screen.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/settings_screen.dart",
+                    "line": 14
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/settings_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 9
+      }
+    }
+  },
+  "values": {},
+  "constructors": {},
+  "calls": {
+    "closure:lib/main.dart:15:14": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "permissions_links#HomeScreen",
+          "decl": "package:permissions_links/screens/home_screen.dart#HomeScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 15
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/main.dart:16:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "permissions_links#SettingsScreen",
+          "decl": "package:permissions_links/screens/settings_screen.dart#SettingsScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 16
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/home_screen.dart:12:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator.pushNamed",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.pushNamed",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "1": {
+              "t": "literal",
+              "value": "/settings",
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 12
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/settings_screen.dart:13:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "permission_handler#PermissionActions.request",
+          "decl": "package:permission_handler/permission_handler.dart#PermissionActions.request",
+          "receiver": {
+            "t": "const",
+            "symbol": "permission_handler_platform_interface#Permission.camera",
+            "value": {
+              "t": "expr",
+              "source": "Permission.camera"
+            },
+            "span": {
+              "file": "package:permission_handler_platform_interface/src/permissions.dart",
+              "line": 39
+            }
+          },
+          "args": {},
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 13
+          }
+        },
+        "conditions": []
+      }
+    ]
+  }
+}

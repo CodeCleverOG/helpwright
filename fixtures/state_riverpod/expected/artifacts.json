@@ -1,0 +1,445 @@
+{
+  "nodes": [
+    {
+      "id": "action.home.count_visit",
+      "kind": "action",
+      "source": {
+        "file": "lib/home_screen.dart",
+        "line": 39,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.count_visit",
+      "reaches": [
+        {
+          "symbol": "VisitsNotifier.increment",
+          "file": "lib/auth.dart",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "id": "action.home.save_to_favorites",
+      "kind": "action",
+      "source": {
+        "file": "lib/home_screen.dart",
+        "line": 43,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.save_to_favorites",
+      "reaches": [
+        {
+          "symbol": "Favorites.add",
+          "file": "lib/favorites.dart",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "id": "action.home.sign_out",
+      "kind": "action",
+      "source": {
+        "file": "lib/home_screen.dart",
+        "line": 30,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.lit.sign_out",
+      "icon": "logout",
+      "slot": "appBar.actions",
+      "reaches": [
+        {
+          "symbol": "AuthNotifier.signOut",
+          "file": "lib/auth.dart",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "id": "action.login.sign_in",
+      "kind": "action",
+      "source": {
+        "file": "lib/login_screen.dart",
+        "line": 23,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.sign_in",
+      "reaches": [
+        {
+          "symbol": "AuthNotifier.signIn",
+          "file": "lib/auth.dart",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "id": "condition.state.signed_in",
+      "kind": "condition",
+      "source": {
+        "file": "lib/login_screen.dart",
+        "line": 13,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "type": "state",
+      "expression": "next == AuthState.signedIn"
+    },
+    {
+      "id": "condition.state.signed_out",
+      "kind": "condition",
+      "source": {
+        "file": "lib/home_screen.dart",
+        "line": 19,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "state",
+      "expression": "next == AuthState.signedOut"
+    },
+    {
+      "id": "message.home.saved_to_favorites",
+      "kind": "message",
+      "source": {
+        "file": "lib/favorites.dart",
+        "line": 16,
+        "symbol": "Favorites.add",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.saved_to_favorites"
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/home_screen.dart",
+        "line": 8,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.home",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.login",
+      "kind": "screen",
+      "source": {
+        "file": "lib/login_screen.dart",
+        "line": 7,
+        "symbol": "LoginScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.sign_in",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "string.lit.count_visit",
+      "kind": "string",
+      "source": {
+        "file": "lib/home_screen.dart",
+        "line": 41,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Count visit"
+      }
+    },
+    {
+      "id": "string.lit.home",
+      "kind": "string",
+      "source": {
+        "file": "lib/home_screen.dart",
+        "line": 28,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Home"
+      }
+    },
+    {
+      "id": "string.lit.save_to_favorites",
+      "kind": "string",
+      "source": {
+        "file": "lib/home_screen.dart",
+        "line": 45,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Save to favorites"
+      }
+    },
+    {
+      "id": "string.lit.saved_to_favorites",
+      "kind": "string",
+      "source": {
+        "file": "lib/favorites.dart",
+        "line": 16,
+        "symbol": "Favorites.add",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Saved to favorites"
+      }
+    },
+    {
+      "id": "string.lit.sign_in",
+      "kind": "string",
+      "source": {
+        "file": "lib/login_screen.dart",
+        "line": 21,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign in"
+      }
+    },
+    {
+      "id": "string.lit.sign_out",
+      "kind": "string",
+      "source": {
+        "file": "lib/home_screen.dart",
+        "line": 31,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign out"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.home.save_to_favorites",
+      "type": "triggers",
+      "to": "message.home.saved_to_favorites",
+      "source": {
+        "file": "lib/favorites.dart",
+        "line": 15,
+        "symbol": "Favorites.add",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.sign_out",
+      "type": "navigates_to",
+      "to": "screen.login",
+      "source": {
+        "file": "lib/home_screen.dart",
+        "line": 20,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "traced"
+      },
+      "mode": "replace",
+      "via": "listener",
+      "when": [
+        "condition.state.signed_out"
+      ]
+    },
+    {
+      "from": "action.login.sign_in",
+      "type": "navigates_to",
+      "to": "screen.home",
+      "source": {
+        "file": "lib/login_screen.dart",
+        "line": 14,
+        "symbol": "LoginScreen.build",
+        "confidence": "traced"
+      },
+      "mode": "replace",
+      "via": "listener",
+      "when": [
+        "condition.state.signed_in"
+      ]
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.count_visit"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.save_to_favorites"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.sign_out"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "message.home.saved_to_favorites"
+    },
+    {
+      "from": "screen.login",
+      "type": "contains",
+      "to": "action.login.sign_in"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.login"
+      ],
+      "screens": [
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.login",
+              "hops": [
+                {
+                  "action": "action.login.sign_in",
+                  "to": "screen.home",
+                  "via": "listener"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.login",
+          "paths": [
+            {
+              "start": "screen.login",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_HomeScreenState.build",
+        "texts": [
+          "home"
+        ],
+        "file": "lib/home_screen.dart",
+        "line": 44
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "AuthNotifier",
+        "file": "lib/auth.dart",
+        "line": 5
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "VisitsNotifier",
+        "file": "lib/auth.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "enum",
+        "symbol": "AuthState",
+        "file": "lib/auth.dart",
+        "line": 3
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "AuthNotifier.build",
+        "file": "lib/auth.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "AuthNotifier.signIn",
+        "file": "lib/auth.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "AuthNotifier.signOut",
+        "file": "lib/auth.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "VisitsNotifier.build",
+        "file": "lib/auth.dart",
+        "line": 20
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "VisitsNotifier.increment",
+        "file": "lib/auth.dart",
+        "line": 22
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Favorites.build",
+        "file": "lib/favorites.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "HomeScreen.createState",
+        "file": "lib/home_screen.dart",
+        "line": 12
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "AuthApp.build",
+        "file": "lib/main.dart",
+        "line": 13
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "authProvider",
+        "file": "lib/auth.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "visitsProvider",
+        "file": "lib/auth.dart",
+        "line": 25
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "messengerKey",
+        "file": "lib/messenger.dart",
+        "line": 3
+      }
+    ]
+  }
+}

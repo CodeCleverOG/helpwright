@@ -1,0 +1,452 @@
+# Flutter core: Material and Cupertino widgets, Navigator 1.0, dialogs, sheets,
+# snackbars and platform checks. Schema: schemas/v1/profile-module.json.
+#
+# Named constructors are their own symbols (flutter#ElevatedButton.icon), so they are listed.
+# Path lists are tried in order; the first one that finds a value wins.
+detect: { file: pubspec.yaml, contains: 'sdk: flutter' }
+
+roles:
+  button:
+    invoke:
+      - flutter#ElevatedButton
+      - flutter#ElevatedButton.icon
+      - flutter#TextButton
+      - flutter#TextButton.icon
+      - flutter#OutlinedButton
+      - flutter#OutlinedButton.icon
+      - flutter#FilledButton
+      - flutter#FilledButton.icon
+      - flutter#FilledButton.tonal
+      - flutter#FilledButton.tonalIcon
+      - flutter#CupertinoButton
+      - flutter#CupertinoButton.filled
+      - flutter#CupertinoDialogAction
+      # Tap areas: whatever they wrap is the button (`InkWell(child: Row([Icon, Text]))`).
+      - flutter#InkWell
+      - flutter#InkResponse
+      - flutter#GestureDetector
+    label: [arg.child.text, arg.label.text, arg.tooltip, arg.child.inner_text]
+    icon: arg.icon > flutter#Icon.arg.0
+    handler: [arg.onPressed, arg.onTap]
+    # Other gestures are their own actions.
+    long_press: arg.onLongPress
+    double_tap: arg.onDoubleTap
+    drag:
+      - arg.onHorizontalDragEnd
+      - arg.onVerticalDragEnd
+      - arg.onPanEnd
+      - arg.onHorizontalDragUpdate
+      - arg.onVerticalDragUpdate
+      - arg.onPanUpdate
+  icon_button:
+    invoke:
+      - flutter#IconButton
+      - flutter#IconButton.filled
+      - flutter#IconButton.filledTonal
+      - flutter#IconButton.outlined
+    label: arg.tooltip
+    icon: arg.icon > flutter#Icon.arg.0
+    handler: arg.onPressed
+  fab:
+    invoke:
+      - flutter#FloatingActionButton
+      - flutter#FloatingActionButton.extended
+      - flutter#FloatingActionButton.small
+      - flutter#FloatingActionButton.large
+    label: [arg.label.text, arg.child.text, arg.tooltip]
+    icon: [arg.child > flutter#Icon.arg.0, arg.icon > flutter#Icon.arg.0]
+    handler: arg.onPressed
+  list_item:
+    invoke: [flutter#ListTile, flutter#CupertinoListTile, flutter#CupertinoListTile.notched]
+    label: arg.title.text
+    icon: arg.leading > flutter#Icon.arg.0
+    handler: arg.onTap
+    long_press: arg.onLongPress
+  menu_item:
+    invoke:
+      - flutter#SimpleDialogOption
+      - flutter#PopupMenuItem
+      - flutter#MenuItemButton
+      - flutter#CupertinoActionSheetAction
+      - flutter#CupertinoContextMenuAction
+    label: arg.child.text
+    icon: [arg.leadingIcon > flutter#Icon.arg.0, arg.trailingIcon > flutter#Icon.arg.0]
+    handler: [arg.onPressed, arg.onTap]
+  # Tab bar and navigation destinations. Which tab is selected is handled by their bar.
+  tab:
+    invoke:
+      - flutter#Tab
+      - flutter#ButtonSegment
+      - flutter#NavigationDestination
+      - flutter#BottomNavigationBarItem
+      - flutter#NavigationRailDestination
+      - flutter#NavigationDrawerDestination
+    label: [arg.text, arg.label.text, arg.child.text]
+    icon: arg.icon > flutter#Icon.arg.0
+  toggle:
+    invoke:
+      - flutter#Switch
+      - flutter#Switch.adaptive
+      - flutter#CupertinoSwitch
+      - flutter#Checkbox
+      - flutter#Checkbox.adaptive
+      - flutter#CupertinoCheckbox
+      - flutter#SwitchListTile
+      - flutter#SwitchListTile.adaptive
+      - flutter#CheckboxListTile
+      - flutter#CheckboxListTile.adaptive
+    label: [arg.title.text, arg.semanticLabel]
+    value: arg.value
+    handler: arg.onChanged
+  # A dragged number. `Slider(label:)` is the bubble over the thumb, not a name.
+  slider:
+    invoke:
+      - flutter#Slider
+      - flutter#Slider.adaptive
+      - flutter#CupertinoSlider
+      - flutter#RangeSlider
+    value: arg.value
+    min: arg.min
+    max: arg.max
+    divisions: arg.divisions
+    handler: arg.onChanged
+  field:
+    invoke:
+      - flutter#TextField
+      - flutter#TextFormField
+      - flutter#CupertinoTextField
+      - flutter#CupertinoTextFormFieldRow
+    label: [arg.decoration.arg.labelText, arg.decoration.arg.label.text, arg.prefix.text]
+    hint: [arg.decoration.arg.hintText, arg.decoration.arg.hint.text, arg.placeholder]
+    helper: [arg.decoration.arg.helperText, arg.decoration.arg.helper.text]
+    handler: [arg.onFieldSubmitted, arg.onSubmitted]
+    input_type: arg.keyboardType
+    secure: arg.obscureText
+    validator: arg.validator
+  # Gestures on a part of the screen. A swiped row is named by what shows behind it.
+  swipe:
+    invoke: flutter#Dismissible
+    label: [arg.background.inner_text, arg.secondaryBackground.inner_text]
+    handler: [arg.onDismissed, arg.confirmDismiss]
+  pull_to_refresh:
+    invoke: [flutter#RefreshIndicator, flutter#RefreshIndicator.adaptive]
+    handler: arg.onRefresh
+  # What the `text` step reads. `Text.rich(TextSpan(text: …))` keeps its text in the span.
+  text:
+    invoke: [flutter#Text, flutter#Text.rich, flutter#SelectableText, flutter#SelectableText.rich]
+    text: [arg.0.arg.text, arg.0]
+
+input_types:
+  flutter#TextInputType.text: text
+  flutter#TextInputType.multiline: multiline
+  flutter#TextInputType.number: number
+  flutter#TextInputType.numberWithOptions: number
+  flutter#TextInputType.phone: phone
+  flutter#TextInputType.emailAddress: email
+  flutter#TextInputType.url: url
+  flutter#TextInputType.datetime: datetime
+  flutter#TextInputType.name: name
+  flutter#TextInputType.streetAddress: address
+  flutter#TextInputType.visiblePassword: text
+
+# Methods that change a known value into the text shown (`title.toUpperCase()`, `25.0.toInt()`).
+text_changes:
+  dart:core#String.toUpperCase: upper
+  dart:core#String.toLowerCase: lower
+  dart:core#String.trim: trim
+  dart:core#num.toInt: int
+
+# Builders that build one row per item. The row is what the builder returns.
+repeats:
+  - invoke:
+      - flutter#ListView.builder
+      - flutter#ListView.separated
+      - flutter#GridView.builder
+      - flutter#PageView.builder
+      - flutter#ReorderableListView.builder
+      - flutter#AnimatedList
+      - flutter#SliverList.builder
+      - flutter#SliverList.separated
+      - flutter#SliverGrid.builder
+      - flutter#SliverAnimatedList
+    item: arg.itemBuilder.returns
+  - { invoke: flutter#SliverChildBuilderDelegate, item: arg.0.returns }
+
+screens:
+  # A widget whose root is one of these is a screen. How it's shown (page, dialog, sheet) comes
+  # from the effect that opens it.
+  containers:
+    - flutter#Scaffold
+    - flutter#CupertinoPageScaffold
+    - flutter#AlertDialog
+    - flutter#AlertDialog.adaptive
+    - flutter#SimpleDialog
+    - flutter#CupertinoAlertDialog
+    - flutter#Dialog
+    - flutter#Dialog.fullscreen
+  title:
+    - arg.appBar > flutter#AppBar.arg.title.text
+    - arg.navigationBar > flutter#CupertinoNavigationBar.arg.middle.text
+    - arg.title.text
+  # Side drawers: each is a screen of type `drawer`. The app bar's menu button opens the start
+  # drawer unless the app bar has its own `leading` or turns it off.
+  drawers:
+    - { invoke: flutter#Scaffold, start: arg.drawer, end: arg.endDrawer }
+  # Views picked by a selector and shown by a switcher. A selector's `tabs`
+  # are its choices (a map: value → label), each worth its `value` (else its position); it goes
+  # with a switcher by their `controller`, or by the app field its `handler` writes. A switcher's
+  # `views` are picked by position; `index` is the field that picks them. A rule with both is
+  # its own pair.
+  tabs:
+    - {
+        invoke: [flutter#TabBar, flutter#TabBar.secondary],
+        tabs: arg.tabs,
+        controller: arg.controller,
+      }
+    - { invoke: flutter#CupertinoTabBar, tabs: arg.items, handler: arg.onTap }
+    - {
+        invoke: flutter#SegmentedButton,
+        tabs: arg.segments,
+        value: arg.value,
+        handler: arg.onSelectionChanged,
+      }
+    - invoke: [flutter#CupertinoSlidingSegmentedControl, flutter#CupertinoSegmentedControl]
+      tabs: arg.children
+      handler: arg.onValueChanged
+    - { invoke: flutter#TabBarView, views: arg.children, controller: arg.controller }
+    - { invoke: flutter#PageView, views: arg.children, controller: arg.controller }
+    - { invoke: flutter#IndexedStack, views: arg.children, index: arg.index }
+    - invoke: flutter#CupertinoTabScaffold
+      tabs: arg.tabBar > flutter#CupertinoTabBar.arg.items
+      views: arg.tabBuilder
+  routes:
+    # MaterialApp(routes: {'/settings': (context) => SettingsScreen()}, initialRoute: '/')
+    - invoke: [flutter#MaterialApp, flutter#CupertinoApp, flutter#WidgetsApp]
+      table: arg.routes
+      target: returns
+      home: arg.home
+      initial: arg.initialRoute
+    # A Navigator of the app's own (inside `home:`, a router delegate's `build`): the pages it
+    # starts on, and a page stack built from state.
+    - invoke: flutter#Navigator
+      home: [arg.onGenerateRoute.returns, arg.onGenerateInitialRoutes.returns]
+      pages: arg.pages
+    # Route and page objects name their page.
+    - invoke: [flutter#MaterialPage, flutter#CupertinoPage]
+      target: arg.child
+    - invoke: [flutter#MaterialPageRoute, flutter#CupertinoPageRoute]
+      target: arg.builder.returns
+    - { invoke: flutter#PageRouteBuilder, target: arg.pageBuilder.returns }
+
+effects:
+  # pop() makes no edge: it is a `close` effect.
+  navigate:
+    - call: flutter#Navigator.push
+      to: [arg.1.arg.builder.returns, arg.1.arg.pageBuilder.returns]
+    - call: flutter#NavigatorState.push
+      to: [arg.0.arg.builder.returns, arg.0.arg.pageBuilder.returns]
+    - call: [flutter#Navigator.pushReplacement, flutter#Navigator.pushAndRemoveUntil]
+      to: [arg.1.arg.builder.returns, arg.1.arg.pageBuilder.returns]
+      mode: replace
+    - call: [flutter#NavigatorState.pushReplacement, flutter#NavigatorState.pushAndRemoveUntil]
+      to: [arg.0.arg.builder.returns, arg.0.arg.pageBuilder.returns]
+      mode: replace
+    - { call: flutter#Navigator.pushNamed, route: arg.1 }
+    - { call: flutter#NavigatorState.pushNamed, route: arg.0 }
+    - call:
+        - flutter#Navigator.pushReplacementNamed
+        - flutter#Navigator.pushNamedAndRemoveUntil
+        - flutter#Navigator.popAndPushNamed
+      route: arg.1
+      mode: replace
+    - call:
+        - flutter#NavigatorState.pushReplacementNamed
+        - flutter#NavigatorState.pushNamedAndRemoveUntil
+        - flutter#NavigatorState.popAndPushNamed
+      route: arg.0
+      mode: replace
+  drawer:
+    - { call: flutter#ScaffoldState.openDrawer, side: start }
+    - { call: flutter#ScaffoldState.openEndDrawer, side: end }
+  dialog:
+    - call: [flutter#showDialog, flutter#showAdaptiveDialog, flutter#showCupertinoDialog]
+      content: arg.builder.returns
+    - { call: flutter#showGeneralDialog, content: arg.pageBuilder.returns }
+  sheet:
+    - call: [flutter#showModalBottomSheet, flutter#showBottomSheet, flutter#showCupertinoModalPopup]
+      content: arg.builder.returns
+    - { call: flutter#ScaffoldState.showBottomSheet, content: arg.0.returns }
+  # Other effects.
+  close:
+    - call:
+        - flutter#Navigator.pop
+        - flutter#Navigator.maybePop
+        - flutter#NavigatorState.pop
+        - flutter#NavigatorState.maybePop
+  copy:
+    - call: flutter#Clipboard.setData
+  # Shows another view of a switcher that shares the controller.
+  tab:
+    - call:
+        - flutter#TabController.animateTo
+        - flutter#PageController.animateToPage
+        - flutter#PageController.jumpToPage
+      controller: receiver
+      index: arg.0
+  # A collection the app keeps, changed in place: a change of its field.
+  change:
+    - call:
+        - dart:core#List.add
+        - dart:core#List.addAll
+        - dart:core#List.insert
+        - dart:core#List.insertAll
+        - dart:core#List.remove
+        - dart:core#List.removeAt
+        - dart:core#List.removeLast
+        - dart:core#List.removeWhere
+        - dart:core#List.retainWhere
+        - dart:core#List.clear
+        - dart:core#List.sort
+        - dart:core#List.shuffle
+        - dart:core#Set.add
+        - dart:core#Set.addAll
+        - dart:core#Set.remove
+        - dart:core#Set.removeAll
+        - dart:core#Set.removeWhere
+        - dart:core#Set.clear
+        - dart:core#Map.addAll
+        - dart:core#Map.addEntries
+        - dart:core#Map.remove
+        - dart:core#Map.removeWhere
+        - dart:core#Map.clear
+        - dart:core#Map.putIfAbsent
+        - dart:core#Map.update
+        - dart:core#Map.updateAll
+        # A class built `with ListMixin` (or on `ListBase`) gets these from `ListBase`.
+        - dart:collection#ListBase.add
+        - dart:collection#ListBase.addAll
+        - dart:collection#ListBase.insert
+        - dart:collection#ListBase.insertAll
+        - dart:collection#ListBase.remove
+        - dart:collection#ListBase.removeAt
+        - dart:collection#ListBase.removeLast
+        - dart:collection#ListBase.removeWhere
+        - dart:collection#ListBase.retainWhere
+        - dart:collection#ListBase.clear
+        - dart:collection#ListBase.sort
+        - dart:collection#ListBase.shuffle
+      target: receiver
+  message:
+    - call: flutter#ScaffoldMessengerState.showSnackBar
+      text: arg.0 > flutter#SnackBar.arg.content.text
+      type: info
+    - call: flutter#ScaffoldMessengerState.showMaterialBanner
+      text: arg.0 > flutter#MaterialBanner.arg.content.text
+      type: info
+
+# The framework itself: never read; this module describes it.
+sdk: [flutter, flutter_localizations, flutter_web_plugins, flutter_test, sky_engine]
+
+# Where code leaves Dart: a trail that reaches one ends in a reported gap.
+native:
+  - flutter#MethodChannel.invokeMethod
+  - flutter#MethodChannel.invokeListMethod
+  - flutter#MethodChannel.invokeMapMethod
+  - flutter#OptionalMethodChannel.invokeMethod
+  - flutter#BasicMessageChannel.send
+  - flutter#EventChannel.receiveBroadcastStream
+  - flutter#UiKitView
+  - flutter#AppKitView
+  - flutter#AndroidView
+  - flutter#PlatformViewLink
+  - flutter#HtmlElementView
+
+# Framework checks around effects that users never meet: no `when` condition comes from them.
+# Form validation makes the action a form submit instead.
+guards:
+  - flutter#State.mounted
+  - flutter#BuildContext.mounted
+  - flutter#Element.mounted
+  - flutter#FormState.validate
+
+# What a validator's checks mean (`TextFormField(validator:)`). A handler that validates the
+# whole form is a submit.
+validation:
+  required: [dart:core#String.isEmpty, dart:core#String.isNotEmpty]
+  length: [dart:core#String.length]
+  submit: [flutter#FormState.validate]
+
+conditions:
+  # A comparison with a TargetPlatform value (`defaultTargetPlatform == TargetPlatform.android`)
+  # means the same as the value's entry.
+  platform:
+    flutter#kIsWeb: web
+    dart:io#Platform.isAndroid: android
+    dart:io#Platform.isIOS: ios
+    dart:io#Platform.isMacOS: macos
+    dart:io#Platform.isWindows: windows
+    dart:io#Platform.isLinux: linux
+    flutter#TargetPlatform.android: android
+    flutter#TargetPlatform.iOS: ios
+    flutter#TargetPlatform.macOS: macos
+    flutter#TargetPlatform.windows: windows
+    flutter#TargetPlatform.linux: linux
+
+# A ChangeNotifier (or any Listenable) listener runs when its notifier changes: its effects are
+# that notifier's state-triggered effects (`traced`). Calling the notifier's own methods needs
+# no rule: they are app code. This is how `provider` apps react to state (fixture state_provider).
+# Navigation not started by a tap: a back handler's effects are its screen's,
+# `via: back`. Fixture: state_provider.
+triggers:
+  back:
+    - invoke: flutter#PopScope
+      handler: [arg.onPopInvokedWithResult, arg.onPopInvoked]
+      popped: 0
+    - { invoke: flutter#WillPopScope, handler: arg.onWillPop }
+
+state:
+  listeners:
+    - call: [flutter#ChangeNotifier.addListener, flutter#Listenable.addListener]
+      store: receiver
+      listener: arg.0
+
+# Strings that are not something a person reads. A string that flows only into
+# these is left out of coverage, with the reason. `arg` is the argument key (`"0"` for the
+# first positional). Route names are the `route` and `name` arguments of effects.navigate.
+not_ui:
+  log:
+    - call:
+        - dart:core#print
+        - flutter#debugPrint
+        - flutter#debugPrintThrottled
+        - flutter#debugPrintSynchronously
+        - dart:developer#log
+  url:
+    - call:
+        - dart:core#Uri.parse
+        - dart:core#Uri.tryParse
+        - dart:core#Uri.http
+        - dart:core#Uri.https
+        - dart:core#Uri.file
+  header:
+    # HttpHeaders is declared in dart:_http and exported by dart:io. The
+    # analyzer reports the library that declares the method.
+    - call: [dart:_http#HttpHeaders.add, dart:_http#HttpHeaders.set]
+  path:
+    - invoke:
+        - flutter#Image.asset
+        - flutter#AssetImage
+        - flutter#ExactAssetImage
+        - dart:io#File
+        - dart:io#Directory
+      arg: '0'
+    - { call: flutter#AssetBundle.loadString, arg: '0' }
+  pattern:
+    - invoke: [dart:core#RegExp, intl#DateFormat, intl#NumberFormat]
+  key:
+    - invoke: [flutter#Key, flutter#ValueKey, flutter#ObjectKey, flutter#PageStorageKey]
+    - map_key: true
+  throw:
+    - thrown: true
+  assert:
+    - asserted: true

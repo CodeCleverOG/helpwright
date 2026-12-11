@@ -1,0 +1,2674 @@
+{
+  "nodes": [
+    {
+      "id": "action.campus_map.library",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 22,
+        "symbol": "CampusMapScreen.build",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.campus_map.map_long_press",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 13,
+        "symbol": "CampusMapScreen.build",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.home.list",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 29,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.list",
+      "icon": "list"
+    },
+    {
+      "id": "action.home.map",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 28,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.map",
+      "icon": "map"
+    },
+    {
+      "id": "action.night_stations.depot",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 22,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": "string.lit.depot"
+    },
+    {
+      "id": "action.night_stations.stations_layer",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 9,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.office_map.head_office",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/office_map_screen.dart",
+        "line": 18,
+        "symbol": "OfficeMapScreen.build",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": "string.lit.head_office"
+    },
+    {
+      "id": "action.parks_map.map_long_press",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 56,
+        "symbol": "_ParksMapScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "_ParksMapScreenState._onEvent",
+          "file": "lib/screens/parks_map_screen.dart",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "id": "action.parks_map.parks_layer",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 20,
+        "symbol": "_ParksMapScreenState._addLayers",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "_ParksMapScreenState._onEvent",
+          "file": "lib/screens/parks_map_screen.dart",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "id": "action.places_list.campus_map",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 53,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.campus_map"
+    },
+    {
+      "id": "action.places_list.night_stations",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 71,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.night_stations"
+    },
+    {
+      "id": "action.places_list.office_map",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 17,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.office_map"
+    },
+    {
+      "id": "action.places_list.parks_map",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 35,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.parks_map"
+    },
+    {
+      "id": "action.places_list.rivers_map",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 44,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.rivers_map"
+    },
+    {
+      "id": "action.places_list.stations_map",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 62,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.stations_map"
+    },
+    {
+      "id": "action.places_list.trail_map",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 26,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.trail_map"
+    },
+    {
+      "id": "action.places_map.show_place",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/places_map_tab.dart",
+        "line": 32,
+        "symbol": "PlacesMapTab.build",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "icon": "place",
+      "reaches": [
+        {
+          "symbol": "PlacesMapTab._showPlace",
+          "file": "lib/screens/places_map_tab.dart",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "id": "action.rivers_map.gauges_layer",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 41,
+        "symbol": "_RiversMapScreenState._addLayers",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "_RiversMapScreenState._onFeatureTapped",
+          "file": "lib/screens/rivers_map_screen.dart",
+          "line": 48
+        }
+      ]
+    },
+    {
+      "id": "action.rivers_map.map_long_press",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 72,
+        "symbol": "_RiversMapScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.stations_map.depot",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 22,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": "string.lit.depot"
+    },
+    {
+      "id": "action.stations_map.map_tap",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 46,
+        "symbol": "StationsMapScreen.build",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.stations_map.stations_layer",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 9,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.trail_map.measure",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 83,
+        "symbol": "_TrailMapScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.lit.measure",
+      "icon": "straighten",
+      "slot": "appBar.actions",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "MapRegistry.measuring"
+        }
+      ]
+    },
+    {
+      "id": "action.trail_map.waypoints_layer",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 34,
+        "symbol": "_TrailMapScreenState._addLayers",
+        "confidence": "exact"
+      },
+      "element": "map_feature",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "_TrailMapScreenState._onFeatureTapped",
+          "file": "lib/screens/trail_map_screen.dart",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "id": "condition.opaque.rivers_map_2c2b26e5",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 27,
+        "symbol": "_RiversMapScreenState._onMapCreated",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "widget.canReport"
+    },
+    {
+      "id": "condition.opaque.trail_map_4296e4c2",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 57,
+        "symbol": "_TrailMapScreenState._onFeatureTapped",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!MapRegistry.measuring"
+    },
+    {
+      "id": "condition.opaque.trail_map_93fe72b8",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 58,
+        "symbol": "_TrailMapScreenState._onFeatureTapped",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "id.startsWith('camp-')"
+    },
+    {
+      "id": "condition.opaque.trail_map_99e053ec",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 58,
+        "symbol": "_TrailMapScreenState._onFeatureTapped",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!id.startsWith('camp-')"
+    },
+    {
+      "id": "message.campus_map.meeting_point_set",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 20,
+        "symbol": "CampusMapScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.meeting_point_set"
+    },
+    {
+      "id": "message.parks_map.pin_dropped",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 46,
+        "symbol": "_ParksMapScreenState._onEvent",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.pin_dropped"
+    },
+    {
+      "id": "message.rivers_map.spot_saved",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 81,
+        "symbol": "_RiversMapScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.spot_saved"
+    },
+    {
+      "id": "message.stations_map.no_station_here",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 51,
+        "symbol": "StationsMapScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.no_station_here"
+    },
+    {
+      "id": "nav_section.list",
+      "kind": "nav_section",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 29,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "label": "string.lit.list",
+      "icon": "list"
+    },
+    {
+      "id": "nav_section.map",
+      "kind": "nav_section",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 28,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "label": "string.lit.map",
+      "icon": "map"
+    },
+    {
+      "id": "screen.camp",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 103,
+        "symbol": "CampSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.campsite"
+        }
+      ]
+    },
+    {
+      "id": "screen.campus_map",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 6,
+        "symbol": "CampusMapScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.campus",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.depot_hours",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 31,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.lit.depot_hours",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 7,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.library",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 44,
+        "symbol": "LibrarySheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.library_opening_hours"
+        }
+      ]
+    },
+    {
+      "id": "screen.night_stations",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 57,
+        "symbol": "NightStationsScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.night_stations",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.office",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/office_map_screen.dart",
+        "line": 37,
+        "symbol": "OfficeSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.open_monday_to_friday"
+        }
+      ]
+    },
+    {
+      "id": "screen.office_map",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/office_map_screen.dart",
+        "line": 5,
+        "symbol": "OfficeMapScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.office",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.park",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 65,
+        "symbol": "ParkSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.park_details"
+        }
+      ]
+    },
+    {
+      "id": "screen.parks_map",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 6,
+        "symbol": "ParksMapScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.parks",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.place",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/places_map_tab.dart",
+        "line": 50,
+        "symbol": "PlaceSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.places_list",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 8,
+        "symbol": "PlacesListTab",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": "string.lit.places",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.places_map",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/places_map_tab.dart",
+        "line": 8,
+        "symbol": "PlacesMapTab",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.report_water_level",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 63,
+        "symbol": "_RiversMapScreenState._onFeatureTapped",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.lit.report_water_level",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.rivers_map",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 8,
+        "symbol": "RiversMapScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.rivers",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.station",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 71,
+        "symbol": "StationScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.station",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.stations_map",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 39,
+        "symbol": "StationsMapScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.stations",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.trail_map",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 13,
+        "symbol": "TrailMapScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.trails",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.waypoint",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 112,
+        "symbol": "WaypointScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.waypoint",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.lit.campsite",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 108,
+        "symbol": "CampSheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Campsite"
+      }
+    },
+    {
+      "id": "string.lit.campus",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 12,
+        "symbol": "CampusMapScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Campus"
+      }
+    },
+    {
+      "id": "string.lit.campus_map",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 60,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Campus map"
+      }
+    },
+    {
+      "id": "string.lit.depot",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 25,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Depot"
+      }
+    },
+    {
+      "id": "string.lit.depot_hours",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 31,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Depot hours"
+      }
+    },
+    {
+      "id": "string.lit.head_office",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/office_map_screen.dart",
+        "line": 21,
+        "symbol": "OfficeMapScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Head office"
+      }
+    },
+    {
+      "id": "string.lit.library_opening_hours",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 49,
+        "symbol": "LibrarySheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Library opening hours"
+      }
+    },
+    {
+      "id": "string.lit.list",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 29,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "List"
+      }
+    },
+    {
+      "id": "string.lit.map",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 28,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Map"
+      }
+    },
+    {
+      "id": "string.lit.measure",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 84,
+        "symbol": "_TrailMapScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Measure"
+      }
+    },
+    {
+      "id": "string.lit.meeting_point_set",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 20,
+        "symbol": "CampusMapScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Meeting point set"
+      }
+    },
+    {
+      "id": "string.lit.night_stations",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 78,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Night stations"
+      }
+    },
+    {
+      "id": "string.lit.no_station_here",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 51,
+        "symbol": "StationsMapScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "No station here"
+      }
+    },
+    {
+      "id": "string.lit.office",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/office_map_screen.dart",
+        "line": 11,
+        "symbol": "OfficeMapScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Office"
+      }
+    },
+    {
+      "id": "string.lit.office_map",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 24,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Office map"
+      }
+    },
+    {
+      "id": "string.lit.open_monday_to_friday",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/office_map_screen.dart",
+        "line": 42,
+        "symbol": "OfficeSheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open Monday to Friday"
+      }
+    },
+    {
+      "id": "string.lit.park_details",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 70,
+        "symbol": "ParkSheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Park details"
+      }
+    },
+    {
+      "id": "string.lit.parks",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 55,
+        "symbol": "_ParksMapScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Parks"
+      }
+    },
+    {
+      "id": "string.lit.parks_map",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 42,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Parks map"
+      }
+    },
+    {
+      "id": "string.lit.pin_dropped",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 46,
+        "symbol": "_ParksMapScreenState._onEvent",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Pin dropped"
+      }
+    },
+    {
+      "id": "string.lit.places",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 14,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Places"
+      }
+    },
+    {
+      "id": "string.lit.report_water_level",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 63,
+        "symbol": "_RiversMapScreenState._onFeatureTapped",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Report water level"
+      }
+    },
+    {
+      "id": "string.lit.rivers",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 71,
+        "symbol": "_RiversMapScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Rivers"
+      }
+    },
+    {
+      "id": "string.lit.rivers_map",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 51,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Rivers map"
+      }
+    },
+    {
+      "id": "string.lit.spot_saved",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 81,
+        "symbol": "_RiversMapScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Spot saved"
+      }
+    },
+    {
+      "id": "string.lit.station",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 76,
+        "symbol": "StationScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Station"
+      }
+    },
+    {
+      "id": "string.lit.stations",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 45,
+        "symbol": "StationsMapScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Stations"
+      }
+    },
+    {
+      "id": "string.lit.stations_map",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 69,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Stations map"
+      }
+    },
+    {
+      "id": "string.lit.trail_map",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 33,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Trail map"
+      }
+    },
+    {
+      "id": "string.lit.trails",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 81,
+        "symbol": "_TrailMapScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Trails"
+      }
+    },
+    {
+      "id": "string.lit.waypoint",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 119,
+        "symbol": "WaypointScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Waypoint"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.campus_map.library",
+      "type": "navigates_to",
+      "to": "screen.library",
+      "source": {
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 26,
+        "symbol": "CampusMapScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.campus_map.map_long_press",
+      "type": "triggers",
+      "to": "message.campus_map.meeting_point_set",
+      "source": {
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 20,
+        "symbol": "CampusMapScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.list",
+      "type": "navigates_to",
+      "to": "screen.places_list",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 29,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.home.map",
+      "type": "navigates_to",
+      "to": "screen.places_map",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 28,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.night_stations.depot",
+      "type": "navigates_to",
+      "to": "screen.depot_hours",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 29,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.night_stations.stations_layer",
+      "type": "navigates_to",
+      "to": "screen.station",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 16,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.office_map.head_office",
+      "type": "navigates_to",
+      "to": "screen.office",
+      "source": {
+        "file": "lib/screens/office_map_screen.dart",
+        "line": 22,
+        "symbol": "OfficeMapScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.parks_map.map_long_press",
+      "type": "triggers",
+      "to": "message.parks_map.pin_dropped",
+      "source": {
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 46,
+        "symbol": "_ParksMapScreenState._onEvent",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.parks_map.parks_layer",
+      "type": "navigates_to",
+      "to": "screen.park",
+      "source": {
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 38,
+        "symbol": "_ParksMapScreenState._onEvent",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.places_list.campus_map",
+      "type": "navigates_to",
+      "to": "screen.campus_map",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 54,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.places_list.night_stations",
+      "type": "navigates_to",
+      "to": "screen.night_stations",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 72,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.places_list.office_map",
+      "type": "navigates_to",
+      "to": "screen.office_map",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 18,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.places_list.parks_map",
+      "type": "navigates_to",
+      "to": "screen.parks_map",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 36,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.places_list.rivers_map",
+      "type": "navigates_to",
+      "to": "screen.rivers_map",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 45,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.places_list.stations_map",
+      "type": "navigates_to",
+      "to": "screen.stations_map",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 63,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.places_list.trail_map",
+      "type": "navigates_to",
+      "to": "screen.trail_map",
+      "source": {
+        "file": "lib/screens/places_list_tab.dart",
+        "line": 27,
+        "symbol": "PlacesListTab.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.places_map.show_place",
+      "type": "navigates_to",
+      "to": "screen.place",
+      "source": {
+        "file": "lib/screens/places_map_tab.dart",
+        "line": 12,
+        "symbol": "PlacesMapTab._showPlace",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.rivers_map.gauges_layer",
+      "type": "navigates_to",
+      "to": "screen.report_water_level",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 60,
+        "symbol": "_RiversMapScreenState._onFeatureTapped",
+        "confidence": "exact"
+      },
+      "mode": "dialog",
+      "when": [
+        "condition.opaque.rivers_map_2c2b26e5"
+      ]
+    },
+    {
+      "from": "action.rivers_map.map_long_press",
+      "type": "triggers",
+      "to": "message.rivers_map.spot_saved",
+      "source": {
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 81,
+        "symbol": "_RiversMapScreenState.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.stations_map.depot",
+      "type": "navigates_to",
+      "to": "screen.depot_hours",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 29,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.stations_map.map_tap",
+      "type": "triggers",
+      "to": "message.stations_map.no_station_here",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 51,
+        "symbol": "StationsMapScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.stations_map.stations_layer",
+      "type": "navigates_to",
+      "to": "screen.station",
+      "source": {
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 16,
+        "symbol": "StationsLogic.attach",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.trail_map.waypoints_layer",
+      "type": "navigates_to",
+      "to": "screen.camp",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 59,
+        "symbol": "_TrailMapScreenState._onFeatureTapped",
+        "confidence": "exact"
+      },
+      "mode": "sheet",
+      "when": [
+        "condition.opaque.trail_map_4296e4c2",
+        "condition.opaque.trail_map_93fe72b8"
+      ]
+    },
+    {
+      "from": "action.trail_map.waypoints_layer",
+      "type": "navigates_to",
+      "to": "screen.waypoint",
+      "source": {
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 64,
+        "symbol": "_TrailMapScreenState._onFeatureTapped",
+        "confidence": "exact"
+      },
+      "mode": "push",
+      "when": [
+        "condition.opaque.trail_map_4296e4c2",
+        "condition.opaque.trail_map_99e053ec"
+      ]
+    },
+    {
+      "from": "screen.campus_map",
+      "type": "contains",
+      "to": "action.campus_map.library"
+    },
+    {
+      "from": "screen.campus_map",
+      "type": "contains",
+      "to": "action.campus_map.map_long_press"
+    },
+    {
+      "from": "screen.campus_map",
+      "type": "contains",
+      "to": "message.campus_map.meeting_point_set"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.list"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.map"
+    },
+    {
+      "from": "screen.night_stations",
+      "type": "contains",
+      "to": "action.night_stations.depot"
+    },
+    {
+      "from": "screen.night_stations",
+      "type": "contains",
+      "to": "action.night_stations.stations_layer"
+    },
+    {
+      "from": "screen.office_map",
+      "type": "contains",
+      "to": "action.office_map.head_office"
+    },
+    {
+      "from": "screen.parks_map",
+      "type": "contains",
+      "to": "action.parks_map.map_long_press"
+    },
+    {
+      "from": "screen.parks_map",
+      "type": "contains",
+      "to": "action.parks_map.parks_layer"
+    },
+    {
+      "from": "screen.parks_map",
+      "type": "contains",
+      "to": "message.parks_map.pin_dropped"
+    },
+    {
+      "from": "screen.places_list",
+      "type": "contains",
+      "to": "action.places_list.campus_map"
+    },
+    {
+      "from": "screen.places_list",
+      "type": "contains",
+      "to": "action.places_list.night_stations"
+    },
+    {
+      "from": "screen.places_list",
+      "type": "contains",
+      "to": "action.places_list.office_map"
+    },
+    {
+      "from": "screen.places_list",
+      "type": "contains",
+      "to": "action.places_list.parks_map"
+    },
+    {
+      "from": "screen.places_list",
+      "type": "contains",
+      "to": "action.places_list.rivers_map"
+    },
+    {
+      "from": "screen.places_list",
+      "type": "contains",
+      "to": "action.places_list.stations_map"
+    },
+    {
+      "from": "screen.places_list",
+      "type": "contains",
+      "to": "action.places_list.trail_map"
+    },
+    {
+      "from": "screen.places_list",
+      "type": "reached_via",
+      "to": "nav_section.list",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 22,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.places_map",
+      "type": "contains",
+      "to": "action.places_map.show_place"
+    },
+    {
+      "from": "screen.places_map",
+      "type": "reached_via",
+      "to": "nav_section.map",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 22,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.rivers_map",
+      "type": "contains",
+      "to": "action.rivers_map.gauges_layer"
+    },
+    {
+      "from": "screen.rivers_map",
+      "type": "contains",
+      "to": "action.rivers_map.map_long_press"
+    },
+    {
+      "from": "screen.rivers_map",
+      "type": "contains",
+      "to": "message.rivers_map.spot_saved"
+    },
+    {
+      "from": "screen.stations_map",
+      "type": "contains",
+      "to": "action.stations_map.depot"
+    },
+    {
+      "from": "screen.stations_map",
+      "type": "contains",
+      "to": "action.stations_map.map_tap"
+    },
+    {
+      "from": "screen.stations_map",
+      "type": "contains",
+      "to": "action.stations_map.stations_layer"
+    },
+    {
+      "from": "screen.stations_map",
+      "type": "contains",
+      "to": "message.stations_map.no_station_here"
+    },
+    {
+      "from": "screen.trail_map",
+      "type": "contains",
+      "to": "action.trail_map.measure"
+    },
+    {
+      "from": "screen.trail_map",
+      "type": "contains",
+      "to": "action.trail_map.waypoints_layer"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home"
+      ],
+      "screens": [
+        {
+          "screen": "screen.camp",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.trail_map",
+                  "to": "screen.trail_map"
+                },
+                {
+                  "action": "action.trail_map.waypoints_layer",
+                  "to": "screen.camp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.campus_map",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.campus_map",
+                  "to": "screen.campus_map"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.depot_hours",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.night_stations",
+                  "to": "screen.night_stations"
+                },
+                {
+                  "action": "action.night_stations.depot",
+                  "to": "screen.depot_hours"
+                }
+              ]
+            },
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.stations_map",
+                  "to": "screen.stations_map"
+                },
+                {
+                  "action": "action.stations_map.depot",
+                  "to": "screen.depot_hours"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.library",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.campus_map",
+                  "to": "screen.campus_map"
+                },
+                {
+                  "action": "action.campus_map.library",
+                  "to": "screen.library"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.night_stations",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.night_stations",
+                  "to": "screen.night_stations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.office",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.office_map",
+                  "to": "screen.office_map"
+                },
+                {
+                  "action": "action.office_map.head_office",
+                  "to": "screen.office"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.office_map",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.office_map",
+                  "to": "screen.office_map"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.park",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.parks_map",
+                  "to": "screen.parks_map"
+                },
+                {
+                  "action": "action.parks_map.parks_layer",
+                  "to": "screen.park"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.parks_map",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.parks_map",
+                  "to": "screen.parks_map"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.place",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.map",
+                  "to": "screen.places_map"
+                },
+                {
+                  "action": "action.places_map.show_place",
+                  "to": "screen.place"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.places_list",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.places_map",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.map",
+                  "to": "screen.places_map"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.report_water_level",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.rivers_map",
+                  "to": "screen.rivers_map"
+                },
+                {
+                  "action": "action.rivers_map.gauges_layer",
+                  "to": "screen.report_water_level"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.rivers_map",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.rivers_map",
+                  "to": "screen.rivers_map"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.station",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.night_stations",
+                  "to": "screen.night_stations"
+                },
+                {
+                  "action": "action.night_stations.stations_layer",
+                  "to": "screen.station"
+                }
+              ]
+            },
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.stations_map",
+                  "to": "screen.stations_map"
+                },
+                {
+                  "action": "action.stations_map.stations_layer",
+                  "to": "screen.station"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.stations_map",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.stations_map",
+                  "to": "screen.stations_map"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.trail_map",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.trail_map",
+                  "to": "screen.trail_map"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.waypoint",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.list",
+                  "to": "screen.places_list"
+                },
+                {
+                  "action": "action.places_list.trail_map",
+                  "to": "screen.trail_map"
+                },
+                {
+                  "action": "action.trail_map.waypoints_layer",
+                  "to": "screen.waypoint"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "places",
+        "texts": [
+          "Harbour"
+        ],
+        "file": "lib/places.dart",
+        "line": 11
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "places",
+        "texts": [
+          "Old town"
+        ],
+        "file": "lib/places.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "CampusMapScreen.build",
+        "texts": [
+          "library"
+        ],
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 23
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "CampusMapScreen.build",
+        "texts": [
+          "lawn"
+        ],
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 32
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "OfficeMapScreen.build",
+        "texts": [
+          "hq"
+        ],
+        "file": "lib/screens/office_map_screen.dart",
+        "line": 19
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "OfficeMapScreen.build",
+        "texts": [
+          "parking"
+        ],
+        "file": "lib/screens/office_map_screen.dart",
+        "line": 28
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ParksMapScreenState._addLayers",
+        "texts": [
+          "parks"
+        ],
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 18
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ParksMapScreenState._addLayers",
+        "texts": [
+          "{\"type\":\"FeatureCollection\"}"
+        ],
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 18
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ParksMapScreenState._addLayers",
+        "texts": [
+          "parks"
+        ],
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 21
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ParksMapScreenState._addLayers",
+        "texts": [
+          "parks-layer"
+        ],
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 21
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ParksMapScreenState._addLayers",
+        "texts": [
+          "parks"
+        ],
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 24
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ParksMapScreenState._addLayers",
+        "texts": [
+          "paths-layer"
+        ],
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 24
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ParksMapScreenState._onEvent",
+        "texts": [
+          "parks-layer"
+        ],
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 34
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "PlacesMapTab.build",
+        "texts": [
+          "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+        ],
+        "file": "lib/screens/places_map_tab.dart",
+        "line": 27
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_RiversMapScreenState._rivers",
+        "texts": [
+          "FeatureCollection"
+        ],
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 19
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_RiversMapScreenState._addLayers",
+        "texts": [
+          "rivers"
+        ],
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 34
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_RiversMapScreenState._addLayers",
+        "texts": [
+          "rivers"
+        ],
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 36
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_RiversMapScreenState._addLayers",
+        "texts": [
+          "rivers-layer"
+        ],
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 37
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_RiversMapScreenState._addLayers",
+        "texts": [
+          "rivers"
+        ],
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 42
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_RiversMapScreenState._addLayers",
+        "texts": [
+          "gauges-layer"
+        ],
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 43
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_RiversMapScreenState._onFeatureTapped",
+        "texts": [
+          "rivers-layer"
+        ],
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 55
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_RiversMapScreenState._onFeatureTapped",
+        "texts": [
+          "gauges-layer"
+        ],
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 59
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "StationsLogic.attach",
+        "texts": [
+          "stations"
+        ],
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 10
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "StationsLogic.attach",
+        "texts": [
+          "stations-layer"
+        ],
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 10
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "StationsLogic.attach",
+        "texts": [
+          "lines"
+        ],
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "StationsLogic.attach",
+        "texts": [
+          "lines-layer"
+        ],
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "StationsLogic.attach",
+        "texts": [
+          "stations-layer"
+        ],
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 15
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._waypoints",
+        "texts": [
+          "FeatureCollection"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 22
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._addLayers",
+        "texts": [
+          "waypoints-source"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 33
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._addLayers",
+        "texts": [
+          "waypoints-source"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 35
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._addLayers",
+        "texts": [
+          "waypoints-layer"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 36
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._addLayers",
+        "texts": [
+          "get"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 38
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._addLayers",
+        "texts": [
+          "label"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 38
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._addLayers",
+        "texts": [
+          "get"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 39
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._addLayers",
+        "texts": [
+          "icon"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 39
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._addLayers",
+        "texts": [
+          "waypoints-source"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 43
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._addLayers",
+        "texts": [
+          "route-layer"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 44
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._onFeatureTapped",
+        "texts": [
+          "waypoints-layer"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 56
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_TrailMapScreenState._onFeatureTapped",
+        "texts": [
+          "camp-"
+        ],
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 58
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Place",
+        "file": "lib/places.dart",
+        "line": 3
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "MapRegistry",
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Place.name",
+        "file": "lib/places.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Place.point",
+        "file": "lib/places.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_HomeScreenState._tab",
+        "file": "lib/screens/home_screen.dart",
+        "line": 15
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ParksMapScreenState._controller",
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "PlaceSheet.place",
+        "file": "lib/screens/places_map_tab.dart",
+        "line": 53
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "RiversMapScreen.canReport",
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_RiversMapScreenState._rivers",
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_RiversMapScreenState._controller",
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 23
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "MapRegistry.controller",
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "MapRegistry.measuring",
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_TrailMapScreenState._waypoints",
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 21
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "WaypointScreen.id",
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 115
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "MapsApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "HomeScreen.createState",
+        "file": "lib/screens/home_screen.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ParksMapScreen.createState",
+        "file": "lib/screens/parks_map_screen.dart",
+        "line": 10
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "RiversMapScreen.createState",
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "TrailMapScreen.createState",
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_TrailMapScreenState._onMapCreated",
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 26
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_TrailMapScreenState.dispose",
+        "file": "lib/screens/trail_map_screen.dart",
+        "line": 72
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "places",
+        "file": "lib/places.dart",
+        "line": 10
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "stationsLogic",
+        "file": "lib/screens/stations_map_screen.dart",
+        "line": 37
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "message",
+        "symbol": "CampusMapScreen.build",
+        "texts": [
+          "Lawn"
+        ],
+        "file": "lib/screens/campus_map_screen.dart",
+        "line": 36
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "message",
+        "symbol": "_RiversMapScreenState._onFeatureTapped",
+        "texts": [
+          "River"
+        ],
+        "file": "lib/screens/rivers_map_screen.dart",
+        "line": 58
+      }
+    ]
+  }
+}

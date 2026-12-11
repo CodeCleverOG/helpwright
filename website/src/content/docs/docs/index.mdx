@@ -1,0 +1,49 @@
+---
+title: Introduction
+description: "Helpwright writes your app's help content from its code. A complete, cited user manual, FAQs written from it, and both kept up to date when the code changes."
+---
+
+import { LinkCard, CardGrid } from '@astrojs/starlight/components';
+
+Every app needs a help center, and almost none has a good one. Written by hand, it takes weeks and is out of date by the next release. Written by an AI from scratch, it guesses.
+
+**Helpwright starts from the code.** It reads everything users can see and do in your app into an **app graph**. Your AI agent, following the Helpwright skill, turns that graph into a **knowledge base**, a complete user manual where every fact points to its source. From the knowledge base, it writes the **FAQs** your users ask. You approve them, and Helpwright exports them for your app.
+
+When the code changes, Helpwright finds the pages and FAQs the change touched, and only those are rewritten.
+
+```text
+/helpwright
+```
+
+That's the whole interface. Type it in your agent, and Helpwright does what your app needs next.
+
+**Supported today: Flutter**, with Claude Code, Cursor or Codex. React Native, Kotlin and Swift are next, then React and Next.js. Helpwright is in beta.
+
+<CardGrid>
+  <LinkCard title="Quickstart" description="Install, add the skill, type /helpwright. About 10 to 30 minutes for the first run." href="getting-started/quickstart/" />
+  <LinkCard title="How it works" description="The scan, your agent, and you: who does what." href="concepts/how-it-works/" />
+</CardGrid>
+
+## Why Helpwright
+
+|  | By hand | AI from scratch | **Helpwright** |
+|---|---|---|---|
+| **Coverage** | What someone remembered | What the model happened to read | Every screen, task, setting, error and permission, checked |
+| **Accuracy** | Until the next release | Often invented | Every fact cites its source |
+| **Unknowns** | Hidden | Filled in with guesses | Listed, with file and line |
+| **After a change** | Reread everything | Regenerate everything | Only what changed is rewritten |
+| **Who decides** | The writer | Nobody | You approve every FAQ |
+| **Cost** | Weeks of writing | An API bill | The agent you already have |
+
+## Who it's for
+
+- **App teams without a technical writer:** a complete help center in an afternoon, not weeks.
+- **Support teams:** answers that match what the app really does, version by version.
+- **Product teams:** a full app graph of what users can see and do.
+- **Agencies:** a handover manual for every app you ship.
+
+## What you get
+
+- **A knowledge base**: your app's user manual, as plain Markdown in your repository. See [The knowledge base](concepts/knowledge-base/).
+- **FAQs**: the questions users really ask, approved by you, exported as `faq.json` for your app. See [FAQs](concepts/faqs/).
+- **Files for support tools**: the manual and the FAQs as Word and Markdown, for Intercom Fin, Freshdesk, Gorgias, HubSpot or any AI tool. See [Use your docs with support tools](guides/support-tools/).

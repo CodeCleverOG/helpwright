@@ -1,0 +1,45 @@
+# Builds the website in website/ and publishes it to GitHub Pages
+# (repository settings → Pages → Source: GitHub Actions). Runs only when a push to main changes
+# the website, or by hand; the downloads are built by release.yml on a version tag.
+name: Website
+
+on:
+  push:
+    branches: [main]
+    paths: ['website/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+# Only the deploy job may publish: the build job runs the website's dependencies.
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: withastro/action@a8b97df764791eb61fbf3338ef713b0e61ae05c5 # v6.1.4
+        with:
+          path: ./website
+          node-version: 26
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    # A job's own list replaces the workflow's.
+    permissions:
+      # Publishes to GitHub Pages.
+      pages: write
+      # The token that proves the deployment comes from this workflow.
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

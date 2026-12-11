@@ -1,0 +1,49 @@
+# Riverpod: flutter_riverpod, hooks_riverpod and riverpod_annotation (generated
+# @riverpod providers) all declare their providers in the riverpod package. A tap calls a
+# notifier's method (`ref.read(p.notifier).signIn()`), which is app code and is followed like any
+# call. `ref.listen(p, (previous, next) {…})` runs on p's state changes: its effects are p's
+# state-triggered effects (`traced`), under its checks on `next`. Fixture: state_riverpod.
+activate_when: { package: riverpod }
+
+state:
+  # A provider's notifier class is its first type argument:
+  # NotifierProvider<AuthNotifier, AuthState>(AuthNotifier.new), and the generated
+  # AutoDisposeNotifierProviderImpl<Favorites, List<String>>.internal(…).
+  stores:
+    - invoke:
+        - riverpod#NotifierProviderImpl
+        - riverpod#NotifierProviderImpl.internal
+        - riverpod#AutoDisposeNotifierProviderImpl
+        - riverpod#AutoDisposeNotifierProviderImpl.internal
+        - riverpod#FamilyNotifierProviderImpl
+        - riverpod#FamilyNotifierProviderImpl.internal
+        - riverpod#AutoDisposeFamilyNotifierProviderImpl
+        - riverpod#AutoDisposeFamilyNotifierProviderImpl.internal
+        - riverpod#AsyncNotifierProviderImpl
+        - riverpod#AsyncNotifierProviderImpl.internal
+        - riverpod#AutoDisposeAsyncNotifierProviderImpl
+        - riverpod#AutoDisposeAsyncNotifierProviderImpl.internal
+        - riverpod#FamilyAsyncNotifierProviderImpl
+        - riverpod#FamilyAsyncNotifierProviderImpl.internal
+        - riverpod#AutoDisposeFamilyAsyncNotifierProviderImpl
+        - riverpod#AutoDisposeFamilyAsyncNotifierProviderImpl.internal
+        - riverpod#StreamNotifierProviderImpl
+        - riverpod#StreamNotifierProviderImpl.internal
+        - riverpod#AutoDisposeStreamNotifierProviderImpl
+        - riverpod#AutoDisposeStreamNotifierProviderImpl.internal
+        - riverpod#FamilyStreamNotifierProviderImpl
+        - riverpod#FamilyStreamNotifierProviderImpl.internal
+        - riverpod#AutoDisposeFamilyStreamNotifierProviderImpl
+        - riverpod#AutoDisposeFamilyStreamNotifierProviderImpl.internal
+        - riverpod#StateNotifierProvider
+        - riverpod#AutoDisposeStateNotifierProvider
+        - flutter_riverpod#ChangeNotifierProvider
+        - flutter_riverpod#AutoDisposeChangeNotifierProvider
+      store: type_arg.0
+  listeners:
+    - call:
+        - flutter_riverpod#WidgetRef.listen
+        - flutter_riverpod#WidgetRef.listenManual
+        - riverpod#Ref.listen
+      store: arg.0
+      listener: arg.1

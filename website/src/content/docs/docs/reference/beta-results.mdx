@@ -1,0 +1,19 @@
+---
+title: Beta results
+description: "How Helpwright did on 19 real Flutter apps, graded by hand against the code."
+---
+
+We tested Helpwright on **19 real Flutter apps** (15 open source), from a handful of screens to more than a hundred. **11 were new to Helpwright**: we scanned them without opening the code first. All runs used Claude Code with Claude Sonnet, and every result was graded by hand against the code.
+
+| | What we tested | Result |
+|---|---|---|
+| **Accuracy** | Facts checked by hand against the code | **~210 checked, 4 wrong (98% right)** |
+|  | Wrong FAQ answers, latest runs on new apps | **0** |
+|  | Prepared questions answered by the knowledge base | **93–95%** |
+|  | Prepared questions answered by the FAQs | **up to 91%** |
+| **Updates** | Seven planted changes (renamed button, new page, removed button, new error, …) | **All seven found and rewritten** |
+|  | Months of real commit history, on two apps | **Every user-visible change caught** |
+| **Scan** | Same code, scanned twice | **Byte-identical**, all 19 apps |
+|  | Full run (scan, knowledge base, FAQs) | 10 to 30 minutes |
+
+Prepared questions were written from each app's code before the run. "Wrong" means the code says otherwise; a few more answers were true but too broad. Beta numbers, November–December 2026; re-measured for each release.

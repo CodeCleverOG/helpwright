@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ncm-invoke.json",
+  "type": "object",
+  "properties": {
+    "t": {
+      "type": "string",
+      "const": "invoke"
+    },
+    "symbol": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_:.@/-]+#[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+    },
+    "decl": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "receiver": {
+      "$ref": "ncm.json"
+    },
+    "args": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^(?:[A-Za-z_$][\\w$]*|0|[1-9]\\d*)$"
+      },
+      "additionalProperties": {
+        "$ref": "ncm.json"
+      }
+    },
+    "modifiers": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "$ref": "ncm-invoke.json"
+      }
+    },
+    "type": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_:.@/-]+#[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+    },
+    "type_args": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_:.@/-]+#[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "span": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "file",
+        "line"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "t",
+    "symbol",
+    "decl",
+    "args",
+    "span"
+  ],
+  "additionalProperties": false
+}

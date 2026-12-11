@@ -1,0 +1,583 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artifacts-edge.json",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^(?:screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "type": {
+          "type": "string",
+          "const": "contains"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^(?:action|field|message|setting)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "extractor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "inferred",
+                "traced"
+              ]
+            }
+          },
+          "required": [
+            "file",
+            "line",
+            "extractor",
+            "confidence"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "from",
+        "type",
+        "to"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^(?:action|screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "type": {
+          "type": "string",
+          "const": "navigates_to"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^(?:screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "extractor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "inferred",
+                "traced"
+              ]
+            }
+          },
+          "required": [
+            "file",
+            "line",
+            "extractor",
+            "confidence"
+          ],
+          "additionalProperties": false
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "push",
+            "replace",
+            "tab",
+            "dialog",
+            "sheet",
+            "drawer"
+          ]
+        },
+        "via": {
+          "type": "string",
+          "enum": [
+            "listener",
+            "back",
+            "redirect",
+            "app_event"
+          ]
+        },
+        "when": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:condition)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+          }
+        }
+      },
+      "required": [
+        "from",
+        "type",
+        "to",
+        "mode"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^(?:action)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "type": {
+          "type": "string",
+          "const": "triggers"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^(?:message)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "extractor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "inferred",
+                "traced"
+              ]
+            }
+          },
+          "required": [
+            "file",
+            "line",
+            "extractor",
+            "confidence"
+          ],
+          "additionalProperties": false
+        },
+        "when": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:condition)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+          }
+        }
+      },
+      "required": [
+        "from",
+        "type",
+        "to"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^(?:field)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "type": {
+          "type": "string",
+          "const": "validates"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^(?:validation)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "extractor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "inferred",
+                "traced"
+              ]
+            }
+          },
+          "required": [
+            "file",
+            "line",
+            "extractor",
+            "confidence"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "from",
+        "type",
+        "to"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^(?:screen|action|field|setting|nav_section)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "type": {
+          "type": "string",
+          "const": "gated_by"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^(?:condition)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "extractor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "inferred",
+                "traced"
+              ]
+            }
+          },
+          "required": [
+            "file",
+            "line",
+            "extractor",
+            "confidence"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "from",
+        "type",
+        "to"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^(?:screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "type": {
+          "type": "string",
+          "const": "reached_via"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^(?:nav_section)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "extractor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "inferred",
+                "traced"
+              ]
+            }
+          },
+          "required": [
+            "file",
+            "line",
+            "extractor",
+            "confidence"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "from",
+        "type",
+        "to"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^(?:screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "type": {
+          "type": "string",
+          "const": "in_group"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^(?:route_group)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "extractor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "inferred",
+                "traced"
+              ]
+            }
+          },
+          "required": [
+            "file",
+            "line",
+            "extractor",
+            "confidence"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "from",
+        "type",
+        "to"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^(?:deep_link)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "type": {
+          "type": "string",
+          "const": "opens"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^(?:screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "extractor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "inferred",
+                "traced"
+              ]
+            }
+          },
+          "required": [
+            "file",
+            "line",
+            "extractor",
+            "confidence"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "from",
+        "type",
+        "to"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^(?:screen|action)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "type": {
+          "type": "string",
+          "const": "requires"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^(?:permission)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "extractor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "inferred",
+                "traced"
+              ]
+            }
+          },
+          "required": [
+            "file",
+            "line",
+            "extractor",
+            "confidence"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "from",
+        "type",
+        "to"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+name: nav_nested
+description: Helpwright fixture. Start pages and sheets shown through a Navigator of their own.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

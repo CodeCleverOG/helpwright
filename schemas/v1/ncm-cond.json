@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ncm-cond.json",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "op": {
+          "type": "string",
+          "const": "not"
+        },
+        "arg": {
+          "$ref": "ncm-cond.json"
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "op",
+        "arg"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "op": {
+          "type": "string",
+          "enum": [
+            "and",
+            "or"
+          ]
+        },
+        "args": {
+          "minItems": 2,
+          "type": "array",
+          "items": {
+            "$ref": "ncm-cond.json"
+          }
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "op",
+        "args"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "op": {
+          "type": "string",
+          "enum": [
+            "eq",
+            "ne",
+            "lt",
+            "le",
+            "gt",
+            "ge"
+          ]
+        },
+        "left": {
+          "$ref": "ncm.json"
+        },
+        "right": {
+          "$ref": "ncm.json"
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "op",
+        "left",
+        "right"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "op": {
+          "type": "string",
+          "enum": [
+            "is",
+            "is_not"
+          ]
+        },
+        "value": {
+          "$ref": "ncm.json"
+        },
+        "type": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_:.@/-]+#[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "op",
+        "value",
+        "type"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "op": {
+          "type": "string",
+          "const": "test"
+        },
+        "value": {
+          "$ref": "ncm.json"
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "op",
+        "value"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

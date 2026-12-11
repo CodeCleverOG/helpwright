@@ -1,0 +1,11 @@
+name: nav_params
+description: Helpwright fixture. Screens and routes passed as parameters.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

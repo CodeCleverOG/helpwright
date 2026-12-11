@@ -1,0 +1,897 @@
+{
+  "manifest": {
+    "schema_version": 1,
+    "tool": {
+      "name": "helpwright",
+      "version": "0.0.0"
+    },
+    "app": {
+      "name": "shoply",
+      "version": "2.4.0+12",
+      "root": "."
+    },
+    "stack": {
+      "language": "dart",
+      "framework": "flutter"
+    },
+    "platforms": ["android", "ios"],
+    "locales": ["en", "es"],
+    "default_locale": "en",
+    "profiles": ["flutter/core", "flutter/flutter_bloc", "flutter/go_router", "flutter/intl"],
+    "toolchain": {
+      "dart": "3.11.5",
+      "flutter": "3.41.8"
+    },
+    "coverage": {
+      "nodes": {
+        "action": 4,
+        "condition": 2,
+        "deep_link": 1,
+        "field": 2,
+        "message": 2,
+        "nav_section": 1,
+        "permission": 1,
+        "policy": 1,
+        "route_group": 1,
+        "screen": 3,
+        "setting": 1,
+        "string": 12,
+        "validation": 1
+      },
+      "edges": 19,
+      "actions_labeled": 4,
+      "confidence": {
+        "exact": 30,
+        "inferred": 1,
+        "traced": 1
+      },
+      "opaque_ui": 0,
+      "opaque_conditions": 1,
+      "unresolved_effects": 1,
+      "unresolved_strings": 0,
+      "orphan_screens": 0,
+      "packages_without_profile": ["beamer"],
+      "inventory": {
+        "ui": { "total": 0, "explained": 0, "linked": 0 },
+        "strings": { "shown": 0, "not_ui": 0, "not_explained": 0, "reasons": {} }
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "action.forgot_password.send",
+      "kind": "action",
+      "source": {
+        "file": "lib/features/auth/forgot_password_screen.dart",
+        "line": 25,
+        "extractor": "dart/flutter/core:roles.button",
+        "confidence": "exact",
+        "symbol": "ForgotPasswordScreen.build"
+      },
+      "hash": {
+        "meaning": "eafe4bf4",
+        "text": "d4a8d49b"
+      },
+      "element": "button",
+      "label": "string.send"
+    },
+    {
+      "id": "action.login.forgot_password",
+      "kind": "action",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 30,
+        "extractor": "dart/flutter/core:roles.button",
+        "confidence": "inferred",
+        "symbol": "LoginScreen.build"
+      },
+      "hash": {
+        "meaning": "c4de9000",
+        "text": "bbe43b45"
+      },
+      "element": "button",
+      "label": "string.forgotPassword"
+    },
+    {
+      "id": "action.login.submit",
+      "kind": "action",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 36,
+        "extractor": "dart/flutter/core:roles.button",
+        "confidence": "exact",
+        "symbol": "LoginScreen.build"
+      },
+      "hash": {
+        "meaning": "7bca9736",
+        "text": "fc6719e6"
+      },
+      "element": "button",
+      "label": "string.signIn"
+    },
+    {
+      "id": "action.settings.scan",
+      "kind": "action",
+      "source": {
+        "file": "lib/features/settings/settings_screen.dart",
+        "line": 40,
+        "extractor": "dart/flutter/core:roles.icon_button",
+        "confidence": "exact",
+        "symbol": "SettingsScreen.build"
+      },
+      "hash": {
+        "meaning": "9689f520",
+        "text": "0ac21ace"
+      },
+      "element": "icon_button",
+      "label": "string.lit.扫描收据",
+      "icon": "qr_code_scanner",
+      "slot": "appBar.actions"
+    },
+    {
+      "id": "condition.opaque.login_1",
+      "kind": "condition",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 35,
+        "extractor": "dart/engine:conditions",
+        "confidence": "exact",
+        "symbol": "LoginScreen.build"
+      },
+      "hash": {
+        "meaning": "56ebc667",
+        "text": "8f9941fe"
+      },
+      "type": "opaque",
+      "expression": "_formKey.currentState?.validate() ?? false"
+    },
+    {
+      "id": "condition.platform.not_web",
+      "kind": "condition",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 29,
+        "extractor": "dart/flutter/core:conditions.platform",
+        "confidence": "exact",
+        "symbol": "LoginScreen.build"
+      },
+      "hash": {
+        "meaning": "0b704b99",
+        "text": "7c63c316"
+      },
+      "type": "platform",
+      "expression": "platform != web",
+      "platforms": ["android", "ios", "linux", "macos", "windows"]
+    },
+    {
+      "id": "deep_link.login_forgot_password",
+      "kind": "deep_link",
+      "source": {
+        "file": "ios/Runner/Info.plist",
+        "line": 44,
+        "extractor": "plist",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "106e6b96",
+        "text": "47a43e90"
+      },
+      "pattern": "shoply://login/forgot-password"
+    },
+    {
+      "id": "field.forgot_password.email",
+      "kind": "field",
+      "source": {
+        "file": "lib/features/auth/forgot_password_screen.dart",
+        "line": 18,
+        "extractor": "dart/flutter/core:roles.field",
+        "confidence": "exact",
+        "symbol": "ForgotPasswordScreen.build"
+      },
+      "hash": {
+        "meaning": "4ab39e3a",
+        "text": "5681850c"
+      },
+      "label": "string.email",
+      "input_type": "email",
+      "required": true,
+      "secure": false
+    },
+    {
+      "id": "field.login.email",
+      "kind": "field",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 22,
+        "extractor": "dart/flutter/core:roles.field",
+        "confidence": "exact",
+        "symbol": "LoginScreen.build"
+      },
+      "hash": {
+        "meaning": "92f51636",
+        "text": "e09e63a3"
+      },
+      "label": "string.email",
+      "input_type": "email",
+      "required": true,
+      "secure": false
+    },
+    {
+      "id": "message.login.invalid_credentials",
+      "kind": "message",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 52,
+        "extractor": "dart/flutter/flutter_bloc:effects.message",
+        "confidence": "traced",
+        "symbol": "LoginScreen.build"
+      },
+      "hash": {
+        "meaning": "0dbc7e09",
+        "text": "ba410a51"
+      },
+      "type": "error",
+      "text": "string.invalidCredentials"
+    },
+    {
+      "id": "message.reset_email_sent",
+      "kind": "message",
+      "source": {
+        "file": "lib/features/auth/forgot_password_screen.dart",
+        "line": 27,
+        "extractor": "dart/flutter/core:effects.message",
+        "confidence": "exact",
+        "symbol": "ForgotPasswordScreen._send"
+      },
+      "hash": {
+        "meaning": "dc6b9fb7",
+        "text": "1f1be94f"
+      },
+      "type": "success",
+      "text": "string.resetEmailSent"
+    },
+    {
+      "id": "nav_section.settings",
+      "kind": "nav_section",
+      "source": {
+        "file": "lib/app_shell.dart",
+        "line": 18,
+        "extractor": "dart/flutter/core:sections.tab",
+        "confidence": "exact",
+        "symbol": "AppShell.build"
+      },
+      "hash": {
+        "meaning": "bcc402c3",
+        "text": "85ff5e26"
+      },
+      "type": "tab",
+      "label": "string.settingsTab",
+      "icon": "settings"
+    },
+    {
+      "id": "permission.ios.camera",
+      "kind": "permission",
+      "source": {
+        "file": "ios/Runner/Info.plist",
+        "line": 30,
+        "extractor": "plist",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "97995509",
+        "text": "99aa2f1b"
+      },
+      "platform": "ios",
+      "name": "NSCameraUsageDescription",
+      "usage_description": "string.cameraUsage"
+    },
+    {
+      "id": "policy.refunds",
+      "kind": "policy",
+      "source": {
+        "file": ".helpwright/policies/refunds.md",
+        "line": 1,
+        "extractor": "policies",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "5e41a824",
+        "text": "6db1f6f7"
+      },
+      "title": "Refunds",
+      "body": "Refunds are possible within 14 days of purchase.",
+      "applies_to": ">=2.0.0"
+    },
+    {
+      "id": "route_group.login",
+      "kind": "route_group",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 14,
+        "extractor": "dart/engine:route_groups",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "eecaf085",
+        "text": "9c25d84d"
+      },
+      "prefix": "/login"
+    },
+    {
+      "id": "screen.forgot_password",
+      "kind": "screen",
+      "source": {
+        "file": "lib/features/auth/forgot_password_screen.dart",
+        "line": 10,
+        "extractor": "dart/flutter/go_router:screens.routes",
+        "confidence": "exact",
+        "symbol": "ForgotPasswordScreen"
+      },
+      "hash": {
+        "meaning": "402afbdc",
+        "text": "cc84148b"
+      },
+      "type": "page",
+      "title": "string.forgotPasswordTitle",
+      "routes": ["/login/forgot-password"],
+      "entry": false
+    },
+    {
+      "id": "screen.login",
+      "kind": "screen",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 12,
+        "extractor": "dart/flutter/go_router:screens.routes",
+        "confidence": "exact",
+        "symbol": "LoginScreen"
+      },
+      "hash": {
+        "meaning": "759090ad",
+        "text": "0f521a75"
+      },
+      "type": "page",
+      "title": "string.signIn",
+      "routes": ["/login"],
+      "entry": true,
+      "texts": [
+        { "text": "string.lit.welcome_back" },
+        {
+          "text": "string.lit.sign_in_with_your_work_email",
+          "when": ["condition.platform.not_web"]
+        }
+      ]
+    },
+    {
+      "id": "screen.settings",
+      "kind": "screen",
+      "source": {
+        "file": "lib/features/settings/settings_screen.dart",
+        "line": 9,
+        "extractor": "dart/flutter/go_router:screens.routes",
+        "confidence": "exact",
+        "symbol": "SettingsScreen"
+      },
+      "hash": {
+        "meaning": "5f2d677d",
+        "text": "2569b8f8"
+      },
+      "type": "page",
+      "title": "string.settingsTab",
+      "routes": ["/settings"],
+      "entry": false
+    },
+    {
+      "id": "setting.settings.dark_mode",
+      "kind": "setting",
+      "source": {
+        "file": "lib/features/settings/settings_screen.dart",
+        "line": 22,
+        "extractor": "dart/flutter/core:roles.toggle",
+        "confidence": "exact",
+        "symbol": "SettingsScreen.build"
+      },
+      "hash": {
+        "meaning": "459685c1",
+        "text": "fe79c1dc"
+      },
+      "type": "toggle",
+      "label": "string.darkMode",
+      "default": false,
+      "persisted_key": "dark_mode"
+    },
+    {
+      "id": "string.cameraUsage",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 22,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "0922345e",
+        "text": "11cbb524"
+      },
+      "key": "cameraUsage",
+      "values": {
+        "en": "To scan receipts"
+      }
+    },
+    {
+      "id": "string.darkMode",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 20,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "7677da42",
+        "text": "ac00ccec"
+      },
+      "key": "darkMode",
+      "values": {
+        "en": "Dark mode",
+        "es": "Modo oscuro"
+      }
+    },
+    {
+      "id": "string.email",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 10,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "6b1640d4",
+        "text": "1a895271"
+      },
+      "key": "email",
+      "values": {
+        "en": "Email",
+        "es": "Correo"
+      }
+    },
+    {
+      "id": "string.emailRequired",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 12,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "1d69c1e1",
+        "text": "447cc4da"
+      },
+      "key": "emailRequired",
+      "values": {
+        "en": "Enter your email",
+        "es": "Introduce tu correo"
+      }
+    },
+    {
+      "id": "string.forgotPassword",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 4,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "7e6b32a6",
+        "text": "e07b2570"
+      },
+      "key": "forgotPassword",
+      "values": {
+        "en": "Forgot password?",
+        "es": "¿Olvidaste tu contraseña?"
+      }
+    },
+    {
+      "id": "string.forgotPasswordTitle",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 6,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "7da4a842",
+        "text": "a34c586d"
+      },
+      "key": "forgotPasswordTitle",
+      "values": {
+        "en": "Reset password",
+        "es": "Restablecer contraseña"
+      }
+    },
+    {
+      "id": "string.invalidCredentials",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 16,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "86a5f3ff",
+        "text": "882e473d"
+      },
+      "key": "invalidCredentials",
+      "values": {
+        "en": "Wrong email or password",
+        "es": "Correo o contraseña incorrectos"
+      }
+    },
+    {
+      "id": "string.lit.sign_in_with_your_work_email",
+      "kind": "string",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 24,
+        "extractor": "dart/text:literal",
+        "confidence": "exact",
+        "symbol": "LoginScreen.build"
+      },
+      "hash": {
+        "meaning": "7ea0d5c0",
+        "text": "5e0c2b71"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign in with your work email"
+      }
+    },
+    {
+      "id": "string.lit.welcome_back",
+      "kind": "string",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 20,
+        "extractor": "dart/text:literal",
+        "confidence": "exact",
+        "symbol": "LoginScreen.build"
+      },
+      "hash": {
+        "meaning": "7ea0d5c0",
+        "text": "2d9a4f13"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome back"
+      }
+    },
+    {
+      "id": "string.lit.扫描收据",
+      "kind": "string",
+      "source": {
+        "file": "lib/features/settings/settings_screen.dart",
+        "line": 40,
+        "extractor": "dart/flutter/core:roles.text",
+        "confidence": "exact",
+        "symbol": "SettingsScreen.build"
+      },
+      "hash": {
+        "meaning": "4bc497c9",
+        "text": "1993939d"
+      },
+      "key": null,
+      "values": {
+        "en": "扫描收据"
+      }
+    },
+    {
+      "id": "string.resetEmailSent",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 14,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "64c680f4",
+        "text": "86a66ad6"
+      },
+      "key": "resetEmailSent",
+      "values": {
+        "en": "Check your inbox, {email}",
+        "es": "Revisa tu bandeja, {email}"
+      },
+      "params": ["email"]
+    },
+    {
+      "id": "string.send",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 8,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "580cb950",
+        "text": "6ef1326d"
+      },
+      "key": "send",
+      "values": {
+        "en": "Send link",
+        "es": "Enviar enlace"
+      }
+    },
+    {
+      "id": "string.settingsTab",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 18,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "cad91b69",
+        "text": "046f7c69"
+      },
+      "key": "settingsTab",
+      "values": {
+        "en": "Settings",
+        "es": "Ajustes"
+      }
+    },
+    {
+      "id": "string.signIn",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 2,
+        "extractor": "arb",
+        "confidence": "exact"
+      },
+      "hash": {
+        "meaning": "eef1932b",
+        "text": "263ae2b2"
+      },
+      "key": "signIn",
+      "values": {
+        "en": "Sign in",
+        "es": "Iniciar sesión"
+      }
+    },
+    {
+      "id": "validation.login.email_required",
+      "kind": "validation",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 24,
+        "extractor": "dart/flutter/core:roles.field.validator",
+        "confidence": "exact",
+        "symbol": "LoginScreen.build"
+      },
+      "hash": {
+        "meaning": "ce52895d",
+        "text": "a536b40e"
+      },
+      "rule": "required",
+      "message": "string.emailRequired"
+    }
+  ],
+  "edges": [
+    {
+      "from": "screen.login",
+      "type": "contains",
+      "to": "action.login.forgot_password"
+    },
+    {
+      "from": "screen.login",
+      "type": "contains",
+      "to": "action.login.submit"
+    },
+    {
+      "from": "screen.login",
+      "type": "contains",
+      "to": "field.login.email"
+    },
+    {
+      "from": "screen.login",
+      "type": "contains",
+      "to": "message.login.invalid_credentials"
+    },
+    {
+      "from": "screen.forgot_password",
+      "type": "contains",
+      "to": "field.forgot_password.email"
+    },
+    {
+      "from": "screen.forgot_password",
+      "type": "contains",
+      "to": "action.forgot_password.send"
+    },
+    {
+      "from": "screen.forgot_password",
+      "type": "contains",
+      "to": "message.reset_email_sent"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "setting.settings.dark_mode"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.scan"
+    },
+    {
+      "from": "action.login.forgot_password",
+      "type": "navigates_to",
+      "to": "screen.forgot_password",
+      "mode": "push",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 31,
+        "extractor": "dart/flutter/go_router:effects.navigate",
+        "confidence": "exact",
+        "symbol": "LoginScreen.build"
+      }
+    },
+    {
+      "from": "action.forgot_password.send",
+      "type": "triggers",
+      "to": "message.reset_email_sent",
+      "source": {
+        "file": "lib/features/auth/forgot_password_screen.dart",
+        "line": 27,
+        "extractor": "dart/flutter/core:effects.message",
+        "confidence": "exact",
+        "symbol": "ForgotPasswordScreen._send"
+      }
+    },
+    {
+      "from": "action.login.submit",
+      "type": "triggers",
+      "to": "message.login.invalid_credentials",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 52,
+        "extractor": "dart/flutter/flutter_bloc:effects.message",
+        "confidence": "traced",
+        "symbol": "LoginScreen.build"
+      },
+      "when": ["condition.opaque.login_1"]
+    },
+    {
+      "from": "field.login.email",
+      "type": "validates",
+      "to": "validation.login.email_required"
+    },
+    {
+      "from": "action.login.forgot_password",
+      "type": "gated_by",
+      "to": "condition.platform.not_web",
+      "source": {
+        "file": "lib/features/auth/login_screen.dart",
+        "line": 29,
+        "extractor": "dart/flutter/core:conditions.platform",
+        "confidence": "exact",
+        "symbol": "LoginScreen.build"
+      }
+    },
+    {
+      "from": "screen.settings",
+      "type": "reached_via",
+      "to": "nav_section.settings",
+      "source": {
+        "file": "lib/app_shell.dart",
+        "line": 18,
+        "extractor": "dart/flutter/core:sections.tab",
+        "confidence": "exact",
+        "symbol": "AppShell.build"
+      }
+    },
+    {
+      "from": "screen.login",
+      "type": "in_group",
+      "to": "route_group.login"
+    },
+    {
+      "from": "screen.forgot_password",
+      "type": "in_group",
+      "to": "route_group.login"
+    },
+    {
+      "from": "deep_link.login_forgot_password",
+      "type": "opens",
+      "to": "screen.forgot_password"
+    },
+    {
+      "from": "action.settings.scan",
+      "type": "requires",
+      "to": "permission.ios.camera"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": ["nav_section.settings", "screen.login"],
+      "screens": [
+        {
+          "screen": "screen.forgot_password",
+          "paths": [
+            {
+              "start": "screen.login",
+              "hops": [
+                {
+                  "action": "action.login.forgot_password",
+                  "to": "screen.forgot_password"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.login",
+          "paths": [
+            {
+              "start": "screen.login",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.settings",
+          "paths": [
+            {
+              "start": "nav_section.settings",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [
+      {
+        "id": "flow.reset_password",
+        "steps": [
+          "screen.login",
+          "action.login.forgot_password",
+          "field.forgot_password.email",
+          "action.forgot_password.send",
+          "message.reset_email_sent"
+        ],
+        "end_reason": "success_message"
+      }
+    ],
+    "errors": [
+      {
+        "message": "message.login.invalid_credentials",
+        "screens": ["screen.login"],
+        "triggers": ["action.login.submit"],
+        "fields": [],
+        "conditions": []
+      },
+      {
+        "message": "validation.login.email_required",
+        "screens": ["screen.login"],
+        "triggers": [],
+        "fields": ["field.login.email"],
+        "conditions": []
+      }
+    ],
+    "gaps": [
+      {
+        "kind": "unresolved_effect",
+        "detail": "widget.onHelp",
+        "file": "lib/features/settings/settings_screen.dart",
+        "line": 58
+      }
+    ]
+  }
+}

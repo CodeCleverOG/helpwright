@@ -1,0 +1,576 @@
+{
+  "nodes": [
+    {
+      "id": "action.add.check",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 23,
+        "symbol": "_AddScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.add.check",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_AddScreenState._error"
+        }
+      ]
+    },
+    {
+      "id": "action.add.confirm",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 27,
+        "symbol": "_AddScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.dialogs.remove.confirm"
+    },
+    {
+      "id": "action.add.save",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 42,
+        "symbol": "_AddScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.add.save",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "AppTexts$add$en.saved",
+          "file": "lib/i18n/texts_en.g.dart",
+          "line": 90
+        }
+      ]
+    },
+    {
+      "id": "action.home.add_item",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 27,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "fab",
+      "label": "string.home.addItem",
+      "slot": "floatingActionButton"
+    },
+    {
+      "id": "action.remove_title.confirm",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 33,
+        "symbol": "_AddScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.dialogs.remove.confirm",
+      "slot": "actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "condition.opaque.home_ba819fe2",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 21,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "count == 0"
+    },
+    {
+      "id": "message.add.invalid",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 24,
+        "symbol": "_AddScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.add.invalid"
+    },
+    {
+      "id": "message.add.saved",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 45,
+        "symbol": "_AddScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.add.saved"
+    },
+    {
+      "id": "screen.add",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 5,
+        "symbol": "AddScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.add.title",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 7,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.home.title",
+      "routes": [],
+      "entry": true,
+      "texts": [
+        {
+          "text": "string.home.greeting"
+        },
+        {
+          "text": "string.home.items"
+        },
+        {
+          "text": "string.home.empty",
+          "when": [
+            "condition.opaque.home_ba819fe2"
+          ]
+        },
+        {
+          "text": "string.lit.welcome_back_name"
+        },
+        {
+          "text": "string.lit.n_in_your_list"
+        }
+      ]
+    },
+    {
+      "id": "screen.remove_title",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 30,
+        "symbol": "_AddScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.dialogs.remove.title",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.add.check",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 17,
+        "confidence": "exact"
+      },
+      "key": "add.check",
+      "values": {
+        "de": "Prüfen",
+        "en": "Check"
+      }
+    },
+    {
+      "id": "string.add.invalid",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 16,
+        "confidence": "exact"
+      },
+      "key": "add.invalid",
+      "values": {
+        "de": "Name ist ungültig",
+        "en": "Name is not valid"
+      }
+    },
+    {
+      "id": "string.add.save",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 14,
+        "confidence": "exact"
+      },
+      "key": "add.save",
+      "values": {
+        "de": "Speichern",
+        "en": "Save"
+      }
+    },
+    {
+      "id": "string.add.saved",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 15,
+        "confidence": "exact"
+      },
+      "key": "add.saved",
+      "values": {
+        "en": "Saved {item}"
+      },
+      "params": [
+        "item"
+      ]
+    },
+    {
+      "id": "string.add.title",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 13,
+        "confidence": "exact"
+      },
+      "key": "add.title",
+      "values": {
+        "de": "Neuer Artikel",
+        "en": "New item"
+      }
+    },
+    {
+      "id": "string.dialogs.remove.confirm",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 23,
+        "confidence": "exact"
+      },
+      "key": "dialogs.remove.confirm",
+      "values": {
+        "de": "Entfernen",
+        "en": "Remove"
+      }
+    },
+    {
+      "id": "string.dialogs.remove.title",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 22,
+        "confidence": "exact"
+      },
+      "key": "dialogs.remove.title",
+      "values": {
+        "de": "Artikel entfernen?",
+        "en": "Remove item?"
+      }
+    },
+    {
+      "id": "string.home.addItem",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 4,
+        "confidence": "exact"
+      },
+      "key": "home.addItem",
+      "values": {
+        "de": "Artikel hinzufügen",
+        "en": "Add item"
+      }
+    },
+    {
+      "id": "string.home.empty",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 10,
+        "confidence": "exact"
+      },
+      "key": "home.empty",
+      "values": {
+        "de": "Einkaufsliste ist leer",
+        "en": "Shopping list is empty"
+      }
+    },
+    {
+      "id": "string.home.greeting",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 5,
+        "confidence": "exact"
+      },
+      "key": "home.greeting",
+      "values": {
+        "de": "Hallo, {name}",
+        "en": "Hello, {name}"
+      },
+      "params": [
+        "name"
+      ]
+    },
+    {
+      "id": "string.home.items",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 6,
+        "confidence": "exact"
+      },
+      "key": "home.items",
+      "values": {
+        "de": "{n, plural, one{{n} Artikel} other{{n} Artikel}}",
+        "en": "{n, plural, one{{n} item} other{{n} items}}"
+      },
+      "params": [
+        "n"
+      ]
+    },
+    {
+      "id": "string.home.title",
+      "kind": "string",
+      "source": {
+        "file": "lib/i18n/en.i18n.json",
+        "line": 3,
+        "confidence": "exact"
+      },
+      "key": "home.title",
+      "values": {
+        "de": "Einkaufsliste",
+        "en": "Shopping list"
+      }
+    },
+    {
+      "id": "string.lit.n_in_your_list",
+      "kind": "string",
+      "source": {
+        "file": "lib/labels.dart",
+        "line": 5,
+        "symbol": "Labels.count",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "{n} in your list"
+      },
+      "params": [
+        "n"
+      ]
+    },
+    {
+      "id": "string.lit.welcome_back_name",
+      "kind": "string",
+      "source": {
+        "file": "lib/labels.dart",
+        "line": 3,
+        "symbol": "Labels.welcome",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome back, {name}"
+      },
+      "params": [
+        "name"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.add.check",
+      "type": "triggers",
+      "to": "message.add.invalid",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 24,
+        "symbol": "_AddScreenState.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.add.confirm",
+      "type": "navigates_to",
+      "to": "screen.remove_title",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 28,
+        "symbol": "_AddScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.add.save",
+      "type": "triggers",
+      "to": "message.add.saved",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 44,
+        "symbol": "_AddScreenState.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.add_item",
+      "type": "navigates_to",
+      "to": "screen.add",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 28,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "screen.add",
+      "type": "contains",
+      "to": "action.add.check"
+    },
+    {
+      "from": "screen.add",
+      "type": "contains",
+      "to": "action.add.confirm"
+    },
+    {
+      "from": "screen.add",
+      "type": "contains",
+      "to": "action.add.save"
+    },
+    {
+      "from": "screen.add",
+      "type": "contains",
+      "to": "message.add.invalid"
+    },
+    {
+      "from": "screen.add",
+      "type": "contains",
+      "to": "message.add.saved"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.add_item"
+    },
+    {
+      "from": "screen.remove_title",
+      "type": "contains",
+      "to": "action.remove_title.confirm"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home"
+      ],
+      "screens": [
+        {
+          "screen": "screen.add",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.add_item",
+                  "to": "screen.add"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.remove_title",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.add_item",
+                  "to": "screen.add"
+                },
+                {
+                  "action": "action.add.confirm",
+                  "to": "screen.remove_title"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_AddScreenState._error",
+        "file": "lib/screens/add_screen.dart",
+        "line": 13
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "HomeScreen.user",
+        "file": "lib/screens/home_screen.dart",
+        "line": 10
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "HomeScreen.count",
+        "file": "lib/screens/home_screen.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Labels.plain",
+        "file": "lib/labels.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ShopApp.build",
+        "file": "lib/main.dart",
+        "line": 16
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "AddScreen.createState",
+        "file": "lib/screens/add_screen.dart",
+        "line": 9
+      }
+    ]
+  }
+}

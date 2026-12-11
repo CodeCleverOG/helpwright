@@ -1,0 +1,87 @@
+# GetX: GetPage routes, Get.to/toNamed/off… navigation, Get.dialog/bottomSheet,
+# Get.snackbar/defaultDialog messages and 'key'.tr translations. Fixture: nav_getx.
+activate_when: { package: get }
+
+screens:
+  routes:
+    - invoke: [get#GetMaterialApp, get#GetCupertinoApp]
+      children: arg.getPages
+      home: arg.home
+      initial: arg.initialRoute
+    - invoke: get#GetPage
+      path: arg.name
+      target: arg.page.returns
+      children: arg.children
+
+effects:
+  # off* replace the current screen, offAll* the whole stack; back closes.
+  navigate:
+    - { call: get#GetNavigation.to, to: [arg.0.returns, arg.0] }
+    - call: [get#GetNavigation.off, get#GetNavigation.offAll]
+      to: [arg.0.returns, arg.0]
+      mode: replace
+    - { call: get#GetNavigation.toNamed, route: arg.0 }
+    - call:
+        - get#GetNavigation.offNamed
+        - get#GetNavigation.offAllNamed
+        - get#GetNavigation.offAndToNamed
+        - get#GetNavigation.offNamedUntil
+      route: arg.0
+      mode: replace
+  close:
+    - call: get#GetNavigation.back
+  # `flag.toggle()` on an RxBool the app keeps.
+  change:
+    - { call: get#RxBoolExt.toggle, target: receiver }
+    # Reactive collections changed in place (their other methods are `ListBase`'s, in core),
+    # and GetX's own helpers on any collection.
+    - call:
+        - get#RxList.add
+        - get#RxList.addAll
+        - get#RxList.insertAll
+        - get#RxList.removeWhere
+        - get#RxList.retainWhere
+        - get#RxList.sort
+        - get#RxSet.add
+        - get#RxSet.addAll
+        - get#RxSet.remove
+        - get#RxSet.removeAll
+        - get#RxSet.retainWhere
+        - get#RxSet.clear
+        - get#RxMap.remove
+        - get#RxMap.clear
+        - get#ListExtension.addNonNull
+        - get#ListExtension.addIf
+        - get#ListExtension.addAllIf
+        - get#ListExtension.assign
+        - get#ListExtension.assignAll
+        - get#SetExtension.addIf
+        - get#SetExtension.addAllIf
+        - get#SetExtension.assign
+        - get#SetExtension.assignAll
+        - get#MapExtension.addIf
+        - get#MapExtension.addAllIf
+        - get#MapExtension.assign
+        - get#MapExtension.assignAll
+      target: receiver
+  dialog:
+    - { call: get#ExtensionDialog.dialog, content: arg.0 }
+    - { call: get#ExtensionDialog.generalDialog, content: arg.pageBuilder.returns }
+  sheet:
+    - { call: get#ExtensionBottomSheet.bottomSheet, content: arg.0 }
+  message:
+    - { call: get#ExtensionSnackbar.snackbar, title: arg.0, text: arg.1, type: info }
+    - call: get#ExtensionSnackbar.rawSnackbar
+      title: [arg.title, arg.titleText.text]
+      text: [arg.message, arg.messageText.text]
+      type: info
+    - call: get#ExtensionDialog.defaultDialog
+      title: arg.title
+      text: [arg.middleText, arg.content.text]
+      type: dialog
+
+strings:
+  # 'key'.tr, 'key'.trParams({…}), 'key'.trPlural('keys', n)
+  - call: [get#Trans.tr, get#Trans.trParams, get#Trans.trPlural, get#Trans.trPluralParams]
+    key: receiver
+    table: getx

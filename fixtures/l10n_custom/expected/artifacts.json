@@ -1,0 +1,403 @@
+{
+  "nodes": [
+    {
+      "id": "action.home.book",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 16,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.book"
+    },
+    {
+      "id": "action.home.button",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 24,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "runtime_value"
+        }
+      ]
+    },
+    {
+      "id": "action.home.save_trip",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 18,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.save_trip"
+    },
+    {
+      "id": "action.home.share",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 17,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.trips.share"
+    },
+    {
+      "id": "message.home.trip_saved",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 21,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.trip_saved"
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 6,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.trips",
+      "routes": [],
+      "entry": true,
+      "texts": [
+        {
+          "text": "string.lit.book"
+        }
+      ]
+    },
+    {
+      "id": "string.book",
+      "kind": "string",
+      "source": {
+        "file": "lib/generated/codegen_loader.dart",
+        "line": 23,
+        "confidence": "exact"
+      },
+      "key": "book",
+      "values": {
+        "de": "Buchen",
+        "en": "Book"
+      }
+    },
+    {
+      "id": "string.lit.book",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 16,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "book"
+      }
+    },
+    {
+      "id": "string.lit.save_trip",
+      "kind": "string",
+      "source": {
+        "file": "lib/strings.dart",
+        "line": 9,
+        "symbol": "AppStrings._values",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Save trip"
+      }
+    },
+    {
+      "id": "string.lit.trip_saved",
+      "kind": "string",
+      "source": {
+        "file": "lib/strings.dart",
+        "line": 10,
+        "symbol": "AppStrings._values",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Trip saved"
+      }
+    },
+    {
+      "id": "string.lit.trips",
+      "kind": "string",
+      "source": {
+        "file": "lib/strings.dart",
+        "line": 17,
+        "symbol": "AppStrings.title",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Trips"
+      }
+    },
+    {
+      "id": "string.trips.share",
+      "kind": "string",
+      "source": {
+        "file": "lib/generated/codegen_loader.dart",
+        "line": 24,
+        "confidence": "exact"
+      },
+      "key": "trips.share",
+      "values": {
+        "de": "Teilen",
+        "en": "Share"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.home.save_trip",
+      "type": "triggers",
+      "to": "message.home.trip_saved",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 21,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.book"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.button"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.save_trip"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.share"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "message.home.trip_saved"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home"
+      ],
+      "screens": [
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "CodegenLoader._de",
+        "texts": [
+          "Buchen"
+        ],
+        "file": "lib/generated/codegen_loader.dart",
+        "line": 19
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "CodegenLoader._de",
+        "texts": [
+          "Teilen"
+        ],
+        "file": "lib/generated/codegen_loader.dart",
+        "line": 20
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "de"
+        ],
+        "file": "lib/main.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "en"
+        ],
+        "file": "lib/main.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "translations"
+        ],
+        "file": "lib/main.dart",
+        "line": 14
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "en"
+        ],
+        "file": "lib/main.dart",
+        "line": 16
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppStrings._get",
+        "texts": [
+          "[{key}]"
+        ],
+        "file": "lib/strings.dart",
+        "line": 13
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppStrings.save",
+        "texts": [
+          "save"
+        ],
+        "file": "lib/strings.dart",
+        "line": 15
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppStrings.saved",
+        "texts": [
+          "saved"
+        ],
+        "file": "lib/strings.dart",
+        "line": 16
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppStrings.missing",
+        "texts": [
+          "missing"
+        ],
+        "file": "lib/strings.dart",
+        "line": 20
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "CodegenLoader._de",
+        "file": "lib/generated/codegen_loader.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "CodegenLoader._en",
+        "file": "lib/generated/codegen_loader.dart",
+        "line": 22
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "CodegenLoader.mapLocales",
+        "file": "lib/generated/codegen_loader.dart",
+        "line": 26
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "getter",
+        "symbol": "AppStrings.save",
+        "file": "lib/strings.dart",
+        "line": 15
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "getter",
+        "symbol": "AppStrings.saved",
+        "file": "lib/strings.dart",
+        "line": 16
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "getter",
+        "symbol": "AppStrings.missing",
+        "file": "lib/strings.dart",
+        "line": 20
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "CodegenLoader.load",
+        "file": "lib/generated/codegen_loader.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "TripsApp.build",
+        "file": "lib/main.dart",
+        "line": 26
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "AppStrings.of",
+        "file": "lib/strings.dart",
+        "line": 5
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "AppStrings._get",
+        "file": "lib/strings.dart",
+        "line": 13
+      }
+    ]
+  }
+}

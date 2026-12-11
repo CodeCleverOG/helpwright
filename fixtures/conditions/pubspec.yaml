@@ -1,0 +1,11 @@
+name: conditions
+description: Helpwright fixture. Conditions (platform checks written three ways, an auth gate, a plan flag declared in helpwright.yaml, an unknown flag that stays opaque, nesting, else branches).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

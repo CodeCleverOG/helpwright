@@ -1,0 +1,122 @@
+[
+  {
+    "glob": "lib/debug/**",
+    "path": "lib/debug/a.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/debug/**",
+    "path": "lib/debug/a/b.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/debug/**",
+    "path": "lib/debug",
+    "matches": false
+  },
+  {
+    "glob": "lib/debug/**",
+    "path": "lib/debugger/a.dart",
+    "matches": false
+  },
+  {
+    "glob": "lib/debug",
+    "path": "lib/debug",
+    "matches": true
+  },
+  {
+    "glob": "**/*.g.dart",
+    "path": "lib/a.g.dart",
+    "matches": true
+  },
+  {
+    "glob": "**/*.g.dart",
+    "path": "a.g.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/*.dart",
+    "path": "lib/a/b.dart",
+    "matches": false
+  },
+  {
+    "glob": "lib/*.dart",
+    "path": "lib/a.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/**/x.dart",
+    "path": "lib/x.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/**/x.dart",
+    "path": "lib/a/b/x.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/{a,b}/**",
+    "path": "lib/b/c.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/{a,b}/**",
+    "path": "lib/c/c.dart",
+    "matches": false
+  },
+  {
+    "glob": "lib/?.dart",
+    "path": "lib/a.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/?.dart",
+    "path": "lib/ab.dart",
+    "matches": false
+  },
+  {
+    "glob": "lib/.hidden/*",
+    "path": "lib/.hidden/a.dart",
+    "matches": true
+  },
+  {
+    "glob": "*",
+    "path": "lib",
+    "matches": true
+  },
+  {
+    "glob": "lib/a*b.dart",
+    "path": "lib/a/b.dart",
+    "matches": false
+  },
+  {
+    "glob": "lib/a**",
+    "path": "lib/abc.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/a**",
+    "path": "lib/a/b.dart",
+    "matches": false
+  },
+  {
+    "glob": "lib/(x).dart",
+    "path": "lib/(x).dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/a+b.dart",
+    "path": "lib/a+b.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/émoji/*",
+    "path": "lib/émoji/a.dart",
+    "matches": true
+  },
+  {
+    "glob": "lib/首页/*.dart",
+    "path": "lib/首页/a.dart",
+    "matches": true
+  }
+]

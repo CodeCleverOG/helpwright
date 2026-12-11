@@ -1,0 +1,476 @@
+{
+  "nodes": [
+    {
+      "id": "action.color.blue",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 53,
+        "symbol": "ColorSheet.build",
+        "confidence": "inferred"
+      },
+      "element": "list_item",
+      "label": "string.lit.blue",
+      "slot": "pages"
+    },
+    {
+      "id": "action.intro.get_started",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 13,
+        "symbol": "IntroPage.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.get_started",
+      "reaches": [
+        {
+          "symbol": "Routes.fade",
+          "file": "lib/main.dart",
+          "line": 102
+        }
+      ]
+    },
+    {
+      "id": "action.notes.pick_a_color",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 32,
+        "symbol": "NotesPage.build",
+        "confidence": "exact"
+      },
+      "element": "fab",
+      "label": "string.lit.pick_a_color",
+      "icon": "palette",
+      "slot": "floatingActionButton"
+    },
+    {
+      "id": "condition.opaque.intro_7c9c32f6",
+      "kind": "condition",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 60,
+        "symbol": "StartNavigator.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!introSeen"
+    },
+    {
+      "id": "screen.color",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 46,
+        "symbol": "ColorSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.note_color"
+        }
+      ]
+    },
+    {
+      "id": "screen.intro",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 5,
+        "symbol": "IntroPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.welcome",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.notes",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 24,
+        "symbol": "NotesPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.notes",
+      "routes": [],
+      "entry": true,
+      "texts": [
+        {
+          "text": "string.lit.no_notes_yet"
+        }
+      ]
+    },
+    {
+      "id": "screen.shades",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 79,
+        "symbol": "ShadesPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.shades",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.light_blue"
+        }
+      ]
+    },
+    {
+      "id": "string.lit.blue",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 68,
+        "symbol": "ColorList.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Blue"
+      }
+    },
+    {
+      "id": "string.lit.get_started",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 17,
+        "symbol": "IntroPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Get started"
+      }
+    },
+    {
+      "id": "string.lit.light_blue",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 86,
+        "symbol": "ShadesPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Light blue"
+      }
+    },
+    {
+      "id": "string.lit.no_notes_yet",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 31,
+        "symbol": "NotesPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "No notes yet"
+      }
+    },
+    {
+      "id": "string.lit.note_color",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 66,
+        "symbol": "ColorList.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Note color"
+      }
+    },
+    {
+      "id": "string.lit.notes",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 30,
+        "symbol": "NotesPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Notes"
+      }
+    },
+    {
+      "id": "string.lit.pick_a_color",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 33,
+        "symbol": "NotesPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Pick a color"
+      }
+    },
+    {
+      "id": "string.lit.shades",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 85,
+        "symbol": "ShadesPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Shades"
+      }
+    },
+    {
+      "id": "string.lit.welcome",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 11,
+        "symbol": "IntroPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.color.blue",
+      "type": "navigates_to",
+      "to": "screen.shades",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 71,
+        "symbol": "ColorList.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.intro.get_started",
+      "type": "navigates_to",
+      "to": "screen.notes",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 16,
+        "symbol": "IntroPage.build",
+        "confidence": "exact"
+      },
+      "mode": "replace"
+    },
+    {
+      "from": "action.notes.pick_a_color",
+      "type": "navigates_to",
+      "to": "screen.color",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 34,
+        "symbol": "NotesPage.build",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "screen.color",
+      "type": "contains",
+      "to": "action.color.blue"
+    },
+    {
+      "from": "screen.intro",
+      "type": "contains",
+      "to": "action.intro.get_started"
+    },
+    {
+      "from": "screen.intro",
+      "type": "gated_by",
+      "to": "condition.opaque.intro_7c9c32f6",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 60,
+        "symbol": "StartNavigator.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.notes",
+      "type": "contains",
+      "to": "action.notes.pick_a_color"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.intro",
+        "screen.notes"
+      ],
+      "screens": [
+        {
+          "screen": "screen.color",
+          "paths": [
+            {
+              "start": "screen.notes",
+              "hops": [
+                {
+                  "action": "action.notes.pick_a_color",
+                  "to": "screen.color"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.intro",
+          "paths": [
+            {
+              "start": "screen.intro",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.notes",
+          "paths": [
+            {
+              "start": "screen.notes",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.shades",
+          "paths": [
+            {
+              "start": "screen.notes",
+              "hops": [
+                {
+                  "action": "action.notes.pick_a_color",
+                  "to": "screen.color"
+                },
+                {
+                  "action": "action.color.blue",
+                  "to": "screen.shades"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "NotesApp.build",
+        "texts": [
+          "Notes"
+        ],
+        "file": "lib/main.dart",
+        "line": 21
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "Prefs.load",
+        "texts": [
+          "1"
+        ],
+        "file": "lib/prefs.dart",
+        "line": 6
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "Prefs.load",
+        "texts": [
+          "intro_seen"
+        ],
+        "file": "lib/prefs.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "StatusStrip",
+        "file": "lib/main.dart",
+        "line": 79
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "SidePanel",
+        "file": "lib/main.dart",
+        "line": 92
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "StartNavigator.introSeen",
+        "file": "lib/main.dart",
+        "line": 52
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "BackGuard.child",
+        "file": "lib/main.dart",
+        "line": 70
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Prefs.introSeen",
+        "file": "lib/prefs.dart",
+        "line": 3
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "StatusStrip.build",
+        "file": "lib/main.dart",
+        "line": 83
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "SidePanel.build",
+        "file": "lib/main.dart",
+        "line": 96
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "text",
+        "symbol": "SidePanel.build",
+        "texts": [
+          "Shortcuts"
+        ],
+        "file": "lib/main.dart",
+        "line": 97
+      }
+    ]
+  }
+}

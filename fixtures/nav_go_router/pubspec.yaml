@@ -1,0 +1,12 @@
+name: nav_go_router
+description: Helpwright fixture. go_router navigation (nested routes, path params, named routes, StatefulShellRoute tabs).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^17.5.0

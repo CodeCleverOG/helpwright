@@ -1,0 +1,1103 @@
+{
+  "nodes": [
+    {
+      "id": "action.home.delete",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 26,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.delete-b26de372"
+    },
+    {
+      "id": "action.home.details",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 20,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.details"
+    },
+    {
+      "id": "action.home.menu",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 37,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "menu"
+    },
+    {
+      "id": "action.home.open_drawer",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 14,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "menu",
+      "slot": "appBar.leading"
+    },
+    {
+      "id": "action.home.pin",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 33,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.pin",
+      "reaches": [
+        {
+          "symbol": "PinSheet.show",
+          "file": "lib/pin_sheet.dart",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "id": "action.home.release",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 47,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.release",
+      "reaches": [
+        {
+          "symbol": "Wallet.add",
+          "file": "lib/screens/home_screen.dart",
+          "line": 61
+        },
+        {
+          "symbol": "Rewards.release",
+          "file": "lib/screens/home_screen.dart",
+          "line": 65
+        }
+      ]
+    },
+    {
+      "id": "action.home.save",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 41,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.save"
+    },
+    {
+      "id": "field.details.email",
+      "kind": "field",
+      "source": {
+        "file": "lib/screens/details_screen.dart",
+        "line": 16,
+        "symbol": "DetailsScreen.build",
+        "confidence": "exact"
+      },
+      "label": "string.lit.email",
+      "hint": "string.lit.enter_your_email",
+      "input_type": "text",
+      "required": false,
+      "secure": false
+    },
+    {
+      "id": "message.home.saved",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 44,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.saved"
+    },
+    {
+      "id": "screen.archive",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/more_pages.dart",
+        "line": 17,
+        "symbol": "ArchivePage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.archive",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.delete",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 29,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.lit.delete-b13f377c",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.details",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/details_screen.dart",
+        "line": 5,
+        "symbol": "DetailsScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.details",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.closed_for_the_night"
+        }
+      ]
+    },
+    {
+      "id": "screen.history",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/more_pages.dart",
+        "line": 30,
+        "symbol": "HistoryPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.history",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 8,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.home",
+      "routes": [],
+      "entry": true,
+      "texts": [
+        {
+          "text": "string.lit.welcome"
+        }
+      ]
+    },
+    {
+      "id": "screen.home_drawer",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 15,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "drawer",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.menu"
+        }
+      ]
+    },
+    {
+      "id": "screen.show",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pin_sheet.dart",
+        "line": 12,
+        "symbol": "PinSheet.show",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.pinned_to_the_top"
+        }
+      ]
+    },
+    {
+      "id": "screen.unused",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/more_pages.dart",
+        "line": 7,
+        "symbol": "UnusedPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.unused",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.lit.archive",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/more_pages.dart",
+        "line": 22,
+        "symbol": "ArchivePage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Archive"
+      }
+    },
+    {
+      "id": "string.lit.closed_for_the_night",
+      "kind": "string",
+      "source": {
+        "file": "lib/service.dart",
+        "line": 7,
+        "symbol": "Hours.closed",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Closed for the night"
+      }
+    },
+    {
+      "id": "string.lit.delete-b13f377c",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 29,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Delete?"
+      }
+    },
+    {
+      "id": "string.lit.delete-b26de372",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 31,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Delete"
+      }
+    },
+    {
+      "id": "string.lit.details",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/details_screen.dart",
+        "line": 11,
+        "symbol": "DetailsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Details"
+      }
+    },
+    {
+      "id": "string.lit.email",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/details_screen.dart",
+        "line": 18,
+        "symbol": "DetailsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Email"
+      }
+    },
+    {
+      "id": "string.lit.enter_your_email",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/details_screen.dart",
+        "line": 19,
+        "symbol": "DetailsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Enter your email"
+      }
+    },
+    {
+      "id": "string.lit.history",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/more_pages.dart",
+        "line": 35,
+        "symbol": "HistoryPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "History"
+      }
+    },
+    {
+      "id": "string.lit.home",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 14,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Home"
+      }
+    },
+    {
+      "id": "string.lit.menu",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 15,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Menu"
+      }
+    },
+    {
+      "id": "string.lit.pin",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 35,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Pin"
+      }
+    },
+    {
+      "id": "string.lit.pinned_to_the_top",
+      "kind": "string",
+      "source": {
+        "file": "lib/pin_sheet.dart",
+        "line": 12,
+        "symbol": "PinSheet.show",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Pinned to the top"
+      }
+    },
+    {
+      "id": "string.lit.release",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 49,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Release"
+      }
+    },
+    {
+      "id": "string.lit.save",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 45,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Save"
+      }
+    },
+    {
+      "id": "string.lit.saved",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 44,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Saved"
+      }
+    },
+    {
+      "id": "string.lit.unused",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/more_pages.dart",
+        "line": 12,
+        "symbol": "UnusedPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Unused"
+      }
+    },
+    {
+      "id": "string.lit.welcome",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 19,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.home.delete",
+      "type": "navigates_to",
+      "to": "screen.delete",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 27,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.home.details",
+      "type": "navigates_to",
+      "to": "screen.details",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 23,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.menu",
+      "type": "navigates_to",
+      "to": "screen.home_drawer",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 38,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "drawer"
+    },
+    {
+      "from": "action.home.open_drawer",
+      "type": "navigates_to",
+      "to": "screen.home_drawer",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 14,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "drawer"
+    },
+    {
+      "from": "action.home.pin",
+      "type": "navigates_to",
+      "to": "screen.show",
+      "source": {
+        "file": "lib/pin_sheet.dart",
+        "line": 10,
+        "symbol": "PinSheet.show",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.home.save",
+      "type": "triggers",
+      "to": "message.home.saved",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 44,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.details",
+      "type": "contains",
+      "to": "field.details.email"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.delete"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.details"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.menu"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.open_drawer"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.pin"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.release"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.save"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "message.home.saved"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home"
+      ],
+      "roots": [
+        "screen.archive",
+        "screen.history",
+        "screen.unused"
+      ],
+      "screens": [
+        {
+          "screen": "screen.archive",
+          "paths": [
+            {
+              "start": "screen.archive",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.delete",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.delete",
+                  "to": "screen.delete"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.details",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.details",
+                  "to": "screen.details"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.history",
+          "paths": [
+            {
+              "start": "screen.history",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.home_drawer",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.menu",
+                  "to": "screen.home_drawer"
+                }
+              ]
+            },
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.open_drawer",
+                  "to": "screen.home_drawer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.show",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.pin",
+                  "to": "screen.show"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.unused",
+          "paths": [
+            {
+              "start": "screen.unused",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.archive",
+        "file": "lib/screens/more_pages.dart",
+        "line": 17
+      },
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.history",
+        "opened_at": [
+          {
+            "symbol": "Reminder.start",
+            "file": "lib/screens/more_pages.dart",
+            "line": 45
+          }
+        ],
+        "file": "lib/screens/more_pages.dart",
+        "line": 30
+      },
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.unused",
+        "file": "lib/screens/more_pages.dart",
+        "line": 7
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "Quiz.questions",
+        "texts": [
+          "What is 2 + 2?"
+        ],
+        "file": "lib/service.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "Quiz.questions",
+        "texts": [
+          "What is 3 + 3?"
+        ],
+        "file": "lib/service.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "Gate.fail",
+        "texts": [
+          "Could not save"
+        ],
+        "file": "lib/service.dart",
+        "line": 23
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Store",
+        "file": "lib/logic.dart",
+        "line": 5
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Note",
+        "file": "lib/logic.dart",
+        "line": 29
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LongNote",
+        "file": "lib/logic.dart",
+        "line": 33
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Wallet",
+        "file": "lib/screens/home_screen.dart",
+        "line": 60
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Rewards",
+        "file": "lib/screens/home_screen.dart",
+        "line": 64
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Reminder",
+        "file": "lib/screens/more_pages.dart",
+        "line": 39
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Quiz",
+        "file": "lib/service.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Gate",
+        "file": "lib/service.dart",
+        "line": 16
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "AppField",
+        "file": "lib/unused.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "PinSheet.context",
+        "file": "lib/pin_sheet.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Quiz.questions",
+        "file": "lib/service.dart",
+        "line": 12
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Gate.error",
+        "file": "lib/service.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AppField.label",
+        "file": "lib/unused.dart",
+        "line": 20
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AppField.hint",
+        "file": "lib/unused.dart",
+        "line": 21
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "record",
+        "file": "lib/logic.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "schedule",
+        "file": "lib/logic.dart",
+        "line": 12
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "later",
+        "file": "lib/logic.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "wire",
+        "file": "lib/logic.dart",
+        "line": 22
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "neverCalled",
+        "file": "lib/logic.dart",
+        "line": 27
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "oldArchive",
+        "file": "lib/screens/more_pages.dart",
+        "line": 26
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "prepare",
+        "file": "lib/service.dart",
+        "line": 30
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "showGoodbye",
+        "file": "lib/unused.dart",
+        "line": 4
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "oldBanner",
+        "file": "lib/unused.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "unusedForm",
+        "file": "lib/unused.dart",
+        "line": 31
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Store.save",
+        "file": "lib/logic.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Note.title",
+        "file": "lib/logic.dart",
+        "line": 30
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "LongNote.title",
+        "file": "lib/logic.dart",
+        "line": 35
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "InventoryApp.build",
+        "file": "lib/main.dart",
+        "line": 12
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Wallet.add",
+        "file": "lib/screens/home_screen.dart",
+        "line": 61
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Rewards.release",
+        "file": "lib/screens/home_screen.dart",
+        "line": 65
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Reminder.start",
+        "file": "lib/screens/more_pages.dart",
+        "line": 40
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Gate.fail",
+        "file": "lib/service.dart",
+        "line": 19
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "AppField.build",
+        "file": "lib/unused.dart",
+        "line": 24
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "dialog",
+        "symbol": "showGoodbye",
+        "texts": [
+          "Goodbye",
+          "See you, {name}"
+        ],
+        "file": "lib/unused.dart",
+        "line": 5
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "field",
+        "symbol": "AppField.build",
+        "file": "lib/unused.dart",
+        "line": 25
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "field",
+        "symbol": "unusedForm",
+        "texts": [
+          "Name",
+          "Your full name"
+        ],
+        "file": "lib/unused.dart",
+        "line": 31
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "navigate",
+        "symbol": "Reminder.start",
+        "file": "lib/screens/more_pages.dart",
+        "line": 45
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "navigate",
+        "symbol": "prepare",
+        "file": "lib/service.dart",
+        "line": 36
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "text",
+        "symbol": "showGoodbye",
+        "texts": [
+          "Goodbye"
+        ],
+        "file": "lib/unused.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "text",
+        "symbol": "showGoodbye",
+        "texts": [
+          "See you, {name}"
+        ],
+        "file": "lib/unused.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "text",
+        "symbol": "oldBanner",
+        "texts": [
+          "Old banner"
+        ],
+        "file": "lib/unused.dart",
+        "line": 14
+      }
+    ]
+  }
+}

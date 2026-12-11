@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "faq-export.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "number",
+      "const": 1
+    },
+    "app": {
+      "type": "string",
+      "minLength": 1
+    },
+    "app_version": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "docs_revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "locale": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(?:[_-][A-Za-z0-9]{2,8})*$"
+    },
+    "generated_from": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40,64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "faqs": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^faq\\.[a-z0-9]+(?:_[a-z0-9]+)*$"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "how_to",
+              "problem",
+              "meaning"
+            ]
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "questions": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "answer_markdown": {
+            "type": "string",
+            "minLength": 1
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^faq\\.[a-z0-9]+(?:_[a-z0-9]+)*$"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "question",
+          "questions",
+          "answer_markdown",
+          "related"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "app",
+    "app_version",
+    "docs_revision",
+    "locale",
+    "generated_from",
+    "faqs"
+  ],
+  "additionalProperties": false
+}

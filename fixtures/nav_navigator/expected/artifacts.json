@@ -1,0 +1,924 @@
+{
+  "nodes": [
+    {
+      "id": "action.about.close",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 55,
+        "symbol": "AboutSheet.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.close",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.delete_all_notes.cancel",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 46,
+        "symbol": "HomeScreen._confirmDeleteAll",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.cancel",
+      "slot": "actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.delete_all_notes.delete",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 50,
+        "symbol": "HomeScreen._confirmDeleteAll",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.delete",
+      "slot": "actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.details.done",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/details_screen.dart",
+        "line": 11,
+        "symbol": "DetailsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.done",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.home.delete_all",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 32,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "fab",
+      "label": "string.lit.delete_all",
+      "icon": "delete",
+      "slot": "floatingActionButton",
+      "reaches": [
+        {
+          "symbol": "HomeScreen._confirmDeleteAll",
+          "file": "lib/screens/home_screen.dart",
+          "line": 40
+        }
+      ]
+    },
+    {
+      "id": "action.home.open_details",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 22,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.open_details"
+    },
+    {
+      "id": "action.home.settings",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 14,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.lit.settings",
+      "icon": "settings",
+      "slot": "appBar.actions"
+    },
+    {
+      "id": "action.rate.send_rating",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/app_sheet.dart",
+        "line": 20,
+        "symbol": "RateSheet.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.send_rating",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.settings.about",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 15,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.about",
+      "icon": "info_outline"
+    },
+    {
+      "id": "action.settings.help",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 35,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.help",
+      "reaches": [
+        {
+          "symbol": "showAppSheet",
+          "file": "lib/screens/app_sheet.dart",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "id": "action.settings.last_note",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 23,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.last_note",
+      "reaches": [
+        {
+          "symbol": "DetailsScreen.route",
+          "file": "lib/screens/details_screen.dart",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "action.settings.rate",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 28,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.rate",
+      "reaches": [
+        {
+          "symbol": "showAppSheet",
+          "file": "lib/screens/app_sheet.dart",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "id": "action.welcome.get_started",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/welcome_screen.dart",
+        "line": 10,
+        "symbol": "WelcomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.get_started"
+    },
+    {
+      "id": "screen.about",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 48,
+        "symbol": "AboutSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.delete_all_notes",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 43,
+        "symbol": "HomeScreen._confirmDeleteAll",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.lit.delete_all_notes",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.details",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/details_screen.dart",
+        "line": 3,
+        "symbol": "DetailsScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.details",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.help",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/app_sheet.dart",
+        "line": 27,
+        "symbol": "HelpSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.ask_us_anything"
+        }
+      ]
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 5,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.notes",
+      "routes": [
+        "/home"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.rate",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/app_sheet.dart",
+        "line": 15,
+        "symbol": "RateSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.settings",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 6,
+        "symbol": "SettingsScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.settings",
+      "routes": [
+        "/settings"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.welcome",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/welcome_screen.dart",
+        "line": 3,
+        "symbol": "WelcomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [
+        "/"
+      ],
+      "entry": true
+    },
+    {
+      "id": "string.lit.about",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 17,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "About"
+      }
+    },
+    {
+      "id": "string.lit.ask_us_anything",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/app_sheet.dart",
+        "line": 31,
+        "symbol": "HelpSheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Ask us anything"
+      }
+    },
+    {
+      "id": "string.lit.cancel",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 48,
+        "symbol": "HomeScreen._confirmDeleteAll",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Cancel"
+      }
+    },
+    {
+      "id": "string.lit.close",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 57,
+        "symbol": "AboutSheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Close"
+      }
+    },
+    {
+      "id": "string.lit.delete",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 52,
+        "symbol": "HomeScreen._confirmDeleteAll",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Delete"
+      }
+    },
+    {
+      "id": "string.lit.delete_all",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 33,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Delete all"
+      }
+    },
+    {
+      "id": "string.lit.delete_all_notes",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 44,
+        "symbol": "HomeScreen._confirmDeleteAll",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Delete all notes?"
+      }
+    },
+    {
+      "id": "string.lit.details",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/details_screen.dart",
+        "line": 9,
+        "symbol": "DetailsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Details"
+      }
+    },
+    {
+      "id": "string.lit.done",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/details_screen.dart",
+        "line": 13,
+        "symbol": "DetailsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Done"
+      }
+    },
+    {
+      "id": "string.lit.get_started",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/welcome_screen.dart",
+        "line": 12,
+        "symbol": "WelcomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Get started"
+      }
+    },
+    {
+      "id": "string.lit.help",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 36,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Help"
+      }
+    },
+    {
+      "id": "string.lit.last_note",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 24,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Last note"
+      }
+    },
+    {
+      "id": "string.lit.notes",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 12,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Notes"
+      }
+    },
+    {
+      "id": "string.lit.open_details",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 29,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open details"
+      }
+    },
+    {
+      "id": "string.lit.rate",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 29,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Rate"
+      }
+    },
+    {
+      "id": "string.lit.send_rating",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/app_sheet.dart",
+        "line": 22,
+        "symbol": "RateSheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Send rating"
+      }
+    },
+    {
+      "id": "string.lit.settings",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 15,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Settings"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.home.delete_all",
+      "type": "navigates_to",
+      "to": "screen.delete_all_notes",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 41,
+        "symbol": "HomeScreen._confirmDeleteAll",
+        "confidence": "exact"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.home.open_details",
+      "type": "navigates_to",
+      "to": "screen.details",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 23,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.settings",
+      "type": "navigates_to",
+      "to": "screen.settings",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 17,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.settings.about",
+      "type": "navigates_to",
+      "to": "screen.about",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 18,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.settings.help",
+      "type": "navigates_to",
+      "to": "screen.help",
+      "source": {
+        "file": "lib/screens/app_sheet.dart",
+        "line": 8,
+        "symbol": "showAppSheet",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.settings.last_note",
+      "type": "navigates_to",
+      "to": "screen.details",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 25,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.settings.rate",
+      "type": "navigates_to",
+      "to": "screen.rate",
+      "source": {
+        "file": "lib/screens/app_sheet.dart",
+        "line": 8,
+        "symbol": "showAppSheet",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.welcome.get_started",
+      "type": "navigates_to",
+      "to": "screen.home",
+      "source": {
+        "file": "lib/screens/welcome_screen.dart",
+        "line": 11,
+        "symbol": "WelcomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "replace"
+    },
+    {
+      "from": "screen.about",
+      "type": "contains",
+      "to": "action.about.close"
+    },
+    {
+      "from": "screen.delete_all_notes",
+      "type": "contains",
+      "to": "action.delete_all_notes.cancel"
+    },
+    {
+      "from": "screen.delete_all_notes",
+      "type": "contains",
+      "to": "action.delete_all_notes.delete"
+    },
+    {
+      "from": "screen.details",
+      "type": "contains",
+      "to": "action.details.done"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.delete_all"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.open_details"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.settings"
+    },
+    {
+      "from": "screen.rate",
+      "type": "contains",
+      "to": "action.rate.send_rating"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.about"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.help"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.last_note"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.rate"
+    },
+    {
+      "from": "screen.welcome",
+      "type": "contains",
+      "to": "action.welcome.get_started"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.welcome"
+      ],
+      "screens": [
+        {
+          "screen": "screen.about",
+          "paths": [
+            {
+              "start": "screen.welcome",
+              "hops": [
+                {
+                  "action": "action.welcome.get_started",
+                  "to": "screen.home"
+                },
+                {
+                  "action": "action.home.settings",
+                  "to": "screen.settings"
+                },
+                {
+                  "action": "action.settings.about",
+                  "to": "screen.about"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.delete_all_notes",
+          "paths": [
+            {
+              "start": "screen.welcome",
+              "hops": [
+                {
+                  "action": "action.welcome.get_started",
+                  "to": "screen.home"
+                },
+                {
+                  "action": "action.home.delete_all",
+                  "to": "screen.delete_all_notes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.details",
+          "paths": [
+            {
+              "start": "screen.welcome",
+              "hops": [
+                {
+                  "action": "action.welcome.get_started",
+                  "to": "screen.home"
+                },
+                {
+                  "action": "action.home.open_details",
+                  "to": "screen.details"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.help",
+          "paths": [
+            {
+              "start": "screen.welcome",
+              "hops": [
+                {
+                  "action": "action.welcome.get_started",
+                  "to": "screen.home"
+                },
+                {
+                  "action": "action.home.settings",
+                  "to": "screen.settings"
+                },
+                {
+                  "action": "action.settings.help",
+                  "to": "screen.help"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.welcome",
+              "hops": [
+                {
+                  "action": "action.welcome.get_started",
+                  "to": "screen.home"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.rate",
+          "paths": [
+            {
+              "start": "screen.welcome",
+              "hops": [
+                {
+                  "action": "action.welcome.get_started",
+                  "to": "screen.home"
+                },
+                {
+                  "action": "action.home.settings",
+                  "to": "screen.settings"
+                },
+                {
+                  "action": "action.settings.rate",
+                  "to": "screen.rate"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.settings",
+          "paths": [
+            {
+              "start": "screen.welcome",
+              "hops": [
+                {
+                  "action": "action.welcome.get_started",
+                  "to": "screen.home"
+                },
+                {
+                  "action": "action.home.settings",
+                  "to": "screen.settings"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.welcome",
+          "paths": [
+            {
+              "start": "screen.welcome",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "NotesApp.build",
+        "texts": [
+          "Notes"
+        ],
+        "file": "lib/main.dart",
+        "line": 16
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "NotesApp.build",
+        "file": "lib/main.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "DetailsScreen.route",
+        "file": "lib/screens/details_screen.dart",
+        "line": 19
+      }
+    ]
+  }
+}

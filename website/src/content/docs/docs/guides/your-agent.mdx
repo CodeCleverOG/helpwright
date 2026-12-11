@@ -1,0 +1,43 @@
+---
+title: Using Helpwright with your agent
+description: "What to say to your agent, what /helpwright does on its own, and how to call the skill in Claude Code, Cursor and Codex."
+---
+
+Helpwright ships one skill for **Claude Code**, **Cursor** and **Codex**. You talk to it in plain words.
+
+## What to say
+
+| Say | What happens |
+|---|---|
+| `/helpwright` | Does what your app needs next: the first manual and FAQs, or an update after a change |
+| "Update the docs" | Scans, finds what changed, rewrites only that |
+| "What changed?" | Shows what a code change touched, without editing anything |
+| "Check the docs" | Runs `helpwright validate` |
+| "What needs approval?" | Lists the FAQs waiting for you |
+| "Export the docs" | Gives you the command to approve any FAQs still waiting, then, once you say "approved", runs `helpwright export` and says which file to upload where |
+
+You can also put the request after the command: `/helpwright Write the user manual, then the FAQs.`
+
+## Just `/helpwright`
+
+With nothing after it, `/helpwright` does all the work the app needs now. The agent checks what exists, says in one line what it will do, and:
+
+- **for a new app**, writes the manual and the FAQs;
+- **if an earlier run left the manual unfinished**, finishes it;
+- **once FAQs are approved**, scans and updates only what a code change touched.
+
+When it's done, it tells you what waits for you (the FAQs to read and approve, the commit) and suggests what you can say next.
+
+## Calling the skill in each agent
+
+| Agent | Type |
+|---|---|
+| Claude Code | `/helpwright` |
+| Cursor | `@helpwright` (if `/helpwright` isn't offered) |
+| Codex | `$helpwright`, or pick `helpwright` from `/skills` (restart Codex if it isn't listed) |
+
+Approve the `helpwright` commands the agent runs. Codex asks before `helpwright prepare`, which fetches packages; allow it.
+
+## What the agent never does
+
+Approving is yours: the agent approves only when you say "approved" (or "approve faq.log_out") in the chat, and never on its own. You can also approve in your terminal with a typed `yes`. When you ask to export and FAQs wait, the agent lists them and asks you to approve, then exports once you have. Approving on its own doesn't export: say "Export the docs" when you're ready. See [Approval](../../concepts/approval/).

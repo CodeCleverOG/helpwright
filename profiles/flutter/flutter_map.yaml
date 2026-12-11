@@ -1,0 +1,16 @@
+# flutter_map: markers are widgets; a marker's tap is the tap handler of its child.
+# Map-wide taps are in MapOptions. Fixture: maps (PlacesMapTab).
+activate_when: { package: flutter_map }
+
+maps:
+  widgets:
+    - invoke: flutter_map#FlutterMap
+      tap: arg.options.arg.onTap
+      long_press: arg.options.arg.onLongPress
+      features: arg.children
+  features:
+    - invoke: flutter_map#Marker
+      handler:
+        - arg.child > flutter#GestureDetector.arg.onTap
+        - arg.child > flutter#InkWell.arg.onTap
+      icon: [arg.child > flutter#Icon.arg.0, arg.child.arg.child > flutter#Icon.arg.0]

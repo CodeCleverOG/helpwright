@@ -1,0 +1,349 @@
+{
+  "nodes": [
+    {
+      "id": "action.home.delete_all",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 41,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.deleteAll",
+      "reaches": [
+        {
+          "symbol": "AppLocalizations.notesDeleted",
+          "file": "lib/l10n/app_localizations.dart",
+          "line": 129
+        }
+      ]
+    },
+    {
+      "id": "action.home.new_note",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 32,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.newNote"
+    },
+    {
+      "id": "action.home.settings",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 18,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.settings",
+      "icon": "settings",
+      "slot": "appBar.actions"
+    },
+    {
+      "id": "action.settings.sign_out_as",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 15,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.signOutAs",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "message.home.notes_deleted",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 44,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.notesDeleted"
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 8,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.appTitle",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.new_note",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/new_note_screen.dart",
+        "line": 5,
+        "symbol": "NewNoteScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.newNote",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.settings",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 5,
+        "symbol": "SettingsScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.settings",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.appTitle",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 3,
+        "confidence": "exact"
+      },
+      "key": "appTitle",
+      "values": {
+        "ar": "ملاحظات",
+        "en": "Notes"
+      }
+    },
+    {
+      "id": "string.deleteAll",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 6,
+        "confidence": "exact"
+      },
+      "key": "deleteAll",
+      "values": {
+        "ar": "حذف الكل",
+        "en": "Delete all"
+      }
+    },
+    {
+      "id": "string.newNote",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 4,
+        "confidence": "exact"
+      },
+      "key": "newNote",
+      "values": {
+        "ar": "ملاحظة جديدة",
+        "en": "New note"
+      }
+    },
+    {
+      "id": "string.notesDeleted",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 7,
+        "confidence": "exact"
+      },
+      "key": "notesDeleted",
+      "values": {
+        "ar": "{count, plural, =1{تم حذف ملاحظة واحدة} other{تم حذف {count} ملاحظات}}",
+        "en": "{count, plural, =1{1 note deleted} other{{count} notes deleted}}"
+      },
+      "params": [
+        "count"
+      ]
+    },
+    {
+      "id": "string.settings",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 5,
+        "confidence": "exact"
+      },
+      "key": "settings",
+      "values": {
+        "ar": "الإعدادات",
+        "en": "Settings"
+      }
+    },
+    {
+      "id": "string.signOutAs",
+      "kind": "string",
+      "source": {
+        "file": "lib/l10n/app_en.arb",
+        "line": 13,
+        "confidence": "exact"
+      },
+      "key": "signOutAs",
+      "values": {
+        "en": "Sign out ({name})"
+      },
+      "params": [
+        "name"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.home.delete_all",
+      "type": "triggers",
+      "to": "message.home.notes_deleted",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 44,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.new_note",
+      "type": "navigates_to",
+      "to": "screen.new_note",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 33,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.settings",
+      "type": "navigates_to",
+      "to": "screen.settings",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 21,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.delete_all"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.new_note"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.settings"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "message.home.notes_deleted"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.sign_out_as"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home"
+      ],
+      "screens": [
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.new_note",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.new_note",
+                  "to": "screen.new_note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.settings",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.settings",
+                  "to": "screen.settings"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unreached_declaration",
+        "detail": "extension",
+        "symbol": "L10nContext",
+        "file": "lib/l10n_extension.dart",
+        "line": 5
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "SettingsScreen.userName",
+        "file": "lib/screens/settings_screen.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "getter",
+        "symbol": "L10nContext.l10n",
+        "file": "lib/l10n_extension.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "NotesApp.build",
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    ]
+  }
+}

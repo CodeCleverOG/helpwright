@@ -1,0 +1,128 @@
+/*
+ * Helpwright design tokens: warm paper, ink, hairline rules, one accent.
+ * Shared by the landing page and the docs (mapped onto Starlight's --sl-* variables below).
+ * Starlight's default (:root) is dark; [data-theme='light'] is light. All text pairs meet WCAG AA (4.5:1 or more).
+ */
+:root {
+  --paper: #14130f;
+  --paper-raised: #1c1b16;
+  --code-bg: #1a1914;
+  --ink: #ede8dc;
+  --ink-muted: #a8a193;
+  --ink-faint: #8f897c;
+  --rule: #2e2c25;
+  --rule-strong: #48443a;
+  --accent: #f0a66b;
+  --accent-strong: #f6c197;
+  --accent-soft: #2a1e15;
+  --ok: #7bc68e;
+  --on-accent: #1c1209;
+
+  --font-display: 'Newsreader Variable', 'Newsreader Fallback', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter Variable', 'Inter Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius: 6px;
+  --hairline: 1px solid var(--rule);
+  --focus: 2px solid var(--accent);
+
+  /* Type scale */
+  --text-display: clamp(2.25rem, 1.4rem + 3.6vw, 3.5rem);
+  --text-h2: clamp(1.625rem, 1.3rem + 1.4vw, 2rem);
+  --text-h3: 1.25rem;
+  --text-body: 1.0625rem;
+  --text-small: 0.875rem;
+  --text-mono: 0.875rem;
+
+  color-scheme: dark;
+
+  /* Starlight mapping (dark) */
+  --sl-font: var(--font-body);
+  --sl-font-mono: var(--font-mono);
+  --sl-color-white: #f8f4ea;
+  --sl-color-gray-1: var(--ink);
+  --sl-color-gray-2: #d9d3c5;
+  --sl-color-gray-3: var(--ink-muted);
+  --sl-color-gray-4: #6d675b;
+  --sl-color-gray-5: var(--rule-strong);
+  --sl-color-gray-6: var(--paper-raised);
+  --sl-color-black: var(--paper);
+  --sl-color-accent-low: var(--accent-soft);
+  --sl-color-accent: var(--accent);
+  --sl-color-accent-high: var(--accent);
+  --sl-color-text: #ddd7c9;
+  --sl-color-text-accent: var(--accent);
+  --sl-color-text-invert: var(--on-accent);
+  --sl-color-bg: var(--paper);
+  --sl-color-bg-nav: var(--paper);
+  --sl-color-bg-sidebar: var(--paper);
+  --sl-color-bg-inline-code: var(--paper-raised);
+  --sl-color-bg-accent: var(--accent);
+  --sl-color-hairline-light: var(--rule);
+  --sl-color-hairline: var(--rule);
+  --sl-color-hairline-shade: var(--rule);
+}
+
+:root[data-theme='light'] {
+  --paper: #f7f4ec;
+  --paper-raised: #fffdf7;
+  --code-bg: #fffdf7;
+  --ink: #1c1a17;
+  --ink-muted: #5f594f;
+  --ink-faint: #6b6458;
+  --rule: #e2dccd;
+  --rule-strong: #c9c1ae;
+  --accent: #a6461a;
+  --accent-strong: #7f3412;
+  --accent-soft: #f3e4d6;
+  --ok: #2f6b3f;
+  --on-accent: #fffdf7;
+
+  color-scheme: light;
+
+  --sl-color-white: #12110e;
+  --sl-color-gray-1: var(--ink);
+  --sl-color-gray-2: #2f2c27;
+  --sl-color-gray-3: var(--ink-muted);
+  --sl-color-gray-4: #8c8576;
+  --sl-color-gray-5: var(--rule-strong);
+  --sl-color-gray-6: var(--rule);
+  --sl-color-gray-7: var(--paper-raised);
+  --sl-color-black: var(--paper);
+  --sl-color-accent-low: var(--accent-soft);
+  --sl-color-accent: var(--accent);
+  --sl-color-accent-high: var(--accent-strong);
+  --sl-color-text: #2f2c27;
+  --sl-color-text-accent: var(--accent);
+  --sl-color-text-invert: var(--on-accent);
+  --sl-color-bg: var(--paper);
+  --sl-color-bg-nav: var(--paper);
+  --sl-color-bg-sidebar: var(--paper);
+  --sl-color-bg-inline-code: #efe9dc;
+  --sl-color-bg-accent: var(--accent);
+  --sl-color-hairline-light: var(--rule);
+  --sl-color-hairline: var(--rule);
+  --sl-color-hairline-shade: var(--rule);
+}
+
+/* The citation tint used on the landing and in docs samples. */
+.cite {
+  color: var(--accent);
+}
+
+:focus-visible {
+  outline: var(--focus);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

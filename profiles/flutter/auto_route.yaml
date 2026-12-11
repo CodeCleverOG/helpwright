@@ -1,0 +1,69 @@
+# auto_route: `@RoutePage` screens, the router's route table, the generated route
+# classes, and router navigation. Fixture: nav_auto_route.
+#
+# The generated `XRoute` class holds `static PageInfo page = PageInfo(…, builder: … => XScreen())`.
+# A route object (`XRoute()`) or a page reference (`XRoute.page`) leads to its screen through
+# that `PageInfo`.
+activate_when: { package: auto_route }
+
+screens:
+  routes:
+    # A class annotated @RoutePage() is a route's screen.
+    - { annotation: auto_route#RoutePage }
+    - invoke:
+        - auto_route#AutoRoute
+        - auto_route#AutoRoute.guarded
+        - auto_route#MaterialRoute
+        - auto_route#CupertinoRoute
+        - auto_route#AdaptiveRoute
+        - auto_route#CustomRoute
+      path: arg.path
+      target: arg.page
+      initial: arg.initial
+      children: arg.children
+      guarded_by: arg.guards
+    - { invoke: auto_route#RedirectRoute, path: arg.path, redirect: arg.redirectTo }
+    - { invoke: auto_route#PageInfo, name: arg.0, target: arg.builder.returns }
+
+# A guard's `onNavigation` runs before its route opens: where it navigates, the guarded screen
+# goes, `via: redirect`.
+triggers:
+  guard_methods: [auto_route#AutoRouteGuard.onNavigation]
+
+effects:
+  close:
+    - call:
+        - auto_route#RoutingController.maybePop
+        - auto_route#RoutingController.maybePopTop
+        - auto_route#RoutingController.pop
+        - auto_route#RoutingController.back
+        - auto_route#StackRouter.maybePop
+        - auto_route#StackRouter.pop
+        - auto_route#AutoRouterX.maybePop
+        - auto_route#AutoRouterX.pop
+        - auto_route#AutoRouterX.back
+  navigate:
+    - call:
+        - auto_route#StackRouter.push
+        - auto_route#RoutingController.navigate
+        - auto_route#AutoRouterX.pushRoute
+        - auto_route#AutoRouterX.navigateTo
+      to: arg.0
+    - call:
+        - auto_route#StackRouter.replace
+        - auto_route#StackRouter.popAndPush
+        - auto_route#StackRouter.pushAndPopUntil
+        - auto_route#AutoRouterX.replaceRoute
+      to: arg.0
+      mode: replace
+    # A list of routes: the last one is where the user ends up.
+    - call: [auto_route#StackRouter.pushAll, auto_route#StackRouter.replaceAll]
+      to: arg.0.last
+      mode: replace
+    - { call: auto_route#StackRouter.pushPath, route: arg.0 }
+    - call:
+        - auto_route#StackRouter.replacePath
+        - auto_route#RoutingController.navigatePath
+        - auto_route#AutoRouterX.navigateToPath
+      route: arg.0
+      mode: replace

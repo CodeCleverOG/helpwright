@@ -1,0 +1,490 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ncm.json",
+  "anyOf": [
+    {
+      "$ref": "ncm-invoke.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "conditional"
+        },
+        "cond": {
+          "$ref": "ncm-cond.json"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "then": {
+          "$ref": "ncm.json"
+        },
+        "else": {
+          "anyOf": [
+            {
+              "$ref": "ncm.json"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "t",
+        "cond",
+        "source",
+        "then",
+        "else",
+        "span"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "repeat"
+        },
+        "source": {
+          "$ref": "ncm.json"
+        },
+        "item": {
+          "$ref": "ncm.json"
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        },
+        "each": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "t",
+        "source",
+        "item",
+        "span"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "ref"
+        },
+        "symbol": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_:.@/-]+#[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+        },
+        "decl": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "t",
+        "symbol",
+        "decl",
+        "span"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "opaque"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "t",
+        "source",
+        "span"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "literal"
+        },
+        "value": {
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "null"
+          ]
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "t",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "template"
+        },
+        "parts": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "$ref": "ncm.json"
+          }
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "t",
+        "parts"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "const"
+        },
+        "symbol": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_:.@/-]+#[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+        },
+        "value": {
+          "$ref": "ncm.json"
+        },
+        "span": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "t",
+        "symbol",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "closure"
+        },
+        "handle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "symbol": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_:.@/-]+#[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+        },
+        "decl": {
+          "type": "string",
+          "minLength": 1
+        },
+        "params": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "returns": {
+          "type": "array",
+          "items": {
+            "$ref": "ncm.json"
+          }
+        }
+      },
+      "required": [
+        "t",
+        "handle",
+        "params",
+        "returns"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "expr"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "symbol": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_:.@/-]+#[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+        },
+        "decl": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_:.@/-]+#[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+        },
+        "param": {
+          "type": "string",
+          "minLength": 1
+        },
+        "each": {
+          "type": "string",
+          "minLength": 1
+        },
+        "key": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "integer",
+              "minimum": -9007199254740991,
+              "maximum": 9007199254740991
+            }
+          ]
+        },
+        "notifier": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_:.@/-]+#[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+        },
+        "receiver": {
+          "$ref": "ncm.json"
+        }
+      },
+      "required": [
+        "t",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "list"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "ncm.json"
+          }
+        }
+      },
+      "required": [
+        "t",
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "string",
+          "const": "map"
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "$ref": "ncm.json"
+              },
+              "value": {
+                "$ref": "ncm.json"
+              },
+              "span": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "line": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "required": [
+                  "file",
+                  "line"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "key",
+              "value",
+              "span"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "t",
+        "entries"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

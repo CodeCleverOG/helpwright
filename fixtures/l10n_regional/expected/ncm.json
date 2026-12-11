@@ -1,0 +1,730 @@
+{
+  "files": [
+    "lib/main.dart"
+  ],
+  "declarations": {
+    "lib/main.dart": [
+      {
+        "decl": "package:l10n_regional/main.dart#main",
+        "symbol": "l10n_regional#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:l10n_regional/main.dart#BooksApp",
+        "symbol": "l10n_regional#BooksApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 17
+        }
+      },
+      {
+        "decl": "package:l10n_regional/main.dart#BooksApp.build",
+        "symbol": "l10n_regional#BooksApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 21
+        }
+      },
+      {
+        "decl": "package:l10n_regional/main.dart#BooksScreen",
+        "symbol": "l10n_regional#BooksScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 31
+        }
+      },
+      {
+        "decl": "package:l10n_regional/main.dart#BooksScreen.build",
+        "symbol": "l10n_regional#BooksScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 35
+        }
+      }
+    ]
+  },
+  "types": {
+    "l10n_regional#main": "dart:async#Future",
+    "l10n_regional#BooksApp": "l10n_regional#BooksApp",
+    "l10n_regional#BooksApp.build": "flutter#Widget",
+    "l10n_regional#BooksScreen": "l10n_regional#BooksScreen",
+    "l10n_regional#BooksScreen.build": "flutter#Widget"
+  },
+  "trees": {
+    "l10n_regional#BooksApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "localizationsDelegates": {
+          "t": "invoke",
+          "symbol": "easy_localization#BuildContextEasyLocalizationExtension.localizationDelegates",
+          "decl": "package:easy_localization/src/public_ext.dart#BuildContextEasyLocalizationExtension.localizationDelegates",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {},
+          "type": "dart:core#List",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 23
+          }
+        },
+        "supportedLocales": {
+          "t": "invoke",
+          "symbol": "easy_localization#BuildContextEasyLocalizationExtension.supportedLocales",
+          "decl": "package:easy_localization/src/public_ext.dart#BuildContextEasyLocalizationExtension.supportedLocales",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {},
+          "type": "dart:core#List",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 24
+          }
+        },
+        "locale": {
+          "t": "invoke",
+          "symbol": "easy_localization#BuildContextEasyLocalizationExtension.locale",
+          "decl": "package:easy_localization/src/public_ext.dart#BuildContextEasyLocalizationExtension.locale",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {},
+          "type": "dart:ui#Locale",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 25
+          }
+        },
+        "home": {
+          "t": "invoke",
+          "symbol": "l10n_regional#BooksScreen",
+          "decl": "package:l10n_regional/main.dart#BooksScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 26
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 22
+      }
+    },
+    "l10n_regional#BooksApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "localizationsDelegates": {
+          "t": "invoke",
+          "symbol": "easy_localization#BuildContextEasyLocalizationExtension.localizationDelegates",
+          "decl": "package:easy_localization/src/public_ext.dart#BuildContextEasyLocalizationExtension.localizationDelegates",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {},
+          "type": "dart:core#List",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 23
+          }
+        },
+        "supportedLocales": {
+          "t": "invoke",
+          "symbol": "easy_localization#BuildContextEasyLocalizationExtension.supportedLocales",
+          "decl": "package:easy_localization/src/public_ext.dart#BuildContextEasyLocalizationExtension.supportedLocales",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {},
+          "type": "dart:core#List",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 24
+          }
+        },
+        "locale": {
+          "t": "invoke",
+          "symbol": "easy_localization#BuildContextEasyLocalizationExtension.locale",
+          "decl": "package:easy_localization/src/public_ext.dart#BuildContextEasyLocalizationExtension.locale",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {},
+          "type": "dart:ui#Locale",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 25
+          }
+        },
+        "home": {
+          "t": "invoke",
+          "symbol": "l10n_regional#BooksScreen",
+          "decl": "package:l10n_regional/main.dart#BooksScreen",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 26
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 22
+      }
+    },
+    "l10n_regional#BooksScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "easy_localization#StringTranslateExtension.tr",
+                  "decl": "package:easy_localization/src/public_ext.dart#StringTranslateExtension.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "title",
+                    "span": {
+                      "file": "lib/main.dart",
+                      "line": 37
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 37
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 37
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 37
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Version 2",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 38
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 38
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 38
+          }
+        },
+        "floatingActionButton": {
+          "t": "invoke",
+          "symbol": "flutter#FloatingActionButton.extended",
+          "decl": "package:flutter/src/material/floating_action_button.dart#FloatingActionButton",
+          "args": {
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/main.dart:40:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+                  "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+                  "receiver": {
+                    "t": "invoke",
+                    "symbol": "flutter#ScaffoldMessenger.of",
+                    "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+                    "args": {
+                      "0": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      }
+                    },
+                    "type": "flutter#ScaffoldMessengerState",
+                    "span": {
+                      "file": "lib/main.dart",
+                      "line": 40
+                    }
+                  },
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "flutter#SnackBar",
+                      "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+                      "args": {
+                        "content": {
+                          "t": "invoke",
+                          "symbol": "flutter#Text",
+                          "decl": "package:flutter/src/widgets/text.dart#Text",
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "Not yet",
+                              "span": {
+                                "file": "lib/main.dart",
+                                "line": 42
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/main.dart",
+                            "line": 42
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 42
+                      }
+                    }
+                  },
+                  "type": "flutter#ScaffoldFeatureController",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 42
+                  }
+                }
+              ]
+            },
+            "label": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "easy_localization#StringTranslateExtension.tr",
+                  "decl": "package:easy_localization/src/public_ext.dart#StringTranslateExtension.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "add",
+                    "span": {
+                      "file": "lib/main.dart",
+                      "line": 43
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 43
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 43
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 39
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 36
+      }
+    },
+    "l10n_regional#BooksScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "easy_localization#StringTranslateExtension.tr",
+                  "decl": "package:easy_localization/src/public_ext.dart#StringTranslateExtension.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "title",
+                    "span": {
+                      "file": "lib/main.dart",
+                      "line": 37
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 37
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 37
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 37
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Version 2",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 38
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 38
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 38
+          }
+        },
+        "floatingActionButton": {
+          "t": "invoke",
+          "symbol": "flutter#FloatingActionButton.extended",
+          "decl": "package:flutter/src/material/floating_action_button.dart#FloatingActionButton",
+          "args": {
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/main.dart:40:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+                  "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+                  "receiver": {
+                    "t": "invoke",
+                    "symbol": "flutter#ScaffoldMessenger.of",
+                    "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+                    "args": {
+                      "0": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      }
+                    },
+                    "type": "flutter#ScaffoldMessengerState",
+                    "span": {
+                      "file": "lib/main.dart",
+                      "line": 40
+                    }
+                  },
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "flutter#SnackBar",
+                      "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+                      "args": {
+                        "content": {
+                          "t": "invoke",
+                          "symbol": "flutter#Text",
+                          "decl": "package:flutter/src/widgets/text.dart#Text",
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "Not yet",
+                              "span": {
+                                "file": "lib/main.dart",
+                                "line": 42
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/main.dart",
+                            "line": 42
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 42
+                      }
+                    }
+                  },
+                  "type": "flutter#ScaffoldFeatureController",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 42
+                  }
+                }
+              ]
+            },
+            "label": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "easy_localization#StringTranslateExtension.tr",
+                  "decl": "package:easy_localization/src/public_ext.dart#StringTranslateExtension.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "add",
+                    "span": {
+                      "file": "lib/main.dart",
+                      "line": 43
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 43
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 43
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 39
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 36
+      }
+    }
+  },
+  "values": {},
+  "constructors": {},
+  "calls": {
+    "closure:lib/main.dart:40:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessenger.of",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            }
+          },
+          "type": "flutter#ScaffoldMessengerState",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 40
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#ScaffoldMessenger.of",
+            "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext",
+                "param": "context"
+              }
+            },
+            "type": "flutter#ScaffoldMessengerState",
+            "span": {
+              "file": "lib/main.dart",
+              "line": 40
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#SnackBar",
+              "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+              "args": {
+                "content": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Not yet",
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 42
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 42
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 42
+              }
+            }
+          },
+          "type": "flutter#ScaffoldFeatureController",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 42
+          }
+        },
+        "conditions": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "helpwright-monorepo",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "helpwright": "node packages/cli/src/bin.ts",
+    "build": "node scripts/build.ts",
+    "build:helper": "node scripts/build-helper.ts",
+    "notices": "node scripts/third-party-notices.ts",
+    "schemas": "node scripts/export-schemas.ts",
+    "lint": "eslint --cache --cache-location node_modules/.cache/eslint/ . && prettier --check --cache .",
+    "format": "prettier --write . && eslint --fix .",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "test:update": "HELPWRIGHT_UPDATE_GOLDEN=1 vitest run",
+    "test:dart": "cd analyzers/dart && dart pub get && dart format --output=none --set-exit-if-changed . && dart analyze --fatal-infos && dart test",
+    "test:fixtures": "pnpm build:helper && bash scripts/check-fixtures.sh && HELPWRIGHT_FLUTTER_TESTS=1 vitest run --testTimeout=60000 packages/cli/test/fixtures-flutter.test.ts packages/cli/test/helper-fixtures.test.ts packages/cli/test/profile-modules-flutter.test.ts packages/cli/test/engine-fixtures.test.ts",
+    "check": "node scripts/check.ts",
+    "check:full": "node scripts/check.ts --full",
+    "link:global": "node scripts/link-global.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.6",
+    "esbuild": "0.28.2",
+    "eslint": "10.14.0",
+    "eslint-config-prettier": "10.1.8",
+    "prettier": "3.9.10",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.71.2",
+    "vitest": "5.1.0",
+    "yaml": "2.9.1"
+  }
+}

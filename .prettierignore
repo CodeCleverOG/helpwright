@@ -1,0 +1,15 @@
+*.md
+pnpm-lock.yaml
+dist/
+coverage/
+# GSD's local run state (ignored by git)
+.gsd/
+analyzers/
+schemas/*/*.json
+# Fixture apps: their files are referenced by line number from the golden artifacts
+fixtures/
+# The website has its own toolchain (website/package.json)
+website/
+
+# Name placeholders published to npm and pub.dev, outside the workspace
+placeholder-packages/

@@ -1,0 +1,1713 @@
+{
+  "nodes": [
+    {
+      "id": "action.compose.invite",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 66,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.invite",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_ComposeScreenState._error",
+          "when": [
+            "condition.opaque.compose_4e7e8558"
+          ]
+        },
+        {
+          "kind": "change",
+          "target": "_ComposeScreenState._error",
+          "when": [
+            "condition.opaque.compose_9b9129a0"
+          ]
+        },
+        {
+          "kind": "close",
+          "when": [
+            "condition.opaque.compose_4e7e8558"
+          ]
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "_ComposeScreenState._invite",
+          "file": "lib/screens/compose_screen.dart",
+          "line": 36
+        },
+        {
+          "symbol": "_ComposeScreenState._check",
+          "file": "lib/screens/compose_screen.dart",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "id": "action.compose.send",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 60,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.sending",
+      "label_variants": [
+        {
+          "label": "string.lit.sending",
+          "when": [
+            "condition.opaque.compose_14e41c74"
+          ]
+        },
+        {
+          "label": "string.lit.send",
+          "when": [
+            "condition.opaque.compose_7aa49f6e_2"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "change",
+          "target": "Inbox.notices",
+          "texts": [
+            "string.lit.message_sent"
+          ],
+          "when": [
+            "condition.opaque.compose_7aa49f6e",
+            "condition.opaque.compose_9a2c8c01"
+          ]
+        },
+        {
+          "kind": "change",
+          "target": "_ComposeScreenState._missing",
+          "when": [
+            "condition.opaque.compose_7177c73a",
+            "condition.opaque.compose_7aa49f6e"
+          ]
+        },
+        {
+          "kind": "change",
+          "target": "_ComposeScreenState._sending",
+          "when": [
+            "condition.opaque.compose_7aa49f6e",
+            "condition.opaque.compose_9a2c8c01"
+          ]
+        },
+        {
+          "kind": "close",
+          "when": [
+            "condition.opaque.compose_7aa49f6e",
+            "condition.opaque.compose_9a2c8c01"
+          ]
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "_ComposeScreenState._send",
+          "file": "lib/screens/compose_screen.dart",
+          "line": 26
+        },
+        {
+          "symbol": "Inbox.add",
+          "file": "lib/state/inbox.dart",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "id": "action.compose.slider",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 68,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "slider",
+      "label": null,
+      "range": {
+        "min": 1,
+        "max": 5,
+        "divisions": 4
+      },
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_ComposeScreenState._priority"
+        }
+      ],
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.compose.slider_2",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 81,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "slider",
+      "label": null,
+      "range": {
+        "min": 10,
+        "max": 500,
+        "value": 0.25
+      },
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_ComposeScreenState._limit",
+          "when": [
+            "condition.opaque.compose_4682face"
+          ]
+        }
+      ],
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.compose.toggle",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 76,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "toggle",
+      "label": null,
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_ComposeScreenState._limitOn"
+        }
+      ],
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.home.attach_file",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 76,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.attach_file",
+      "effects": [
+        {
+          "kind": "pick_file"
+        }
+      ]
+    },
+    {
+      "id": "action.home.buzz",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 93,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.buzz",
+      "unresolved": [
+        {
+          "part": "effect",
+          "reason": "not_found",
+          "symbol": "flutter#HapticFeedback.vibrate",
+          "file": "lib/screens/home_screen.dart",
+          "line": 94
+        }
+      ]
+    },
+    {
+      "id": "action.home.count",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 97,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.count",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_HomeScreenState._counter"
+        }
+      ]
+    },
+    {
+      "id": "action.home.day",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 81,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.day",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_HomeScreenState._liked"
+        }
+      ]
+    },
+    {
+      "id": "action.home.delete",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 37,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "area",
+      "gesture": "swipe",
+      "label": "string.lit.delete",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_HomeScreenState._counter"
+        }
+      ]
+    },
+    {
+      "id": "action.home.inbox",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 84,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.inbox"
+    },
+    {
+      "id": "action.home.liked_double_tap",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 53,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "gesture": "double_tap",
+      "label": "string.lit.liked",
+      "label_variants": [
+        {
+          "label": "string.lit.liked",
+          "when": [
+            "condition.opaque.home_5aa8faef"
+          ]
+        },
+        {
+          "label": "string.lit.photo",
+          "when": [
+            "condition.opaque.home_f22f87b2"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_HomeScreenState._liked"
+        }
+      ]
+    },
+    {
+      "id": "action.home.note",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 41,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.note"
+    },
+    {
+      "id": "action.home.note_long_press",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 41,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "gesture": "long_press",
+      "label": "string.lit.note",
+      "effects": [
+        {
+          "kind": "copy"
+        }
+      ]
+    },
+    {
+      "id": "action.home.open_website",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 57,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.open_website",
+      "effects": [
+        {
+          "kind": "open_url"
+        }
+      ]
+    },
+    {
+      "id": "action.home.pick_photo",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 70,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.lit.pick_photo",
+      "icon": "photo",
+      "effects": [
+        {
+          "kind": "pick_file"
+        }
+      ]
+    },
+    {
+      "id": "action.home.reload",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 33,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "area",
+      "gesture": "pull_to_refresh",
+      "label": null,
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_HomeScreenState._liked"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "_HomeScreenState._reload",
+          "file": "lib/screens/home_screen.dart",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "id": "action.home.reset",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 105,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.reset",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_HomeScreenState._counter"
+        }
+      ]
+    },
+    {
+      "id": "action.home.share",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 65,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.share",
+      "effects": [
+        {
+          "kind": "share"
+        }
+      ]
+    },
+    {
+      "id": "action.home.terms",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 61,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.terms",
+      "effects": [
+        {
+          "kind": "open_url",
+          "target": "https://example.com/terms"
+        }
+      ]
+    },
+    {
+      "id": "action.home.week",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 81,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.week",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_HomeScreenState._liked"
+        }
+      ]
+    },
+    {
+      "id": "condition.opaque.compose_14e41c74",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 62,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "_sending"
+    },
+    {
+      "id": "condition.opaque.compose_4682face",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 84,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "_limitOn"
+    },
+    {
+      "id": "condition.opaque.compose_4e7e8558",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 38,
+        "symbol": "_ComposeScreenState._invite",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "_check(_email.text) == null"
+    },
+    {
+      "id": "condition.opaque.compose_7177c73a",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 27,
+        "symbol": "_ComposeScreenState._send",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "_message.text.isEmpty"
+    },
+    {
+      "id": "condition.opaque.compose_7aa49f6e",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 61,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!_sending"
+    },
+    {
+      "id": "condition.opaque.compose_7aa49f6e_2",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 62,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!_sending"
+    },
+    {
+      "id": "condition.opaque.compose_9a2c8c01",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 27,
+        "symbol": "_ComposeScreenState._send",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!_message.text.isEmpty"
+    },
+    {
+      "id": "condition.opaque.compose_9b9129a0",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 38,
+        "symbol": "_ComposeScreenState._invite",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "_check(_email.text) != null"
+    },
+    {
+      "id": "condition.opaque.home_5aa8faef",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 55,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "_liked"
+    },
+    {
+      "id": "condition.opaque.home_f22f87b2",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 55,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!_liked"
+    },
+    {
+      "id": "field.compose.field",
+      "kind": "field",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 58,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "label": null,
+      "input_type": "text",
+      "required": false,
+      "secure": false
+    },
+    {
+      "id": "field.compose.field_2",
+      "kind": "field",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 64,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "label": null,
+      "input_type": "text",
+      "required": false,
+      "secure": false
+    },
+    {
+      "id": "message.compose.email_is_required",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 47,
+        "symbol": "_ComposeScreenState._check",
+        "confidence": "exact"
+      },
+      "type": "error",
+      "text": "string.lit.email_is_required"
+    },
+    {
+      "id": "message.compose.enter_a_valid_email",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 48,
+        "symbol": "_ComposeScreenState._check",
+        "confidence": "exact"
+      },
+      "type": "error",
+      "text": "string.lit.enter_a_valid_email"
+    },
+    {
+      "id": "message.compose.write_a_message_first",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 59,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "error",
+      "text": "string.lit.write_a_message_first"
+    },
+    {
+      "id": "screen.compose",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 9,
+        "symbol": "ComposeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.compose",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.daily_limit"
+        }
+      ]
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 14,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.home",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.inbox",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 6,
+        "symbol": "InboxScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.inbox",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.splash",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/splash_screen.dart",
+        "line": 6,
+        "symbol": "SplashScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [],
+      "entry": true,
+      "texts": [
+        {
+          "text": "string.lit.welcome"
+        }
+      ]
+    },
+    {
+      "id": "string.lit.attach_file",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 78,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Attach file"
+      }
+    },
+    {
+      "id": "string.lit.buzz",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 95,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Buzz"
+      }
+    },
+    {
+      "id": "string.lit.compose",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 55,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Compose"
+      }
+    },
+    {
+      "id": "string.lit.count",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 100,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Count"
+      }
+    },
+    {
+      "id": "string.lit.daily_limit",
+      "kind": "string",
+      "source": {
+        "file": "lib/widgets/limit_slider.dart",
+        "line": 20,
+        "symbol": "LimitSlider.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Daily limit"
+      }
+    },
+    {
+      "id": "string.lit.day",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 81,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Day"
+      }
+    },
+    {
+      "id": "string.lit.delete",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 39,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Delete"
+      }
+    },
+    {
+      "id": "string.lit.email_is_required",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 47,
+        "symbol": "_ComposeScreenState._check",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Email is required"
+      }
+    },
+    {
+      "id": "string.lit.enter_a_valid_email",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 48,
+        "symbol": "_ComposeScreenState._check",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Enter a valid email"
+      }
+    },
+    {
+      "id": "string.lit.home",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 32,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Home"
+      }
+    },
+    {
+      "id": "string.lit.inbox",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 91,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Inbox"
+      }
+    },
+    {
+      "id": "string.lit.invite",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 66,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Invite"
+      }
+    },
+    {
+      "id": "string.lit.liked",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 55,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Liked"
+      }
+    },
+    {
+      "id": "string.lit.message_sent",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 32,
+        "symbol": "_ComposeScreenState._send",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Message sent"
+      }
+    },
+    {
+      "id": "string.lit.note",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 42,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Note"
+      }
+    },
+    {
+      "id": "string.lit.open_website",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 59,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open website"
+      }
+    },
+    {
+      "id": "string.lit.photo",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 55,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Photo"
+      }
+    },
+    {
+      "id": "string.lit.pick_photo",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 71,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Pick photo"
+      }
+    },
+    {
+      "id": "string.lit.reset",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 107,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Reset"
+      }
+    },
+    {
+      "id": "string.lit.send",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 62,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Send"
+      }
+    },
+    {
+      "id": "string.lit.sending",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 62,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sending…"
+      }
+    },
+    {
+      "id": "string.lit.share",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 68,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Share"
+      }
+    },
+    {
+      "id": "string.lit.terms",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 63,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Terms"
+      }
+    },
+    {
+      "id": "string.lit.week",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 81,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Week"
+      }
+    },
+    {
+      "id": "string.lit.welcome",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/splash_screen.dart",
+        "line": 28,
+        "symbol": "_SplashScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome"
+      }
+    },
+    {
+      "id": "string.lit.write_a_message_first",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 59,
+        "symbol": "_ComposeScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Write a message first."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.compose.invite",
+      "type": "triggers",
+      "to": "message.compose.email_is_required",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 39,
+        "symbol": "_ComposeScreenState._invite",
+        "confidence": "exact"
+      },
+      "when": [
+        "condition.opaque.compose_9b9129a0"
+      ]
+    },
+    {
+      "from": "action.compose.invite",
+      "type": "triggers",
+      "to": "message.compose.enter_a_valid_email",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 39,
+        "symbol": "_ComposeScreenState._invite",
+        "confidence": "exact"
+      },
+      "when": [
+        "condition.opaque.compose_9b9129a0"
+      ]
+    },
+    {
+      "from": "action.compose.send",
+      "type": "triggers",
+      "to": "message.compose.write_a_message_first",
+      "source": {
+        "file": "lib/screens/compose_screen.dart",
+        "line": 28,
+        "symbol": "_ComposeScreenState._send",
+        "confidence": "exact"
+      },
+      "when": [
+        "condition.opaque.compose_7177c73a",
+        "condition.opaque.compose_7aa49f6e"
+      ]
+    },
+    {
+      "from": "action.home.inbox",
+      "type": "navigates_to",
+      "to": "screen.inbox",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 85,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.note",
+      "type": "navigates_to",
+      "to": "screen.compose",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 43,
+        "symbol": "_HomeScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "action.compose.invite"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "action.compose.send"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "action.compose.slider"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "action.compose.slider_2"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "action.compose.toggle"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "field.compose.field"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "field.compose.field_2"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "message.compose.email_is_required"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "message.compose.enter_a_valid_email"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "message.compose.write_a_message_first"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.attach_file"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.buzz"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.count"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.day"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.delete"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.inbox"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.liked_double_tap"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.note"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.note_long_press"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.open_website"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.pick_photo"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.reload"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.reset"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.share"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.terms"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.week"
+    },
+    {
+      "from": "screen.splash",
+      "type": "navigates_to",
+      "to": "screen.home",
+      "source": {
+        "file": "lib/screens/splash_screen.dart",
+        "line": 19,
+        "symbol": "_SplashScreenState.initState",
+        "confidence": "exact"
+      },
+      "mode": "replace"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.splash"
+      ],
+      "screens": [
+        {
+          "screen": "screen.compose",
+          "paths": [
+            {
+              "start": "screen.splash",
+              "hops": [
+                {
+                  "action": "screen.splash",
+                  "to": "screen.home"
+                },
+                {
+                  "action": "action.home.note",
+                  "to": "screen.compose"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.splash",
+              "hops": [
+                {
+                  "action": "screen.splash",
+                  "to": "screen.home"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.inbox",
+          "paths": [
+            {
+              "start": "screen.splash",
+              "hops": [
+                {
+                  "action": "screen.splash",
+                  "to": "screen.home"
+                },
+                {
+                  "action": "action.home.inbox",
+                  "to": "screen.inbox"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.splash",
+          "paths": [
+            {
+              "start": "screen.splash",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [
+      {
+        "message": "message.compose.email_is_required",
+        "screens": [
+          "screen.compose"
+        ],
+        "triggers": [
+          "action.compose.invite"
+        ],
+        "fields": [],
+        "conditions": [
+          "condition.opaque.compose_9b9129a0"
+        ]
+      },
+      {
+        "message": "message.compose.enter_a_valid_email",
+        "screens": [
+          "screen.compose"
+        ],
+        "triggers": [
+          "action.compose.invite"
+        ],
+        "fields": [],
+        "conditions": [
+          "condition.opaque.compose_9b9129a0"
+        ]
+      },
+      {
+        "message": "message.compose.write_a_message_first",
+        "screens": [
+          "screen.compose"
+        ],
+        "triggers": [
+          "action.compose.send"
+        ],
+        "fields": [],
+        "conditions": [
+          "condition.opaque.compose_7177c73a",
+          "condition.opaque.compose_7aa49f6e"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ComposeScreenState.build",
+        "texts": [
+          "Priority"
+        ],
+        "file": "lib/screens/compose_screen.dart",
+        "line": 73
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_HomeScreenState.build",
+        "texts": [
+          "Note"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 50
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_HomeScreenState.build",
+        "texts": [
+          "https://example.com/terms"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 62
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_HomeScreenState.build",
+        "texts": [
+          "Hi"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 67
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "Inbox.add",
+        "texts": [
+          "n{length}"
+        ],
+        "file": "lib/state/inbox.dart",
+        "line": 15
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Notice",
+        "file": "lib/state/inbox.dart",
+        "line": 2
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Swap",
+        "file": "lib/widgets/swap.dart",
+        "line": 4
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ComposeScreenState._message",
+        "file": "lib/screens/compose_screen.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ComposeScreenState._email",
+        "file": "lib/screens/compose_screen.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ComposeScreenState._missing",
+        "file": "lib/screens/compose_screen.dart",
+        "line": 19
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ComposeScreenState._sending",
+        "file": "lib/screens/compose_screen.dart",
+        "line": 20
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ComposeScreenState._error",
+        "file": "lib/screens/compose_screen.dart",
+        "line": 21
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ComposeScreenState._priority",
+        "file": "lib/screens/compose_screen.dart",
+        "line": 22
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ComposeScreenState._limitOn",
+        "file": "lib/screens/compose_screen.dart",
+        "line": 23
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ComposeScreenState._limit",
+        "file": "lib/screens/compose_screen.dart",
+        "line": 24
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_HomeScreenState._liked",
+        "file": "lib/screens/home_screen.dart",
+        "line": 22
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_HomeScreenState._counter",
+        "file": "lib/screens/home_screen.dart",
+        "line": 23
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Notice.id",
+        "file": "lib/state/inbox.dart",
+        "line": 5
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Notice.title",
+        "file": "lib/state/inbox.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Inbox.notices",
+        "file": "lib/state/inbox.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ChoiceRow.choices",
+        "file": "lib/widgets/choice_row.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ChoiceRow.onSelected",
+        "file": "lib/widgets/choice_row.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ErrorLine.message",
+        "file": "lib/widgets/error_line.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "LimitSlider.min",
+        "file": "lib/widgets/limit_slider.dart",
+        "line": 12
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "LimitSlider.max",
+        "file": "lib/widgets/limit_slider.dart",
+        "line": 13
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "LimitSlider.onChanged",
+        "file": "lib/widgets/limit_slider.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Swap.child",
+        "file": "lib/widgets/swap.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_SwapState._child",
+        "file": "lib/widgets/swap.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "EffectsApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ComposeScreen.createState",
+        "file": "lib/screens/compose_screen.dart",
+        "line": 13
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "HomeScreen.createState",
+        "file": "lib/screens/home_screen.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "SplashScreen.createState",
+        "file": "lib/screens/splash_screen.dart",
+        "line": 10
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Swap.createState",
+        "file": "lib/widgets/swap.dart",
+        "line": 10
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_SwapState.initState",
+        "file": "lib/widgets/swap.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "inbox",
+        "file": "lib/state/inbox.dart",
+        "line": 19
+      },
+      {
+        "kind": "unresolved_effect",
+        "detail": "not recognized: flutter#HapticFeedback.vibrate",
+        "file": "lib/screens/home_screen.dart",
+        "line": 94
+      }
+    ]
+  }
+}

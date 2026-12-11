@@ -1,0 +1,57 @@
+---
+title: Export and approve
+description: "Ask your agent to export; approve the FAQs when it asks, in the chat or in your terminal, and it exports them for your app and your support platform."
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+Ask your agent:
+
+```text
+Export the docs
+```
+
+If every FAQ is approved, it exports right away. If FAQs wait for your approval, it lists them with what to check and asks you to approve them. Read them and reply "approved" (or "approve faq.log_out" for one): the agent approves them for you and finishes the export. Or approve them in your terminal, as below, and tell the agent "done".
+
+## Approve the FAQs
+
+To approve them yourself, in a terminal:
+
+```bash
+helpwright approve
+```
+
+This lists the FAQs waiting, with what to check in each. Read them, fix any by editing the file or asking the agent, then approve:
+
+```bash
+helpwright approve --all                      # or by id: helpwright approve faq.log_out
+```
+
+Type `yes` to confirm. (When the agent approves for you, it runs the same command with `--yes`, which stands in for your typed yes.) Then commit `.helpwright/`: Helpwright compares later changes with this commit.
+
+Approving doesn't export anything by itself. The agent finishes the export you asked for, or say "Export the docs" later.
+
+<Aside type="note">
+A FAQ is approved only when you say so, in the chat or with a typed yes in your terminal. The agent never approves on its own. Read more in [Approval and the docs version](../../concepts/approval/).
+</Aside>
+
+## Export
+
+Once you tell your agent you approved, it runs `helpwright export` for you. You can run it yourself too:
+
+```bash
+helpwright export
+```
+
+It writes:
+
+- **For your app:** `.helpwright/export/faq.json`, every approved FAQ in your app's default language, without citations. `--app-out <file>` writes it elsewhere, such as `assets/helpwright/faq.json`. The format is described in [Export formats](../../reference/export-formats/).
+- **For support tools:** `.helpwright/export/support/`, with `kb.docx` and `kb.md` (every section of the manual, without citations or "Unknown" notes) and `faq.docx` and `faq.md` (the same FAQs as the JSON). `--support-out <folder>` writes them elsewhere. [Where to add them](../../guides/support-tools/).
+
+Before you have FAQs, it writes the manual alone. Once there are FAQs, it writes nothing while one waits for approval (a new one, or one changed since you approved it): approve them, then export. It also stops while `helpwright validate` finds errors in the manual. See [`helpwright export` refuses](../../help/troubleshooting/#helpwright-export-refuses).
+
+## Next
+
+- Show the FAQs in your app: [Show the FAQs in your Flutter app](../../guides/flutter-app/).
+- Give them to your support platform: [Use your docs with support tools](../../guides/support-tools/).
+- After a code change: [Keeping docs up to date](../../concepts/updates/).

@@ -1,0 +1,559 @@
+{
+  "nodes": [
+    {
+      "id": "action.account.sign_out",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 36,
+        "symbol": "AccountDrawer.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.sign_out",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.filter.folders",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/filter_drawer.dart",
+        "line": 18,
+        "symbol": "FilterDrawer.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.folders"
+    },
+    {
+      "id": "action.filter.unread_only",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/filter_drawer.dart",
+        "line": 12,
+        "symbol": "FilterDrawer.build",
+        "confidence": "exact"
+      },
+      "element": "toggle",
+      "label": "string.lit.unread_only"
+    },
+    {
+      "id": "action.inbox.filters",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 39,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.filters"
+    },
+    {
+      "id": "action.inbox.open_drawer",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 21,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "menu",
+      "slot": "appBar.leading"
+    },
+    {
+      "id": "action.inbox.open_end_drawer",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 21,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "menu",
+      "slot": "appBar.actions"
+    },
+    {
+      "id": "action.inbox_drawer.settings",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 25,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.settings"
+    },
+    {
+      "id": "action.settings.account",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 16,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.lit.account",
+      "icon": "person",
+      "slot": "appBar.actions"
+    },
+    {
+      "id": "condition.platform.not_web",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 19,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "type": "platform",
+      "expression": "platform != web",
+      "platforms": [
+        "android",
+        "ios",
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "screen.account",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 30,
+        "symbol": "AccountDrawer",
+        "confidence": "exact"
+      },
+      "type": "drawer",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.filter",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/filter_drawer.dart",
+        "line": 3,
+        "symbol": "FilterDrawer",
+        "confidence": "exact"
+      },
+      "type": "drawer",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.filters"
+        }
+      ]
+    },
+    {
+      "id": "screen.inbox",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 6,
+        "symbol": "InboxScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.inbox",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.inbox_drawer",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 22,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "drawer",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.settings",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 4,
+        "symbol": "SettingsScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.settings",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.nothing_to_set_yet"
+        }
+      ]
+    },
+    {
+      "id": "string.lit.account",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 17,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Account"
+      }
+    },
+    {
+      "id": "string.lit.filters",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/filter_drawer.dart",
+        "line": 11,
+        "symbol": "FilterDrawer.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Filters"
+      }
+    },
+    {
+      "id": "string.lit.folders",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/filter_drawer.dart",
+        "line": 20,
+        "symbol": "FilterDrawer.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Folders"
+      }
+    },
+    {
+      "id": "string.lit.inbox",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 21,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Inbox"
+      }
+    },
+    {
+      "id": "string.lit.nothing_to_set_yet",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 25,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Nothing to set yet"
+      }
+    },
+    {
+      "id": "string.lit.settings",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 26,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Settings"
+      }
+    },
+    {
+      "id": "string.lit.sign_out",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 37,
+        "symbol": "AccountDrawer.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign out"
+      }
+    },
+    {
+      "id": "string.lit.unread_only",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/filter_drawer.dart",
+        "line": 13,
+        "symbol": "FilterDrawer.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Unread only"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.filter.folders",
+      "type": "navigates_to",
+      "to": "screen.inbox_drawer",
+      "source": {
+        "file": "lib/screens/filter_drawer.dart",
+        "line": 19,
+        "symbol": "FilterDrawer.build",
+        "confidence": "exact"
+      },
+      "mode": "drawer"
+    },
+    {
+      "from": "action.inbox.filters",
+      "type": "navigates_to",
+      "to": "screen.filter",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 40,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "drawer"
+    },
+    {
+      "from": "action.inbox.open_drawer",
+      "type": "navigates_to",
+      "to": "screen.inbox_drawer",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 21,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "drawer"
+    },
+    {
+      "from": "action.inbox.open_end_drawer",
+      "type": "navigates_to",
+      "to": "screen.filter",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 21,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "drawer"
+    },
+    {
+      "from": "action.inbox_drawer.settings",
+      "type": "navigates_to",
+      "to": "screen.settings",
+      "source": {
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 27,
+        "symbol": "_InboxScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.settings.account",
+      "type": "navigates_to",
+      "to": "screen.account",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 19,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "drawer",
+      "when": [
+        "condition.platform.not_web"
+      ]
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.sign_out"
+    },
+    {
+      "from": "screen.filter",
+      "type": "contains",
+      "to": "action.filter.folders"
+    },
+    {
+      "from": "screen.filter",
+      "type": "contains",
+      "to": "action.filter.unread_only"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.filters"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.open_drawer"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.open_end_drawer"
+    },
+    {
+      "from": "screen.inbox_drawer",
+      "type": "contains",
+      "to": "action.inbox_drawer.settings"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.account"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.inbox"
+      ],
+      "screens": [
+        {
+          "screen": "screen.account",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.open_drawer",
+                  "to": "screen.inbox_drawer"
+                },
+                {
+                  "action": "action.inbox_drawer.settings",
+                  "to": "screen.settings"
+                },
+                {
+                  "action": "action.settings.account",
+                  "to": "screen.account"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.filter",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.filters",
+                  "to": "screen.filter"
+                }
+              ]
+            },
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.open_end_drawer",
+                  "to": "screen.filter"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.inbox",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.inbox_drawer",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.open_drawer",
+                  "to": "screen.inbox_drawer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.settings",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.open_drawer",
+                  "to": "screen.inbox_drawer"
+                },
+                {
+                  "action": "action.inbox_drawer.settings",
+                  "to": "screen.settings"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_InboxScreenState._scaffoldKey",
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "MailApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "InboxScreen.createState",
+        "file": "lib/screens/inbox_screen.dart",
+        "line": 10
+      }
+    ]
+  }
+}

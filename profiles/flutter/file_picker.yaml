@@ -1,0 +1,6 @@
+# file_picker: the file and folder picker. Fixture: effects.
+activate_when: { package: file_picker }
+
+effects:
+  pick_file:
+    - call: [file_picker#FilePicker.pickFiles, file_picker#FilePicker.getDirectoryPath]

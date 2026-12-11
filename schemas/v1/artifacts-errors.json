@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artifacts-errors.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "message": {
+        "type": "string",
+        "pattern": "^(?:message|validation)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+      },
+      "screens": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^(?:screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        }
+      },
+      "triggers": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^(?:action)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        }
+      },
+      "fields": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^(?:field)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        }
+      },
+      "conditions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^(?:condition)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        }
+      }
+    },
+    "required": [
+      "message",
+      "screens",
+      "triggers",
+      "fields",
+      "conditions"
+    ],
+    "additionalProperties": false
+  }
+}

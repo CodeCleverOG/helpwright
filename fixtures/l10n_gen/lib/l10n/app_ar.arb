@@ -1,0 +1,8 @@
+{
+  "@@locale": "ar",
+  "appTitle": "ملاحظات",
+  "newNote": "ملاحظة جديدة",
+  "settings": "الإعدادات",
+  "deleteAll": "حذف الكل",
+  "notesDeleted": "{count, plural, =1{تم حذف ملاحظة واحدة} other{تم حذف {count} ملاحظات}}"
+}

@@ -1,0 +1,4854 @@
+{
+  "files": [
+    "lib/links.dart",
+    "lib/main.dart",
+    "lib/translations.dart",
+    "lib/views/about_view.dart",
+    "lib/views/cart_view.dart",
+    "lib/views/home_view.dart",
+    "lib/views/order_views.dart",
+    "lib/views/product_view.dart"
+  ],
+  "declarations": {
+    "lib/links.dart": [
+      {
+        "decl": "package:nav_getx/links.dart#incomingLinks",
+        "symbol": "nav_getx#incomingLinks",
+        "kind": "variable",
+        "supertypes": [],
+        "span": {
+          "file": "lib/links.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:nav_getx/links.dart#LinkHandler",
+        "symbol": "nav_getx#LinkHandler",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/links.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:nav_getx/links.dart#LinkHandler.start",
+        "symbol": "nav_getx#LinkHandler.start",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/links.dart",
+          "line": 10
+        }
+      }
+    ],
+    "lib/main.dart": [
+      {
+        "decl": "package:nav_getx/main.dart#main",
+        "symbol": "nav_getx#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 11
+        }
+      },
+      {
+        "decl": "package:nav_getx/main.dart#ShopApp",
+        "symbol": "nav_getx#ShopApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 16
+        }
+      },
+      {
+        "decl": "package:nav_getx/main.dart#ShopApp.build",
+        "symbol": "nav_getx#ShopApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 20
+        }
+      }
+    ],
+    "lib/translations.dart": [
+      {
+        "decl": "package:nav_getx/translations.dart#AppTranslations",
+        "symbol": "nav_getx#AppTranslations",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "get#Translations"
+        ],
+        "span": {
+          "file": "lib/translations.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:nav_getx/translations.dart#AppTranslations.keys",
+        "symbol": "nav_getx#AppTranslations.keys",
+        "kind": "getter",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/translations.dart",
+          "line": 5
+        }
+      }
+    ],
+    "lib/views/about_view.dart": [
+      {
+        "decl": "package:nav_getx/views/about_view.dart#AboutView",
+        "symbol": "nav_getx#AboutView",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/views/about_view.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/about_view.dart#AboutView.build",
+        "symbol": "nav_getx#AboutView.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/views/about_view.dart",
+          "line": 8
+        }
+      }
+    ],
+    "lib/views/cart_view.dart": [
+      {
+        "decl": "package:nav_getx/views/cart_view.dart#CartView",
+        "symbol": "nav_getx#CartView",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/views/cart_view.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/cart_view.dart#CartView.build",
+        "symbol": "nav_getx#CartView.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/views/cart_view.dart",
+          "line": 8
+        }
+      }
+    ],
+    "lib/views/home_view.dart": [
+      {
+        "decl": "package:nav_getx/views/home_view.dart#HomeController",
+        "symbol": "nav_getx#HomeController",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Listenable",
+          "get#DisposableInterface",
+          "get#GetLifeCycle",
+          "get#GetLifeCycleBase",
+          "get#GetxController",
+          "get#ListNotifierMixin",
+          "get#ListenableMixin"
+        ],
+        "span": {
+          "file": "lib/views/home_view.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/home_view.dart#HomeController.count",
+        "symbol": "nav_getx#HomeController.count",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/views/home_view.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/home_view.dart#HomeController.items",
+        "symbol": "nav_getx#HomeController.items",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/views/home_view.dart",
+          "line": 8
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/home_view.dart#HomeController.addToCart",
+        "symbol": "nav_getx#HomeController.addToCart",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/views/home_view.dart",
+          "line": 10
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/home_view.dart#HomeController.onReady",
+        "symbol": "nav_getx#HomeController.onReady",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/views/home_view.dart",
+          "line": 17
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/home_view.dart#HomeView",
+        "symbol": "nav_getx#HomeView",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget",
+          "get#GetView"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/views/home_view.dart",
+          "line": 23
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/home_view.dart#HomeView.build",
+        "symbol": "nav_getx#HomeView.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/views/home_view.dart",
+          "line": 27
+        }
+      }
+    ],
+    "lib/views/order_views.dart": [
+      {
+        "decl": "package:nav_getx/views/order_views.dart#OrdersView",
+        "symbol": "nav_getx#OrdersView",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/views/order_views.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/order_views.dart#OrdersView.build",
+        "symbol": "nav_getx#OrdersView.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/views/order_views.dart",
+          "line": 10
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/order_views.dart#LegacyView",
+        "symbol": "nav_getx#LegacyView",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/views/order_views.dart",
+          "line": 16
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/order_views.dart#LegacyView.build",
+        "symbol": "nav_getx#LegacyView.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/views/order_views.dart",
+          "line": 20
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/order_views.dart#PromoView",
+        "symbol": "nav_getx#PromoView",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/views/order_views.dart",
+          "line": 26
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/order_views.dart#PromoView.build",
+        "symbol": "nav_getx#PromoView.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/views/order_views.dart",
+          "line": 30
+        }
+      }
+    ],
+    "lib/views/product_view.dart": [
+      {
+        "decl": "package:nav_getx/views/product_view.dart#ProductView",
+        "symbol": "nav_getx#ProductView",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/views/product_view.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/product_view.dart#ProductView.build",
+        "symbol": "nav_getx#ProductView.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/views/product_view.dart",
+          "line": 8
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/product_view.dart#ShareSheet",
+        "symbol": "nav_getx#ShareSheet",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/views/product_view.dart",
+          "line": 21
+        }
+      },
+      {
+        "decl": "package:nav_getx/views/product_view.dart#ShareSheet.build",
+        "symbol": "nav_getx#ShareSheet.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/views/product_view.dart",
+          "line": 25
+        }
+      }
+    ]
+  },
+  "types": {
+    "nav_getx#incomingLinks": "dart:async#StreamController",
+    "nav_getx#LinkHandler": "nav_getx#LinkHandler",
+    "nav_getx#LinkHandler.start": null,
+    "nav_getx#main": null,
+    "nav_getx#ShopApp": "nav_getx#ShopApp",
+    "nav_getx#ShopApp.build": "flutter#Widget",
+    "nav_getx#AppTranslations": "nav_getx#AppTranslations",
+    "nav_getx#AppTranslations.keys": "dart:core#Map",
+    "nav_getx#AboutView": "nav_getx#AboutView",
+    "nav_getx#AboutView.build": "flutter#Widget",
+    "nav_getx#CartView": "nav_getx#CartView",
+    "nav_getx#CartView.build": "flutter#Widget",
+    "nav_getx#HomeController": "nav_getx#HomeController",
+    "nav_getx#HomeController.count": "get#RxInt",
+    "nav_getx#HomeController.items": "get#RxList",
+    "nav_getx#HomeController.addToCart": null,
+    "nav_getx#HomeController.onReady": null,
+    "nav_getx#HomeView": "nav_getx#HomeView",
+    "nav_getx#HomeView.build": "flutter#Widget",
+    "nav_getx#OrdersView": "nav_getx#OrdersView",
+    "nav_getx#OrdersView.build": "flutter#Widget",
+    "nav_getx#LegacyView": "nav_getx#LegacyView",
+    "nav_getx#LegacyView.build": "flutter#Widget",
+    "nav_getx#PromoView": "nav_getx#PromoView",
+    "nav_getx#PromoView.build": "flutter#Widget",
+    "nav_getx#ProductView": "nav_getx#ProductView",
+    "nav_getx#ProductView.build": "flutter#Widget",
+    "nav_getx#ShareSheet": "nav_getx#ShareSheet",
+    "nav_getx#ShareSheet.build": "flutter#Widget"
+  },
+  "trees": {
+    "nav_getx#ShopApp": {
+      "t": "invoke",
+      "symbol": "get#GetMaterialApp",
+      "decl": "package:get/get_navigation/src/root/get_material_app.dart#GetMaterialApp",
+      "args": {
+        "translations": {
+          "t": "invoke",
+          "symbol": "nav_getx#AppTranslations",
+          "decl": "package:nav_getx/translations.dart#AppTranslations",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 22
+          }
+        },
+        "locale": {
+          "t": "invoke",
+          "symbol": "dart:ui#Locale",
+          "decl": "dart:ui#Locale",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "en",
+              "span": {
+                "file": "lib/main.dart",
+                "line": 23
+              }
+            },
+            "1": {
+              "t": "literal",
+              "value": "US",
+              "span": {
+                "file": "lib/main.dart",
+                "line": 23
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 23
+          }
+        },
+        "fallbackLocale": {
+          "t": "invoke",
+          "symbol": "dart:ui#Locale",
+          "decl": "dart:ui#Locale",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "en",
+              "span": {
+                "file": "lib/main.dart",
+                "line": 24
+              }
+            },
+            "1": {
+              "t": "literal",
+              "value": "US",
+              "span": {
+                "file": "lib/main.dart",
+                "line": 24
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 24
+          }
+        },
+        "initialRoute": {
+          "t": "literal",
+          "value": "/",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 25
+          }
+        },
+        "getPages": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 28
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:29:17",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#HomeView",
+                      "decl": "package:nav_getx/views/home_view.dart#HomeView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 29
+                      }
+                    }
+                  ]
+                },
+                "binding": {
+                  "t": "invoke",
+                  "symbol": "get#BindingsBuilder",
+                  "decl": "package:get/get_instance/src/bindings_interface.dart#BindingsBuilder",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/main.dart:30:36",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "get#Inst.put",
+                          "decl": "package:get/get_instance/src/extension_instance.dart#Inst.put",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "Get",
+                            "symbol": "get#Get",
+                            "decl": "package:get/get_core/src/get_main.dart#Get",
+                            "type": "get#_GetImpl"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_getx#HomeController",
+                              "decl": "package:nav_getx/views/home_view.dart#HomeController",
+                              "args": {},
+                              "span": {
+                                "file": "lib/main.dart",
+                                "line": 30
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/main.dart",
+                            "line": 30
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 30
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 27
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/cart",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 32
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:32:38",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#CartView",
+                      "decl": "package:nav_getx/views/cart_view.dart#CartView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 32
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 32
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/product/:id",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 33
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:33:45",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#ProductView",
+                      "decl": "package:nav_getx/views/product_view.dart#ProductView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 33
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 33
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/orders",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 34
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:34:40",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#OrdersView",
+                      "decl": "package:nav_getx/views/order_views.dart#OrdersView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 34
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 34
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/legacy",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 35
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:35:40",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#LegacyView",
+                      "decl": "package:nav_getx/views/order_views.dart#LegacyView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 35
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 35
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/promo",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 36
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:36:39",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#PromoView",
+                      "decl": "package:nav_getx/views/order_views.dart#PromoView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 36
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 36
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 21
+      }
+    },
+    "nav_getx#ShopApp.build": {
+      "t": "invoke",
+      "symbol": "get#GetMaterialApp",
+      "decl": "package:get/get_navigation/src/root/get_material_app.dart#GetMaterialApp",
+      "args": {
+        "translations": {
+          "t": "invoke",
+          "symbol": "nav_getx#AppTranslations",
+          "decl": "package:nav_getx/translations.dart#AppTranslations",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 22
+          }
+        },
+        "locale": {
+          "t": "invoke",
+          "symbol": "dart:ui#Locale",
+          "decl": "dart:ui#Locale",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "en",
+              "span": {
+                "file": "lib/main.dart",
+                "line": 23
+              }
+            },
+            "1": {
+              "t": "literal",
+              "value": "US",
+              "span": {
+                "file": "lib/main.dart",
+                "line": 23
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 23
+          }
+        },
+        "fallbackLocale": {
+          "t": "invoke",
+          "symbol": "dart:ui#Locale",
+          "decl": "dart:ui#Locale",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "en",
+              "span": {
+                "file": "lib/main.dart",
+                "line": 24
+              }
+            },
+            "1": {
+              "t": "literal",
+              "value": "US",
+              "span": {
+                "file": "lib/main.dart",
+                "line": 24
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 24
+          }
+        },
+        "initialRoute": {
+          "t": "literal",
+          "value": "/",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 25
+          }
+        },
+        "getPages": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 28
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:29:17",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#HomeView",
+                      "decl": "package:nav_getx/views/home_view.dart#HomeView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 29
+                      }
+                    }
+                  ]
+                },
+                "binding": {
+                  "t": "invoke",
+                  "symbol": "get#BindingsBuilder",
+                  "decl": "package:get/get_instance/src/bindings_interface.dart#BindingsBuilder",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/main.dart:30:36",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "get#Inst.put",
+                          "decl": "package:get/get_instance/src/extension_instance.dart#Inst.put",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "Get",
+                            "symbol": "get#Get",
+                            "decl": "package:get/get_core/src/get_main.dart#Get",
+                            "type": "get#_GetImpl"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_getx#HomeController",
+                              "decl": "package:nav_getx/views/home_view.dart#HomeController",
+                              "args": {},
+                              "span": {
+                                "file": "lib/main.dart",
+                                "line": 30
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/main.dart",
+                            "line": 30
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 30
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 27
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/cart",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 32
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:32:38",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#CartView",
+                      "decl": "package:nav_getx/views/cart_view.dart#CartView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 32
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 32
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/product/:id",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 33
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:33:45",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#ProductView",
+                      "decl": "package:nav_getx/views/product_view.dart#ProductView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 33
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 33
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/orders",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 34
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:34:40",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#OrdersView",
+                      "decl": "package:nav_getx/views/order_views.dart#OrdersView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 34
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 34
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/legacy",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 35
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:35:40",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#LegacyView",
+                      "decl": "package:nav_getx/views/order_views.dart#LegacyView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 35
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 35
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "get#GetPage",
+              "decl": "package:get/get_navigation/src/routes/get_route.dart#GetPage",
+              "args": {
+                "name": {
+                  "t": "literal",
+                  "value": "/promo",
+                  "span": {
+                    "file": "lib/main.dart",
+                    "line": 36
+                  }
+                },
+                "page": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:36:39",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "nav_getx#PromoView",
+                      "decl": "package:nav_getx/views/order_views.dart#PromoView",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 36
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/main.dart",
+                "line": 36
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 21
+      }
+    },
+    "nav_getx#AppTranslations.keys": {
+      "t": "map",
+      "entries": [
+        {
+          "key": {
+            "t": "literal",
+            "value": "en_US",
+            "span": {
+              "file": "lib/translations.dart",
+              "line": 6
+            }
+          },
+          "value": {
+            "t": "map",
+            "entries": [
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "shop",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 7
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Shop",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 7
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 7
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "cart",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 8
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Cart",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 8
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 8
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "add_to_cart",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 9
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Add to cart",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 9
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 9
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "added_title",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 10
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Added",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 10
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 10
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "added_message",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 11
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "The item is in your cart",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 11
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 11
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "about",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 12
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "About",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 12
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 12
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "view_product",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 13
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "View product",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 13
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 13
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "product",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 14
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Product",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 14
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 14
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "clear_cart",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 15
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Clear cart",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 15
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 15
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "clear_title",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 16
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Clear the cart?",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 16
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 16
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "clear_body",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 17
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "All items will be removed.",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 17
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 17
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "share",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 18
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Share",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 18
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 18
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "copy_link",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 19
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Copy link",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 19
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 19
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "start_over",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 20
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Start over",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 20
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 20
+                }
+              }
+            ]
+          },
+          "span": {
+            "file": "lib/translations.dart",
+            "line": 6
+          }
+        },
+        {
+          "key": {
+            "t": "literal",
+            "value": "es_ES",
+            "span": {
+              "file": "lib/translations.dart",
+              "line": 22
+            }
+          },
+          "value": {
+            "t": "map",
+            "entries": [
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "shop",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 23
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Tienda",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 23
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 23
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "cart",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 24
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Carrito",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 24
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 24
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "add_to_cart",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 25
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Añadir al carrito",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 25
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 25
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "added_title",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 26
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Añadido",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 26
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 26
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "added_message",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 27
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "El artículo está en tu carrito",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 27
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 27
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "about",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 28
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Acerca de",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 28
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 28
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "view_product",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 29
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Ver producto",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 29
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 29
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "product",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 30
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Producto",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 30
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 30
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "clear_cart",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 31
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Vaciar carrito",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 31
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 31
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "clear_title",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 32
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "¿Vaciar el carrito?",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 32
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 32
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "clear_body",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 33
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Se eliminarán todos los artículos.",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 33
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 33
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "share",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 34
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Compartir",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 34
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 34
+                }
+              },
+              {
+                "key": {
+                  "t": "literal",
+                  "value": "copy_link",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 35
+                  }
+                },
+                "value": {
+                  "t": "literal",
+                  "value": "Copiar enlace",
+                  "span": {
+                    "file": "lib/translations.dart",
+                    "line": 35
+                  }
+                },
+                "span": {
+                  "file": "lib/translations.dart",
+                  "line": 35
+                }
+              }
+            ]
+          },
+          "span": {
+            "file": "lib/translations.dart",
+            "line": 22
+          }
+        }
+      ]
+    },
+    "nav_getx#AboutView": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "get#Trans.tr",
+                  "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "about",
+                    "span": {
+                      "file": "lib/views/about_view.dart",
+                      "line": 10
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/views/about_view.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/about_view.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/about_view.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/views/about_view.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "get#GetNavigation.offAllNamed",
+                      "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.offAllNamed",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "Get",
+                        "symbol": "get#Get",
+                        "decl": "package:get/get_core/src/get_main.dart#Get",
+                        "type": "get#_GetImpl"
+                      },
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "/",
+                          "span": {
+                            "file": "lib/views/about_view.dart",
+                            "line": 13
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "span": {
+                        "file": "lib/views/about_view.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "get#Trans.tr",
+                      "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                      "receiver": {
+                        "t": "literal",
+                        "value": "start_over",
+                        "span": {
+                          "file": "lib/views/about_view.dart",
+                          "line": 14
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:core#String",
+                      "span": {
+                        "file": "lib/views/about_view.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/about_view.dart",
+                    "line": 14
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/about_view.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/about_view.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/about_view.dart",
+        "line": 9
+      }
+    },
+    "nav_getx#AboutView.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "get#Trans.tr",
+                  "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "about",
+                    "span": {
+                      "file": "lib/views/about_view.dart",
+                      "line": 10
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/views/about_view.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/about_view.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/about_view.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/views/about_view.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "get#GetNavigation.offAllNamed",
+                      "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.offAllNamed",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "Get",
+                        "symbol": "get#Get",
+                        "decl": "package:get/get_core/src/get_main.dart#Get",
+                        "type": "get#_GetImpl"
+                      },
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "/",
+                          "span": {
+                            "file": "lib/views/about_view.dart",
+                            "line": 13
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "span": {
+                        "file": "lib/views/about_view.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "get#Trans.tr",
+                      "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                      "receiver": {
+                        "t": "literal",
+                        "value": "start_over",
+                        "span": {
+                          "file": "lib/views/about_view.dart",
+                          "line": 14
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:core#String",
+                      "span": {
+                        "file": "lib/views/about_view.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/about_view.dart",
+                    "line": 14
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/about_view.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/about_view.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/about_view.dart",
+        "line": 9
+      }
+    },
+    "nav_getx#CartView": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "get#Trans.tr",
+                  "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "cart",
+                    "span": {
+                      "file": "lib/views/cart_view.dart",
+                      "line": 10
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/views/cart_view.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/cart_view.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/cart_view.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#OutlinedButton",
+              "decl": "package:flutter/src/material/outlined_button.dart#OutlinedButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/views/cart_view.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "get#ExtensionDialog.defaultDialog",
+                      "decl": "package:get/get_navigation/src/extension_navigation.dart#ExtensionDialog.defaultDialog",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "Get",
+                        "symbol": "get#Get",
+                        "decl": "package:get/get_core/src/get_main.dart#Get",
+                        "type": "get#_GetImpl"
+                      },
+                      "args": {
+                        "title": {
+                          "t": "invoke",
+                          "symbol": "get#Trans.tr",
+                          "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                          "receiver": {
+                            "t": "literal",
+                            "value": "clear_title",
+                            "span": {
+                              "file": "lib/views/cart_view.dart",
+                              "line": 14
+                            }
+                          },
+                          "args": {},
+                          "type": "dart:core#String",
+                          "span": {
+                            "file": "lib/views/cart_view.dart",
+                            "line": 14
+                          }
+                        },
+                        "middleText": {
+                          "t": "invoke",
+                          "symbol": "get#Trans.tr",
+                          "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                          "receiver": {
+                            "t": "literal",
+                            "value": "clear_body",
+                            "span": {
+                              "file": "lib/views/cart_view.dart",
+                              "line": 15
+                            }
+                          },
+                          "args": {},
+                          "type": "dart:core#String",
+                          "span": {
+                            "file": "lib/views/cart_view.dart",
+                            "line": 15
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "span": {
+                        "file": "lib/views/cart_view.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "get#Trans.tr",
+                      "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                      "receiver": {
+                        "t": "literal",
+                        "value": "clear_cart",
+                        "span": {
+                          "file": "lib/views/cart_view.dart",
+                          "line": 17
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:core#String",
+                      "span": {
+                        "file": "lib/views/cart_view.dart",
+                        "line": 17
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/cart_view.dart",
+                    "line": 17
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/cart_view.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/cart_view.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/cart_view.dart",
+        "line": 9
+      }
+    },
+    "nav_getx#CartView.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "get#Trans.tr",
+                  "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "cart",
+                    "span": {
+                      "file": "lib/views/cart_view.dart",
+                      "line": 10
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/views/cart_view.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/cart_view.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/cart_view.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#OutlinedButton",
+              "decl": "package:flutter/src/material/outlined_button.dart#OutlinedButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/views/cart_view.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "get#ExtensionDialog.defaultDialog",
+                      "decl": "package:get/get_navigation/src/extension_navigation.dart#ExtensionDialog.defaultDialog",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "Get",
+                        "symbol": "get#Get",
+                        "decl": "package:get/get_core/src/get_main.dart#Get",
+                        "type": "get#_GetImpl"
+                      },
+                      "args": {
+                        "title": {
+                          "t": "invoke",
+                          "symbol": "get#Trans.tr",
+                          "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                          "receiver": {
+                            "t": "literal",
+                            "value": "clear_title",
+                            "span": {
+                              "file": "lib/views/cart_view.dart",
+                              "line": 14
+                            }
+                          },
+                          "args": {},
+                          "type": "dart:core#String",
+                          "span": {
+                            "file": "lib/views/cart_view.dart",
+                            "line": 14
+                          }
+                        },
+                        "middleText": {
+                          "t": "invoke",
+                          "symbol": "get#Trans.tr",
+                          "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                          "receiver": {
+                            "t": "literal",
+                            "value": "clear_body",
+                            "span": {
+                              "file": "lib/views/cart_view.dart",
+                              "line": 15
+                            }
+                          },
+                          "args": {},
+                          "type": "dart:core#String",
+                          "span": {
+                            "file": "lib/views/cart_view.dart",
+                            "line": 15
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "span": {
+                        "file": "lib/views/cart_view.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "get#Trans.tr",
+                      "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                      "receiver": {
+                        "t": "literal",
+                        "value": "clear_cart",
+                        "span": {
+                          "file": "lib/views/cart_view.dart",
+                          "line": 17
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:core#String",
+                      "span": {
+                        "file": "lib/views/cart_view.dart",
+                        "line": 17
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/cart_view.dart",
+                    "line": 17
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/cart_view.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/cart_view.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/cart_view.dart",
+        "line": 9
+      }
+    },
+    "nav_getx#HomeView": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "get#Trans.tr",
+                  "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "shop",
+                    "span": {
+                      "file": "lib/views/home_view.dart",
+                      "line": 30
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 30
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/home_view.dart",
+                "line": 30
+              }
+            },
+            "actions": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IconButton",
+                  "decl": "package:flutter/src/material/icon_button.dart#IconButton",
+                  "args": {
+                    "tooltip": {
+                      "t": "invoke",
+                      "symbol": "get#Trans.tr",
+                      "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                      "receiver": {
+                        "t": "literal",
+                        "value": "cart",
+                        "span": {
+                          "file": "lib/views/home_view.dart",
+                          "line": 33
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:core#String",
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 33
+                      }
+                    },
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.shopping_cart",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.shopping_cart"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 23310
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 34
+                      }
+                    },
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/views/home_view.dart:35:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "get#GetNavigation.toNamed",
+                          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.toNamed",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "Get",
+                            "symbol": "get#Get",
+                            "decl": "package:get/get_core/src/get_main.dart#Get",
+                            "type": "get#_GetImpl"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "/cart",
+                              "span": {
+                                "file": "lib/views/home_view.dart",
+                                "line": 35
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 35
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 32
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 29
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "package:nav_getx/views/home_view.dart#HomeController.addToCart",
+                      "symbol": "nav_getx#HomeController.addToCart",
+                      "decl": "package:nav_getx/views/home_view.dart#HomeController.addToCart",
+                      "params": [],
+                      "returns": []
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "get#Trans.tr",
+                          "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                          "receiver": {
+                            "t": "literal",
+                            "value": "add_to_cart",
+                            "span": {
+                              "file": "lib/views/home_view.dart",
+                              "line": 43
+                            }
+                          },
+                          "args": {},
+                          "type": "dart:core#String",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 43
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 43
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 41
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/views/home_view.dart:46:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "get#GetNavigation.toNamed",
+                          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.toNamed",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "Get",
+                            "symbol": "get#Get",
+                            "decl": "package:get/get_core/src/get_main.dart#Get",
+                            "type": "get#_GetImpl"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "/product/3",
+                              "span": {
+                                "file": "lib/views/home_view.dart",
+                                "line": 46
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 46
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "get#Trans.tr",
+                          "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                          "receiver": {
+                            "t": "literal",
+                            "value": "view_product",
+                            "span": {
+                              "file": "lib/views/home_view.dart",
+                              "line": 47
+                            }
+                          },
+                          "args": {},
+                          "type": "dart:core#String",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 47
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 47
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 45
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/views/home_view.dart:51:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "get#GetNavigation.toNamed",
+                          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.toNamed",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "Get",
+                            "symbol": "get#Get",
+                            "decl": "package:get/get_core/src/get_main.dart#Get",
+                            "type": "get#_GetImpl"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "template",
+                              "parts": [
+                                {
+                                  "t": "literal",
+                                  "value": "/cart?items="
+                                },
+                                {
+                                  "t": "expr",
+                                  "source": "controller.count",
+                                  "symbol": "nav_getx#HomeController.count",
+                                  "decl": "package:nav_getx/views/home_view.dart#HomeController.count",
+                                  "type": "get#RxInt"
+                                }
+                              ],
+                              "span": {
+                                "file": "lib/views/home_view.dart",
+                                "line": 51
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 51
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Checkout",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 52
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 52
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 50
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/views/home_view.dart:56:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "dart:collection#ListBase.clear",
+                          "decl": "dart:collection#ListBase.clear",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "controller.items",
+                            "symbol": "nav_getx#HomeController.items",
+                            "decl": "package:nav_getx/views/home_view.dart#HomeController.items",
+                            "type": "get#RxList"
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 56
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Empty cart",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 57
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 57
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 55
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/views/home_view.dart:60:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "get#GetNavigation.to",
+                          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.to",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "Get",
+                            "symbol": "get#Get",
+                            "decl": "package:get/get_core/src/get_main.dart#Get",
+                            "type": "get#_GetImpl"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "closure",
+                              "handle": "closure:lib/views/home_view.dart:60:37",
+                              "params": [],
+                              "returns": [
+                                {
+                                  "t": "invoke",
+                                  "symbol": "nav_getx#AboutView",
+                                  "decl": "package:nav_getx/views/about_view.dart#AboutView",
+                                  "args": {},
+                                  "span": {
+                                    "file": "lib/views/home_view.dart",
+                                    "line": 60
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 60
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "get#Trans.tr",
+                          "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                          "receiver": {
+                            "t": "literal",
+                            "value": "about",
+                            "span": {
+                              "file": "lib/views/home_view.dart",
+                              "line": 61
+                            }
+                          },
+                          "args": {},
+                          "type": "dart:core#String",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 61
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 61
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 59
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 39
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/home_view.dart",
+        "line": 28
+      }
+    },
+    "nav_getx#HomeView.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "get#Trans.tr",
+                  "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "shop",
+                    "span": {
+                      "file": "lib/views/home_view.dart",
+                      "line": 30
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 30
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/home_view.dart",
+                "line": 30
+              }
+            },
+            "actions": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IconButton",
+                  "decl": "package:flutter/src/material/icon_button.dart#IconButton",
+                  "args": {
+                    "tooltip": {
+                      "t": "invoke",
+                      "symbol": "get#Trans.tr",
+                      "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                      "receiver": {
+                        "t": "literal",
+                        "value": "cart",
+                        "span": {
+                          "file": "lib/views/home_view.dart",
+                          "line": 33
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:core#String",
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 33
+                      }
+                    },
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.shopping_cart",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.shopping_cart"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 23310
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 34
+                      }
+                    },
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/views/home_view.dart:35:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "get#GetNavigation.toNamed",
+                          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.toNamed",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "Get",
+                            "symbol": "get#Get",
+                            "decl": "package:get/get_core/src/get_main.dart#Get",
+                            "type": "get#_GetImpl"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "/cart",
+                              "span": {
+                                "file": "lib/views/home_view.dart",
+                                "line": 35
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 35
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 32
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 29
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "package:nav_getx/views/home_view.dart#HomeController.addToCart",
+                      "symbol": "nav_getx#HomeController.addToCart",
+                      "decl": "package:nav_getx/views/home_view.dart#HomeController.addToCart",
+                      "params": [],
+                      "returns": []
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "get#Trans.tr",
+                          "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                          "receiver": {
+                            "t": "literal",
+                            "value": "add_to_cart",
+                            "span": {
+                              "file": "lib/views/home_view.dart",
+                              "line": 43
+                            }
+                          },
+                          "args": {},
+                          "type": "dart:core#String",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 43
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 43
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 41
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/views/home_view.dart:46:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "get#GetNavigation.toNamed",
+                          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.toNamed",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "Get",
+                            "symbol": "get#Get",
+                            "decl": "package:get/get_core/src/get_main.dart#Get",
+                            "type": "get#_GetImpl"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "/product/3",
+                              "span": {
+                                "file": "lib/views/home_view.dart",
+                                "line": 46
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 46
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "get#Trans.tr",
+                          "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                          "receiver": {
+                            "t": "literal",
+                            "value": "view_product",
+                            "span": {
+                              "file": "lib/views/home_view.dart",
+                              "line": 47
+                            }
+                          },
+                          "args": {},
+                          "type": "dart:core#String",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 47
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 47
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 45
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/views/home_view.dart:51:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "get#GetNavigation.toNamed",
+                          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.toNamed",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "Get",
+                            "symbol": "get#Get",
+                            "decl": "package:get/get_core/src/get_main.dart#Get",
+                            "type": "get#_GetImpl"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "template",
+                              "parts": [
+                                {
+                                  "t": "literal",
+                                  "value": "/cart?items="
+                                },
+                                {
+                                  "t": "expr",
+                                  "source": "controller.count",
+                                  "symbol": "nav_getx#HomeController.count",
+                                  "decl": "package:nav_getx/views/home_view.dart#HomeController.count",
+                                  "type": "get#RxInt"
+                                }
+                              ],
+                              "span": {
+                                "file": "lib/views/home_view.dart",
+                                "line": 51
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 51
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Checkout",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 52
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 52
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 50
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/views/home_view.dart:56:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "dart:collection#ListBase.clear",
+                          "decl": "dart:collection#ListBase.clear",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "controller.items",
+                            "symbol": "nav_getx#HomeController.items",
+                            "decl": "package:nav_getx/views/home_view.dart#HomeController.items",
+                            "type": "get#RxList"
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 56
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Empty cart",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 57
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 57
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 55
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/views/home_view.dart:60:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "get#GetNavigation.to",
+                          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.to",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "Get",
+                            "symbol": "get#Get",
+                            "decl": "package:get/get_core/src/get_main.dart#Get",
+                            "type": "get#_GetImpl"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "closure",
+                              "handle": "closure:lib/views/home_view.dart:60:37",
+                              "params": [],
+                              "returns": [
+                                {
+                                  "t": "invoke",
+                                  "symbol": "nav_getx#AboutView",
+                                  "decl": "package:nav_getx/views/about_view.dart#AboutView",
+                                  "args": {},
+                                  "span": {
+                                    "file": "lib/views/home_view.dart",
+                                    "line": 60
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 60
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "get#Trans.tr",
+                          "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                          "receiver": {
+                            "t": "literal",
+                            "value": "about",
+                            "span": {
+                              "file": "lib/views/home_view.dart",
+                              "line": 61
+                            }
+                          },
+                          "args": {},
+                          "type": "dart:core#String",
+                          "span": {
+                            "file": "lib/views/home_view.dart",
+                            "line": 61
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/views/home_view.dart",
+                        "line": 61
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 59
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 39
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/home_view.dart",
+        "line": 28
+      }
+    },
+    "nav_getx#OrdersView": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Orders",
+                  "span": {
+                    "file": "lib/views/order_views.dart",
+                    "line": 11
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/order_views.dart",
+                "line": 11
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/order_views.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/order_views.dart",
+        "line": 11
+      }
+    },
+    "nav_getx#OrdersView.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Orders",
+                  "span": {
+                    "file": "lib/views/order_views.dart",
+                    "line": 11
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/order_views.dart",
+                "line": 11
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/order_views.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/order_views.dart",
+        "line": 11
+      }
+    },
+    "nav_getx#LegacyView": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Legacy",
+                  "span": {
+                    "file": "lib/views/order_views.dart",
+                    "line": 21
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/order_views.dart",
+                "line": 21
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/order_views.dart",
+            "line": 21
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/order_views.dart",
+        "line": 21
+      }
+    },
+    "nav_getx#LegacyView.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Legacy",
+                  "span": {
+                    "file": "lib/views/order_views.dart",
+                    "line": 21
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/order_views.dart",
+                "line": 21
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/order_views.dart",
+            "line": 21
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/order_views.dart",
+        "line": 21
+      }
+    },
+    "nav_getx#PromoView": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Promo",
+                  "span": {
+                    "file": "lib/views/order_views.dart",
+                    "line": 31
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/order_views.dart",
+                "line": 31
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/order_views.dart",
+            "line": 31
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/order_views.dart",
+        "line": 31
+      }
+    },
+    "nav_getx#PromoView.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Promo",
+                  "span": {
+                    "file": "lib/views/order_views.dart",
+                    "line": 31
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/order_views.dart",
+                "line": 31
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/order_views.dart",
+            "line": 31
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/order_views.dart",
+        "line": 31
+      }
+    },
+    "nav_getx#ProductView": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "get#Trans.tr",
+                  "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "product",
+                    "span": {
+                      "file": "lib/views/product_view.dart",
+                      "line": 10
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/views/product_view.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/product_view.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/product_view.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#ElevatedButton",
+              "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/views/product_view.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "get#ExtensionBottomSheet.bottomSheet",
+                      "decl": "package:get/get_navigation/src/extension_navigation.dart#ExtensionBottomSheet.bottomSheet",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "Get",
+                        "symbol": "get#Get",
+                        "decl": "package:get/get_core/src/get_main.dart#Get",
+                        "type": "get#_GetImpl"
+                      },
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "nav_getx#ShareSheet",
+                          "decl": "package:nav_getx/views/product_view.dart#ShareSheet",
+                          "args": {},
+                          "span": {
+                            "file": "lib/views/product_view.dart",
+                            "line": 13
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "span": {
+                        "file": "lib/views/product_view.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "get#Trans.tr",
+                      "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                      "receiver": {
+                        "t": "literal",
+                        "value": "share",
+                        "span": {
+                          "file": "lib/views/product_view.dart",
+                          "line": 14
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:core#String",
+                      "span": {
+                        "file": "lib/views/product_view.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/product_view.dart",
+                    "line": 14
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/product_view.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/product_view.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/product_view.dart",
+        "line": 9
+      }
+    },
+    "nav_getx#ProductView.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "get#Trans.tr",
+                  "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "product",
+                    "span": {
+                      "file": "lib/views/product_view.dart",
+                      "line": 10
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/views/product_view.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/product_view.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/product_view.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#ElevatedButton",
+              "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/views/product_view.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "get#ExtensionBottomSheet.bottomSheet",
+                      "decl": "package:get/get_navigation/src/extension_navigation.dart#ExtensionBottomSheet.bottomSheet",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "Get",
+                        "symbol": "get#Get",
+                        "decl": "package:get/get_core/src/get_main.dart#Get",
+                        "type": "get#_GetImpl"
+                      },
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "nav_getx#ShareSheet",
+                          "decl": "package:nav_getx/views/product_view.dart#ShareSheet",
+                          "args": {},
+                          "span": {
+                            "file": "lib/views/product_view.dart",
+                            "line": 13
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "span": {
+                        "file": "lib/views/product_view.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "get#Trans.tr",
+                      "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                      "receiver": {
+                        "t": "literal",
+                        "value": "share",
+                        "span": {
+                          "file": "lib/views/product_view.dart",
+                          "line": 14
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:core#String",
+                      "span": {
+                        "file": "lib/views/product_view.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/views/product_view.dart",
+                    "line": 14
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/product_view.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/product_view.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/product_view.dart",
+        "line": 9
+      }
+    },
+    "nav_getx#ShareSheet": {
+      "t": "invoke",
+      "symbol": "flutter#Material",
+      "decl": "package:flutter/src/material/material.dart#Material",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#ListTile",
+          "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+          "args": {
+            "leading": {
+              "t": "invoke",
+              "symbol": "flutter#Icon",
+              "decl": "package:flutter/src/widgets/icon.dart#Icon",
+              "args": {
+                "0": {
+                  "t": "const",
+                  "symbol": "flutter#Icons.link",
+                  "value": {
+                    "t": "expr",
+                    "source": "Icons.link"
+                  },
+                  "span": {
+                    "file": "package:flutter/src/material/icons.dart",
+                    "line": 14661
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/product_view.dart",
+                "line": 28
+              }
+            },
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "get#Trans.tr",
+                  "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "copy_link",
+                    "span": {
+                      "file": "lib/views/product_view.dart",
+                      "line": 29
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/views/product_view.dart",
+                    "line": 29
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/product_view.dart",
+                "line": 29
+              }
+            },
+            "onTap": {
+              "t": "closure",
+              "handle": "closure:lib/views/product_view.dart:30:16",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "get#GetNavigation.back",
+                  "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.back",
+                  "receiver": {
+                    "t": "expr",
+                    "source": "Get",
+                    "symbol": "get#Get",
+                    "decl": "package:get/get_core/src/get_main.dart#Get",
+                    "type": "get#_GetImpl"
+                  },
+                  "args": {},
+                  "span": {
+                    "file": "lib/views/product_view.dart",
+                    "line": 30
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/views/product_view.dart",
+            "line": 27
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/product_view.dart",
+        "line": 26
+      }
+    },
+    "nav_getx#ShareSheet.build": {
+      "t": "invoke",
+      "symbol": "flutter#Material",
+      "decl": "package:flutter/src/material/material.dart#Material",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#ListTile",
+          "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+          "args": {
+            "leading": {
+              "t": "invoke",
+              "symbol": "flutter#Icon",
+              "decl": "package:flutter/src/widgets/icon.dart#Icon",
+              "args": {
+                "0": {
+                  "t": "const",
+                  "symbol": "flutter#Icons.link",
+                  "value": {
+                    "t": "expr",
+                    "source": "Icons.link"
+                  },
+                  "span": {
+                    "file": "package:flutter/src/material/icons.dart",
+                    "line": 14661
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/product_view.dart",
+                "line": 28
+              }
+            },
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "invoke",
+                  "symbol": "get#Trans.tr",
+                  "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+                  "receiver": {
+                    "t": "literal",
+                    "value": "copy_link",
+                    "span": {
+                      "file": "lib/views/product_view.dart",
+                      "line": 29
+                    }
+                  },
+                  "args": {},
+                  "type": "dart:core#String",
+                  "span": {
+                    "file": "lib/views/product_view.dart",
+                    "line": 29
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/views/product_view.dart",
+                "line": 29
+              }
+            },
+            "onTap": {
+              "t": "closure",
+              "handle": "closure:lib/views/product_view.dart:30:16",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "get#GetNavigation.back",
+                  "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.back",
+                  "receiver": {
+                    "t": "expr",
+                    "source": "Get",
+                    "symbol": "get#Get",
+                    "decl": "package:get/get_core/src/get_main.dart#Get",
+                    "type": "get#_GetImpl"
+                  },
+                  "args": {},
+                  "span": {
+                    "file": "lib/views/product_view.dart",
+                    "line": 30
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/views/product_view.dart",
+            "line": 27
+          }
+        }
+      },
+      "span": {
+        "file": "lib/views/product_view.dart",
+        "line": 26
+      }
+    }
+  },
+  "values": {
+    "nav_getx#incomingLinks": {
+      "t": "const",
+      "symbol": "nav_getx#incomingLinks",
+      "value": {
+        "t": "invoke",
+        "symbol": "dart:async#StreamController.broadcast",
+        "decl": "dart:async#StreamController",
+        "args": {},
+        "type_args": [
+          "dart:core#Uri"
+        ],
+        "span": {
+          "file": "lib/links.dart",
+          "line": 6
+        }
+      },
+      "span": {
+        "file": "lib/links.dart",
+        "line": 6
+      }
+    }
+  },
+  "constructors": {},
+  "calls": {
+    "closure:lib/main.dart:29:17": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_getx#HomeView",
+          "decl": "package:nav_getx/views/home_view.dart#HomeView",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 29
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/main.dart:30:36": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#Inst.put",
+          "decl": "package:get/get_instance/src/extension_instance.dart#Inst.put",
+          "receiver": {
+            "t": "expr",
+            "source": "Get",
+            "symbol": "get#Get",
+            "decl": "package:get/get_core/src/get_main.dart#Get",
+            "type": "get#_GetImpl"
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "nav_getx#HomeController",
+              "decl": "package:nav_getx/views/home_view.dart#HomeController",
+              "args": {},
+              "span": {
+                "file": "lib/main.dart",
+                "line": 30
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 30
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/main.dart:32:38": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_getx#CartView",
+          "decl": "package:nav_getx/views/cart_view.dart#CartView",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 32
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/main.dart:33:45": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_getx#ProductView",
+          "decl": "package:nav_getx/views/product_view.dart#ProductView",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 33
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/main.dart:34:40": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_getx#OrdersView",
+          "decl": "package:nav_getx/views/order_views.dart#OrdersView",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 34
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/main.dart:35:40": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_getx#LegacyView",
+          "decl": "package:nav_getx/views/order_views.dart#LegacyView",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 35
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/main.dart:36:39": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_getx#PromoView",
+          "decl": "package:nav_getx/views/order_views.dart#PromoView",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 36
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/views/about_view.dart:13:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#GetNavigation.offAllNamed",
+          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.offAllNamed",
+          "receiver": {
+            "t": "expr",
+            "source": "Get",
+            "symbol": "get#Get",
+            "decl": "package:get/get_core/src/get_main.dart#Get",
+            "type": "get#_GetImpl"
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "/",
+              "span": {
+                "file": "lib/views/about_view.dart",
+                "line": 13
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/views/about_view.dart",
+            "line": 13
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/views/cart_view.dart:13:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#ExtensionDialog.defaultDialog",
+          "decl": "package:get/get_navigation/src/extension_navigation.dart#ExtensionDialog.defaultDialog",
+          "receiver": {
+            "t": "expr",
+            "source": "Get",
+            "symbol": "get#Get",
+            "decl": "package:get/get_core/src/get_main.dart#Get",
+            "type": "get#_GetImpl"
+          },
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "get#Trans.tr",
+              "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+              "receiver": {
+                "t": "literal",
+                "value": "clear_title",
+                "span": {
+                  "file": "lib/views/cart_view.dart",
+                  "line": 14
+                }
+              },
+              "args": {},
+              "type": "dart:core#String",
+              "span": {
+                "file": "lib/views/cart_view.dart",
+                "line": 14
+              }
+            },
+            "middleText": {
+              "t": "invoke",
+              "symbol": "get#Trans.tr",
+              "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+              "receiver": {
+                "t": "literal",
+                "value": "clear_body",
+                "span": {
+                  "file": "lib/views/cart_view.dart",
+                  "line": 15
+                }
+              },
+              "args": {},
+              "type": "dart:core#String",
+              "span": {
+                "file": "lib/views/cart_view.dart",
+                "line": 15
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/views/cart_view.dart",
+            "line": 13
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/views/home_view.dart:35:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#GetNavigation.toNamed",
+          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.toNamed",
+          "receiver": {
+            "t": "expr",
+            "source": "Get",
+            "symbol": "get#Get",
+            "decl": "package:get/get_core/src/get_main.dart#Get",
+            "type": "get#_GetImpl"
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "/cart",
+              "span": {
+                "file": "lib/views/home_view.dart",
+                "line": 35
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 35
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/views/home_view.dart:46:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#GetNavigation.toNamed",
+          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.toNamed",
+          "receiver": {
+            "t": "expr",
+            "source": "Get",
+            "symbol": "get#Get",
+            "decl": "package:get/get_core/src/get_main.dart#Get",
+            "type": "get#_GetImpl"
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "/product/3",
+              "span": {
+                "file": "lib/views/home_view.dart",
+                "line": 46
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 46
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/views/home_view.dart:51:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#GetNavigation.toNamed",
+          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.toNamed",
+          "receiver": {
+            "t": "expr",
+            "source": "Get",
+            "symbol": "get#Get",
+            "decl": "package:get/get_core/src/get_main.dart#Get",
+            "type": "get#_GetImpl"
+          },
+          "args": {
+            "0": {
+              "t": "template",
+              "parts": [
+                {
+                  "t": "literal",
+                  "value": "/cart?items="
+                },
+                {
+                  "t": "expr",
+                  "source": "controller.count",
+                  "symbol": "nav_getx#HomeController.count",
+                  "decl": "package:nav_getx/views/home_view.dart#HomeController.count",
+                  "type": "get#RxInt"
+                }
+              ],
+              "span": {
+                "file": "lib/views/home_view.dart",
+                "line": 51
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 51
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/views/home_view.dart:56:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "dart:collection#ListBase.clear",
+          "decl": "dart:collection#ListBase.clear",
+          "receiver": {
+            "t": "expr",
+            "source": "controller.items",
+            "symbol": "nav_getx#HomeController.items",
+            "decl": "package:nav_getx/views/home_view.dart#HomeController.items",
+            "type": "get#RxList"
+          },
+          "args": {},
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 56
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/views/home_view.dart:60:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#GetNavigation.to",
+          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.to",
+          "receiver": {
+            "t": "expr",
+            "source": "Get",
+            "symbol": "get#Get",
+            "decl": "package:get/get_core/src/get_main.dart#Get",
+            "type": "get#_GetImpl"
+          },
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:lib/views/home_view.dart:60:37",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "nav_getx#AboutView",
+                  "decl": "package:nav_getx/views/about_view.dart#AboutView",
+                  "args": {},
+                  "span": {
+                    "file": "lib/views/home_view.dart",
+                    "line": 60
+                  }
+                }
+              ]
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 60
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/views/home_view.dart:60:37": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_getx#AboutView",
+          "decl": "package:nav_getx/views/about_view.dart#AboutView",
+          "args": {},
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 60
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/views/product_view.dart:13:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#ExtensionBottomSheet.bottomSheet",
+          "decl": "package:get/get_navigation/src/extension_navigation.dart#ExtensionBottomSheet.bottomSheet",
+          "receiver": {
+            "t": "expr",
+            "source": "Get",
+            "symbol": "get#Get",
+            "decl": "package:get/get_core/src/get_main.dart#Get",
+            "type": "get#_GetImpl"
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "nav_getx#ShareSheet",
+              "decl": "package:nav_getx/views/product_view.dart#ShareSheet",
+              "args": {},
+              "span": {
+                "file": "lib/views/product_view.dart",
+                "line": 13
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/views/product_view.dart",
+            "line": 13
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/views/product_view.dart:30:16": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#GetNavigation.back",
+          "decl": "package:get/get_navigation/src/extension_navigation.dart#GetNavigation.back",
+          "receiver": {
+            "t": "expr",
+            "source": "Get",
+            "symbol": "get#Get",
+            "decl": "package:get/get_core/src/get_main.dart#Get",
+            "type": "get#_GetImpl"
+          },
+          "args": {},
+          "span": {
+            "file": "lib/views/product_view.dart",
+            "line": 30
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "package:nav_getx/views/home_view.dart#HomeController.addToCart": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_getx#HomeController.count",
+          "decl": "package:nav_getx/views/home_view.dart#HomeController.count",
+          "args": {
+            "value": {
+              "t": "expr",
+              "source": "count.value++"
+            }
+          },
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 11
+          }
+        },
+        "conditions": [],
+        "set": true
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#RxList.add",
+          "decl": "package:get/get_rx/src/rx_types/rx_types.dart#RxList.add",
+          "receiver": {
+            "t": "expr",
+            "source": "items",
+            "symbol": "nav_getx#HomeController.items",
+            "decl": "package:nav_getx/views/home_view.dart#HomeController.items",
+            "type": "get#RxList"
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "item",
+              "span": {
+                "file": "lib/views/home_view.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 12
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "get#ExtensionSnackbar.snackbar",
+          "decl": "package:get/get_navigation/src/extension_navigation.dart#ExtensionSnackbar.snackbar",
+          "receiver": {
+            "t": "expr",
+            "source": "Get",
+            "symbol": "get#Get",
+            "decl": "package:get/get_core/src/get_main.dart#Get",
+            "type": "get#_GetImpl"
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "get#Trans.tr",
+              "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+              "receiver": {
+                "t": "literal",
+                "value": "added_title",
+                "span": {
+                  "file": "lib/views/home_view.dart",
+                  "line": 13
+                }
+              },
+              "args": {},
+              "type": "dart:core#String",
+              "span": {
+                "file": "lib/views/home_view.dart",
+                "line": 13
+              }
+            },
+            "1": {
+              "t": "invoke",
+              "symbol": "get#Trans.tr",
+              "decl": "package:get/get_utils/src/extensions/internacionalization.dart#Trans.tr",
+              "receiver": {
+                "t": "literal",
+                "value": "added_message",
+                "span": {
+                  "file": "lib/views/home_view.dart",
+                  "line": 13
+                }
+              },
+              "args": {},
+              "type": "dart:core#String",
+              "span": {
+                "file": "lib/views/home_view.dart",
+                "line": 13
+              }
+            }
+          },
+          "type": "get#SnackbarController",
+          "span": {
+            "file": "lib/views/home_view.dart",
+            "line": 13
+          }
+        },
+        "conditions": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+---
+/**
+ * A framed text panel with a filename label. `code` is plain text; it is escaped here.
+ *   tint="cite"  tints [ref:…] and [code:…] citations in the accent colour
+ *   tint="json"  tints JSON keys and strings
+ */
+interface Props {
+  filename: string;
+  code: string;
+  tint?: 'cite' | 'json' | 'none';
+  label?: string;
+}
+const { filename, code, tint = 'none', label } = Astro.props;
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+let html = esc(code.replace(/^\n+|\s+$/g, ''));
+if (tint === 'cite') {
+  html = html
+    .replace(/\[(ref|code):[^\]\s]+\]/g, (m) => `<span class="cite">${m}</span>`)
+    .replace(/\*\*([^*]+)\*\*/g, '<span class="md-mark">**</span><strong>$1</strong><span class="md-mark">**</span>')
+    .replace(/^(#{1,3} .*)$/gm, '<span class="md-h">$1</span>');
+}
+if (tint === 'json') {
+  html = html.replace(/(&quot;|")((?:[^"\\]|\\.)*)"(\s*:)?/g, (_m, _q, body, colon) =>
+    colon ? `<span class="j-key">"${body}"</span>${colon}` : `<span class="j-str">"${body}"</span>`,
+  );
+}
+---
+
+<figure class="window not-content" aria-label={label ?? filename}>
+  <figcaption class="window__bar">
+    <span class="window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="window__name">{filename}</span>
+  </figcaption>
+  <pre class="window__body" tabindex="0"><code set:html={html} /></pre>
+</figure>
+
+<style>
+  .window {
+    margin: 0;
+    background: var(--code-bg);
+    border: var(--hairline);
+    border-radius: var(--radius);
+    overflow: hidden;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .window__bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.55rem 0.9rem;
+    border-bottom: var(--hairline);
+    background: var(--paper-raised);
+  }
+  .window__dots {
+    display: inline-flex;
+    gap: 5px;
+  }
+  .window__dots i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 1px solid var(--rule-strong);
+  }
+  .window__name {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--ink-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .window__body {
+    margin: 0;
+    padding: 1rem 1.1rem 1.15rem;
+    overflow-x: auto;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    line-height: 1.7;
+    color: var(--ink);
+    background: none;
+    border: 0;
+    flex: 1;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .window__body code {
+    font: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+    color: inherit;
+  }
+  .window__body :global(.cite) {
+    color: var(--accent);
+  }
+  .window__body :global(.md-mark),
+  .window__body :global(.md-h) {
+    color: var(--ink-muted);
+  }
+  .window__body :global(strong) {
+    font-weight: 700;
+  }
+  .window__body :global(.j-key) {
+    color: var(--ink-muted);
+  }
+  .window__body :global(.j-str) {
+    color: var(--accent);
+  }
+</style>

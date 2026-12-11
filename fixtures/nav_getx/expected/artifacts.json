@@ -1,0 +1,1167 @@
+{
+  "nodes": [
+    {
+      "id": "action.about.start_over",
+      "kind": "action",
+      "source": {
+        "file": "lib/views/about_view.dart",
+        "line": 12,
+        "symbol": "AboutView.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.start_over"
+    },
+    {
+      "id": "action.cart.clear_cart",
+      "kind": "action",
+      "source": {
+        "file": "lib/views/cart_view.dart",
+        "line": 12,
+        "symbol": "CartView.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.clear_cart"
+    },
+    {
+      "id": "action.home.about",
+      "kind": "action",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 59,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.about"
+    },
+    {
+      "id": "action.home.add_to_cart",
+      "kind": "action",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 41,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.add_to_cart",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "HomeController.count"
+        },
+        {
+          "kind": "change",
+          "target": "HomeController.items"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "HomeController.addToCart",
+          "file": "lib/views/home_view.dart",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "id": "action.home.cart",
+      "kind": "action",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 32,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.cart",
+      "icon": "shopping_cart",
+      "slot": "appBar.actions"
+    },
+    {
+      "id": "action.home.checkout",
+      "kind": "action",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 50,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.checkout"
+    },
+    {
+      "id": "action.home.empty_cart",
+      "kind": "action",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 55,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.empty_cart",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "HomeController.items"
+        }
+      ]
+    },
+    {
+      "id": "action.home.view_product",
+      "kind": "action",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 45,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.view_product"
+    },
+    {
+      "id": "action.product.share",
+      "kind": "action",
+      "source": {
+        "file": "lib/views/product_view.dart",
+        "line": 12,
+        "symbol": "ProductView.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.share"
+    },
+    {
+      "id": "action.share.copy_link",
+      "kind": "action",
+      "source": {
+        "file": "lib/views/product_view.dart",
+        "line": 27,
+        "symbol": "ShareSheet.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.copy_link",
+      "icon": "link",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "condition.opaque.home_a6dbce35",
+      "kind": "condition",
+      "source": {
+        "file": "lib/links.dart",
+        "line": 12,
+        "symbol": "LinkHandler.start",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "link.path == '/promo'"
+    },
+    {
+      "id": "message.cart.clear_body",
+      "kind": "message",
+      "source": {
+        "file": "lib/views/cart_view.dart",
+        "line": 13,
+        "symbol": "CartView.build",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.clear_title",
+      "text": "string.clear_body"
+    },
+    {
+      "id": "message.home.added_message",
+      "kind": "message",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 13,
+        "symbol": "HomeController.addToCart",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "title": "string.added_title",
+      "text": "string.added_message"
+    },
+    {
+      "id": "screen.about",
+      "kind": "screen",
+      "source": {
+        "file": "lib/views/about_view.dart",
+        "line": 4,
+        "symbol": "AboutView",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.about",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.cart",
+      "kind": "screen",
+      "source": {
+        "file": "lib/views/cart_view.dart",
+        "line": 4,
+        "symbol": "CartView",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.cart",
+      "routes": [
+        "/cart"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 23,
+        "symbol": "HomeView",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.shop",
+      "routes": [
+        "/"
+      ],
+      "entry": true
+    },
+    {
+      "id": "screen.legacy",
+      "kind": "screen",
+      "source": {
+        "file": "lib/views/order_views.dart",
+        "line": 16,
+        "symbol": "LegacyView",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.legacy",
+      "routes": [
+        "/legacy"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.orders",
+      "kind": "screen",
+      "source": {
+        "file": "lib/views/order_views.dart",
+        "line": 6,
+        "symbol": "OrdersView",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.orders",
+      "routes": [
+        "/orders"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.product",
+      "kind": "screen",
+      "source": {
+        "file": "lib/views/product_view.dart",
+        "line": 4,
+        "symbol": "ProductView",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.product",
+      "routes": [
+        "/product/:id"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.promo",
+      "kind": "screen",
+      "source": {
+        "file": "lib/views/order_views.dart",
+        "line": 26,
+        "symbol": "PromoView",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.promo",
+      "routes": [
+        "/promo"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.share",
+      "kind": "screen",
+      "source": {
+        "file": "lib/views/product_view.dart",
+        "line": 21,
+        "symbol": "ShareSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.about",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 12,
+        "confidence": "exact"
+      },
+      "key": "about",
+      "values": {
+        "en_US": "About",
+        "es_ES": "Acerca de"
+      }
+    },
+    {
+      "id": "string.add_to_cart",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 9,
+        "confidence": "exact"
+      },
+      "key": "add_to_cart",
+      "values": {
+        "en_US": "Add to cart",
+        "es_ES": "Añadir al carrito"
+      }
+    },
+    {
+      "id": "string.added_message",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 11,
+        "confidence": "exact"
+      },
+      "key": "added_message",
+      "values": {
+        "en_US": "The item is in your cart",
+        "es_ES": "El artículo está en tu carrito"
+      }
+    },
+    {
+      "id": "string.added_title",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 10,
+        "confidence": "exact"
+      },
+      "key": "added_title",
+      "values": {
+        "en_US": "Added",
+        "es_ES": "Añadido"
+      }
+    },
+    {
+      "id": "string.cart",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 8,
+        "confidence": "exact"
+      },
+      "key": "cart",
+      "values": {
+        "en_US": "Cart",
+        "es_ES": "Carrito"
+      }
+    },
+    {
+      "id": "string.clear_body",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 17,
+        "confidence": "exact"
+      },
+      "key": "clear_body",
+      "values": {
+        "en_US": "All items will be removed.",
+        "es_ES": "Se eliminarán todos los artículos."
+      }
+    },
+    {
+      "id": "string.clear_cart",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 15,
+        "confidence": "exact"
+      },
+      "key": "clear_cart",
+      "values": {
+        "en_US": "Clear cart",
+        "es_ES": "Vaciar carrito"
+      }
+    },
+    {
+      "id": "string.clear_title",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 16,
+        "confidence": "exact"
+      },
+      "key": "clear_title",
+      "values": {
+        "en_US": "Clear the cart?",
+        "es_ES": "¿Vaciar el carrito?"
+      }
+    },
+    {
+      "id": "string.copy_link",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 19,
+        "confidence": "exact"
+      },
+      "key": "copy_link",
+      "values": {
+        "en_US": "Copy link",
+        "es_ES": "Copiar enlace"
+      }
+    },
+    {
+      "id": "string.lit.checkout",
+      "kind": "string",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 52,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en_US": "Checkout"
+      }
+    },
+    {
+      "id": "string.lit.empty_cart",
+      "kind": "string",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 57,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en_US": "Empty cart"
+      }
+    },
+    {
+      "id": "string.lit.legacy",
+      "kind": "string",
+      "source": {
+        "file": "lib/views/order_views.dart",
+        "line": 21,
+        "symbol": "LegacyView.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en_US": "Legacy"
+      }
+    },
+    {
+      "id": "string.lit.orders",
+      "kind": "string",
+      "source": {
+        "file": "lib/views/order_views.dart",
+        "line": 11,
+        "symbol": "OrdersView.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en_US": "Orders"
+      }
+    },
+    {
+      "id": "string.lit.promo",
+      "kind": "string",
+      "source": {
+        "file": "lib/views/order_views.dart",
+        "line": 31,
+        "symbol": "PromoView.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en_US": "Promo"
+      }
+    },
+    {
+      "id": "string.product",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 14,
+        "confidence": "exact"
+      },
+      "key": "product",
+      "values": {
+        "en_US": "Product",
+        "es_ES": "Producto"
+      }
+    },
+    {
+      "id": "string.share",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 18,
+        "confidence": "exact"
+      },
+      "key": "share",
+      "values": {
+        "en_US": "Share",
+        "es_ES": "Compartir"
+      }
+    },
+    {
+      "id": "string.shop",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 7,
+        "confidence": "exact"
+      },
+      "key": "shop",
+      "values": {
+        "en_US": "Shop",
+        "es_ES": "Tienda"
+      }
+    },
+    {
+      "id": "string.start_over",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 20,
+        "confidence": "exact"
+      },
+      "key": "start_over",
+      "values": {
+        "en_US": "Start over"
+      }
+    },
+    {
+      "id": "string.view_product",
+      "kind": "string",
+      "source": {
+        "file": "lib/translations.dart",
+        "line": 13,
+        "confidence": "exact"
+      },
+      "key": "view_product",
+      "values": {
+        "en_US": "View product",
+        "es_ES": "Ver producto"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.about.start_over",
+      "type": "navigates_to",
+      "to": "screen.home",
+      "source": {
+        "file": "lib/views/about_view.dart",
+        "line": 13,
+        "symbol": "AboutView.build",
+        "confidence": "exact"
+      },
+      "mode": "replace"
+    },
+    {
+      "from": "action.cart.clear_cart",
+      "type": "triggers",
+      "to": "message.cart.clear_body",
+      "source": {
+        "file": "lib/views/cart_view.dart",
+        "line": 13,
+        "symbol": "CartView.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.about",
+      "type": "navigates_to",
+      "to": "screen.about",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 60,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.add_to_cart",
+      "type": "triggers",
+      "to": "message.home.added_message",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 13,
+        "symbol": "HomeController.addToCart",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.cart",
+      "type": "navigates_to",
+      "to": "screen.cart",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 35,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.checkout",
+      "type": "navigates_to",
+      "to": "screen.cart",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 51,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.view_product",
+      "type": "navigates_to",
+      "to": "screen.product",
+      "source": {
+        "file": "lib/views/home_view.dart",
+        "line": 46,
+        "symbol": "HomeView.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.product.share",
+      "type": "navigates_to",
+      "to": "screen.share",
+      "source": {
+        "file": "lib/views/product_view.dart",
+        "line": 13,
+        "symbol": "ProductView.build",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "screen.about",
+      "type": "contains",
+      "to": "action.about.start_over"
+    },
+    {
+      "from": "screen.cart",
+      "type": "contains",
+      "to": "action.cart.clear_cart"
+    },
+    {
+      "from": "screen.cart",
+      "type": "contains",
+      "to": "message.cart.clear_body"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.about"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.add_to_cart"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.cart"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.checkout"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.empty_cart"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.view_product"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "message.home.added_message"
+    },
+    {
+      "from": "screen.home",
+      "type": "navigates_to",
+      "to": "screen.promo",
+      "source": {
+        "file": "lib/links.dart",
+        "line": 12,
+        "symbol": "LinkHandler.start",
+        "confidence": "exact"
+      },
+      "mode": "push",
+      "via": "app_event",
+      "when": [
+        "condition.opaque.home_a6dbce35"
+      ]
+    },
+    {
+      "from": "screen.product",
+      "type": "contains",
+      "to": "action.product.share"
+    },
+    {
+      "from": "screen.share",
+      "type": "contains",
+      "to": "action.share.copy_link"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home"
+      ],
+      "roots": [
+        "screen.legacy",
+        "screen.orders"
+      ],
+      "screens": [
+        {
+          "screen": "screen.about",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.about",
+                  "to": "screen.about"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.cart",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.cart",
+                  "to": "screen.cart"
+                }
+              ]
+            },
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.checkout",
+                  "to": "screen.cart"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.legacy",
+          "paths": [
+            {
+              "start": "screen.legacy",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.orders",
+          "paths": [
+            {
+              "start": "screen.orders",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.product",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.view_product",
+                  "to": "screen.product"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.promo",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "screen.home",
+                  "to": "screen.promo",
+                  "via": "app_event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.share",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.view_product",
+                  "to": "screen.product"
+                },
+                {
+                  "action": "action.product.share",
+                  "to": "screen.share"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.legacy",
+        "file": "lib/views/order_views.dart",
+        "line": 16
+      },
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.orders",
+        "opened_at": [
+          {
+            "symbol": "HomeController.onReady",
+            "file": "lib/views/home_view.dart",
+            "line": 19
+          }
+        ],
+        "file": "lib/views/order_views.dart",
+        "line": 6
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "LinkHandler.start",
+        "texts": [
+          "/promo"
+        ],
+        "file": "lib/links.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "ShopApp.build",
+        "texts": [
+          "US"
+        ],
+        "file": "lib/main.dart",
+        "line": 23
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "ShopApp.build",
+        "texts": [
+          "en"
+        ],
+        "file": "lib/main.dart",
+        "line": 23
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "ShopApp.build",
+        "texts": [
+          "US"
+        ],
+        "file": "lib/main.dart",
+        "line": 24
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "ShopApp.build",
+        "texts": [
+          "en"
+        ],
+        "file": "lib/main.dart",
+        "line": 24
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Tienda"
+        ],
+        "file": "lib/translations.dart",
+        "line": 23
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Carrito"
+        ],
+        "file": "lib/translations.dart",
+        "line": 24
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Añadir al carrito"
+        ],
+        "file": "lib/translations.dart",
+        "line": 25
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Añadido"
+        ],
+        "file": "lib/translations.dart",
+        "line": 26
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "El artículo está en tu carrito"
+        ],
+        "file": "lib/translations.dart",
+        "line": 27
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Acerca de"
+        ],
+        "file": "lib/translations.dart",
+        "line": 28
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Ver producto"
+        ],
+        "file": "lib/translations.dart",
+        "line": 29
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Producto"
+        ],
+        "file": "lib/translations.dart",
+        "line": 30
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Vaciar carrito"
+        ],
+        "file": "lib/translations.dart",
+        "line": 31
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "¿Vaciar el carrito?"
+        ],
+        "file": "lib/translations.dart",
+        "line": 32
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Se eliminarán todos los artículos."
+        ],
+        "file": "lib/translations.dart",
+        "line": 33
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Compartir"
+        ],
+        "file": "lib/translations.dart",
+        "line": 34
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "AppTranslations.keys",
+        "texts": [
+          "Copiar enlace"
+        ],
+        "file": "lib/translations.dart",
+        "line": 35
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "CartView.build",
+        "texts": [
+          "{clear_title}"
+        ],
+        "file": "lib/views/cart_view.dart",
+        "line": 14
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeController.addToCart",
+        "texts": [
+          "item"
+        ],
+        "file": "lib/views/home_view.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeView.build",
+        "texts": [
+          "{cart}"
+        ],
+        "file": "lib/views/home_view.dart",
+        "line": 33
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "AppTranslations",
+        "file": "lib/translations.dart",
+        "line": 3
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "HomeController.count",
+        "file": "lib/views/home_view.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "HomeController.items",
+        "file": "lib/views/home_view.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "getter",
+        "symbol": "AppTranslations.keys",
+        "file": "lib/translations.dart",
+        "line": 5
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ShopApp.build",
+        "file": "lib/main.dart",
+        "line": 20
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "HomeController.onReady",
+        "file": "lib/views/home_view.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "incomingLinks",
+        "file": "lib/links.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "navigate",
+        "symbol": "HomeController.onReady",
+        "file": "lib/views/home_view.dart",
+        "line": 19
+      }
+    ]
+  }
+}

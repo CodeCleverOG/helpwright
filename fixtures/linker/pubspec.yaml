@@ -1,0 +1,11 @@
+name: linker
+description: Helpwright fixture. Linking UI the walk did not reach back to the tap that shows it.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

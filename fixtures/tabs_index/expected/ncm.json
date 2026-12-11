@@ -1,0 +1,4282 @@
+{
+  "files": [
+    "lib/archive_shell.dart",
+    "lib/home_shell.dart",
+    "lib/main.dart",
+    "lib/pages/account_page.dart",
+    "lib/pages/edit_page.dart",
+    "lib/pages/export_page.dart",
+    "lib/pages/inbox_page.dart",
+    "lib/pages/preview_page.dart",
+    "lib/pages/search_page.dart",
+    "lib/studio_shell.dart"
+  ],
+  "declarations": {
+    "lib/archive_shell.dart": [
+      {
+        "decl": "package:tabs_index/archive_shell.dart#ArchiveShell",
+        "symbol": "tabs_index#ArchiveShell",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatefulWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/archive_shell.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:tabs_index/archive_shell.dart#ArchiveShell.createState",
+        "symbol": "tabs_index#ArchiveShell.createState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/archive_shell.dart",
+          "line": 13
+        }
+      },
+      {
+        "decl": "package:tabs_index/archive_shell.dart#_ArchiveShellState",
+        "symbol": "tabs_index#_ArchiveShellState",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#State"
+        ],
+        "span": {
+          "file": "lib/archive_shell.dart",
+          "line": 16
+        }
+      },
+      {
+        "decl": "package:tabs_index/archive_shell.dart#_ArchiveShellState._page",
+        "symbol": "tabs_index#_ArchiveShellState._page",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": 0
+        },
+        "span": {
+          "file": "lib/archive_shell.dart",
+          "line": 17
+        }
+      },
+      {
+        "decl": "package:tabs_index/archive_shell.dart#_ArchiveShellState._highlight",
+        "symbol": "tabs_index#_ArchiveShellState._highlight",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": 0
+        },
+        "span": {
+          "file": "lib/archive_shell.dart",
+          "line": 18
+        }
+      },
+      {
+        "decl": "package:tabs_index/archive_shell.dart#_ArchiveShellState.build",
+        "symbol": "tabs_index#_ArchiveShellState.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/archive_shell.dart",
+          "line": 21
+        }
+      }
+    ],
+    "lib/home_shell.dart": [
+      {
+        "decl": "package:tabs_index/home_shell.dart#Section",
+        "symbol": "tabs_index#Section",
+        "kind": "enum",
+        "supertypes": [
+          "dart:core#Enum",
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:tabs_index/home_shell.dart#Section.label",
+        "symbol": "tabs_index#Section.label",
+        "kind": "getter",
+        "supertypes": [],
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 12
+        }
+      },
+      {
+        "decl": "package:tabs_index/home_shell.dart#HomeShell",
+        "symbol": "tabs_index#HomeShell",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatefulWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 21
+        }
+      },
+      {
+        "decl": "package:tabs_index/home_shell.dart#HomeShell.createState",
+        "symbol": "tabs_index#HomeShell.createState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 25
+        }
+      },
+      {
+        "decl": "package:tabs_index/home_shell.dart#_HomeShellState",
+        "symbol": "tabs_index#_HomeShellState",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#State"
+        ],
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 28
+        }
+      },
+      {
+        "decl": "package:tabs_index/home_shell.dart#_HomeShellState._section",
+        "symbol": "tabs_index#_HomeShellState._section",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 29
+        }
+      },
+      {
+        "decl": "package:tabs_index/home_shell.dart#_HomeShellState._select",
+        "symbol": "tabs_index#_HomeShellState._select",
+        "kind": "method",
+        "supertypes": [],
+        "params": [
+          {
+            "name": "index",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 31
+        }
+      },
+      {
+        "decl": "package:tabs_index/home_shell.dart#_HomeShellState._reset",
+        "symbol": "tabs_index#_HomeShellState._reset",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 33
+        }
+      },
+      {
+        "decl": "package:tabs_index/home_shell.dart#_HomeShellState.build",
+        "symbol": "tabs_index#_HomeShellState.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 36
+        }
+      }
+    ],
+    "lib/main.dart": [
+      {
+        "decl": "package:tabs_index/main.dart#main",
+        "symbol": "tabs_index#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:tabs_index/main.dart#IndexApp",
+        "symbol": "tabs_index#IndexApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:tabs_index/main.dart#IndexApp.build",
+        "symbol": "tabs_index#IndexApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 11
+        }
+      }
+    ],
+    "lib/pages/account_page.dart": [
+      {
+        "decl": "package:tabs_index/pages/account_page.dart#AccountPage",
+        "symbol": "tabs_index#AccountPage",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/pages/account_page.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:tabs_index/pages/account_page.dart#AccountPage.build",
+        "symbol": "tabs_index#AccountPage.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages/account_page.dart",
+          "line": 9
+        }
+      }
+    ],
+    "lib/pages/edit_page.dart": [
+      {
+        "decl": "package:tabs_index/pages/edit_page.dart#EditPage",
+        "symbol": "tabs_index#EditPage",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/pages/edit_page.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:tabs_index/pages/edit_page.dart#EditPage.build",
+        "symbol": "tabs_index#EditPage.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages/edit_page.dart",
+          "line": 7
+        }
+      }
+    ],
+    "lib/pages/export_page.dart": [
+      {
+        "decl": "package:tabs_index/pages/export_page.dart#ExportPage",
+        "symbol": "tabs_index#ExportPage",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/pages/export_page.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:tabs_index/pages/export_page.dart#ExportPage.build",
+        "symbol": "tabs_index#ExportPage.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages/export_page.dart",
+          "line": 7
+        }
+      }
+    ],
+    "lib/pages/inbox_page.dart": [
+      {
+        "decl": "package:tabs_index/pages/inbox_page.dart#InboxPage",
+        "symbol": "tabs_index#InboxPage",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/pages/inbox_page.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:tabs_index/pages/inbox_page.dart#InboxPage.build",
+        "symbol": "tabs_index#InboxPage.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages/inbox_page.dart",
+          "line": 9
+        }
+      }
+    ],
+    "lib/pages/preview_page.dart": [
+      {
+        "decl": "package:tabs_index/pages/preview_page.dart#PreviewPage",
+        "symbol": "tabs_index#PreviewPage",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/pages/preview_page.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:tabs_index/pages/preview_page.dart#PreviewPage.build",
+        "symbol": "tabs_index#PreviewPage.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages/preview_page.dart",
+          "line": 7
+        }
+      }
+    ],
+    "lib/pages/search_page.dart": [
+      {
+        "decl": "package:tabs_index/pages/search_page.dart#SearchPage",
+        "symbol": "tabs_index#SearchPage",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatefulWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "onClear",
+            "field": "tabs_index#SearchPage.onClear"
+          }
+        ],
+        "span": {
+          "file": "lib/pages/search_page.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:tabs_index/pages/search_page.dart#SearchPage.onClear",
+        "symbol": "tabs_index#SearchPage.onClear",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/pages/search_page.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:tabs_index/pages/search_page.dart#SearchPage.createState",
+        "symbol": "tabs_index#SearchPage.createState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/pages/search_page.dart",
+          "line": 10
+        }
+      },
+      {
+        "decl": "package:tabs_index/pages/search_page.dart#_SearchPageState",
+        "symbol": "tabs_index#_SearchPageState",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#State"
+        ],
+        "span": {
+          "file": "lib/pages/search_page.dart",
+          "line": 13
+        }
+      },
+      {
+        "decl": "package:tabs_index/pages/search_page.dart#_SearchPageState.build",
+        "symbol": "tabs_index#_SearchPageState.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/pages/search_page.dart",
+          "line": 15
+        }
+      }
+    ],
+    "lib/studio_shell.dart": [
+      {
+        "decl": "package:tabs_index/studio_shell.dart#StudioShell",
+        "symbol": "tabs_index#StudioShell",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatefulWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/studio_shell.dart",
+          "line": 10
+        }
+      },
+      {
+        "decl": "package:tabs_index/studio_shell.dart#StudioShell.createState",
+        "symbol": "tabs_index#StudioShell.createState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/studio_shell.dart",
+          "line": 14
+        }
+      },
+      {
+        "decl": "package:tabs_index/studio_shell.dart#_StudioShellState",
+        "symbol": "tabs_index#_StudioShellState",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#State"
+        ],
+        "span": {
+          "file": "lib/studio_shell.dart",
+          "line": 17
+        }
+      },
+      {
+        "decl": "package:tabs_index/studio_shell.dart#_StudioShellState._tab",
+        "symbol": "tabs_index#_StudioShellState._tab",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": 0
+        },
+        "span": {
+          "file": "lib/studio_shell.dart",
+          "line": 18
+        }
+      },
+      {
+        "decl": "package:tabs_index/studio_shell.dart#_StudioShellState._pages",
+        "symbol": "tabs_index#_StudioShellState._pages",
+        "kind": "getter",
+        "supertypes": [],
+        "span": {
+          "file": "lib/studio_shell.dart",
+          "line": 20
+        }
+      },
+      {
+        "decl": "package:tabs_index/studio_shell.dart#_StudioShellState.build",
+        "symbol": "tabs_index#_StudioShellState.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/studio_shell.dart",
+          "line": 27
+        }
+      }
+    ]
+  },
+  "types": {
+    "tabs_index#ArchiveShell": "tabs_index#ArchiveShell",
+    "tabs_index#ArchiveShell.createState": "flutter#State",
+    "tabs_index#_ArchiveShellState": "tabs_index#_ArchiveShellState",
+    "tabs_index#_ArchiveShellState._page": "dart:core#int",
+    "tabs_index#_ArchiveShellState._highlight": "dart:core#int",
+    "tabs_index#_ArchiveShellState.build": "flutter#Widget",
+    "tabs_index#Section": "tabs_index#Section",
+    "tabs_index#Section.label": "dart:core#String",
+    "tabs_index#HomeShell": "tabs_index#HomeShell",
+    "tabs_index#HomeShell.createState": "flutter#State",
+    "tabs_index#_HomeShellState": "tabs_index#_HomeShellState",
+    "tabs_index#_HomeShellState._section": "tabs_index#Section",
+    "tabs_index#_HomeShellState._select": null,
+    "tabs_index#_HomeShellState._reset": null,
+    "tabs_index#_HomeShellState.build": "flutter#Widget",
+    "tabs_index#main": null,
+    "tabs_index#IndexApp": "tabs_index#IndexApp",
+    "tabs_index#IndexApp.build": "flutter#Widget",
+    "tabs_index#AccountPage": "tabs_index#AccountPage",
+    "tabs_index#AccountPage.build": "flutter#Widget",
+    "tabs_index#EditPage": "tabs_index#EditPage",
+    "tabs_index#EditPage.build": "flutter#Widget",
+    "tabs_index#ExportPage": "tabs_index#ExportPage",
+    "tabs_index#ExportPage.build": "flutter#Widget",
+    "tabs_index#InboxPage": "tabs_index#InboxPage",
+    "tabs_index#InboxPage.build": "flutter#Widget",
+    "tabs_index#PreviewPage": "tabs_index#PreviewPage",
+    "tabs_index#PreviewPage.build": "flutter#Widget",
+    "tabs_index#SearchPage": "tabs_index#SearchPage",
+    "tabs_index#SearchPage.onClear": null,
+    "tabs_index#SearchPage.createState": "flutter#State",
+    "tabs_index#_SearchPageState": "tabs_index#_SearchPageState",
+    "tabs_index#_SearchPageState.build": "flutter#Widget",
+    "tabs_index#StudioShell": "tabs_index#StudioShell",
+    "tabs_index#StudioShell.createState": "flutter#State",
+    "tabs_index#_StudioShellState": "tabs_index#_StudioShellState",
+    "tabs_index#_StudioShellState._tab": "dart:core#int",
+    "tabs_index#_StudioShellState._pages": "dart:core#List",
+    "tabs_index#_StudioShellState.build": "flutter#Widget"
+  },
+  "trees": {
+    "tabs_index#ArchiveShell": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "dart:core#Iterable.elementAt",
+          "decl": "dart:core#Iterable.elementAt",
+          "receiver": {
+            "t": "list",
+            "items": [
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#PreviewPage",
+                "decl": "package:tabs_index/pages/preview_page.dart#PreviewPage",
+                "args": {},
+                "span": {
+                  "file": "lib/archive_shell.dart",
+                  "line": 23
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#ExportPage",
+                "decl": "package:tabs_index/pages/export_page.dart#ExportPage",
+                "args": {},
+                "span": {
+                  "file": "lib/archive_shell.dart",
+                  "line": 23
+                }
+              }
+            ]
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": 0
+            }
+          },
+          "type": "flutter#StatelessWidget",
+          "span": {
+            "file": "lib/archive_shell.dart",
+            "line": 23
+          }
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "animated_bottom_navigation_bar#AnimatedBottomNavigationBar.builder",
+          "decl": "package:animated_bottom_navigation_bar/animated_bottom_navigation_bar.dart#AnimatedBottomNavigationBar",
+          "args": {
+            "itemCount": {
+              "t": "literal",
+              "value": 2
+            },
+            "tabBuilder": {
+              "t": "closure",
+              "handle": "closure:lib/archive_shell.dart:26:21",
+              "params": [
+                "index",
+                "isActive"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#Icon",
+                  "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                  "args": {
+                    "0": {
+                      "t": "const",
+                      "symbol": "flutter#Icons.archive",
+                      "value": {
+                        "t": "expr",
+                        "source": "Icons.archive"
+                      },
+                      "span": {
+                        "file": "package:flutter/src/material/icons.dart",
+                        "line": 2266
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/archive_shell.dart",
+                    "line": 26
+                  }
+                }
+              ]
+            },
+            "activeIndex": {
+              "t": "expr",
+              "source": "_highlight",
+              "symbol": "tabs_index#_ArchiveShellState._highlight",
+              "decl": "package:tabs_index/archive_shell.dart#_ArchiveShellState._highlight",
+              "type": "dart:core#int"
+            },
+            "onTap": {
+              "t": "closure",
+              "handle": "closure:lib/archive_shell.dart:28:16",
+              "params": [
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#State.setState",
+                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/archive_shell.dart:28:36",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "expr",
+                          "source": "_highlight = index",
+                          "type": "dart:core#int"
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/archive_shell.dart",
+                    "line": 28
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/archive_shell.dart",
+            "line": 24
+          }
+        }
+      },
+      "span": {
+        "file": "lib/archive_shell.dart",
+        "line": 22
+      }
+    },
+    "tabs_index#ArchiveShell.createState": {
+      "t": "invoke",
+      "symbol": "tabs_index#_ArchiveShellState",
+      "decl": "package:tabs_index/archive_shell.dart#_ArchiveShellState",
+      "args": {},
+      "span": {
+        "file": "lib/archive_shell.dart",
+        "line": 13
+      }
+    },
+    "tabs_index#_ArchiveShellState": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "dart:core#Iterable.elementAt",
+          "decl": "dart:core#Iterable.elementAt",
+          "receiver": {
+            "t": "list",
+            "items": [
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#PreviewPage",
+                "decl": "package:tabs_index/pages/preview_page.dart#PreviewPage",
+                "args": {},
+                "span": {
+                  "file": "lib/archive_shell.dart",
+                  "line": 23
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#ExportPage",
+                "decl": "package:tabs_index/pages/export_page.dart#ExportPage",
+                "args": {},
+                "span": {
+                  "file": "lib/archive_shell.dart",
+                  "line": 23
+                }
+              }
+            ]
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": 0
+            }
+          },
+          "type": "flutter#StatelessWidget",
+          "span": {
+            "file": "lib/archive_shell.dart",
+            "line": 23
+          }
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "animated_bottom_navigation_bar#AnimatedBottomNavigationBar.builder",
+          "decl": "package:animated_bottom_navigation_bar/animated_bottom_navigation_bar.dart#AnimatedBottomNavigationBar",
+          "args": {
+            "itemCount": {
+              "t": "literal",
+              "value": 2
+            },
+            "tabBuilder": {
+              "t": "closure",
+              "handle": "closure:lib/archive_shell.dart:26:21",
+              "params": [
+                "index",
+                "isActive"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#Icon",
+                  "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                  "args": {
+                    "0": {
+                      "t": "const",
+                      "symbol": "flutter#Icons.archive",
+                      "value": {
+                        "t": "expr",
+                        "source": "Icons.archive"
+                      },
+                      "span": {
+                        "file": "package:flutter/src/material/icons.dart",
+                        "line": 2266
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/archive_shell.dart",
+                    "line": 26
+                  }
+                }
+              ]
+            },
+            "activeIndex": {
+              "t": "expr",
+              "source": "_highlight",
+              "symbol": "tabs_index#_ArchiveShellState._highlight",
+              "decl": "package:tabs_index/archive_shell.dart#_ArchiveShellState._highlight",
+              "type": "dart:core#int"
+            },
+            "onTap": {
+              "t": "closure",
+              "handle": "closure:lib/archive_shell.dart:28:16",
+              "params": [
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#State.setState",
+                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/archive_shell.dart:28:36",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "expr",
+                          "source": "_highlight = index",
+                          "type": "dart:core#int"
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/archive_shell.dart",
+                    "line": 28
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/archive_shell.dart",
+            "line": 24
+          }
+        }
+      },
+      "span": {
+        "file": "lib/archive_shell.dart",
+        "line": 22
+      }
+    },
+    "tabs_index#_ArchiveShellState.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "dart:core#Iterable.elementAt",
+          "decl": "dart:core#Iterable.elementAt",
+          "receiver": {
+            "t": "list",
+            "items": [
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#PreviewPage",
+                "decl": "package:tabs_index/pages/preview_page.dart#PreviewPage",
+                "args": {},
+                "span": {
+                  "file": "lib/archive_shell.dart",
+                  "line": 23
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#ExportPage",
+                "decl": "package:tabs_index/pages/export_page.dart#ExportPage",
+                "args": {},
+                "span": {
+                  "file": "lib/archive_shell.dart",
+                  "line": 23
+                }
+              }
+            ]
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": 0
+            }
+          },
+          "type": "flutter#StatelessWidget",
+          "span": {
+            "file": "lib/archive_shell.dart",
+            "line": 23
+          }
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "animated_bottom_navigation_bar#AnimatedBottomNavigationBar.builder",
+          "decl": "package:animated_bottom_navigation_bar/animated_bottom_navigation_bar.dart#AnimatedBottomNavigationBar",
+          "args": {
+            "itemCount": {
+              "t": "literal",
+              "value": 2
+            },
+            "tabBuilder": {
+              "t": "closure",
+              "handle": "closure:lib/archive_shell.dart:26:21",
+              "params": [
+                "index",
+                "isActive"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#Icon",
+                  "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                  "args": {
+                    "0": {
+                      "t": "const",
+                      "symbol": "flutter#Icons.archive",
+                      "value": {
+                        "t": "expr",
+                        "source": "Icons.archive"
+                      },
+                      "span": {
+                        "file": "package:flutter/src/material/icons.dart",
+                        "line": 2266
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/archive_shell.dart",
+                    "line": 26
+                  }
+                }
+              ]
+            },
+            "activeIndex": {
+              "t": "expr",
+              "source": "_highlight",
+              "symbol": "tabs_index#_ArchiveShellState._highlight",
+              "decl": "package:tabs_index/archive_shell.dart#_ArchiveShellState._highlight",
+              "type": "dart:core#int"
+            },
+            "onTap": {
+              "t": "closure",
+              "handle": "closure:lib/archive_shell.dart:28:16",
+              "params": [
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#State.setState",
+                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/archive_shell.dart:28:36",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "expr",
+                          "source": "_highlight = index",
+                          "type": "dart:core#int"
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/archive_shell.dart",
+                    "line": 28
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/archive_shell.dart",
+            "line": 24
+          }
+        }
+      },
+      "span": {
+        "file": "lib/archive_shell.dart",
+        "line": 22
+      }
+    },
+    "tabs_index#Section.label": {
+      "t": "conditional",
+      "cond": {
+        "op": "eq",
+        "left": {
+          "t": "expr",
+          "source": "this",
+          "type": "tabs_index#Section"
+        },
+        "right": {
+          "t": "const",
+          "symbol": "tabs_index#Section.inbox",
+          "value": {
+            "t": "invoke",
+            "symbol": "tabs_index#Section",
+            "decl": "package:tabs_index/home_shell.dart#Section",
+            "args": {},
+            "span": {
+              "file": "lib/home_shell.dart",
+              "line": 8
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 8
+          }
+        }
+      },
+      "source": "this case Section.inbox",
+      "then": {
+        "t": "literal",
+        "value": "Inbox",
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 13
+        }
+      },
+      "else": {
+        "t": "conditional",
+        "cond": {
+          "op": "eq",
+          "left": {
+            "t": "expr",
+            "source": "this",
+            "type": "tabs_index#Section"
+          },
+          "right": {
+            "t": "const",
+            "symbol": "tabs_index#Section.search",
+            "value": {
+              "t": "invoke",
+              "symbol": "tabs_index#Section",
+              "decl": "package:tabs_index/home_shell.dart#Section",
+              "args": {},
+              "span": {
+                "file": "lib/home_shell.dart",
+                "line": 9
+              }
+            },
+            "span": {
+              "file": "lib/home_shell.dart",
+              "line": 9
+            }
+          }
+        },
+        "source": "this case Section.search",
+        "then": {
+          "t": "literal",
+          "value": "Search",
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 14
+          }
+        },
+        "else": {
+          "t": "conditional",
+          "cond": {
+            "op": "eq",
+            "left": {
+              "t": "expr",
+              "source": "this",
+              "type": "tabs_index#Section"
+            },
+            "right": {
+              "t": "const",
+              "symbol": "tabs_index#Section.account",
+              "value": {
+                "t": "invoke",
+                "symbol": "tabs_index#Section",
+                "decl": "package:tabs_index/home_shell.dart#Section",
+                "args": {},
+                "span": {
+                  "file": "lib/home_shell.dart",
+                  "line": 10
+                }
+              },
+              "span": {
+                "file": "lib/home_shell.dart",
+                "line": 10
+              }
+            }
+          },
+          "source": "this case Section.account",
+          "then": {
+            "t": "literal",
+            "value": "Account",
+            "span": {
+              "file": "lib/home_shell.dart",
+              "line": 15
+            }
+          },
+          "else": null,
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 15
+          }
+        },
+        "span": {
+          "file": "lib/home_shell.dart",
+          "line": 14
+        }
+      },
+      "span": {
+        "file": "lib/home_shell.dart",
+        "line": 13
+      }
+    },
+    "tabs_index#HomeShell": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Builder",
+          "decl": "package:flutter/src/widgets/basic.dart#Builder",
+          "args": {
+            "builder": {
+              "t": "closure",
+              "handle": "closure:lib/home_shell.dart:39:18",
+              "params": [
+                "context"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IndexedStack",
+                  "decl": "package:flutter/src/widgets/basic.dart#IndexedStack",
+                  "args": {
+                    "index": {
+                      "t": "expr",
+                      "source": "_section.index",
+                      "symbol": "dart:core#Enum.index",
+                      "decl": "dart:core#Enum.index",
+                      "type": "dart:core#int"
+                    },
+                    "children": {
+                      "t": "list",
+                      "items": [
+                        {
+                          "t": "invoke",
+                          "symbol": "tabs_index#InboxPage",
+                          "decl": "package:tabs_index/pages/inbox_page.dart#InboxPage",
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_shell.dart",
+                            "line": 42
+                          }
+                        },
+                        {
+                          "t": "invoke",
+                          "symbol": "tabs_index#SearchPage",
+                          "decl": "package:tabs_index/pages/search_page.dart#SearchPage",
+                          "args": {
+                            "onClear": {
+                              "t": "closure",
+                              "handle": "package:tabs_index/home_shell.dart#_HomeShellState._reset",
+                              "symbol": "tabs_index#_HomeShellState._reset",
+                              "decl": "package:tabs_index/home_shell.dart#_HomeShellState._reset",
+                              "params": [],
+                              "returns": [
+                                {
+                                  "t": "invoke",
+                                  "symbol": "flutter#State.setState",
+                                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                                  "args": {
+                                    "0": {
+                                      "t": "closure",
+                                      "handle": "closure:lib/home_shell.dart:33:29",
+                                      "params": [],
+                                      "returns": [
+                                        {
+                                          "t": "expr",
+                                          "source": "_section = Section.inbox",
+                                          "type": "tabs_index#Section"
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  "span": {
+                                    "file": "lib/home_shell.dart",
+                                    "line": 33
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          "span": {
+                            "file": "lib/home_shell.dart",
+                            "line": 43
+                          }
+                        },
+                        {
+                          "t": "invoke",
+                          "symbol": "tabs_index#AccountPage",
+                          "decl": "package:tabs_index/pages/account_page.dart#AccountPage",
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_shell.dart",
+                            "line": 44
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 39
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 38
+          }
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "flutter#NavigationBar",
+          "decl": "package:flutter/src/material/navigation_bar.dart#NavigationBar",
+          "args": {
+            "selectedIndex": {
+              "t": "expr",
+              "source": "_section.index",
+              "symbol": "dart:core#Enum.index",
+              "decl": "dart:core#Enum.index",
+              "type": "dart:core#int"
+            },
+            "onDestinationSelected": {
+              "t": "closure",
+              "handle": "package:tabs_index/home_shell.dart#_HomeShellState._select",
+              "symbol": "tabs_index#_HomeShellState._select",
+              "decl": "package:tabs_index/home_shell.dart#_HomeShellState._select",
+              "params": [
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#State.setState",
+                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_shell.dart:31:39",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "expr",
+                          "source": "_section = Section.values[index]",
+                          "type": "tabs_index#Section"
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 31
+                  }
+                }
+              ]
+            },
+            "destinations": {
+              "t": "repeat",
+              "source": {
+                "t": "const",
+                "symbol": "tabs_index#Section.values",
+                "value": {
+                  "t": "list",
+                  "items": [
+                    {
+                      "t": "const",
+                      "symbol": "tabs_index#Section.inbox",
+                      "value": {
+                        "t": "invoke",
+                        "symbol": "tabs_index#Section",
+                        "decl": "package:tabs_index/home_shell.dart#Section",
+                        "args": {},
+                        "span": {
+                          "file": "lib/home_shell.dart",
+                          "line": 8
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_shell.dart",
+                        "line": 8
+                      }
+                    },
+                    {
+                      "t": "const",
+                      "symbol": "tabs_index#Section.search",
+                      "value": {
+                        "t": "invoke",
+                        "symbol": "tabs_index#Section",
+                        "decl": "package:tabs_index/home_shell.dart#Section",
+                        "args": {},
+                        "span": {
+                          "file": "lib/home_shell.dart",
+                          "line": 9
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_shell.dart",
+                        "line": 9
+                      }
+                    },
+                    {
+                      "t": "const",
+                      "symbol": "tabs_index#Section.account",
+                      "value": {
+                        "t": "invoke",
+                        "symbol": "tabs_index#Section",
+                        "decl": "package:tabs_index/home_shell.dart#Section",
+                        "args": {},
+                        "span": {
+                          "file": "lib/home_shell.dart",
+                          "line": 10
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_shell.dart",
+                        "line": 10
+                      }
+                    }
+                  ]
+                },
+                "span": {
+                  "file": "lib/home_shell.dart",
+                  "line": 7
+                }
+              },
+              "item": {
+                "t": "invoke",
+                "symbol": "flutter#NavigationDestination",
+                "decl": "package:flutter/src/material/navigation_bar.dart#NavigationDestination",
+                "args": {
+                  "icon": {
+                    "t": "invoke",
+                    "symbol": "flutter#Icon",
+                    "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                    "args": {
+                      "0": {
+                        "t": "const",
+                        "symbol": "flutter#Icons.circle",
+                        "value": {
+                          "t": "expr",
+                          "source": "Icons.circle"
+                        },
+                        "span": {
+                          "file": "package:flutter/src/material/icons.dart",
+                          "line": 5602
+                        }
+                      }
+                    },
+                    "span": {
+                      "file": "lib/home_shell.dart",
+                      "line": 54
+                    }
+                  },
+                  "label": {
+                    "t": "expr",
+                    "source": "s.label",
+                    "symbol": "tabs_index#Section.label",
+                    "decl": "package:tabs_index/home_shell.dart#Section.label",
+                    "type": "dart:core#String",
+                    "each": "s"
+                  }
+                },
+                "span": {
+                  "file": "lib/home_shell.dart",
+                  "line": 53
+                }
+              },
+              "span": {
+                "file": "lib/home_shell.dart",
+                "line": 51
+              },
+              "each": "s"
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 48
+          }
+        }
+      },
+      "span": {
+        "file": "lib/home_shell.dart",
+        "line": 37
+      }
+    },
+    "tabs_index#HomeShell.createState": {
+      "t": "invoke",
+      "symbol": "tabs_index#_HomeShellState",
+      "decl": "package:tabs_index/home_shell.dart#_HomeShellState",
+      "args": {},
+      "span": {
+        "file": "lib/home_shell.dart",
+        "line": 25
+      }
+    },
+    "tabs_index#_HomeShellState": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Builder",
+          "decl": "package:flutter/src/widgets/basic.dart#Builder",
+          "args": {
+            "builder": {
+              "t": "closure",
+              "handle": "closure:lib/home_shell.dart:39:18",
+              "params": [
+                "context"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IndexedStack",
+                  "decl": "package:flutter/src/widgets/basic.dart#IndexedStack",
+                  "args": {
+                    "index": {
+                      "t": "expr",
+                      "source": "_section.index",
+                      "symbol": "dart:core#Enum.index",
+                      "decl": "dart:core#Enum.index",
+                      "type": "dart:core#int"
+                    },
+                    "children": {
+                      "t": "list",
+                      "items": [
+                        {
+                          "t": "invoke",
+                          "symbol": "tabs_index#InboxPage",
+                          "decl": "package:tabs_index/pages/inbox_page.dart#InboxPage",
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_shell.dart",
+                            "line": 42
+                          }
+                        },
+                        {
+                          "t": "invoke",
+                          "symbol": "tabs_index#SearchPage",
+                          "decl": "package:tabs_index/pages/search_page.dart#SearchPage",
+                          "args": {
+                            "onClear": {
+                              "t": "closure",
+                              "handle": "package:tabs_index/home_shell.dart#_HomeShellState._reset",
+                              "symbol": "tabs_index#_HomeShellState._reset",
+                              "decl": "package:tabs_index/home_shell.dart#_HomeShellState._reset",
+                              "params": [],
+                              "returns": [
+                                {
+                                  "t": "invoke",
+                                  "symbol": "flutter#State.setState",
+                                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                                  "args": {
+                                    "0": {
+                                      "t": "closure",
+                                      "handle": "closure:lib/home_shell.dart:33:29",
+                                      "params": [],
+                                      "returns": [
+                                        {
+                                          "t": "expr",
+                                          "source": "_section = Section.inbox",
+                                          "type": "tabs_index#Section"
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  "span": {
+                                    "file": "lib/home_shell.dart",
+                                    "line": 33
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          "span": {
+                            "file": "lib/home_shell.dart",
+                            "line": 43
+                          }
+                        },
+                        {
+                          "t": "invoke",
+                          "symbol": "tabs_index#AccountPage",
+                          "decl": "package:tabs_index/pages/account_page.dart#AccountPage",
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_shell.dart",
+                            "line": 44
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 39
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 38
+          }
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "flutter#NavigationBar",
+          "decl": "package:flutter/src/material/navigation_bar.dart#NavigationBar",
+          "args": {
+            "selectedIndex": {
+              "t": "expr",
+              "source": "_section.index",
+              "symbol": "dart:core#Enum.index",
+              "decl": "dart:core#Enum.index",
+              "type": "dart:core#int"
+            },
+            "onDestinationSelected": {
+              "t": "closure",
+              "handle": "package:tabs_index/home_shell.dart#_HomeShellState._select",
+              "symbol": "tabs_index#_HomeShellState._select",
+              "decl": "package:tabs_index/home_shell.dart#_HomeShellState._select",
+              "params": [
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#State.setState",
+                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_shell.dart:31:39",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "expr",
+                          "source": "_section = Section.values[index]",
+                          "type": "tabs_index#Section"
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 31
+                  }
+                }
+              ]
+            },
+            "destinations": {
+              "t": "repeat",
+              "source": {
+                "t": "const",
+                "symbol": "tabs_index#Section.values",
+                "value": {
+                  "t": "list",
+                  "items": [
+                    {
+                      "t": "const",
+                      "symbol": "tabs_index#Section.inbox",
+                      "value": {
+                        "t": "invoke",
+                        "symbol": "tabs_index#Section",
+                        "decl": "package:tabs_index/home_shell.dart#Section",
+                        "args": {},
+                        "span": {
+                          "file": "lib/home_shell.dart",
+                          "line": 8
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_shell.dart",
+                        "line": 8
+                      }
+                    },
+                    {
+                      "t": "const",
+                      "symbol": "tabs_index#Section.search",
+                      "value": {
+                        "t": "invoke",
+                        "symbol": "tabs_index#Section",
+                        "decl": "package:tabs_index/home_shell.dart#Section",
+                        "args": {},
+                        "span": {
+                          "file": "lib/home_shell.dart",
+                          "line": 9
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_shell.dart",
+                        "line": 9
+                      }
+                    },
+                    {
+                      "t": "const",
+                      "symbol": "tabs_index#Section.account",
+                      "value": {
+                        "t": "invoke",
+                        "symbol": "tabs_index#Section",
+                        "decl": "package:tabs_index/home_shell.dart#Section",
+                        "args": {},
+                        "span": {
+                          "file": "lib/home_shell.dart",
+                          "line": 10
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_shell.dart",
+                        "line": 10
+                      }
+                    }
+                  ]
+                },
+                "span": {
+                  "file": "lib/home_shell.dart",
+                  "line": 7
+                }
+              },
+              "item": {
+                "t": "invoke",
+                "symbol": "flutter#NavigationDestination",
+                "decl": "package:flutter/src/material/navigation_bar.dart#NavigationDestination",
+                "args": {
+                  "icon": {
+                    "t": "invoke",
+                    "symbol": "flutter#Icon",
+                    "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                    "args": {
+                      "0": {
+                        "t": "const",
+                        "symbol": "flutter#Icons.circle",
+                        "value": {
+                          "t": "expr",
+                          "source": "Icons.circle"
+                        },
+                        "span": {
+                          "file": "package:flutter/src/material/icons.dart",
+                          "line": 5602
+                        }
+                      }
+                    },
+                    "span": {
+                      "file": "lib/home_shell.dart",
+                      "line": 54
+                    }
+                  },
+                  "label": {
+                    "t": "expr",
+                    "source": "s.label",
+                    "symbol": "tabs_index#Section.label",
+                    "decl": "package:tabs_index/home_shell.dart#Section.label",
+                    "type": "dart:core#String",
+                    "each": "s"
+                  }
+                },
+                "span": {
+                  "file": "lib/home_shell.dart",
+                  "line": 53
+                }
+              },
+              "span": {
+                "file": "lib/home_shell.dart",
+                "line": 51
+              },
+              "each": "s"
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 48
+          }
+        }
+      },
+      "span": {
+        "file": "lib/home_shell.dart",
+        "line": 37
+      }
+    },
+    "tabs_index#_HomeShellState._select": {
+      "t": "invoke",
+      "symbol": "flutter#State.setState",
+      "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+      "args": {
+        "0": {
+          "t": "closure",
+          "handle": "closure:lib/home_shell.dart:31:39",
+          "params": [],
+          "returns": [
+            {
+              "t": "expr",
+              "source": "_section = Section.values[index]",
+              "type": "tabs_index#Section"
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/home_shell.dart",
+        "line": 31
+      }
+    },
+    "tabs_index#_HomeShellState._reset": {
+      "t": "invoke",
+      "symbol": "flutter#State.setState",
+      "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+      "args": {
+        "0": {
+          "t": "closure",
+          "handle": "closure:lib/home_shell.dart:33:29",
+          "params": [],
+          "returns": [
+            {
+              "t": "expr",
+              "source": "_section = Section.inbox",
+              "type": "tabs_index#Section"
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/home_shell.dart",
+        "line": 33
+      }
+    },
+    "tabs_index#_HomeShellState.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Builder",
+          "decl": "package:flutter/src/widgets/basic.dart#Builder",
+          "args": {
+            "builder": {
+              "t": "closure",
+              "handle": "closure:lib/home_shell.dart:39:18",
+              "params": [
+                "context"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IndexedStack",
+                  "decl": "package:flutter/src/widgets/basic.dart#IndexedStack",
+                  "args": {
+                    "index": {
+                      "t": "expr",
+                      "source": "_section.index",
+                      "symbol": "dart:core#Enum.index",
+                      "decl": "dart:core#Enum.index",
+                      "type": "dart:core#int"
+                    },
+                    "children": {
+                      "t": "list",
+                      "items": [
+                        {
+                          "t": "invoke",
+                          "symbol": "tabs_index#InboxPage",
+                          "decl": "package:tabs_index/pages/inbox_page.dart#InboxPage",
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_shell.dart",
+                            "line": 42
+                          }
+                        },
+                        {
+                          "t": "invoke",
+                          "symbol": "tabs_index#SearchPage",
+                          "decl": "package:tabs_index/pages/search_page.dart#SearchPage",
+                          "args": {
+                            "onClear": {
+                              "t": "closure",
+                              "handle": "package:tabs_index/home_shell.dart#_HomeShellState._reset",
+                              "symbol": "tabs_index#_HomeShellState._reset",
+                              "decl": "package:tabs_index/home_shell.dart#_HomeShellState._reset",
+                              "params": [],
+                              "returns": [
+                                {
+                                  "t": "invoke",
+                                  "symbol": "flutter#State.setState",
+                                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                                  "args": {
+                                    "0": {
+                                      "t": "closure",
+                                      "handle": "closure:lib/home_shell.dart:33:29",
+                                      "params": [],
+                                      "returns": [
+                                        {
+                                          "t": "expr",
+                                          "source": "_section = Section.inbox",
+                                          "type": "tabs_index#Section"
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  "span": {
+                                    "file": "lib/home_shell.dart",
+                                    "line": 33
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          "span": {
+                            "file": "lib/home_shell.dart",
+                            "line": 43
+                          }
+                        },
+                        {
+                          "t": "invoke",
+                          "symbol": "tabs_index#AccountPage",
+                          "decl": "package:tabs_index/pages/account_page.dart#AccountPage",
+                          "args": {},
+                          "span": {
+                            "file": "lib/home_shell.dart",
+                            "line": 44
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 39
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 38
+          }
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "flutter#NavigationBar",
+          "decl": "package:flutter/src/material/navigation_bar.dart#NavigationBar",
+          "args": {
+            "selectedIndex": {
+              "t": "expr",
+              "source": "_section.index",
+              "symbol": "dart:core#Enum.index",
+              "decl": "dart:core#Enum.index",
+              "type": "dart:core#int"
+            },
+            "onDestinationSelected": {
+              "t": "closure",
+              "handle": "package:tabs_index/home_shell.dart#_HomeShellState._select",
+              "symbol": "tabs_index#_HomeShellState._select",
+              "decl": "package:tabs_index/home_shell.dart#_HomeShellState._select",
+              "params": [
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#State.setState",
+                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/home_shell.dart:31:39",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "expr",
+                          "source": "_section = Section.values[index]",
+                          "type": "tabs_index#Section"
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 31
+                  }
+                }
+              ]
+            },
+            "destinations": {
+              "t": "repeat",
+              "source": {
+                "t": "const",
+                "symbol": "tabs_index#Section.values",
+                "value": {
+                  "t": "list",
+                  "items": [
+                    {
+                      "t": "const",
+                      "symbol": "tabs_index#Section.inbox",
+                      "value": {
+                        "t": "invoke",
+                        "symbol": "tabs_index#Section",
+                        "decl": "package:tabs_index/home_shell.dart#Section",
+                        "args": {},
+                        "span": {
+                          "file": "lib/home_shell.dart",
+                          "line": 8
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_shell.dart",
+                        "line": 8
+                      }
+                    },
+                    {
+                      "t": "const",
+                      "symbol": "tabs_index#Section.search",
+                      "value": {
+                        "t": "invoke",
+                        "symbol": "tabs_index#Section",
+                        "decl": "package:tabs_index/home_shell.dart#Section",
+                        "args": {},
+                        "span": {
+                          "file": "lib/home_shell.dart",
+                          "line": 9
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_shell.dart",
+                        "line": 9
+                      }
+                    },
+                    {
+                      "t": "const",
+                      "symbol": "tabs_index#Section.account",
+                      "value": {
+                        "t": "invoke",
+                        "symbol": "tabs_index#Section",
+                        "decl": "package:tabs_index/home_shell.dart#Section",
+                        "args": {},
+                        "span": {
+                          "file": "lib/home_shell.dart",
+                          "line": 10
+                        }
+                      },
+                      "span": {
+                        "file": "lib/home_shell.dart",
+                        "line": 10
+                      }
+                    }
+                  ]
+                },
+                "span": {
+                  "file": "lib/home_shell.dart",
+                  "line": 7
+                }
+              },
+              "item": {
+                "t": "invoke",
+                "symbol": "flutter#NavigationDestination",
+                "decl": "package:flutter/src/material/navigation_bar.dart#NavigationDestination",
+                "args": {
+                  "icon": {
+                    "t": "invoke",
+                    "symbol": "flutter#Icon",
+                    "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                    "args": {
+                      "0": {
+                        "t": "const",
+                        "symbol": "flutter#Icons.circle",
+                        "value": {
+                          "t": "expr",
+                          "source": "Icons.circle"
+                        },
+                        "span": {
+                          "file": "package:flutter/src/material/icons.dart",
+                          "line": 5602
+                        }
+                      }
+                    },
+                    "span": {
+                      "file": "lib/home_shell.dart",
+                      "line": 54
+                    }
+                  },
+                  "label": {
+                    "t": "expr",
+                    "source": "s.label",
+                    "symbol": "tabs_index#Section.label",
+                    "decl": "package:tabs_index/home_shell.dart#Section.label",
+                    "type": "dart:core#String",
+                    "each": "s"
+                  }
+                },
+                "span": {
+                  "file": "lib/home_shell.dart",
+                  "line": 53
+                }
+              },
+              "span": {
+                "file": "lib/home_shell.dart",
+                "line": 51
+              },
+              "each": "s"
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 48
+          }
+        }
+      },
+      "span": {
+        "file": "lib/home_shell.dart",
+        "line": 37
+      }
+    },
+    "tabs_index#main": {
+      "t": "invoke",
+      "symbol": "flutter#runApp",
+      "decl": "package:flutter/src/widgets/binding.dart#runApp",
+      "args": {
+        "0": {
+          "t": "invoke",
+          "symbol": "tabs_index#IndexApp",
+          "decl": "package:tabs_index/main.dart#IndexApp",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 5
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 5
+      }
+    },
+    "tabs_index#IndexApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "home": {
+          "t": "invoke",
+          "symbol": "tabs_index#HomeShell",
+          "decl": "package:tabs_index/home_shell.dart#HomeShell",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    },
+    "tabs_index#IndexApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "home": {
+          "t": "invoke",
+          "symbol": "tabs_index#HomeShell",
+          "decl": "package:tabs_index/home_shell.dart#HomeShell",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    },
+    "tabs_index#AccountPage": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#TextButton",
+          "decl": "package:flutter/src/material/text_button.dart#TextButton",
+          "args": {
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/pages/account_page.dart:12:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#NavigatorState.push",
+                  "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.push",
+                  "receiver": {
+                    "t": "invoke",
+                    "symbol": "flutter#Navigator.of",
+                    "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+                    "args": {
+                      "0": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      }
+                    },
+                    "type": "flutter#NavigatorState",
+                    "span": {
+                      "file": "lib/pages/account_page.dart",
+                      "line": 12
+                    }
+                  },
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "flutter#MaterialPageRoute",
+                      "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                      "args": {
+                        "builder": {
+                          "t": "closure",
+                          "handle": "closure:lib/pages/account_page.dart:14:49",
+                          "params": [
+                            "_"
+                          ],
+                          "returns": [
+                            {
+                              "t": "invoke",
+                              "symbol": "tabs_index#ArchiveShell",
+                              "decl": "package:tabs_index/archive_shell.dart#ArchiveShell",
+                              "args": {},
+                              "span": {
+                                "file": "lib/pages/account_page.dart",
+                                "line": 14
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/pages/account_page.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "span": {
+                    "file": "lib/pages/account_page.dart",
+                    "line": 14
+                  }
+                }
+              ]
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Archive",
+                  "span": {
+                    "file": "lib/pages/account_page.dart",
+                    "line": 15
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages/account_page.dart",
+                "line": 15
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages/account_page.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages/account_page.dart",
+        "line": 10
+      }
+    },
+    "tabs_index#AccountPage.build": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#TextButton",
+          "decl": "package:flutter/src/material/text_button.dart#TextButton",
+          "args": {
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/pages/account_page.dart:12:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#NavigatorState.push",
+                  "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.push",
+                  "receiver": {
+                    "t": "invoke",
+                    "symbol": "flutter#Navigator.of",
+                    "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+                    "args": {
+                      "0": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      }
+                    },
+                    "type": "flutter#NavigatorState",
+                    "span": {
+                      "file": "lib/pages/account_page.dart",
+                      "line": 12
+                    }
+                  },
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "flutter#MaterialPageRoute",
+                      "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                      "args": {
+                        "builder": {
+                          "t": "closure",
+                          "handle": "closure:lib/pages/account_page.dart:14:49",
+                          "params": [
+                            "_"
+                          ],
+                          "returns": [
+                            {
+                              "t": "invoke",
+                              "symbol": "tabs_index#ArchiveShell",
+                              "decl": "package:tabs_index/archive_shell.dart#ArchiveShell",
+                              "args": {},
+                              "span": {
+                                "file": "lib/pages/account_page.dart",
+                                "line": 14
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/pages/account_page.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "span": {
+                    "file": "lib/pages/account_page.dart",
+                    "line": 14
+                  }
+                }
+              ]
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Archive",
+                  "span": {
+                    "file": "lib/pages/account_page.dart",
+                    "line": 15
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages/account_page.dart",
+                "line": 15
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages/account_page.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages/account_page.dart",
+        "line": 10
+      }
+    },
+    "tabs_index#EditPage": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Trim your clip",
+              "span": {
+                "file": "lib/pages/edit_page.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages/edit_page.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages/edit_page.dart",
+        "line": 8
+      }
+    },
+    "tabs_index#EditPage.build": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Trim your clip",
+              "span": {
+                "file": "lib/pages/edit_page.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages/edit_page.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages/edit_page.dart",
+        "line": 8
+      }
+    },
+    "tabs_index#ExportPage": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Export as video",
+              "span": {
+                "file": "lib/pages/export_page.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages/export_page.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages/export_page.dart",
+        "line": 8
+      }
+    },
+    "tabs_index#ExportPage.build": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Export as video",
+              "span": {
+                "file": "lib/pages/export_page.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages/export_page.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages/export_page.dart",
+        "line": 8
+      }
+    },
+    "tabs_index#InboxPage": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#ElevatedButton",
+          "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+          "args": {
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/pages/inbox_page.dart:12:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#NavigatorState.push",
+                  "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.push",
+                  "receiver": {
+                    "t": "invoke",
+                    "symbol": "flutter#Navigator.of",
+                    "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+                    "args": {
+                      "0": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      }
+                    },
+                    "type": "flutter#NavigatorState",
+                    "span": {
+                      "file": "lib/pages/inbox_page.dart",
+                      "line": 12
+                    }
+                  },
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "flutter#MaterialPageRoute",
+                      "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                      "args": {
+                        "builder": {
+                          "t": "closure",
+                          "handle": "closure:lib/pages/inbox_page.dart:14:49",
+                          "params": [
+                            "_"
+                          ],
+                          "returns": [
+                            {
+                              "t": "invoke",
+                              "symbol": "tabs_index#StudioShell",
+                              "decl": "package:tabs_index/studio_shell.dart#StudioShell",
+                              "args": {},
+                              "span": {
+                                "file": "lib/pages/inbox_page.dart",
+                                "line": 14
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/pages/inbox_page.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "span": {
+                    "file": "lib/pages/inbox_page.dart",
+                    "line": 14
+                  }
+                }
+              ]
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Open studio",
+                  "span": {
+                    "file": "lib/pages/inbox_page.dart",
+                    "line": 15
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages/inbox_page.dart",
+                "line": 15
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages/inbox_page.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages/inbox_page.dart",
+        "line": 10
+      }
+    },
+    "tabs_index#InboxPage.build": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#ElevatedButton",
+          "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+          "args": {
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/pages/inbox_page.dart:12:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#NavigatorState.push",
+                  "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.push",
+                  "receiver": {
+                    "t": "invoke",
+                    "symbol": "flutter#Navigator.of",
+                    "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+                    "args": {
+                      "0": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      }
+                    },
+                    "type": "flutter#NavigatorState",
+                    "span": {
+                      "file": "lib/pages/inbox_page.dart",
+                      "line": 12
+                    }
+                  },
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "flutter#MaterialPageRoute",
+                      "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                      "args": {
+                        "builder": {
+                          "t": "closure",
+                          "handle": "closure:lib/pages/inbox_page.dart:14:49",
+                          "params": [
+                            "_"
+                          ],
+                          "returns": [
+                            {
+                              "t": "invoke",
+                              "symbol": "tabs_index#StudioShell",
+                              "decl": "package:tabs_index/studio_shell.dart#StudioShell",
+                              "args": {},
+                              "span": {
+                                "file": "lib/pages/inbox_page.dart",
+                                "line": 14
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/pages/inbox_page.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "span": {
+                    "file": "lib/pages/inbox_page.dart",
+                    "line": 14
+                  }
+                }
+              ]
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Open studio",
+                  "span": {
+                    "file": "lib/pages/inbox_page.dart",
+                    "line": 15
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages/inbox_page.dart",
+                "line": 15
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages/inbox_page.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages/inbox_page.dart",
+        "line": 10
+      }
+    },
+    "tabs_index#PreviewPage": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Preview",
+              "span": {
+                "file": "lib/pages/preview_page.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages/preview_page.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages/preview_page.dart",
+        "line": 8
+      }
+    },
+    "tabs_index#PreviewPage.build": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Preview",
+              "span": {
+                "file": "lib/pages/preview_page.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/pages/preview_page.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/pages/preview_page.dart",
+        "line": 8
+      }
+    },
+    "tabs_index#SearchPage": {
+      "t": "invoke",
+      "symbol": "flutter#Column",
+      "decl": "package:flutter/src/widgets/basic.dart#Column",
+      "args": {
+        "children": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Nothing found yet",
+                  "span": {
+                    "file": "lib/pages/search_page.dart",
+                    "line": 18
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages/search_page.dart",
+                "line": 18
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/pages/search_page.dart:20:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "tabs_index#SearchPage.onClear",
+                      "decl": "package:tabs_index/pages/search_page.dart#SearchPage.onClear",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "widget",
+                        "symbol": "flutter#State.widget",
+                        "decl": "package:flutter/src/widgets/framework.dart#State.widget",
+                        "type": "tabs_index#SearchPage"
+                      },
+                      "args": {},
+                      "span": {
+                        "file": "lib/pages/search_page.dart",
+                        "line": 20
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Clear",
+                      "span": {
+                        "file": "lib/pages/search_page.dart",
+                        "line": 21
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/pages/search_page.dart",
+                    "line": 21
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages/search_page.dart",
+                "line": 19
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/pages/search_page.dart",
+        "line": 16
+      }
+    },
+    "tabs_index#SearchPage.createState": {
+      "t": "invoke",
+      "symbol": "tabs_index#_SearchPageState",
+      "decl": "package:tabs_index/pages/search_page.dart#_SearchPageState",
+      "args": {},
+      "span": {
+        "file": "lib/pages/search_page.dart",
+        "line": 10
+      }
+    },
+    "tabs_index#_SearchPageState": {
+      "t": "invoke",
+      "symbol": "flutter#Column",
+      "decl": "package:flutter/src/widgets/basic.dart#Column",
+      "args": {
+        "children": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Nothing found yet",
+                  "span": {
+                    "file": "lib/pages/search_page.dart",
+                    "line": 18
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages/search_page.dart",
+                "line": 18
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/pages/search_page.dart:20:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "tabs_index#SearchPage.onClear",
+                      "decl": "package:tabs_index/pages/search_page.dart#SearchPage.onClear",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "widget",
+                        "symbol": "flutter#State.widget",
+                        "decl": "package:flutter/src/widgets/framework.dart#State.widget",
+                        "type": "tabs_index#SearchPage"
+                      },
+                      "args": {},
+                      "span": {
+                        "file": "lib/pages/search_page.dart",
+                        "line": 20
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Clear",
+                      "span": {
+                        "file": "lib/pages/search_page.dart",
+                        "line": 21
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/pages/search_page.dart",
+                    "line": 21
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages/search_page.dart",
+                "line": 19
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/pages/search_page.dart",
+        "line": 16
+      }
+    },
+    "tabs_index#_SearchPageState.build": {
+      "t": "invoke",
+      "symbol": "flutter#Column",
+      "decl": "package:flutter/src/widgets/basic.dart#Column",
+      "args": {
+        "children": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Nothing found yet",
+                  "span": {
+                    "file": "lib/pages/search_page.dart",
+                    "line": 18
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages/search_page.dart",
+                "line": 18
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/pages/search_page.dart:20:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "tabs_index#SearchPage.onClear",
+                      "decl": "package:tabs_index/pages/search_page.dart#SearchPage.onClear",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "widget",
+                        "symbol": "flutter#State.widget",
+                        "decl": "package:flutter/src/widgets/framework.dart#State.widget",
+                        "type": "tabs_index#SearchPage"
+                      },
+                      "args": {},
+                      "span": {
+                        "file": "lib/pages/search_page.dart",
+                        "line": 20
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Clear",
+                      "span": {
+                        "file": "lib/pages/search_page.dart",
+                        "line": 21
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/pages/search_page.dart",
+                    "line": 21
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/pages/search_page.dart",
+                "line": 19
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/pages/search_page.dart",
+        "line": 16
+      }
+    },
+    "tabs_index#StudioShell": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "dart:core#Iterable.elementAt",
+          "decl": "dart:core#Iterable.elementAt",
+          "receiver": {
+            "t": "list",
+            "items": [
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#EditPage",
+                "decl": "package:tabs_index/pages/edit_page.dart#EditPage",
+                "args": {},
+                "span": {
+                  "file": "lib/studio_shell.dart",
+                  "line": 21
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#PreviewPage",
+                "decl": "package:tabs_index/pages/preview_page.dart#PreviewPage",
+                "args": {},
+                "span": {
+                  "file": "lib/studio_shell.dart",
+                  "line": 22
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#ExportPage",
+                "decl": "package:tabs_index/pages/export_page.dart#ExportPage",
+                "args": {},
+                "span": {
+                  "file": "lib/studio_shell.dart",
+                  "line": 23
+                }
+              }
+            ]
+          },
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "_tab",
+              "symbol": "tabs_index#_StudioShellState._tab",
+              "decl": "package:tabs_index/studio_shell.dart#_StudioShellState._tab",
+              "type": "dart:core#int"
+            }
+          },
+          "type": "flutter#Widget",
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 30
+          }
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "animated_bottom_navigation_bar#AnimatedBottomNavigationBar.builder",
+          "decl": "package:animated_bottom_navigation_bar/animated_bottom_navigation_bar.dart#AnimatedBottomNavigationBar",
+          "args": {
+            "itemCount": {
+              "t": "expr",
+              "source": "icons.length",
+              "symbol": "dart:core#List.length",
+              "decl": "dart:core#List.length",
+              "type": "dart:core#int"
+            },
+            "tabBuilder": {
+              "t": "closure",
+              "handle": "closure:lib/studio_shell.dart:33:21",
+              "params": [
+                "index",
+                "isActive"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#Icon",
+                  "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                  "args": {
+                    "0": {
+                      "t": "expr",
+                      "source": "icons[index]",
+                      "type": "flutter#IconData"
+                    }
+                  },
+                  "span": {
+                    "file": "lib/studio_shell.dart",
+                    "line": 33
+                  }
+                }
+              ]
+            },
+            "activeIndex": {
+              "t": "expr",
+              "source": "_tab",
+              "symbol": "tabs_index#_StudioShellState._tab",
+              "decl": "package:tabs_index/studio_shell.dart#_StudioShellState._tab",
+              "type": "dart:core#int"
+            },
+            "onTap": {
+              "t": "closure",
+              "handle": "closure:lib/studio_shell.dart:35:16",
+              "params": [
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#State.setState",
+                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/studio_shell.dart:35:36",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "expr",
+                          "source": "_tab = index",
+                          "type": "dart:core#int"
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/studio_shell.dart",
+                    "line": 35
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 31
+          }
+        }
+      },
+      "span": {
+        "file": "lib/studio_shell.dart",
+        "line": 29
+      }
+    },
+    "tabs_index#StudioShell.createState": {
+      "t": "invoke",
+      "symbol": "tabs_index#_StudioShellState",
+      "decl": "package:tabs_index/studio_shell.dart#_StudioShellState",
+      "args": {},
+      "span": {
+        "file": "lib/studio_shell.dart",
+        "line": 14
+      }
+    },
+    "tabs_index#_StudioShellState": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "dart:core#Iterable.elementAt",
+          "decl": "dart:core#Iterable.elementAt",
+          "receiver": {
+            "t": "list",
+            "items": [
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#EditPage",
+                "decl": "package:tabs_index/pages/edit_page.dart#EditPage",
+                "args": {},
+                "span": {
+                  "file": "lib/studio_shell.dart",
+                  "line": 21
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#PreviewPage",
+                "decl": "package:tabs_index/pages/preview_page.dart#PreviewPage",
+                "args": {},
+                "span": {
+                  "file": "lib/studio_shell.dart",
+                  "line": 22
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#ExportPage",
+                "decl": "package:tabs_index/pages/export_page.dart#ExportPage",
+                "args": {},
+                "span": {
+                  "file": "lib/studio_shell.dart",
+                  "line": 23
+                }
+              }
+            ]
+          },
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "_tab",
+              "symbol": "tabs_index#_StudioShellState._tab",
+              "decl": "package:tabs_index/studio_shell.dart#_StudioShellState._tab",
+              "type": "dart:core#int"
+            }
+          },
+          "type": "flutter#Widget",
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 30
+          }
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "animated_bottom_navigation_bar#AnimatedBottomNavigationBar.builder",
+          "decl": "package:animated_bottom_navigation_bar/animated_bottom_navigation_bar.dart#AnimatedBottomNavigationBar",
+          "args": {
+            "itemCount": {
+              "t": "expr",
+              "source": "icons.length",
+              "symbol": "dart:core#List.length",
+              "decl": "dart:core#List.length",
+              "type": "dart:core#int"
+            },
+            "tabBuilder": {
+              "t": "closure",
+              "handle": "closure:lib/studio_shell.dart:33:21",
+              "params": [
+                "index",
+                "isActive"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#Icon",
+                  "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                  "args": {
+                    "0": {
+                      "t": "expr",
+                      "source": "icons[index]",
+                      "type": "flutter#IconData"
+                    }
+                  },
+                  "span": {
+                    "file": "lib/studio_shell.dart",
+                    "line": 33
+                  }
+                }
+              ]
+            },
+            "activeIndex": {
+              "t": "expr",
+              "source": "_tab",
+              "symbol": "tabs_index#_StudioShellState._tab",
+              "decl": "package:tabs_index/studio_shell.dart#_StudioShellState._tab",
+              "type": "dart:core#int"
+            },
+            "onTap": {
+              "t": "closure",
+              "handle": "closure:lib/studio_shell.dart:35:16",
+              "params": [
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#State.setState",
+                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/studio_shell.dart:35:36",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "expr",
+                          "source": "_tab = index",
+                          "type": "dart:core#int"
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/studio_shell.dart",
+                    "line": 35
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 31
+          }
+        }
+      },
+      "span": {
+        "file": "lib/studio_shell.dart",
+        "line": 29
+      }
+    },
+    "tabs_index#_StudioShellState._pages": {
+      "t": "list",
+      "items": [
+        {
+          "t": "invoke",
+          "symbol": "tabs_index#EditPage",
+          "decl": "package:tabs_index/pages/edit_page.dart#EditPage",
+          "args": {},
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 21
+          }
+        },
+        {
+          "t": "invoke",
+          "symbol": "tabs_index#PreviewPage",
+          "decl": "package:tabs_index/pages/preview_page.dart#PreviewPage",
+          "args": {},
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 22
+          }
+        },
+        {
+          "t": "invoke",
+          "symbol": "tabs_index#ExportPage",
+          "decl": "package:tabs_index/pages/export_page.dart#ExportPage",
+          "args": {},
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 23
+          }
+        }
+      ]
+    },
+    "tabs_index#_StudioShellState.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "dart:core#Iterable.elementAt",
+          "decl": "dart:core#Iterable.elementAt",
+          "receiver": {
+            "t": "list",
+            "items": [
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#EditPage",
+                "decl": "package:tabs_index/pages/edit_page.dart#EditPage",
+                "args": {},
+                "span": {
+                  "file": "lib/studio_shell.dart",
+                  "line": 21
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#PreviewPage",
+                "decl": "package:tabs_index/pages/preview_page.dart#PreviewPage",
+                "args": {},
+                "span": {
+                  "file": "lib/studio_shell.dart",
+                  "line": 22
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "tabs_index#ExportPage",
+                "decl": "package:tabs_index/pages/export_page.dart#ExportPage",
+                "args": {},
+                "span": {
+                  "file": "lib/studio_shell.dart",
+                  "line": 23
+                }
+              }
+            ]
+          },
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "_tab",
+              "symbol": "tabs_index#_StudioShellState._tab",
+              "decl": "package:tabs_index/studio_shell.dart#_StudioShellState._tab",
+              "type": "dart:core#int"
+            }
+          },
+          "type": "flutter#Widget",
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 30
+          }
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "animated_bottom_navigation_bar#AnimatedBottomNavigationBar.builder",
+          "decl": "package:animated_bottom_navigation_bar/animated_bottom_navigation_bar.dart#AnimatedBottomNavigationBar",
+          "args": {
+            "itemCount": {
+              "t": "expr",
+              "source": "icons.length",
+              "symbol": "dart:core#List.length",
+              "decl": "dart:core#List.length",
+              "type": "dart:core#int"
+            },
+            "tabBuilder": {
+              "t": "closure",
+              "handle": "closure:lib/studio_shell.dart:33:21",
+              "params": [
+                "index",
+                "isActive"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#Icon",
+                  "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                  "args": {
+                    "0": {
+                      "t": "expr",
+                      "source": "icons[index]",
+                      "type": "flutter#IconData"
+                    }
+                  },
+                  "span": {
+                    "file": "lib/studio_shell.dart",
+                    "line": 33
+                  }
+                }
+              ]
+            },
+            "activeIndex": {
+              "t": "expr",
+              "source": "_tab",
+              "symbol": "tabs_index#_StudioShellState._tab",
+              "decl": "package:tabs_index/studio_shell.dart#_StudioShellState._tab",
+              "type": "dart:core#int"
+            },
+            "onTap": {
+              "t": "closure",
+              "handle": "closure:lib/studio_shell.dart:35:16",
+              "params": [
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#State.setState",
+                  "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+                  "args": {
+                    "0": {
+                      "t": "closure",
+                      "handle": "closure:lib/studio_shell.dart:35:36",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "expr",
+                          "source": "_tab = index",
+                          "type": "dart:core#int"
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/studio_shell.dart",
+                    "line": 35
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 31
+          }
+        }
+      },
+      "span": {
+        "file": "lib/studio_shell.dart",
+        "line": 29
+      }
+    }
+  },
+  "values": {},
+  "constructors": {},
+  "calls": {
+    "closure:lib/archive_shell.dart:26:21": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Icon",
+          "decl": "package:flutter/src/widgets/icon.dart#Icon",
+          "args": {
+            "0": {
+              "t": "const",
+              "symbol": "flutter#Icons.archive",
+              "value": {
+                "t": "expr",
+                "source": "Icons.archive"
+              },
+              "span": {
+                "file": "package:flutter/src/material/icons.dart",
+                "line": 2266
+              }
+            }
+          },
+          "span": {
+            "file": "lib/archive_shell.dart",
+            "line": 26
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/archive_shell.dart:28:16": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#State.setState",
+          "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:lib/archive_shell.dart:28:36",
+              "params": [],
+              "returns": [
+                {
+                  "t": "expr",
+                  "source": "_highlight = index",
+                  "type": "dart:core#int"
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/archive_shell.dart",
+            "line": 28
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/archive_shell.dart:28:36": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "tabs_index#_ArchiveShellState._highlight",
+          "decl": "package:tabs_index/archive_shell.dart#_ArchiveShellState._highlight",
+          "args": {
+            "value": {
+              "t": "expr",
+              "source": "index",
+              "type": "dart:core#int"
+            }
+          },
+          "span": {
+            "file": "lib/archive_shell.dart",
+            "line": 28
+          }
+        },
+        "conditions": [],
+        "set": true
+      }
+    ],
+    "closure:lib/home_shell.dart:31:39": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "tabs_index#_HomeShellState._section",
+          "decl": "package:tabs_index/home_shell.dart#_HomeShellState._section",
+          "args": {
+            "value": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "const",
+                  "symbol": "tabs_index#Section.inbox",
+                  "value": {
+                    "t": "invoke",
+                    "symbol": "tabs_index#Section",
+                    "decl": "package:tabs_index/home_shell.dart#Section",
+                    "args": {},
+                    "span": {
+                      "file": "lib/home_shell.dart",
+                      "line": 8
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 8
+                  }
+                },
+                {
+                  "t": "const",
+                  "symbol": "tabs_index#Section.search",
+                  "value": {
+                    "t": "invoke",
+                    "symbol": "tabs_index#Section",
+                    "decl": "package:tabs_index/home_shell.dart#Section",
+                    "args": {},
+                    "span": {
+                      "file": "lib/home_shell.dart",
+                      "line": 9
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 9
+                  }
+                },
+                {
+                  "t": "const",
+                  "symbol": "tabs_index#Section.account",
+                  "value": {
+                    "t": "invoke",
+                    "symbol": "tabs_index#Section",
+                    "decl": "package:tabs_index/home_shell.dart#Section",
+                    "args": {},
+                    "span": {
+                      "file": "lib/home_shell.dart",
+                      "line": 10
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 10
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 31
+          }
+        },
+        "conditions": [],
+        "set": true
+      }
+    ],
+    "closure:lib/home_shell.dart:33:29": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "tabs_index#_HomeShellState._section",
+          "decl": "package:tabs_index/home_shell.dart#_HomeShellState._section",
+          "args": {
+            "value": {
+              "t": "const",
+              "symbol": "tabs_index#Section.inbox",
+              "value": {
+                "t": "invoke",
+                "symbol": "tabs_index#Section",
+                "decl": "package:tabs_index/home_shell.dart#Section",
+                "args": {},
+                "span": {
+                  "file": "lib/home_shell.dart",
+                  "line": 8
+                }
+              },
+              "span": {
+                "file": "lib/home_shell.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 33
+          }
+        },
+        "conditions": [],
+        "set": true
+      }
+    ],
+    "closure:lib/home_shell.dart:39:18": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#IndexedStack",
+          "decl": "package:flutter/src/widgets/basic.dart#IndexedStack",
+          "args": {
+            "index": {
+              "t": "expr",
+              "source": "_section.index",
+              "symbol": "dart:core#Enum.index",
+              "decl": "dart:core#Enum.index",
+              "type": "dart:core#int"
+            },
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "tabs_index#InboxPage",
+                  "decl": "package:tabs_index/pages/inbox_page.dart#InboxPage",
+                  "args": {},
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 42
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "tabs_index#SearchPage",
+                  "decl": "package:tabs_index/pages/search_page.dart#SearchPage",
+                  "args": {
+                    "onClear": {
+                      "t": "closure",
+                      "handle": "package:tabs_index/home_shell.dart#_HomeShellState._reset",
+                      "symbol": "tabs_index#_HomeShellState._reset",
+                      "decl": "package:tabs_index/home_shell.dart#_HomeShellState._reset",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 43
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "tabs_index#AccountPage",
+                  "decl": "package:tabs_index/pages/account_page.dart#AccountPage",
+                  "args": {},
+                  "span": {
+                    "file": "lib/home_shell.dart",
+                    "line": 44
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 39
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/pages/account_page.dart:12:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator.of",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            }
+          },
+          "type": "flutter#NavigatorState",
+          "span": {
+            "file": "lib/pages/account_page.dart",
+            "line": 12
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#NavigatorState.push",
+          "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.push",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#Navigator.of",
+            "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext",
+                "param": "context"
+              }
+            },
+            "type": "flutter#NavigatorState",
+            "span": {
+              "file": "lib/pages/account_page.dart",
+              "line": 12
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPageRoute",
+              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/pages/account_page.dart:14:49",
+                  "params": [
+                    "_"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "tabs_index#ArchiveShell",
+                      "decl": "package:tabs_index/archive_shell.dart#ArchiveShell",
+                      "args": {},
+                      "span": {
+                        "file": "lib/pages/account_page.dart",
+                        "line": 14
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/pages/account_page.dart",
+                "line": 14
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/pages/account_page.dart",
+            "line": 14
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/pages/account_page.dart:14:49": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "tabs_index#ArchiveShell",
+          "decl": "package:tabs_index/archive_shell.dart#ArchiveShell",
+          "args": {},
+          "span": {
+            "file": "lib/pages/account_page.dart",
+            "line": 14
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/pages/inbox_page.dart:12:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator.of",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            }
+          },
+          "type": "flutter#NavigatorState",
+          "span": {
+            "file": "lib/pages/inbox_page.dart",
+            "line": 12
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#NavigatorState.push",
+          "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.push",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#Navigator.of",
+            "decl": "package:flutter/src/widgets/navigator.dart#Navigator.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext",
+                "param": "context"
+              }
+            },
+            "type": "flutter#NavigatorState",
+            "span": {
+              "file": "lib/pages/inbox_page.dart",
+              "line": 12
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPageRoute",
+              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/pages/inbox_page.dart:14:49",
+                  "params": [
+                    "_"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "tabs_index#StudioShell",
+                      "decl": "package:tabs_index/studio_shell.dart#StudioShell",
+                      "args": {},
+                      "span": {
+                        "file": "lib/pages/inbox_page.dart",
+                        "line": 14
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/pages/inbox_page.dart",
+                "line": 14
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/pages/inbox_page.dart",
+            "line": 14
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/pages/inbox_page.dart:14:49": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "tabs_index#StudioShell",
+          "decl": "package:tabs_index/studio_shell.dart#StudioShell",
+          "args": {},
+          "span": {
+            "file": "lib/pages/inbox_page.dart",
+            "line": 14
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/pages/search_page.dart:20:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "tabs_index#SearchPage.onClear",
+          "decl": "package:tabs_index/pages/search_page.dart#SearchPage.onClear",
+          "receiver": {
+            "t": "expr",
+            "source": "widget",
+            "symbol": "flutter#State.widget",
+            "decl": "package:flutter/src/widgets/framework.dart#State.widget",
+            "type": "tabs_index#SearchPage"
+          },
+          "args": {},
+          "span": {
+            "file": "lib/pages/search_page.dart",
+            "line": 20
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/studio_shell.dart:33:21": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Icon",
+          "decl": "package:flutter/src/widgets/icon.dart#Icon",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "icons[index]",
+              "type": "flutter#IconData"
+            }
+          },
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 33
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/studio_shell.dart:35:16": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#State.setState",
+          "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:lib/studio_shell.dart:35:36",
+              "params": [],
+              "returns": [
+                {
+                  "t": "expr",
+                  "source": "_tab = index",
+                  "type": "dart:core#int"
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 35
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/studio_shell.dart:35:36": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "tabs_index#_StudioShellState._tab",
+          "decl": "package:tabs_index/studio_shell.dart#_StudioShellState._tab",
+          "args": {
+            "value": {
+              "t": "expr",
+              "source": "index",
+              "type": "dart:core#int"
+            }
+          },
+          "span": {
+            "file": "lib/studio_shell.dart",
+            "line": 35
+          }
+        },
+        "conditions": [],
+        "set": true
+      }
+    ],
+    "package:tabs_index/home_shell.dart#_HomeShellState._reset": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#State.setState",
+          "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:lib/home_shell.dart:33:29",
+              "params": [],
+              "returns": [
+                {
+                  "t": "expr",
+                  "source": "_section = Section.inbox",
+                  "type": "tabs_index#Section"
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 33
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "package:tabs_index/home_shell.dart#_HomeShellState._select": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#State.setState",
+          "decl": "package:flutter/src/widgets/framework.dart#State.setState",
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:lib/home_shell.dart:31:39",
+              "params": [],
+              "returns": [
+                {
+                  "t": "expr",
+                  "source": "_section = Section.values[index]",
+                  "type": "tabs_index#Section"
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/home_shell.dart",
+            "line": 31
+          }
+        },
+        "conditions": []
+      }
+    ]
+  }
+}

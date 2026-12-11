@@ -1,0 +1,11 @@
+name: no_l10n
+description: Helpwright fixture. An app without localization (literals, constants, templates, runtime text, adjacent strings, non-English text, Key and icon fallbacks).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

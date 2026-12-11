@@ -1,0 +1,2209 @@
+{
+  "files": [
+    "lib/home/home_screen.dart",
+    "lib/login/login_bloc.dart",
+    "lib/login/login_screen.dart",
+    "lib/main.dart"
+  ],
+  "declarations": {
+    "lib/home/home_screen.dart": [
+      {
+        "decl": "package:bloc_effects/home/home_screen.dart#HomeScreen",
+        "symbol": "bloc_effects#HomeScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/home/home_screen.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:bloc_effects/home/home_screen.dart#HomeScreen.build",
+        "symbol": "bloc_effects#HomeScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/home/home_screen.dart",
+          "line": 7
+        }
+      }
+    ],
+    "lib/login/login_bloc.dart": [
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#LoginEvent",
+        "symbol": "bloc_effects#LoginEvent",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#LoginSubmitted",
+        "symbol": "bloc_effects#LoginSubmitted",
+        "kind": "class",
+        "supertypes": [
+          "bloc_effects#LoginEvent",
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#ResetRequested",
+        "symbol": "bloc_effects#ResetRequested",
+        "kind": "class",
+        "supertypes": [
+          "bloc_effects#LoginEvent",
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#LoginState",
+        "symbol": "bloc_effects#LoginState",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#LoginInitial",
+        "symbol": "bloc_effects#LoginInitial",
+        "kind": "class",
+        "supertypes": [
+          "bloc_effects#LoginState",
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 11
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#LoginLoading",
+        "symbol": "bloc_effects#LoginLoading",
+        "kind": "class",
+        "supertypes": [
+          "bloc_effects#LoginState",
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 13
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#LoginSuccess",
+        "symbol": "bloc_effects#LoginSuccess",
+        "kind": "class",
+        "supertypes": [
+          "bloc_effects#LoginState",
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 15
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#LoginFailure",
+        "symbol": "bloc_effects#LoginFailure",
+        "kind": "class",
+        "supertypes": [
+          "bloc_effects#LoginState",
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 17
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#ResetEmailSent",
+        "symbol": "bloc_effects#ResetEmailSent",
+        "kind": "class",
+        "supertypes": [
+          "bloc_effects#LoginState",
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 19
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#LoginBloc",
+        "symbol": "bloc_effects#LoginBloc",
+        "kind": "class",
+        "supertypes": [
+          "bloc#Bloc",
+          "bloc#BlocBase",
+          "bloc#BlocEventSink",
+          "bloc#Closable",
+          "bloc#Emittable",
+          "bloc#EmittableStateStreamableSource",
+          "bloc#ErrorSink",
+          "bloc#StateStreamable",
+          "bloc#StateStreamableSource",
+          "bloc#Streamable",
+          "dart:core#Object"
+        ],
+        "params": [
+          {
+            "name": "_checkPassword",
+            "index": 0,
+            "field": "bloc_effects#LoginBloc._checkPassword"
+          }
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 21
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#LoginBloc._checkPassword",
+        "symbol": "bloc_effects#LoginBloc._checkPassword",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 27
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_bloc.dart#LoginBloc._onSubmitted",
+        "symbol": "bloc_effects#LoginBloc._onSubmitted",
+        "kind": "method",
+        "supertypes": [],
+        "params": [
+          {
+            "name": "event",
+            "index": 0
+          },
+          {
+            "name": "emit",
+            "index": 1
+          }
+        ],
+        "span": {
+          "file": "lib/login/login_bloc.dart",
+          "line": 29
+        }
+      }
+    ],
+    "lib/login/login_screen.dart": [
+      {
+        "decl": "package:bloc_effects/login/login_screen.dart#LoginScreen",
+        "symbol": "bloc_effects#LoginScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/login/login_screen.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_screen.dart#LoginScreen.build",
+        "symbol": "bloc_effects#LoginScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/login/login_screen.dart",
+          "line": 11
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_screen.dart#LoginPage",
+        "symbol": "bloc_effects#LoginPage",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/login/login_screen.dart",
+          "line": 54
+        }
+      },
+      {
+        "decl": "package:bloc_effects/login/login_screen.dart#LoginPage.build",
+        "symbol": "bloc_effects#LoginPage.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/login/login_screen.dart",
+          "line": 58
+        }
+      }
+    ],
+    "lib/main.dart": [
+      {
+        "decl": "package:bloc_effects/main.dart#main",
+        "symbol": "bloc_effects#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:bloc_effects/main.dart#BlocApp",
+        "symbol": "bloc_effects#BlocApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:bloc_effects/main.dart#BlocApp.build",
+        "symbol": "bloc_effects#BlocApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 11
+        }
+      }
+    ]
+  },
+  "types": {
+    "bloc_effects#HomeScreen": "bloc_effects#HomeScreen",
+    "bloc_effects#HomeScreen.build": "flutter#Widget",
+    "bloc_effects#LoginEvent": "bloc_effects#LoginEvent",
+    "bloc_effects#LoginSubmitted": "bloc_effects#LoginSubmitted",
+    "bloc_effects#ResetRequested": "bloc_effects#ResetRequested",
+    "bloc_effects#LoginState": "bloc_effects#LoginState",
+    "bloc_effects#LoginInitial": "bloc_effects#LoginInitial",
+    "bloc_effects#LoginLoading": "bloc_effects#LoginLoading",
+    "bloc_effects#LoginSuccess": "bloc_effects#LoginSuccess",
+    "bloc_effects#LoginFailure": "bloc_effects#LoginFailure",
+    "bloc_effects#ResetEmailSent": "bloc_effects#ResetEmailSent",
+    "bloc_effects#LoginBloc": "bloc_effects#LoginBloc",
+    "bloc_effects#LoginBloc._checkPassword": null,
+    "bloc_effects#LoginBloc._onSubmitted": "dart:async#Future",
+    "bloc_effects#LoginScreen": "bloc_effects#LoginScreen",
+    "bloc_effects#LoginScreen.build": "flutter#Widget",
+    "bloc_effects#LoginPage": "bloc_effects#LoginPage",
+    "bloc_effects#LoginPage.build": "flutter#Widget",
+    "bloc_effects#main": null,
+    "bloc_effects#BlocApp": "bloc_effects#BlocApp",
+    "bloc_effects#BlocApp.build": "flutter#Widget"
+  },
+  "trees": {
+    "bloc_effects#HomeScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Home",
+                  "span": {
+                    "file": "lib/home/home_screen.dart",
+                    "line": 8
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/home/home_screen.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/home/home_screen.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/home/home_screen.dart",
+        "line": 8
+      }
+    },
+    "bloc_effects#HomeScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Home",
+                  "span": {
+                    "file": "lib/home/home_screen.dart",
+                    "line": 8
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/home/home_screen.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/home/home_screen.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/home/home_screen.dart",
+        "line": 8
+      }
+    },
+    "bloc_effects#LoginScreen": {
+      "t": "invoke",
+      "symbol": "flutter_bloc#BlocListener",
+      "decl": "package:flutter_bloc/src/bloc_listener.dart#BlocListener",
+      "args": {
+        "listener": {
+          "t": "closure",
+          "handle": "closure:lib/login/login_screen.dart:13:17",
+          "params": [
+            "context",
+            "state"
+          ],
+          "returns": []
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Scaffold",
+          "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+          "args": {
+            "appBar": {
+              "t": "invoke",
+              "symbol": "flutter#AppBar",
+              "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+              "args": {
+                "title": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Sign in",
+                      "span": {
+                        "file": "lib/login/login_screen.dart",
+                        "line": 30
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/login/login_screen.dart",
+                    "line": 30
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 30
+              }
+            },
+            "body": {
+              "t": "invoke",
+              "symbol": "flutter_bloc#BlocBuilder",
+              "decl": "package:flutter_bloc/src/bloc_builder.dart#BlocBuilder",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/login/login_screen.dart:32:20",
+                  "params": [
+                    "context",
+                    "state"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#Column",
+                      "decl": "package:flutter/src/widgets/basic.dart#Column",
+                      "args": {
+                        "children": {
+                          "t": "list",
+                          "items": [
+                            {
+                              "t": "conditional",
+                              "cond": {
+                                "op": "is",
+                                "value": {
+                                  "t": "expr",
+                                  "source": "state",
+                                  "type": "bloc_effects#LoginState"
+                                },
+                                "type": "bloc_effects#LoginLoading"
+                              },
+                              "source": "state is LoginLoading",
+                              "then": {
+                                "t": "invoke",
+                                "symbol": "flutter#LinearProgressIndicator",
+                                "decl": "package:flutter/src/material/progress_indicator.dart#LinearProgressIndicator",
+                                "args": {},
+                                "span": {
+                                  "file": "lib/login/login_screen.dart",
+                                  "line": 34
+                                }
+                              },
+                              "else": null,
+                              "span": {
+                                "file": "lib/login/login_screen.dart",
+                                "line": 34
+                              }
+                            },
+                            {
+                              "t": "invoke",
+                              "symbol": "flutter#ElevatedButton",
+                              "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                              "args": {
+                                "onPressed": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/login/login_screen.dart:36:28",
+                                  "params": [],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "bloc#Bloc.add",
+                                      "decl": "package:bloc/src/bloc.dart#Bloc.add",
+                                      "receiver": {
+                                        "t": "invoke",
+                                        "symbol": "provider#ReadContext.read",
+                                        "decl": "package:provider/src/provider.dart#ReadContext.read",
+                                        "receiver": {
+                                          "t": "expr",
+                                          "source": "context",
+                                          "type": "flutter#BuildContext"
+                                        },
+                                        "args": {},
+                                        "type": "bloc_effects#LoginBloc",
+                                        "type_args": [
+                                          "bloc_effects#LoginBloc"
+                                        ],
+                                        "span": {
+                                          "file": "lib/login/login_screen.dart",
+                                          "line": 37
+                                        }
+                                      },
+                                      "args": {
+                                        "0": {
+                                          "t": "invoke",
+                                          "symbol": "bloc_effects#LoginSubmitted",
+                                          "decl": "package:bloc_effects/login/login_bloc.dart#LoginSubmitted",
+                                          "args": {},
+                                          "span": {
+                                            "file": "lib/login/login_screen.dart",
+                                            "line": 37
+                                          }
+                                        }
+                                      },
+                                      "span": {
+                                        "file": "lib/login/login_screen.dart",
+                                        "line": 37
+                                      }
+                                    }
+                                  ]
+                                },
+                                "child": {
+                                  "t": "invoke",
+                                  "symbol": "flutter#Text",
+                                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                                  "args": {
+                                    "0": {
+                                      "t": "literal",
+                                      "value": "Sign in",
+                                      "span": {
+                                        "file": "lib/login/login_screen.dart",
+                                        "line": 38
+                                      }
+                                    }
+                                  },
+                                  "span": {
+                                    "file": "lib/login/login_screen.dart",
+                                    "line": 38
+                                  }
+                                }
+                              },
+                              "span": {
+                                "file": "lib/login/login_screen.dart",
+                                "line": 35
+                              }
+                            },
+                            {
+                              "t": "invoke",
+                              "symbol": "flutter#TextButton",
+                              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                              "args": {
+                                "onPressed": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/login/login_screen.dart:41:28",
+                                  "params": [],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "bloc#Bloc.add",
+                                      "decl": "package:bloc/src/bloc.dart#Bloc.add",
+                                      "receiver": {
+                                        "t": "invoke",
+                                        "symbol": "provider#ReadContext.read",
+                                        "decl": "package:provider/src/provider.dart#ReadContext.read",
+                                        "receiver": {
+                                          "t": "expr",
+                                          "source": "context",
+                                          "type": "flutter#BuildContext"
+                                        },
+                                        "args": {},
+                                        "type": "bloc_effects#LoginBloc",
+                                        "type_args": [
+                                          "bloc_effects#LoginBloc"
+                                        ],
+                                        "span": {
+                                          "file": "lib/login/login_screen.dart",
+                                          "line": 42
+                                        }
+                                      },
+                                      "args": {
+                                        "0": {
+                                          "t": "invoke",
+                                          "symbol": "bloc_effects#ResetRequested",
+                                          "decl": "package:bloc_effects/login/login_bloc.dart#ResetRequested",
+                                          "args": {},
+                                          "span": {
+                                            "file": "lib/login/login_screen.dart",
+                                            "line": 42
+                                          }
+                                        }
+                                      },
+                                      "span": {
+                                        "file": "lib/login/login_screen.dart",
+                                        "line": 42
+                                      }
+                                    }
+                                  ]
+                                },
+                                "child": {
+                                  "t": "invoke",
+                                  "symbol": "flutter#Text",
+                                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                                  "args": {
+                                    "0": {
+                                      "t": "literal",
+                                      "value": "Forgot password?",
+                                      "span": {
+                                        "file": "lib/login/login_screen.dart",
+                                        "line": 43
+                                      }
+                                    }
+                                  },
+                                  "span": {
+                                    "file": "lib/login/login_screen.dart",
+                                    "line": 43
+                                  }
+                                }
+                              },
+                              "span": {
+                                "file": "lib/login/login_screen.dart",
+                                "line": 40
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/login/login_screen.dart",
+                        "line": 32
+                      }
+                    }
+                  ]
+                }
+              },
+              "type_args": [
+                "bloc_effects#LoginBloc",
+                "bloc_effects#LoginState"
+              ],
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 31
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 29
+          }
+        }
+      },
+      "type_args": [
+        "bloc_effects#LoginBloc",
+        "bloc_effects#LoginState"
+      ],
+      "span": {
+        "file": "lib/login/login_screen.dart",
+        "line": 12
+      }
+    },
+    "bloc_effects#LoginScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter_bloc#BlocListener",
+      "decl": "package:flutter_bloc/src/bloc_listener.dart#BlocListener",
+      "args": {
+        "listener": {
+          "t": "closure",
+          "handle": "closure:lib/login/login_screen.dart:13:17",
+          "params": [
+            "context",
+            "state"
+          ],
+          "returns": []
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Scaffold",
+          "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+          "args": {
+            "appBar": {
+              "t": "invoke",
+              "symbol": "flutter#AppBar",
+              "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+              "args": {
+                "title": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Sign in",
+                      "span": {
+                        "file": "lib/login/login_screen.dart",
+                        "line": 30
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/login/login_screen.dart",
+                    "line": 30
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 30
+              }
+            },
+            "body": {
+              "t": "invoke",
+              "symbol": "flutter_bloc#BlocBuilder",
+              "decl": "package:flutter_bloc/src/bloc_builder.dart#BlocBuilder",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/login/login_screen.dart:32:20",
+                  "params": [
+                    "context",
+                    "state"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "flutter#Column",
+                      "decl": "package:flutter/src/widgets/basic.dart#Column",
+                      "args": {
+                        "children": {
+                          "t": "list",
+                          "items": [
+                            {
+                              "t": "conditional",
+                              "cond": {
+                                "op": "is",
+                                "value": {
+                                  "t": "expr",
+                                  "source": "state",
+                                  "type": "bloc_effects#LoginState"
+                                },
+                                "type": "bloc_effects#LoginLoading"
+                              },
+                              "source": "state is LoginLoading",
+                              "then": {
+                                "t": "invoke",
+                                "symbol": "flutter#LinearProgressIndicator",
+                                "decl": "package:flutter/src/material/progress_indicator.dart#LinearProgressIndicator",
+                                "args": {},
+                                "span": {
+                                  "file": "lib/login/login_screen.dart",
+                                  "line": 34
+                                }
+                              },
+                              "else": null,
+                              "span": {
+                                "file": "lib/login/login_screen.dart",
+                                "line": 34
+                              }
+                            },
+                            {
+                              "t": "invoke",
+                              "symbol": "flutter#ElevatedButton",
+                              "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                              "args": {
+                                "onPressed": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/login/login_screen.dart:36:28",
+                                  "params": [],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "bloc#Bloc.add",
+                                      "decl": "package:bloc/src/bloc.dart#Bloc.add",
+                                      "receiver": {
+                                        "t": "invoke",
+                                        "symbol": "provider#ReadContext.read",
+                                        "decl": "package:provider/src/provider.dart#ReadContext.read",
+                                        "receiver": {
+                                          "t": "expr",
+                                          "source": "context",
+                                          "type": "flutter#BuildContext"
+                                        },
+                                        "args": {},
+                                        "type": "bloc_effects#LoginBloc",
+                                        "type_args": [
+                                          "bloc_effects#LoginBloc"
+                                        ],
+                                        "span": {
+                                          "file": "lib/login/login_screen.dart",
+                                          "line": 37
+                                        }
+                                      },
+                                      "args": {
+                                        "0": {
+                                          "t": "invoke",
+                                          "symbol": "bloc_effects#LoginSubmitted",
+                                          "decl": "package:bloc_effects/login/login_bloc.dart#LoginSubmitted",
+                                          "args": {},
+                                          "span": {
+                                            "file": "lib/login/login_screen.dart",
+                                            "line": 37
+                                          }
+                                        }
+                                      },
+                                      "span": {
+                                        "file": "lib/login/login_screen.dart",
+                                        "line": 37
+                                      }
+                                    }
+                                  ]
+                                },
+                                "child": {
+                                  "t": "invoke",
+                                  "symbol": "flutter#Text",
+                                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                                  "args": {
+                                    "0": {
+                                      "t": "literal",
+                                      "value": "Sign in",
+                                      "span": {
+                                        "file": "lib/login/login_screen.dart",
+                                        "line": 38
+                                      }
+                                    }
+                                  },
+                                  "span": {
+                                    "file": "lib/login/login_screen.dart",
+                                    "line": 38
+                                  }
+                                }
+                              },
+                              "span": {
+                                "file": "lib/login/login_screen.dart",
+                                "line": 35
+                              }
+                            },
+                            {
+                              "t": "invoke",
+                              "symbol": "flutter#TextButton",
+                              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                              "args": {
+                                "onPressed": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/login/login_screen.dart:41:28",
+                                  "params": [],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "bloc#Bloc.add",
+                                      "decl": "package:bloc/src/bloc.dart#Bloc.add",
+                                      "receiver": {
+                                        "t": "invoke",
+                                        "symbol": "provider#ReadContext.read",
+                                        "decl": "package:provider/src/provider.dart#ReadContext.read",
+                                        "receiver": {
+                                          "t": "expr",
+                                          "source": "context",
+                                          "type": "flutter#BuildContext"
+                                        },
+                                        "args": {},
+                                        "type": "bloc_effects#LoginBloc",
+                                        "type_args": [
+                                          "bloc_effects#LoginBloc"
+                                        ],
+                                        "span": {
+                                          "file": "lib/login/login_screen.dart",
+                                          "line": 42
+                                        }
+                                      },
+                                      "args": {
+                                        "0": {
+                                          "t": "invoke",
+                                          "symbol": "bloc_effects#ResetRequested",
+                                          "decl": "package:bloc_effects/login/login_bloc.dart#ResetRequested",
+                                          "args": {},
+                                          "span": {
+                                            "file": "lib/login/login_screen.dart",
+                                            "line": 42
+                                          }
+                                        }
+                                      },
+                                      "span": {
+                                        "file": "lib/login/login_screen.dart",
+                                        "line": 42
+                                      }
+                                    }
+                                  ]
+                                },
+                                "child": {
+                                  "t": "invoke",
+                                  "symbol": "flutter#Text",
+                                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                                  "args": {
+                                    "0": {
+                                      "t": "literal",
+                                      "value": "Forgot password?",
+                                      "span": {
+                                        "file": "lib/login/login_screen.dart",
+                                        "line": 43
+                                      }
+                                    }
+                                  },
+                                  "span": {
+                                    "file": "lib/login/login_screen.dart",
+                                    "line": 43
+                                  }
+                                }
+                              },
+                              "span": {
+                                "file": "lib/login/login_screen.dart",
+                                "line": 40
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "span": {
+                        "file": "lib/login/login_screen.dart",
+                        "line": 32
+                      }
+                    }
+                  ]
+                }
+              },
+              "type_args": [
+                "bloc_effects#LoginBloc",
+                "bloc_effects#LoginState"
+              ],
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 31
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 29
+          }
+        }
+      },
+      "type_args": [
+        "bloc_effects#LoginBloc",
+        "bloc_effects#LoginState"
+      ],
+      "span": {
+        "file": "lib/login/login_screen.dart",
+        "line": 12
+      }
+    },
+    "bloc_effects#LoginPage": {
+      "t": "invoke",
+      "symbol": "flutter_bloc#BlocProvider",
+      "decl": "package:flutter_bloc/src/bloc_provider.dart#BlocProvider",
+      "args": {
+        "create": {
+          "t": "closure",
+          "handle": "closure:lib/login/login_screen.dart:60:15",
+          "params": [
+            "context"
+          ],
+          "returns": [
+            {
+              "t": "invoke",
+              "symbol": "bloc_effects#LoginBloc",
+              "decl": "package:bloc_effects/login/login_bloc.dart#LoginBloc",
+              "args": {
+                "0": {
+                  "t": "closure",
+                  "handle": "closure:lib/login/login_screen.dart:60:38",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "literal",
+                      "value": true
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 60
+              }
+            }
+          ]
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "bloc_effects#LoginScreen",
+          "decl": "package:bloc_effects/login/login_screen.dart#LoginScreen",
+          "args": {},
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 61
+          }
+        }
+      },
+      "type_args": [
+        "bloc_effects#LoginBloc"
+      ],
+      "span": {
+        "file": "lib/login/login_screen.dart",
+        "line": 59
+      }
+    },
+    "bloc_effects#LoginPage.build": {
+      "t": "invoke",
+      "symbol": "flutter_bloc#BlocProvider",
+      "decl": "package:flutter_bloc/src/bloc_provider.dart#BlocProvider",
+      "args": {
+        "create": {
+          "t": "closure",
+          "handle": "closure:lib/login/login_screen.dart:60:15",
+          "params": [
+            "context"
+          ],
+          "returns": [
+            {
+              "t": "invoke",
+              "symbol": "bloc_effects#LoginBloc",
+              "decl": "package:bloc_effects/login/login_bloc.dart#LoginBloc",
+              "args": {
+                "0": {
+                  "t": "closure",
+                  "handle": "closure:lib/login/login_screen.dart:60:38",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "literal",
+                      "value": true
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 60
+              }
+            }
+          ]
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "bloc_effects#LoginScreen",
+          "decl": "package:bloc_effects/login/login_screen.dart#LoginScreen",
+          "args": {},
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 61
+          }
+        }
+      },
+      "type_args": [
+        "bloc_effects#LoginBloc"
+      ],
+      "span": {
+        "file": "lib/login/login_screen.dart",
+        "line": 59
+      }
+    },
+    "bloc_effects#main": {
+      "t": "invoke",
+      "symbol": "flutter#runApp",
+      "decl": "package:flutter/src/widgets/binding.dart#runApp",
+      "args": {
+        "0": {
+          "t": "invoke",
+          "symbol": "bloc_effects#BlocApp",
+          "decl": "package:bloc_effects/main.dart#BlocApp",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 5
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 5
+      }
+    },
+    "bloc_effects#BlocApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "home": {
+          "t": "invoke",
+          "symbol": "bloc_effects#LoginPage",
+          "decl": "package:bloc_effects/login/login_screen.dart#LoginPage",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    },
+    "bloc_effects#BlocApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "home": {
+          "t": "invoke",
+          "symbol": "bloc_effects#LoginPage",
+          "decl": "package:bloc_effects/login/login_screen.dart#LoginPage",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    }
+  },
+  "values": {},
+  "constructors": {
+    "bloc_effects#LoginBloc": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "bloc#Bloc.on",
+          "decl": "package:bloc/src/bloc.dart#Bloc.on",
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "package:bloc_effects/login/login_bloc.dart#LoginBloc._onSubmitted",
+              "symbol": "bloc_effects#LoginBloc._onSubmitted",
+              "decl": "package:bloc_effects/login/login_bloc.dart#LoginBloc._onSubmitted",
+              "params": [
+                "event",
+                "emit"
+              ],
+              "returns": []
+            }
+          },
+          "type_args": [
+            "bloc_effects#LoginSubmitted"
+          ],
+          "span": {
+            "file": "lib/login/login_bloc.dart",
+            "line": 23
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "bloc#Bloc.on",
+          "decl": "package:bloc/src/bloc.dart#Bloc.on",
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:lib/login/login_bloc.dart:24:24",
+              "params": [
+                "event",
+                "emit"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "bloc#Emitter.call",
+                  "decl": "package:bloc/src/bloc.dart#Emitter.call",
+                  "receiver": {
+                    "t": "expr",
+                    "source": "emit",
+                    "type": "bloc#Emitter"
+                  },
+                  "args": {
+                    "0": {
+                      "t": "invoke",
+                      "symbol": "bloc_effects#ResetEmailSent",
+                      "decl": "package:bloc_effects/login/login_bloc.dart#ResetEmailSent",
+                      "args": {},
+                      "span": {
+                        "file": "lib/login/login_bloc.dart",
+                        "line": 24
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/login/login_bloc.dart",
+                    "line": 24
+                  }
+                }
+              ]
+            }
+          },
+          "type_args": [
+            "bloc_effects#ResetRequested"
+          ],
+          "span": {
+            "file": "lib/login/login_bloc.dart",
+            "line": 24
+          }
+        },
+        "conditions": []
+      }
+    ]
+  },
+  "calls": {
+    "closure:lib/login/login_bloc.dart:24:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "bloc#Emitter.call",
+          "decl": "package:bloc/src/bloc.dart#Emitter.call",
+          "receiver": {
+            "t": "expr",
+            "source": "emit",
+            "type": "bloc#Emitter"
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "bloc_effects#ResetEmailSent",
+              "decl": "package:bloc_effects/login/login_bloc.dart#ResetEmailSent",
+              "args": {},
+              "span": {
+                "file": "lib/login/login_bloc.dart",
+                "line": 24
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login/login_bloc.dart",
+            "line": 24
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/login/login_screen.dart:13:17": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator.pushReplacement",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.pushReplacement",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext"
+            },
+            "1": {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPageRoute",
+              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/login/login_screen.dart:17:46",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "bloc_effects#HomeScreen",
+                      "decl": "package:bloc_effects/home/home_screen.dart#HomeScreen",
+                      "args": {},
+                      "span": {
+                        "file": "lib/login/login_screen.dart",
+                        "line": 17
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 17
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            null,
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 15
+          }
+        },
+        "conditions": [
+          {
+            "op": "is",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#LoginSuccess",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 14
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessenger.of",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext"
+            }
+          },
+          "type": "flutter#ScaffoldMessengerState",
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 20
+          }
+        },
+        "conditions": [
+          {
+            "op": "is_not",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#LoginSuccess",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 14
+            }
+          },
+          {
+            "op": "is",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#LoginFailure",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 19
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#ScaffoldMessenger.of",
+            "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext"
+              }
+            },
+            "type": "flutter#ScaffoldMessengerState",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 20
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#SnackBar",
+              "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+              "args": {
+                "content": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Wrong email or password",
+                      "span": {
+                        "file": "lib/login/login_screen.dart",
+                        "line": 21
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/login/login_screen.dart",
+                    "line": 21
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 21
+              }
+            }
+          },
+          "type": "flutter#ScaffoldFeatureController",
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 20
+          }
+        },
+        "conditions": [
+          {
+            "op": "is_not",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#LoginSuccess",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 14
+            }
+          },
+          {
+            "op": "is",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#LoginFailure",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 19
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessenger.of",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext"
+            }
+          },
+          "type": "flutter#ScaffoldMessengerState",
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 24
+          }
+        },
+        "conditions": [
+          {
+            "op": "is_not",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#LoginSuccess",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 14
+            }
+          },
+          {
+            "op": "is_not",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#LoginFailure",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 19
+            }
+          },
+          {
+            "op": "is",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#ResetEmailSent",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 23
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ScaffoldMessengerState.showSnackBar",
+          "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessengerState.showSnackBar",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "flutter#ScaffoldMessenger.of",
+            "decl": "package:flutter/src/material/scaffold.dart#ScaffoldMessenger.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext"
+              }
+            },
+            "type": "flutter#ScaffoldMessengerState",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 24
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#SnackBar",
+              "decl": "package:flutter/src/material/snack_bar.dart#SnackBar",
+              "args": {
+                "content": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Check your inbox",
+                      "span": {
+                        "file": "lib/login/login_screen.dart",
+                        "line": 26
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/login/login_screen.dart",
+                    "line": 26
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 26
+              }
+            }
+          },
+          "type": "flutter#ScaffoldFeatureController",
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 26
+          }
+        },
+        "conditions": [
+          {
+            "op": "is_not",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#LoginSuccess",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 14
+            }
+          },
+          {
+            "op": "is_not",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#LoginFailure",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 19
+            }
+          },
+          {
+            "op": "is",
+            "value": {
+              "t": "expr",
+              "source": "state",
+              "type": "bloc_effects#LoginState"
+            },
+            "type": "bloc_effects#ResetEmailSent",
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 23
+            }
+          }
+        ]
+      }
+    ],
+    "closure:lib/login/login_screen.dart:17:46": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "bloc_effects#HomeScreen",
+          "decl": "package:bloc_effects/home/home_screen.dart#HomeScreen",
+          "args": {},
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 17
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/login/login_screen.dart:32:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "conditional",
+                  "cond": {
+                    "op": "is",
+                    "value": {
+                      "t": "expr",
+                      "source": "state",
+                      "type": "bloc_effects#LoginState"
+                    },
+                    "type": "bloc_effects#LoginLoading"
+                  },
+                  "source": "state is LoginLoading",
+                  "then": {
+                    "t": "invoke",
+                    "symbol": "flutter#LinearProgressIndicator",
+                    "decl": "package:flutter/src/material/progress_indicator.dart#LinearProgressIndicator",
+                    "args": {},
+                    "span": {
+                      "file": "lib/login/login_screen.dart",
+                      "line": 34
+                    }
+                  },
+                  "else": null,
+                  "span": {
+                    "file": "lib/login/login_screen.dart",
+                    "line": 34
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/login/login_screen.dart:36:28",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "bloc#Bloc.add",
+                          "decl": "package:bloc/src/bloc.dart#Bloc.add",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "provider#ReadContext.read",
+                            "decl": "package:provider/src/provider.dart#ReadContext.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext"
+                            },
+                            "args": {},
+                            "type": "bloc_effects#LoginBloc",
+                            "type_args": [
+                              "bloc_effects#LoginBloc"
+                            ],
+                            "span": {
+                              "file": "lib/login/login_screen.dart",
+                              "line": 37
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "bloc_effects#LoginSubmitted",
+                              "decl": "package:bloc_effects/login/login_bloc.dart#LoginSubmitted",
+                              "args": {},
+                              "span": {
+                                "file": "lib/login/login_screen.dart",
+                                "line": 37
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/login/login_screen.dart",
+                            "line": 37
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Sign in",
+                          "span": {
+                            "file": "lib/login/login_screen.dart",
+                            "line": 38
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/login/login_screen.dart",
+                        "line": 38
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/login/login_screen.dart",
+                    "line": 35
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/login/login_screen.dart:41:28",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "bloc#Bloc.add",
+                          "decl": "package:bloc/src/bloc.dart#Bloc.add",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "provider#ReadContext.read",
+                            "decl": "package:provider/src/provider.dart#ReadContext.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext"
+                            },
+                            "args": {},
+                            "type": "bloc_effects#LoginBloc",
+                            "type_args": [
+                              "bloc_effects#LoginBloc"
+                            ],
+                            "span": {
+                              "file": "lib/login/login_screen.dart",
+                              "line": 42
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "bloc_effects#ResetRequested",
+                              "decl": "package:bloc_effects/login/login_bloc.dart#ResetRequested",
+                              "args": {},
+                              "span": {
+                                "file": "lib/login/login_screen.dart",
+                                "line": 42
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/login/login_screen.dart",
+                            "line": 42
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Forgot password?",
+                          "span": {
+                            "file": "lib/login/login_screen.dart",
+                            "line": 43
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/login/login_screen.dart",
+                        "line": 43
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/login/login_screen.dart",
+                    "line": 40
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 32
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/login/login_screen.dart:36:28": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "provider#ReadContext.read",
+          "decl": "package:provider/src/provider.dart#ReadContext.read",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext"
+          },
+          "args": {},
+          "type": "bloc_effects#LoginBloc",
+          "type_args": [
+            "bloc_effects#LoginBloc"
+          ],
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 37
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "bloc#Bloc.add",
+          "decl": "package:bloc/src/bloc.dart#Bloc.add",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "provider#ReadContext.read",
+            "decl": "package:provider/src/provider.dart#ReadContext.read",
+            "receiver": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext"
+            },
+            "args": {},
+            "type": "bloc_effects#LoginBloc",
+            "type_args": [
+              "bloc_effects#LoginBloc"
+            ],
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 37
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "bloc_effects#LoginSubmitted",
+              "decl": "package:bloc_effects/login/login_bloc.dart#LoginSubmitted",
+              "args": {},
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 37
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 37
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/login/login_screen.dart:41:28": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "provider#ReadContext.read",
+          "decl": "package:provider/src/provider.dart#ReadContext.read",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext"
+          },
+          "args": {},
+          "type": "bloc_effects#LoginBloc",
+          "type_args": [
+            "bloc_effects#LoginBloc"
+          ],
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 42
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "bloc#Bloc.add",
+          "decl": "package:bloc/src/bloc.dart#Bloc.add",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "provider#ReadContext.read",
+            "decl": "package:provider/src/provider.dart#ReadContext.read",
+            "receiver": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext"
+            },
+            "args": {},
+            "type": "bloc_effects#LoginBloc",
+            "type_args": [
+              "bloc_effects#LoginBloc"
+            ],
+            "span": {
+              "file": "lib/login/login_screen.dart",
+              "line": 42
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "bloc_effects#ResetRequested",
+              "decl": "package:bloc_effects/login/login_bloc.dart#ResetRequested",
+              "args": {},
+              "span": {
+                "file": "lib/login/login_screen.dart",
+                "line": 42
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 42
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/login/login_screen.dart:60:15": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "bloc_effects#LoginBloc",
+          "decl": "package:bloc_effects/login/login_bloc.dart#LoginBloc",
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:lib/login/login_screen.dart:60:38",
+              "params": [],
+              "returns": [
+                {
+                  "t": "literal",
+                  "value": true
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/login/login_screen.dart",
+            "line": 60
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/login/login_screen.dart:60:38": [],
+    "package:bloc_effects/login/login_bloc.dart#LoginBloc._onSubmitted": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "bloc#Emitter.call",
+          "decl": "package:bloc/src/bloc.dart#Emitter.call",
+          "receiver": {
+            "t": "expr",
+            "source": "emit",
+            "type": "bloc#Emitter",
+            "param": "emit"
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "bloc_effects#LoginLoading",
+              "decl": "package:bloc_effects/login/login_bloc.dart#LoginLoading",
+              "args": {},
+              "span": {
+                "file": "lib/login/login_bloc.dart",
+                "line": 33
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login/login_bloc.dart",
+            "line": 33
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "bloc_effects#LoginBloc._checkPassword",
+          "decl": "package:bloc_effects/login/login_bloc.dart#LoginBloc._checkPassword",
+          "args": {},
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/login/login_bloc.dart",
+            "line": 34
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "bloc#Emitter.call",
+          "decl": "package:bloc/src/bloc.dart#Emitter.call",
+          "receiver": {
+            "t": "expr",
+            "source": "emit",
+            "type": "bloc#Emitter",
+            "param": "emit"
+          },
+          "args": {
+            "0": {
+              "t": "conditional",
+              "cond": {
+                "op": "test",
+                "value": {
+                  "t": "invoke",
+                  "symbol": "bloc_effects#LoginBloc._checkPassword",
+                  "decl": "package:bloc_effects/login/login_bloc.dart#LoginBloc._checkPassword",
+                  "args": {},
+                  "type": "dart:async#Future",
+                  "span": {
+                    "file": "lib/login/login_bloc.dart",
+                    "line": 34
+                  }
+                }
+              },
+              "source": "ok",
+              "then": {
+                "t": "invoke",
+                "symbol": "bloc_effects#LoginSuccess",
+                "decl": "package:bloc_effects/login/login_bloc.dart#LoginSuccess",
+                "args": {},
+                "span": {
+                  "file": "lib/login/login_bloc.dart",
+                  "line": 35
+                }
+              },
+              "else": {
+                "t": "invoke",
+                "symbol": "bloc_effects#LoginFailure",
+                "decl": "package:bloc_effects/login/login_bloc.dart#LoginFailure",
+                "args": {},
+                "span": {
+                  "file": "lib/login/login_bloc.dart",
+                  "line": 35
+                }
+              },
+              "span": {
+                "file": "lib/login/login_bloc.dart",
+                "line": 35
+              }
+            }
+          },
+          "span": {
+            "file": "lib/login/login_bloc.dart",
+            "line": 35
+          }
+        },
+        "conditions": []
+      }
+    ]
+  }
+}

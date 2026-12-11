@@ -1,0 +1,7 @@
+# fluttertoast: Fluttertoast.showToast(msg: …) is a message (it ends in native code,
+# so only the profile can say so). Fixture: messages_packages.
+activate_when: { package: fluttertoast }
+
+effects:
+  message:
+    - { call: fluttertoast#Fluttertoast.showToast, text: arg.msg, type: info }

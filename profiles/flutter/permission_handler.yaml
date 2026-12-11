@@ -1,0 +1,30 @@
+# permission_handler: a tap that asks for a permission `requires` it.
+# schema: schemas/v1/profile-module.json. Names are the platform permissions as the app declares
+# them (Info.plist keys, AndroidManifest names), so the edges point at the artifacts' permission nodes.
+activate_when: { package: permission_handler }
+
+permissions:
+  - call: permission_handler#PermissionActions.request
+    permission: receiver
+
+permission_names:
+  permission_handler_platform_interface#Permission.camera:
+    [NSCameraUsageDescription, android.permission.CAMERA]
+  permission_handler_platform_interface#Permission.microphone:
+    [NSMicrophoneUsageDescription, android.permission.RECORD_AUDIO]
+  permission_handler_platform_interface#Permission.photos:
+    [NSPhotoLibraryUsageDescription, android.permission.READ_MEDIA_IMAGES]
+  permission_handler_platform_interface#Permission.contacts:
+    [NSContactsUsageDescription, android.permission.READ_CONTACTS]
+  permission_handler_platform_interface#Permission.location:
+    - NSLocationWhenInUseUsageDescription
+    - android.permission.ACCESS_FINE_LOCATION
+    - android.permission.ACCESS_COARSE_LOCATION
+  permission_handler_platform_interface#Permission.locationWhenInUse:
+    - NSLocationWhenInUseUsageDescription
+    - android.permission.ACCESS_FINE_LOCATION
+    - android.permission.ACCESS_COARSE_LOCATION
+  permission_handler_platform_interface#Permission.locationAlways:
+    [NSLocationAlwaysAndWhenInUseUsageDescription, android.permission.ACCESS_BACKGROUND_LOCATION]
+  permission_handler_platform_interface#Permission.notification:
+    [android.permission.POST_NOTIFICATIONS]

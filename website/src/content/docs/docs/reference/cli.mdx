@@ -1,0 +1,202 @@
+---
+title: CLI reference
+description: "Every helpwright command, its usage line and options, the global options, and the exit codes."
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+```text
+Usage: helpwright <command> [options]
+```
+
+Most of the time your agent runs these commands for you. The ones that are yours are `helpwright approve` (only a person approves) and, if you like, `helpwright export` and `helpwright uninstall`.
+
+## Global options
+
+| Option | What it does |
+|---|---|
+| `--json` | Print only one JSON envelope on stdout: `{ ok, command, data, errors, warnings }`. Mostly for agents and scripts |
+| `--verbose` | Print debug logs on stderr (same as `HELPWRIGHT_DEBUG=1`) |
+| `-h`, `--help` | Show help |
+| `--version` | Print the version |
+
+## Exit codes
+
+| Code | Meaning |
+|---|---|
+| `0` | OK |
+| `1` | Error |
+| `2` | Docs to update (`helpwright diff`) |
+| `3` | Validation failed (`helpwright validate`) |
+| `4` | Preflight failed: the app isn't ready to scan ([fix](../../help/troubleshooting/#the-scan-stops-exit-code-4)) |
+
+## `helpwright help`
+
+Show help for all commands or one command.
+
+```text
+helpwright help [command]
+```
+
+## `helpwright version`
+
+Print the helpwright version.
+
+```text
+helpwright version
+```
+
+## `helpwright init`
+
+Find the apps in this folder and write `.helpwright/helpwright.yaml`.
+
+```text
+helpwright init
+```
+
+## `helpwright prepare`
+
+Fetch dependencies and generate code, so the apps can be scanned.
+
+```text
+helpwright prepare
+```
+
+It runs the usual commands (`flutter pub get`, code generation). See [The app graph and gaps](../../concepts/app-graph/#before-the-scan-the-preflight).
+
+## `helpwright scan`
+
+Check the apps are ready, then write the artifacts (the app graph, in `.helpwright/artifacts/`).
+
+```text
+helpwright scan
+```
+
+If the app isn't ready, it stops with exit code 4 and prints the command that fixes it.
+
+## `helpwright status`
+
+Show what the artifacts cover and where their gaps are.
+
+```text
+helpwright status [--app <name>]
+```
+
+| Option | What it does |
+|---|---|
+| `--app <name>` | Only this app, when the folder has several |
+
+## `helpwright show`
+
+Show an artifact node with its edges, paths, conditions, texts and source; or all screens or flows.
+
+```text
+helpwright show <id> | --brief <screen>... | --screens | --flows [--app <name>]
+```
+
+| Option | What it does |
+|---|---|
+| `<id>` | The node to show, such as `action.new_habit.save` |
+| `--screens` | All screens |
+| `--flows` | All flows |
+| `--brief <screen>...` | The compact view of screens. Mostly for agents |
+| `--app <name>` | Only this app, when the folder has several |
+
+## `helpwright validate`
+
+Check the knowledge base and the FAQs against the format, the artifacts and the code.
+
+```text
+helpwright validate [--fix] [--app <name>]
+```
+
+| Option | What it does |
+|---|---|
+| `--fix` | First write what Helpwright can (`grounded_in`, repeated citations, the status of edited files), then check |
+| `--app <name>` | Only this app, when the folder has several |
+
+Exits with code 3 when validation fails. Each error names the file, the line and how to fix it.
+
+## `helpwright diff`
+
+After `helpwright scan`: list the knowledge base sections and FAQs a code change made stale, those to check, and what is new.
+
+```text
+helpwright diff [--base <ref>] [--app <name>]
+```
+
+| Option | What it does |
+|---|---|
+| `--base <ref>` | The git ref to compare with |
+| `--app <name>` | Only this app, when the folder has several |
+
+Exits with code 2 when there are docs to update. See [Keeping docs up to date](../../concepts/updates/).
+
+## `helpwright approve`
+
+List the FAQs that wait for approval, with what to check; with ids or `--all`, approve them.
+
+```text
+helpwright approve [<id>... | --all] [--yes] [--app <name>]
+```
+
+| Option | What it does |
+|---|---|
+| (none) | List the FAQs that wait, with what to check in each |
+| `<id>...` | Approve these FAQs, such as `faq.log_out` |
+| `--all` | Approve every FAQ that waits |
+| `--yes` | Don't ask: you already said yes, such as to your agent in the chat. Needs ids or `--all` |
+| `--app <name>` | Only this app, when the folder has several |
+
+Approving asks you to type `yes`, unless you add `--yes`. Without a terminal and without `--yes` it refuses.
+
+## `helpwright export`
+
+Write the knowledge base and the approved FAQs as `.md` and `.docx` for support tools, and the FAQs as JSON for the app. Refused while a FAQ waits for approval.
+
+```text
+helpwright export [--support-out <folder>] [--app-out <file>] [--app <name>]
+```
+
+| Option | What it does |
+|---|---|
+| `--support-out <folder>` | Write the support files somewhere other than `.helpwright/export/support/` |
+| `--app-out <file>` | Write the app's JSON somewhere other than `.helpwright/export/faq.json`, such as `assets/helpwright/faq.json` |
+| `--app <name>` | Only this app, when the folder has several |
+
+See [Use your docs with support tools](../../guides/support-tools/) and [Export formats](../export-formats/).
+
+## `helpwright skill`
+
+Install the helpwright skill for one or more agents into the app here, into apps by path (`--project`), or for every project (`--global`).
+
+```text
+helpwright skill install <claude|cursor|codex>... [--global] [--project <path>]...
+```
+
+| Option | What it does |
+|---|---|
+| `claude`, `cursor`, `codex` | The agents, one or several: `helpwright skill install claude codex` |
+| `--global` | For every project |
+| `--project <path>` | Into the app at that path, without `cd`. Repeatable |
+
+Where each agent's skill goes: [Your first knowledge base](../../getting-started/first-knowledge-base/#1-install-the-skill).
+
+## `helpwright uninstall`
+
+Remove helpwright from this computer (with `--skills`, also the skills installed for every project).
+
+```text
+helpwright uninstall [--skills] [--yes]
+```
+
+| Option | What it does |
+|---|---|
+| `--skills` | Also remove the skills installed with `--global` |
+| `--yes` | Don't ask: skip typing `yes` |
+
+Your apps' `.helpwright/` folders and the skills inside your apps stay.
+
+<Aside type="note">
+Run `helpwright <command> --help` for the same information in your terminal.
+</Aside>

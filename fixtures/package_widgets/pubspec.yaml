@@ -1,0 +1,13 @@
+name: package_widgets
+description: Helpwright fixture. Widgets and helpers from a dependency package that no profile covers (a local package standing in for a hosted one), read on demand.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fancy_ui:
+    path: fancy_ui

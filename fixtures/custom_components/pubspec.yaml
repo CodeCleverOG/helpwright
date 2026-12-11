@@ -1,0 +1,11 @@
+name: custom_components
+description: Helpwright fixture. The app's own components (wrappers around buttons, nested wrappers, a fixed-label wrapper, a subclass, tappable cards, a non-tappable card).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

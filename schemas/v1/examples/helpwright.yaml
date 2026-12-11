@@ -1,0 +1,26 @@
+# Example .helpwright/helpwright.yaml
+extends: flutter
+default_locale: en
+
+apps:
+  - root: apps/mobile
+
+roles:
+  button:
+    invoke: [+AppButton, +shoply_ui#BrandButton]
+    label: [+arg.text]
+    handler: arg.onTap
+
+conditions:
+  plan:
+    UserState.isPremium: premium
+
+exclude:
+  paths: [lib/http/interceptor.dart, 'lib/generated/**']
+  screens: ['lib/debug/**', DevMenuScreen]
+
+features:
+  orders: [screen.orders, screen.order_detail]
+
+build: { on_stale: exclude }
+check: block

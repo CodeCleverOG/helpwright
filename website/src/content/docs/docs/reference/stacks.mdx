@@ -1,0 +1,31 @@
+---
+title: Supported stacks
+description: "How Helpwright is built to read any stack, what it reads in Flutter apps today, and what comes next."
+---
+
+## One engine, every stack
+
+Helpwright is built to be **stack-agnostic**:
+
+1. **A helper per language** reads code with that language's own compiler tools (for Dart, Dart's analyzer).
+2. **One engine** turns what it reads into the app graph. It knows no framework.
+3. **Rulebooks** (profiles) say what each framework's pieces mean. A new package is a rulebook, not new code.
+
+How each part works, for contributors: [ARCHITECTURE.md](https://github.com/CodeCleverOG/helpwright/blob/main/ARCHITECTURE.md) and [profiles/README.md](https://github.com/CodeCleverOG/helpwright/blob/main/profiles/README.md).
+
+## Supported today: Flutter
+
+| | |
+|---|---|
+| **UI** | Material, Cupertino, and your own components |
+| **Navigation** | Navigator, go_router, auto_route, GetX; tabs, drawers, dialogs, sheets, deep links |
+| **State** | setState, bloc, riverpod, provider, GetX |
+| **Translations** | gen-l10n, easy_localization, slang, GetX |
+| **Platform** | iOS and Android permissions, deep links |
+| **Packages** | Maps (Google, flutter_map, MapLibre, Mapbox), url_launcher, share_plus, pickers, toasts and more |
+
+Packages without a rulebook are read on demand.
+
+## Next
+
+Mobile first: React Native, Kotlin (Jetpack Compose) and Swift (SwiftUI). Then the web: React and Next.js. See the [roadmap](../../help/roadmap/).

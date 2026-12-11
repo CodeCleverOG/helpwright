@@ -1,0 +1,61 @@
+---
+title: Export formats
+description: "Every field of faq.json, an example, and what the Word and Markdown files for support tools contain."
+---
+
+import { Code } from '@astrojs/starlight/components';
+import example from '~/data/faq-export.example.json?raw';
+
+`helpwright export` writes two kinds of files: `faq.json` for your app, and Word and Markdown files for support tools.
+
+## `faq.json`
+
+Every approved FAQ in your app's default language, without citations. Its format is the JSON Schema `schemas/v1/faq-export.json` in Helpwright's repository.
+
+### Top-level fields
+
+All are required.
+
+| Field | Type | What it is |
+|---|---|---|
+| `schema_version` | number | The file format's version. Always `1` today |
+| `app` | string | The app's name |
+| `app_version` | string or `null` | The app's version from `pubspec.yaml`, such as `"2.4.0"` |
+| `docs_revision` | integer, 1 or more | The revision of the docs for this app version. With `app_version`, the docs version: `2.4.0 r3` ([more](../../concepts/approval/#the-docs-version)) |
+| `locale` | string | The language of the answers, such as `"en"` |
+| `generated_from` | string or `null` | A git commit hash (40 to 64 hex characters) |
+| `faqs` | array, at least one | The FAQs, below |
+
+### Each FAQ
+
+All are required.
+
+| Field | Type | What it is |
+|---|---|---|
+| `id` | string | `faq.` and a snake_case name, such as `faq.reset_your_password` |
+| `kind` | `"how_to"`, `"problem"` or `"meaning"` | How-tos, troubleshooting, good-to-know |
+| `question` | string | The question, as shown to users |
+| `questions` | array of strings, at least one | The ways users ask it, the question included |
+| `answer_markdown` | string | The answer in Markdown. A link to another FAQ uses its id: `[sign in](faq.sign_in)` |
+| `related` | array of FAQ ids | Related FAQs (may be empty) |
+
+No other fields are allowed.
+
+### Example
+
+This example is an invented shopping app:
+
+<Code code={example} lang="json" title="faq.json" />
+
+### Versions of the format
+
+The files Helpwright writes carry a format number (`schema_version`). A newer Helpwright reads every older format, and an older Helpwright stops at a newer one and asks you to update.
+
+## Files for support tools
+
+In `.helpwright/export/support/` (or the folder given with `--support-out`):
+
+- **`kb.docx` and `kb.md`**: the knowledge base. They start with your app's name, its version and a contents list by area. Each section is its title, a one-line summary, the manual's text and the questions it answers. Citations and "Unknown" notes are left out.
+- **`faq.docx` and `faq.md`**: the same answers as `faq.json`, word for word, grouped into how-tos, troubleshooting and good-to-know. Each FAQ is its question, its answer, and the other ways users ask it.
+
+The same docs always give the same files. Where to upload them: [Use your docs with support tools](../../guides/support-tools/).

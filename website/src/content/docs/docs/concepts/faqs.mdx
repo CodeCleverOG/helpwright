@@ -1,0 +1,46 @@
+---
+title: FAQs
+description: "The questions your users really ask, written from the knowledge base and exported for your app."
+---
+
+import CodeWindow from '~/components/CodeWindow.astro';
+
+The agent writes the questions your users really ask, in their words:
+
+- **Every main task:** "How do I add a habit?"
+- **Every way to get stuck:** "Why is Save greyed out?"
+- **Every permission:** "Why does the app want my location?"
+- **What users wonder:** "Does it work offline?" "Is my data kept if I sign out?"
+
+The FAQs are written to `.helpwright/content/faq/`.
+
+## Each FAQ comes from the manual
+
+Each FAQ comes from one section of the knowledge base. If the manual is missing a fact, the agent adds it to the manual first, so the manual keeps getting more complete.
+
+## What your app gets
+
+After you [approve them](../approval/), `helpwright export` writes one JSON file your app bundles and shows offline:
+
+<CodeWindow filename=".helpwright/export/faq.json" tint="json" code={`{
+  "app_version": "2.4.0",
+  "docs_revision": 3,
+  "faqs": [
+    {
+      "question": "How do I add a habit?",
+      "answer_markdown": "1. On the **Habits** tab, tap the plus (+) button.\\n2. ..."
+    }
+  ]
+}`} />
+
+Citations are removed, so users get clean answers. The docs version (`2.4.0 r3`) keeps the answers matched to the build they ship in. This sample is shortened: every field is in [Export formats](../../reference/export-formats/).
+
+The same answers also go to your support platform as `faq.docx` and `faq.md` ([how](../../guides/support-tools/)).
+
+## Editing FAQs
+
+FAQs are Markdown files. Edit them yourself or ask the agent. `helpwright validate` checks your edits too, and **an edited FAQ waits for approval again**.
+
+## Language
+
+FAQs are in your app's default language today. Every language your app supports is [coming](../../help/roadmap/).

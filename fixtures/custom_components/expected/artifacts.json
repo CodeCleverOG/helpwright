@@ -1,0 +1,3260 @@
+{
+  "nodes": [
+    {
+      "id": "action.account.back",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 56,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.back",
+      "slot": "appBar.leading",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_AccountScreenState._visits"
+        }
+      ]
+    },
+    {
+      "id": "action.account.button",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 82,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": null,
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ],
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.account.button_2",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 82,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "effect",
+          "reason": "not_found",
+          "symbol": "flutter#Navigator.of",
+          "file": "lib/widgets/callbacks.dart",
+          "line": 148
+        },
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ]
+    },
+    {
+      "id": "action.account.on_open",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 61,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "not_found"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "_AccountScreenState._openProfile",
+          "file": "lib/screens/account_screen.dart",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "action.account.pick_plan",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 64,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.pick_plan",
+      "reaches": [
+        {
+          "symbol": "_AccountScreenState._pick",
+          "file": "lib/screens/account_screen.dart",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "id": "action.account.pick_theme",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 68,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.pick_theme",
+      "reaches": [
+        {
+          "symbol": "_AccountScreenState._pick",
+          "file": "lib/screens/account_screen.dart",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "id": "action.account.sign_out",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 63,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.sign_out",
+      "reaches": [
+        {
+          "symbol": "_AccountScreenState._confirmSignOut",
+          "file": "lib/screens/account_screen.dart",
+          "line": 33
+        }
+      ]
+    },
+    {
+      "id": "action.account.start_setup",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 72,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.start_setup"
+    },
+    {
+      "id": "action.account.verify",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 62,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.verify",
+      "reaches": [
+        {
+          "symbol": "_AccountScreenState._verify",
+          "file": "lib/screens/account_screen.dart",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "id": "action.confirm_box.cancel",
+      "kind": "action",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 95,
+        "symbol": "ConfirmBox.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.cancel",
+      "slot": "actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.confirm_box.ok",
+      "kind": "action",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 99,
+        "symbol": "ConfirmBox.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.ok",
+      "slot": "actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.details-b592435f.close",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/orders_screen.dart",
+        "line": 57,
+        "symbol": "screens/orders_screen#_Details.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.close",
+      "slot": "actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.details-e11e45c3.cancel_refund",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 76,
+        "symbol": "screens/refunds_screen#_Details.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.cancel_refund",
+      "slot": "actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.help.sign_out",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/help_screen.dart",
+        "line": 10,
+        "symbol": "HelpScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.sign_out",
+      "slot": "appBar.actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.home.account",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 57,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.account"
+    },
+    {
+      "id": "action.home.contact_us",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 95,
+        "symbol": "HomeScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "list_item",
+      "label": "string.lit.contact_us",
+      "reaches": [
+        {
+          "symbol": "HomeScreen._toast",
+          "file": "lib/screens/home_screen.dart",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "action.home.continue",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 45,
+        "symbol": "HomeScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.continue"
+    },
+    {
+      "id": "action.home.delete_account",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 52,
+        "symbol": "HomeScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.delete_account",
+      "reaches": [
+        {
+          "symbol": "HomeScreen._toast",
+          "file": "lib/screens/home_screen.dart",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "action.home.faq",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 91,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.faq",
+      "reaches": [
+        {
+          "symbol": "HomeScreen._openHelp",
+          "file": "lib/screens/home_screen.dart",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "id": "action.home.filter",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 84,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.filter"
+    },
+    {
+      "id": "action.home.help",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 33,
+        "symbol": "HomeScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "icon_button",
+      "label": "string.lit.help",
+      "icon": "help_outline",
+      "slot": "appBar.actions",
+      "reaches": [
+        {
+          "symbol": "HomeScreen._openHelp",
+          "file": "lib/screens/home_screen.dart",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "id": "action.home.orders",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 66,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.orders"
+    },
+    {
+      "id": "action.home.rate_the_app",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 108,
+        "symbol": "HomeScreen._extras",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.rate_the_app",
+      "reaches": [
+        {
+          "symbol": "HomeScreen._toast",
+          "file": "lib/screens/home_screen.dart",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "action.home.read_the_guide",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 85,
+        "symbol": "HomeScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.read_the_guide",
+      "reaches": [
+        {
+          "symbol": "HomeScreen._openHelp",
+          "file": "lib/screens/home_screen.dart",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "id": "action.home.refunds",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 75,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.refunds"
+    },
+    {
+      "id": "action.home.save",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 56,
+        "symbol": "HomeScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.save",
+      "reaches": [
+        {
+          "symbol": "HomeScreen._toast",
+          "file": "lib/screens/home_screen.dart",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "action.home.set_view_mode",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 38,
+        "symbol": "HomeScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "list",
+      "slot": "appBar.actions",
+      "reaches": [
+        {
+          "symbol": "setViewMode",
+          "file": "lib/widgets/buttons.dart",
+          "line": 84
+        }
+      ]
+    },
+    {
+      "id": "action.home.set_view_mode_2",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 39,
+        "symbol": "HomeScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "grid_view",
+      "slot": "appBar.actions",
+      "reaches": [
+        {
+          "symbol": "setViewMode",
+          "file": "lib/widgets/buttons.dart",
+          "line": 84
+        }
+      ]
+    },
+    {
+      "id": "action.home.set_view_mode_3",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 125,
+        "symbol": "HomeScreen._modes",
+        "confidence": "inferred"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "view_agenda",
+      "reaches": [
+        {
+          "symbol": "setViewMode",
+          "file": "lib/widgets/buttons.dart",
+          "line": 84
+        }
+      ]
+    },
+    {
+      "id": "action.home.set_view_mode_4",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 126,
+        "symbol": "HomeScreen._modes",
+        "confidence": "inferred"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "table_rows",
+      "reaches": [
+        {
+          "symbol": "setViewMode",
+          "file": "lib/widgets/buttons.dart",
+          "line": 84
+        }
+      ]
+    },
+    {
+      "id": "action.home.tips",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 87,
+        "symbol": "HomeScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.tips",
+      "reaches": [
+        {
+          "symbol": "HomeScreen._openHelp",
+          "file": "lib/screens/home_screen.dart",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "id": "action.home.tutorials",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 115,
+        "symbol": "HomeScreen._extras",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.tutorials",
+      "reaches": [
+        {
+          "symbol": "HomeScreen._openHelp",
+          "file": "lib/screens/home_screen.dart",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "id": "action.next.10",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 54,
+        "symbol": "_NextScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.10",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_NextScreenState._share"
+        }
+      ]
+    },
+    {
+      "id": "action.next.50",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 54,
+        "symbol": "_NextScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.50",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_NextScreenState._share"
+        }
+      ]
+    },
+    {
+      "id": "action.next.day",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 31,
+        "symbol": "_NextScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.day",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_NextScreenState._range"
+        }
+      ]
+    },
+    {
+      "id": "action.next.go_fast",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 49,
+        "symbol": "_NextScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.go_fast",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_NextScreenState._speed"
+        }
+      ]
+    },
+    {
+      "id": "action.next.take_it_slow",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 49,
+        "symbol": "_NextScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.take_it_slow",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_NextScreenState._speed"
+        }
+      ]
+    },
+    {
+      "id": "action.next.week",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 32,
+        "symbol": "_NextScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.week",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_NextScreenState._range"
+        }
+      ]
+    },
+    {
+      "id": "action.orders.track_order",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/orders_screen.dart",
+        "line": 15,
+        "symbol": "OrdersScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.track_order"
+    },
+    {
+      "id": "action.pick.pick_this",
+      "kind": "action",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 130,
+        "symbol": "PickSheet.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.pick_this",
+      "unresolved": [
+        {
+          "part": "effect",
+          "reason": "runtime_value",
+          "symbol": "custom_components#PickSheet.onPick"
+        }
+      ]
+    },
+    {
+      "id": "action.profile.back",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 96,
+        "symbol": "ProfileSheet.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.back",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.refunds.request_refund",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 14,
+        "symbol": "RefundsScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.request_refund"
+    },
+    {
+      "id": "action.refunds.sort",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 13,
+        "symbol": "RefundsScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.sort"
+    },
+    {
+      "id": "action.step_one.next_step",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/setup_pages.dart",
+        "line": 13,
+        "symbol": "StepOnePage.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.next_step"
+    },
+    {
+      "id": "action.step_two.finish",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/setup_pages.dart",
+        "line": 36,
+        "symbol": "StepTwoPage.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.finish",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_AccountScreenState._visits"
+        }
+      ]
+    },
+    {
+      "id": "condition.opaque.help_1b2e11e8",
+      "kind": "condition",
+      "source": {
+        "file": "lib/widgets/titled_page.dart",
+        "line": 14,
+        "symbol": "TitledPage.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "trailing != null"
+    },
+    {
+      "id": "condition.platform.not_web",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 106,
+        "symbol": "HomeScreen._extras",
+        "confidence": "exact"
+      },
+      "type": "platform",
+      "expression": "platform != web",
+      "platforms": [
+        "android",
+        "ios",
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "field.account.code",
+      "kind": "field",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 62,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "inferred"
+      },
+      "label": "string.lit.code",
+      "input_type": "text",
+      "required": false,
+      "secure": false
+    },
+    {
+      "id": "message.confirm_box.signed_out",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 40,
+        "symbol": "_AccountScreenState._confirmSignOut",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.signed_out"
+    },
+    {
+      "id": "message.home.account_deleted",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 54,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.account_deleted"
+    },
+    {
+      "id": "message.home.message_sent",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 95,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.message_sent"
+    },
+    {
+      "id": "message.home.saved",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 56,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.saved"
+    },
+    {
+      "id": "message.home.thanks_for_rating",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 109,
+        "symbol": "HomeScreen._extras",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.thanks_for_rating"
+    },
+    {
+      "id": "message.refunds.sorted_by_date",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 39,
+        "symbol": "screens/refunds_screen#PageHeader.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.sorted_by_date"
+    },
+    {
+      "id": "screen.account",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 9,
+        "symbol": "AccountScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.account",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.plan"
+        },
+        {
+          "text": "string.lit.visits_visits"
+        }
+      ]
+    },
+    {
+      "id": "screen.confirm_box",
+      "kind": "screen",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 84,
+        "symbol": "ConfirmBox",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.details-b592435f",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/orders_screen.dart",
+        "line": 49,
+        "symbol": "_Details",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.lit.order_details",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.details-e11e45c3",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 68,
+        "symbol": "_Details",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.lit.refund_details",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.help",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/help_screen.dart",
+        "line": 5,
+        "symbol": "HelpScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.help",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 13,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.home",
+      "routes": [],
+      "entry": true,
+      "texts": [
+        {
+          "text": "string.lit.welcome_back"
+        },
+        {
+          "text": "string.lit.no_tips_yet"
+        },
+        {
+          "text": "string.lit.more"
+        }
+      ]
+    },
+    {
+      "id": "screen.next",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 16,
+        "symbol": "NextScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.next_step",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.range_speed_share"
+        }
+      ]
+    },
+    {
+      "id": "screen.orders",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/orders_screen.dart",
+        "line": 5,
+        "symbol": "OrdersScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.orders",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.your_orders"
+        }
+      ]
+    },
+    {
+      "id": "screen.pick",
+      "kind": "screen",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 123,
+        "symbol": "PickSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.profile",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 91,
+        "symbol": "ProfileSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.your_profile"
+        }
+      ]
+    },
+    {
+      "id": "screen.refunds",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 4,
+        "symbol": "RefundsScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.refunds",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.your_refunds"
+        },
+        {
+          "text": "string.lit.refunds_take_five_days"
+        }
+      ]
+    },
+    {
+      "id": "screen.step_one",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/setup_pages.dart",
+        "line": 4,
+        "symbol": "StepOnePage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.step_one",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.step_two",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/setup_pages.dart",
+        "line": 27,
+        "symbol": "StepTwoPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.step_two",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.lit.10",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 56,
+        "symbol": "_NextScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "10%"
+      }
+    },
+    {
+      "id": "string.lit.50",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 56,
+        "symbol": "_NextScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "50%"
+      }
+    },
+    {
+      "id": "string.lit.account",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 57,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Account"
+      }
+    },
+    {
+      "id": "string.lit.account_deleted",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 54,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Account deleted"
+      }
+    },
+    {
+      "id": "string.lit.back",
+      "kind": "string",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 19,
+        "symbol": "BackChip.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Back"
+      }
+    },
+    {
+      "id": "string.lit.cancel",
+      "kind": "string",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 97,
+        "symbol": "ConfirmBox.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Cancel"
+      }
+    },
+    {
+      "id": "string.lit.cancel_refund",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 78,
+        "symbol": "screens/refunds_screen#_Details.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Cancel refund"
+      }
+    },
+    {
+      "id": "string.lit.close",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/orders_screen.dart",
+        "line": 59,
+        "symbol": "screens/orders_screen#_Details.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Close"
+      }
+    },
+    {
+      "id": "string.lit.code",
+      "kind": "string",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 72,
+        "symbol": "_CodeFormState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Code"
+      }
+    },
+    {
+      "id": "string.lit.contact_us",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 95,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Contact us"
+      }
+    },
+    {
+      "id": "string.lit.continue",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 46,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Continue"
+      }
+    },
+    {
+      "id": "string.lit.day",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 31,
+        "symbol": "_NextScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Day"
+      }
+    },
+    {
+      "id": "string.lit.delete_account",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 53,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Delete account"
+      }
+    },
+    {
+      "id": "string.lit.faq",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 93,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "FAQ"
+      }
+    },
+    {
+      "id": "string.lit.filter",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 84,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Filter"
+      }
+    },
+    {
+      "id": "string.lit.finish",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/setup_pages.dart",
+        "line": 50,
+        "symbol": "FinishButton.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Finish"
+      }
+    },
+    {
+      "id": "string.lit.go_fast",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 10,
+        "symbol": "SpeedLabel.label",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Go fast"
+      }
+    },
+    {
+      "id": "string.lit.help",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/help_screen.dart",
+        "line": 11,
+        "symbol": "HelpScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Help"
+      }
+    },
+    {
+      "id": "string.lit.home",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 31,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Home"
+      }
+    },
+    {
+      "id": "string.lit.message_sent",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 95,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Message sent"
+      }
+    },
+    {
+      "id": "string.lit.more",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 105,
+        "symbol": "HomeScreen._extras",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "More"
+      }
+    },
+    {
+      "id": "string.lit.next_step",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 44,
+        "symbol": "_NextScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Next step"
+      }
+    },
+    {
+      "id": "string.lit.no_tips_yet",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 86,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "No tips yet"
+      }
+    },
+    {
+      "id": "string.lit.ok",
+      "kind": "string",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 104,
+        "symbol": "ConfirmBox.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "OK"
+      }
+    },
+    {
+      "id": "string.lit.order_details",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/orders_screen.dart",
+        "line": 55,
+        "symbol": "screens/orders_screen#_Details.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Order details"
+      }
+    },
+    {
+      "id": "string.lit.orders",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 73,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Orders"
+      }
+    },
+    {
+      "id": "string.lit.pick_plan",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 66,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Pick plan"
+      }
+    },
+    {
+      "id": "string.lit.pick_theme",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 70,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Pick theme"
+      }
+    },
+    {
+      "id": "string.lit.pick_this",
+      "kind": "string",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 130,
+        "symbol": "PickSheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Pick this"
+      }
+    },
+    {
+      "id": "string.lit.plan",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 83,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Plan"
+      }
+    },
+    {
+      "id": "string.lit.range_speed_share",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 58,
+        "symbol": "_NextScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "{_range} {_speed} {_share}"
+      },
+      "params": [
+        "_range",
+        "_share",
+        "_speed"
+      ]
+    },
+    {
+      "id": "string.lit.rate_the_app",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 110,
+        "symbol": "HomeScreen._extras",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Rate the app"
+      }
+    },
+    {
+      "id": "string.lit.read_the_guide",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 85,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Read the guide"
+      }
+    },
+    {
+      "id": "string.lit.refund_details",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 74,
+        "symbol": "screens/refunds_screen#_Details.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Refund details"
+      }
+    },
+    {
+      "id": "string.lit.refunds",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 82,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Refunds"
+      }
+    },
+    {
+      "id": "string.lit.refunds_take_five_days",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 57,
+        "symbol": "screens/refunds_screen#_Card.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Refunds take five days"
+      }
+    },
+    {
+      "id": "string.lit.request_refund",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 60,
+        "symbol": "screens/refunds_screen#_Card.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Request refund"
+      }
+    },
+    {
+      "id": "string.lit.save",
+      "kind": "string",
+      "source": {
+        "file": "lib/widgets/buttons.dart",
+        "line": 42,
+        "symbol": "SaveButton.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Save"
+      }
+    },
+    {
+      "id": "string.lit.saved",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 56,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Saved"
+      }
+    },
+    {
+      "id": "string.lit.sign_out",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 63,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign out"
+      }
+    },
+    {
+      "id": "string.lit.signed_out",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 40,
+        "symbol": "_AccountScreenState._confirmSignOut",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Signed out"
+      }
+    },
+    {
+      "id": "string.lit.sort",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 40,
+        "symbol": "screens/refunds_screen#PageHeader.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sort"
+      }
+    },
+    {
+      "id": "string.lit.sorted_by_date",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 39,
+        "symbol": "screens/refunds_screen#PageHeader.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sorted by date"
+      }
+    },
+    {
+      "id": "string.lit.start_setup",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 80,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Start setup"
+      }
+    },
+    {
+      "id": "string.lit.step_one",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/setup_pages.dart",
+        "line": 12,
+        "symbol": "StepOnePage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Step one"
+      }
+    },
+    {
+      "id": "string.lit.step_two",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/setup_pages.dart",
+        "line": 35,
+        "symbol": "StepTwoPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Step two"
+      }
+    },
+    {
+      "id": "string.lit.take_it_slow",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 9,
+        "symbol": "SpeedLabel.label",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Take it slow"
+      }
+    },
+    {
+      "id": "string.lit.thanks_for_rating",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 109,
+        "symbol": "HomeScreen._extras",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Thanks for rating"
+      }
+    },
+    {
+      "id": "string.lit.tips",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 89,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Tips"
+      }
+    },
+    {
+      "id": "string.lit.track_order",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/orders_screen.dart",
+        "line": 44,
+        "symbol": "screens/orders_screen#_Card.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Track order"
+      }
+    },
+    {
+      "id": "string.lit.tutorials",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 117,
+        "symbol": "HomeScreen._extras",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Tutorials"
+      }
+    },
+    {
+      "id": "string.lit.verify",
+      "kind": "string",
+      "source": {
+        "file": "lib/widgets/callbacks.dart",
+        "line": 76,
+        "symbol": "_CodeFormState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Verify"
+      }
+    },
+    {
+      "id": "string.lit.visits_visits",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 84,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Visits: {_visits}"
+      },
+      "params": [
+        "_visits"
+      ]
+    },
+    {
+      "id": "string.lit.week",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/next_screen.dart",
+        "line": 32,
+        "symbol": "_NextScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Week"
+      }
+    },
+    {
+      "id": "string.lit.welcome_back",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 44,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome back"
+      }
+    },
+    {
+      "id": "string.lit.your_orders",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/orders_screen.dart",
+        "line": 14,
+        "symbol": "OrdersScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Your orders"
+      }
+    },
+    {
+      "id": "string.lit.your_profile",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 96,
+        "symbol": "ProfileSheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Your profile"
+      }
+    },
+    {
+      "id": "string.lit.your_refunds",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 13,
+        "symbol": "RefundsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Your refunds"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.account.on_open",
+      "type": "navigates_to",
+      "to": "screen.profile",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 20,
+        "symbol": "_AccountScreenState._openProfile",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.account.pick_plan",
+      "type": "navigates_to",
+      "to": "screen.pick",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 46,
+        "symbol": "_AccountScreenState._pick",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.account.pick_theme",
+      "type": "navigates_to",
+      "to": "screen.pick",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 46,
+        "symbol": "_AccountScreenState._pick",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.account.sign_out",
+      "type": "navigates_to",
+      "to": "screen.confirm_box",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 34,
+        "symbol": "_AccountScreenState._confirmSignOut",
+        "confidence": "exact"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.account.start_setup",
+      "type": "navigates_to",
+      "to": "screen.step_one",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 73,
+        "symbol": "_AccountScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.account.verify",
+      "type": "navigates_to",
+      "to": "screen.help",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 27,
+        "symbol": "_AccountScreenState._verify",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.confirm_box.ok",
+      "type": "triggers",
+      "to": "message.confirm_box.signed_out",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 40,
+        "symbol": "_AccountScreenState._confirmSignOut",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.help.sign_out",
+      "type": "gated_by",
+      "to": "condition.opaque.help_1b2e11e8",
+      "source": {
+        "file": "lib/widgets/titled_page.dart",
+        "line": 14,
+        "symbol": "TitledPage.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.account",
+      "type": "navigates_to",
+      "to": "screen.account",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 58,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.contact_us",
+      "type": "triggers",
+      "to": "message.home.message_sent",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 95,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.continue",
+      "type": "navigates_to",
+      "to": "screen.next",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 47,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.delete_account",
+      "type": "triggers",
+      "to": "message.home.account_deleted",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 54,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.faq",
+      "type": "navigates_to",
+      "to": "screen.help",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 17,
+        "symbol": "HomeScreen._openHelp",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.help",
+      "type": "navigates_to",
+      "to": "screen.help",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 17,
+        "symbol": "HomeScreen._openHelp",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.orders",
+      "type": "navigates_to",
+      "to": "screen.orders",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 67,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.rate_the_app",
+      "type": "gated_by",
+      "to": "condition.platform.not_web",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 106,
+        "symbol": "HomeScreen._extras",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.rate_the_app",
+      "type": "triggers",
+      "to": "message.home.thanks_for_rating",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 109,
+        "symbol": "HomeScreen._extras",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.read_the_guide",
+      "type": "navigates_to",
+      "to": "screen.help",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 17,
+        "symbol": "HomeScreen._openHelp",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.refunds",
+      "type": "navigates_to",
+      "to": "screen.refunds",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 76,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.save",
+      "type": "triggers",
+      "to": "message.home.saved",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 56,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.tips",
+      "type": "navigates_to",
+      "to": "screen.help",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 17,
+        "symbol": "HomeScreen._openHelp",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.tutorials",
+      "type": "navigates_to",
+      "to": "screen.help",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 17,
+        "symbol": "HomeScreen._openHelp",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.orders.track_order",
+      "type": "navigates_to",
+      "to": "screen.details-b592435f",
+      "source": {
+        "file": "lib/screens/orders_screen.dart",
+        "line": 16,
+        "symbol": "OrdersScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.refunds.request_refund",
+      "type": "navigates_to",
+      "to": "screen.details-e11e45c3",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 15,
+        "symbol": "RefundsScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.refunds.sort",
+      "type": "triggers",
+      "to": "message.refunds.sorted_by_date",
+      "source": {
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 39,
+        "symbol": "screens/refunds_screen#PageHeader.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.step_one.next_step",
+      "type": "navigates_to",
+      "to": "screen.step_two",
+      "source": {
+        "file": "lib/screens/setup_pages.dart",
+        "line": 14,
+        "symbol": "StepOnePage.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.back"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.button"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.button_2"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.on_open"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.pick_plan"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.pick_theme"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.sign_out"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.start_setup"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.verify"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "field.account.code"
+    },
+    {
+      "from": "screen.confirm_box",
+      "type": "contains",
+      "to": "action.confirm_box.cancel"
+    },
+    {
+      "from": "screen.confirm_box",
+      "type": "contains",
+      "to": "action.confirm_box.ok"
+    },
+    {
+      "from": "screen.confirm_box",
+      "type": "contains",
+      "to": "message.confirm_box.signed_out"
+    },
+    {
+      "from": "screen.details-b592435f",
+      "type": "contains",
+      "to": "action.details-b592435f.close"
+    },
+    {
+      "from": "screen.details-e11e45c3",
+      "type": "contains",
+      "to": "action.details-e11e45c3.cancel_refund"
+    },
+    {
+      "from": "screen.help",
+      "type": "contains",
+      "to": "action.help.sign_out"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.account"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.contact_us"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.continue"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.delete_account"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.faq"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.filter"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.help"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.orders"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.rate_the_app"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.read_the_guide"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.refunds"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.save"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.set_view_mode"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.set_view_mode_2"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.set_view_mode_3"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.set_view_mode_4"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.tips"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.tutorials"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "message.home.account_deleted"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "message.home.message_sent"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "message.home.saved"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "message.home.thanks_for_rating"
+    },
+    {
+      "from": "screen.next",
+      "type": "contains",
+      "to": "action.next.10"
+    },
+    {
+      "from": "screen.next",
+      "type": "contains",
+      "to": "action.next.50"
+    },
+    {
+      "from": "screen.next",
+      "type": "contains",
+      "to": "action.next.day"
+    },
+    {
+      "from": "screen.next",
+      "type": "contains",
+      "to": "action.next.go_fast"
+    },
+    {
+      "from": "screen.next",
+      "type": "contains",
+      "to": "action.next.take_it_slow"
+    },
+    {
+      "from": "screen.next",
+      "type": "contains",
+      "to": "action.next.week"
+    },
+    {
+      "from": "screen.orders",
+      "type": "contains",
+      "to": "action.orders.track_order"
+    },
+    {
+      "from": "screen.pick",
+      "type": "contains",
+      "to": "action.pick.pick_this"
+    },
+    {
+      "from": "screen.profile",
+      "type": "contains",
+      "to": "action.profile.back"
+    },
+    {
+      "from": "screen.refunds",
+      "type": "contains",
+      "to": "action.refunds.request_refund"
+    },
+    {
+      "from": "screen.refunds",
+      "type": "contains",
+      "to": "action.refunds.sort"
+    },
+    {
+      "from": "screen.refunds",
+      "type": "contains",
+      "to": "message.refunds.sorted_by_date"
+    },
+    {
+      "from": "screen.step_one",
+      "type": "contains",
+      "to": "action.step_one.next_step"
+    },
+    {
+      "from": "screen.step_two",
+      "type": "contains",
+      "to": "action.step_two.finish"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home"
+      ],
+      "screens": [
+        {
+          "screen": "screen.account",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.account",
+                  "to": "screen.account"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.confirm_box",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.account",
+                  "to": "screen.account"
+                },
+                {
+                  "action": "action.account.sign_out",
+                  "to": "screen.confirm_box"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.details-b592435f",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.orders",
+                  "to": "screen.orders"
+                },
+                {
+                  "action": "action.orders.track_order",
+                  "to": "screen.details-b592435f"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.details-e11e45c3",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.refunds",
+                  "to": "screen.refunds"
+                },
+                {
+                  "action": "action.refunds.request_refund",
+                  "to": "screen.details-e11e45c3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.help",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.faq",
+                  "to": "screen.help"
+                }
+              ]
+            },
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.help",
+                  "to": "screen.help"
+                }
+              ]
+            },
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.read_the_guide",
+                  "to": "screen.help"
+                }
+              ]
+            },
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.tips",
+                  "to": "screen.help"
+                }
+              ]
+            },
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.tutorials",
+                  "to": "screen.help"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.next",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.continue",
+                  "to": "screen.next"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.orders",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.orders",
+                  "to": "screen.orders"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.pick",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.account",
+                  "to": "screen.account"
+                },
+                {
+                  "action": "action.account.pick_plan",
+                  "to": "screen.pick"
+                }
+              ]
+            },
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.account",
+                  "to": "screen.account"
+                },
+                {
+                  "action": "action.account.pick_theme",
+                  "to": "screen.pick"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.profile",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.account",
+                  "to": "screen.account"
+                },
+                {
+                  "action": "action.account.on_open",
+                  "to": "screen.profile"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.refunds",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.refunds",
+                  "to": "screen.refunds"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.step_one",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.account",
+                  "to": "screen.account"
+                },
+                {
+                  "action": "action.account.start_setup",
+                  "to": "screen.step_one"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.step_two",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.account",
+                  "to": "screen.account"
+                },
+                {
+                  "action": "action.account.start_setup",
+                  "to": "screen.step_one"
+                },
+                {
+                  "action": "action.step_one.next_step",
+                  "to": "screen.step_two"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_AccountScreenState._confirmSignOut",
+        "texts": [
+          "Sign out now?"
+        ],
+        "file": "lib/screens/account_screen.dart",
+        "line": 37
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeScreen.build",
+        "texts": [
+          "Help"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 35
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeScreen.build",
+        "texts": [
+          "list"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 38
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeScreen.build",
+        "texts": [
+          "grid"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 39
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeScreen._modes",
+        "texts": [
+          "cards"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 125
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeScreen._modes",
+        "texts": [
+          "table"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 126
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_NextScreenState._range",
+        "texts": [
+          "d"
+        ],
+        "file": "lib/screens/next_screen.dart",
+        "line": 24
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "CodeForm",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 54
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Choice",
+        "file": "lib/widgets/choices.dart",
+        "line": 4
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LegacyBadge",
+        "file": "lib/widgets/legacy_badge.dart",
+        "line": 4
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "enum",
+        "symbol": "Speed",
+        "file": "lib/screens/next_screen.dart",
+        "line": 5
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_AccountScreenState._visits",
+        "file": "lib/screens/account_screen.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_NextScreenState._range",
+        "file": "lib/screens/next_screen.dart",
+        "line": 24
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_NextScreenState._speed",
+        "file": "lib/screens/next_screen.dart",
+        "line": 25
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_NextScreenState._share",
+        "file": "lib/screens/next_screen.dart",
+        "line": 26
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "screens/orders_screen#PageHeader.text",
+        "file": "lib/screens/orders_screen.dart",
+        "line": 30
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "screens/orders_screen#_Card.onTrack",
+        "file": "lib/screens/orders_screen.dart",
+        "line": 39
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "screens/refunds_screen#PageHeader.text",
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 29
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "screens/refunds_screen#_Card.onRequest",
+        "file": "lib/screens/refunds_screen.dart",
+        "line": 50
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "StepOnePage.onDone",
+        "file": "lib/screens/setup_pages.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "StepTwoPage.onDone",
+        "file": "lib/screens/setup_pages.dart",
+        "line": 30
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "FinishButton.onFinish",
+        "file": "lib/screens/setup_pages.dart",
+        "line": 44
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "PrimaryButton.label",
+        "file": "lib/widgets/buttons.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "PrimaryButton.onTap",
+        "file": "lib/widgets/buttons.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "DangerButton.text",
+        "file": "lib/widgets/buttons.dart",
+        "line": 20
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "DangerButton.action",
+        "file": "lib/widgets/buttons.dart",
+        "line": 21
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "SaveButton.onSave",
+        "file": "lib/widgets/buttons.dart",
+        "line": 38
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "IconAction.icon",
+        "file": "lib/widgets/buttons.dart",
+        "line": 55
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "IconAction.tooltip",
+        "file": "lib/widgets/buttons.dart",
+        "line": 56
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "IconAction.onPressed",
+        "file": "lib/widgets/buttons.dart",
+        "line": 57
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ViewModeButton.icon",
+        "file": "lib/widgets/buttons.dart",
+        "line": 75
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ViewModeButton.mode",
+        "file": "lib/widgets/buttons.dart",
+        "line": 76
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "BackChip.onTap",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AvatarButton.onOpen",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 28
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ProfileHeader.onAvatar",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 45
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "CodeForm.onSubmit",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 57
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_CodeFormState._code",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 64
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ConfirmBox.message",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 87
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ConfirmBox.onOk",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 88
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "QuietTile.title",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 115
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "QuietTile.onHold",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 116
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "PickSheet.onPick",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 126
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "TapCard.title",
+        "file": "lib/widgets/cards.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "TapCard.onTap",
+        "file": "lib/widgets/cards.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "InfoCard.text",
+        "file": "lib/widgets/cards.dart",
+        "line": 25
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "OptionalTapCard.child",
+        "file": "lib/widgets/cards.dart",
+        "line": 40
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "OptionalTapCard.onTap",
+        "file": "lib/widgets/cards.dart",
+        "line": 41
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Choice.id",
+        "file": "lib/widgets/choices.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Choice.label",
+        "file": "lib/widgets/choices.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ChoiceRow.choices",
+        "file": "lib/widgets/choices.dart",
+        "line": 15
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ChoiceRow.onSelected",
+        "file": "lib/widgets/choices.dart",
+        "line": 16
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "TitledPage.title",
+        "file": "lib/widgets/titled_page.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "TitledPage.trailing",
+        "file": "lib/widgets/titled_page.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "setViewMode",
+        "file": "lib/widgets/buttons.dart",
+        "line": 84
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ComponentsApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "AccountScreen.createState",
+        "file": "lib/screens/account_screen.dart",
+        "line": 13
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "NextScreen.createState",
+        "file": "lib/screens/next_screen.dart",
+        "line": 20
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "AvatarButton.build",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 38
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "CodeForm.createState",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 60
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "LegacyBadge.build",
+        "file": "lib/widgets/legacy_badge.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "text",
+        "symbol": "LegacyBadge.build",
+        "texts": [
+          "Legacy"
+        ],
+        "file": "lib/widgets/legacy_badge.dart",
+        "line": 9
+      },
+      {
+        "kind": "unresolved_effect",
+        "detail": "handed-in function: custom_components#PickSheet.onPick; handed in: _AccountScreenState._openProfile, lib/screens/account_screen.dart:65",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 130
+      },
+      {
+        "kind": "unresolved_effect",
+        "detail": "not recognized: flutter#Navigator.of",
+        "file": "lib/widgets/callbacks.dart",
+        "line": 148
+      }
+    ]
+  }
+}

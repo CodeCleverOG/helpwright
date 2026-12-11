@@ -1,0 +1,11 @@
+name: nav_drawer
+description: Helpwright fixture. Side drawers (a drawer built in place, an app class as the end drawer, open calls from a button and from inside a drawer, a drawer shown only on some platforms, app bars with and without the drawer button).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

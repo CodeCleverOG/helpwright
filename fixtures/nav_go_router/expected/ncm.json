@@ -1,0 +1,4016 @@
+{
+  "files": [
+    "lib/app_shell.dart",
+    "lib/banner_shell.dart",
+    "lib/main.dart",
+    "lib/router.dart",
+    "lib/screens/account_screen.dart",
+    "lib/screens/home_screen.dart",
+    "lib/screens/new_note_screen.dart",
+    "lib/screens/note_screen.dart",
+    "lib/screens/premium_screen.dart",
+    "lib/screens/settings_screen.dart",
+    "lib/screens/sign_in_screen.dart",
+    "lib/session.dart"
+  ],
+  "declarations": {
+    "lib/app_shell.dart": [
+      {
+        "decl": "package:nav_go_router/app_shell.dart#AppShell",
+        "symbol": "nav_go_router#AppShell",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "navigationShell",
+            "field": "nav_go_router#AppShell.navigationShell"
+          }
+        ],
+        "span": {
+          "file": "lib/app_shell.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_go_router/app_shell.dart#AppShell.navigationShell",
+        "symbol": "nav_go_router#AppShell.navigationShell",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/app_shell.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:nav_go_router/app_shell.dart#AppShell.build",
+        "symbol": "nav_go_router#AppShell.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/app_shell.dart",
+          "line": 10
+        }
+      }
+    ],
+    "lib/banner_shell.dart": [
+      {
+        "decl": "package:nav_go_router/banner_shell.dart#BannerShell",
+        "symbol": "nav_go_router#BannerShell",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "child",
+            "field": "nav_go_router#BannerShell.child"
+          }
+        ],
+        "span": {
+          "file": "lib/banner_shell.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_go_router/banner_shell.dart#BannerShell.child",
+        "symbol": "nav_go_router#BannerShell.child",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/banner_shell.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:nav_go_router/banner_shell.dart#BannerShell.build",
+        "symbol": "nav_go_router#BannerShell.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/banner_shell.dart",
+          "line": 10
+        }
+      }
+    ],
+    "lib/main.dart": [
+      {
+        "decl": "package:nav_go_router/main.dart#main",
+        "symbol": "nav_go_router#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:nav_go_router/main.dart#NotesApp",
+        "symbol": "nav_go_router#NotesApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:nav_go_router/main.dart#NotesApp.build",
+        "symbol": "nav_go_router#NotesApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 11
+        }
+      }
+    ],
+    "lib/router.dart": [
+      {
+        "decl": "package:nav_go_router/router.dart#_signInFirst",
+        "symbol": "nav_go_router#_signInFirst",
+        "kind": "function",
+        "supertypes": [],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          },
+          {
+            "name": "state",
+            "index": 1
+          }
+        ],
+        "span": {
+          "file": "lib/router.dart",
+          "line": 16
+        }
+      },
+      {
+        "decl": "package:nav_go_router/router.dart#router",
+        "symbol": "nav_go_router#router",
+        "kind": "variable",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.dart",
+          "line": 21
+        }
+      }
+    ],
+    "lib/screens/account_screen.dart": [
+      {
+        "decl": "package:nav_go_router/screens/account_screen.dart#AccountScreen",
+        "symbol": "nav_go_router#AccountScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/account_screen.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_go_router/screens/account_screen.dart#AccountScreen.build",
+        "symbol": "nav_go_router#AccountScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/account_screen.dart",
+          "line": 8
+        }
+      }
+    ],
+    "lib/screens/home_screen.dart": [
+      {
+        "decl": "package:nav_go_router/screens/home_screen.dart#HomeScreen",
+        "symbol": "nav_go_router#HomeScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/home_screen.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_go_router/screens/home_screen.dart#HomeScreen._noteIds",
+        "symbol": "nav_go_router#HomeScreen._noteIds",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/screens/home_screen.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:nav_go_router/screens/home_screen.dart#HomeScreen.build",
+        "symbol": "nav_go_router#HomeScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/home_screen.dart",
+          "line": 10
+        }
+      }
+    ],
+    "lib/screens/new_note_screen.dart": [
+      {
+        "decl": "package:nav_go_router/screens/new_note_screen.dart#NewNoteScreen",
+        "symbol": "nav_go_router#NewNoteScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/new_note_screen.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_go_router/screens/new_note_screen.dart#NewNoteScreen.build",
+        "symbol": "nav_go_router#NewNoteScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/new_note_screen.dart",
+          "line": 8
+        }
+      }
+    ],
+    "lib/screens/note_screen.dart": [
+      {
+        "decl": "package:nav_go_router/screens/note_screen.dart#NoteScreen",
+        "symbol": "nav_go_router#NoteScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "id",
+            "field": "nav_go_router#NoteScreen.id"
+          }
+        ],
+        "span": {
+          "file": "lib/screens/note_screen.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:nav_go_router/screens/note_screen.dart#NoteScreen.id",
+        "symbol": "nav_go_router#NoteScreen.id",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/screens/note_screen.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:nav_go_router/screens/note_screen.dart#NoteScreen.build",
+        "symbol": "nav_go_router#NoteScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/note_screen.dart",
+          "line": 9
+        }
+      }
+    ],
+    "lib/screens/premium_screen.dart": [
+      {
+        "decl": "package:nav_go_router/screens/premium_screen.dart#PremiumScreen",
+        "symbol": "nav_go_router#PremiumScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/premium_screen.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:nav_go_router/screens/premium_screen.dart#PremiumScreen.build",
+        "symbol": "nav_go_router#PremiumScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/premium_screen.dart",
+          "line": 7
+        }
+      }
+    ],
+    "lib/screens/settings_screen.dart": [
+      {
+        "decl": "package:nav_go_router/screens/settings_screen.dart#SettingsScreen",
+        "symbol": "nav_go_router#SettingsScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/settings_screen.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_go_router/screens/settings_screen.dart#SettingsScreen.build",
+        "symbol": "nav_go_router#SettingsScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/settings_screen.dart",
+          "line": 8
+        }
+      }
+    ],
+    "lib/screens/sign_in_screen.dart": [
+      {
+        "decl": "package:nav_go_router/screens/sign_in_screen.dart#SignInScreen",
+        "symbol": "nav_go_router#SignInScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/sign_in_screen.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_go_router/screens/sign_in_screen.dart#SignInScreen.build",
+        "symbol": "nav_go_router#SignInScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/sign_in_screen.dart",
+          "line": 8
+        }
+      }
+    ],
+    "lib/session.dart": [
+      {
+        "decl": "package:nav_go_router/session.dart#Session",
+        "symbol": "nav_go_router#Session",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/session.dart",
+          "line": 2
+        }
+      },
+      {
+        "decl": "package:nav_go_router/session.dart#Session.isPremium",
+        "symbol": "nav_go_router#Session.isPremium",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": false
+        },
+        "span": {
+          "file": "lib/session.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:nav_go_router/session.dart#Session.signedIn",
+        "symbol": "nav_go_router#Session.signedIn",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": false
+        },
+        "span": {
+          "file": "lib/session.dart",
+          "line": 4
+        }
+      },
+      {
+        "decl": "package:nav_go_router/session.dart#session",
+        "symbol": "nav_go_router#session",
+        "kind": "variable",
+        "supertypes": [],
+        "span": {
+          "file": "lib/session.dart",
+          "line": 7
+        }
+      }
+    ]
+  },
+  "types": {
+    "nav_go_router#AppShell": "nav_go_router#AppShell",
+    "nav_go_router#AppShell.navigationShell": "go_router#StatefulNavigationShell",
+    "nav_go_router#AppShell.build": "flutter#Widget",
+    "nav_go_router#BannerShell": "nav_go_router#BannerShell",
+    "nav_go_router#BannerShell.child": "flutter#Widget",
+    "nav_go_router#BannerShell.build": "flutter#Widget",
+    "nav_go_router#main": null,
+    "nav_go_router#NotesApp": "nav_go_router#NotesApp",
+    "nav_go_router#NotesApp.build": "flutter#Widget",
+    "nav_go_router#_signInFirst": "dart:core#String",
+    "nav_go_router#router": "go_router#GoRouter",
+    "nav_go_router#AccountScreen": "nav_go_router#AccountScreen",
+    "nav_go_router#AccountScreen.build": "flutter#Widget",
+    "nav_go_router#HomeScreen": "nav_go_router#HomeScreen",
+    "nav_go_router#HomeScreen._noteIds": "dart:core#List",
+    "nav_go_router#HomeScreen.build": "flutter#Widget",
+    "nav_go_router#NewNoteScreen": "nav_go_router#NewNoteScreen",
+    "nav_go_router#NewNoteScreen.build": "flutter#Widget",
+    "nav_go_router#NoteScreen": "nav_go_router#NoteScreen",
+    "nav_go_router#NoteScreen.id": "dart:core#String",
+    "nav_go_router#NoteScreen.build": "flutter#Widget",
+    "nav_go_router#PremiumScreen": "nav_go_router#PremiumScreen",
+    "nav_go_router#PremiumScreen.build": "flutter#Widget",
+    "nav_go_router#SettingsScreen": "nav_go_router#SettingsScreen",
+    "nav_go_router#SettingsScreen.build": "flutter#Widget",
+    "nav_go_router#SignInScreen": "nav_go_router#SignInScreen",
+    "nav_go_router#SignInScreen.build": "flutter#Widget",
+    "nav_go_router#Session": "nav_go_router#Session",
+    "nav_go_router#Session.isPremium": "dart:core#bool",
+    "nav_go_router#Session.signedIn": "dart:core#bool",
+    "nav_go_router#session": "nav_go_router#Session"
+  },
+  "trees": {
+    "nav_go_router#AppShell": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "expr",
+          "source": "navigationShell",
+          "symbol": "nav_go_router#AppShell.navigationShell",
+          "decl": "package:nav_go_router/app_shell.dart#AppShell.navigationShell",
+          "type": "go_router#StatefulNavigationShell"
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "flutter#NavigationBar",
+          "decl": "package:flutter/src/material/navigation_bar.dart#NavigationBar",
+          "args": {
+            "selectedIndex": {
+              "t": "expr",
+              "source": "navigationShell.currentIndex",
+              "symbol": "go_router#StatefulNavigationShell.currentIndex",
+              "decl": "package:go_router/src/route.dart#StatefulNavigationShell.currentIndex",
+              "type": "dart:core#int"
+            },
+            "onDestinationSelected": {
+              "t": "closure",
+              "handle": "package:go_router/src/route.dart#StatefulNavigationShell.goBranch",
+              "symbol": "go_router#StatefulNavigationShell.goBranch",
+              "decl": "package:go_router/src/route.dart#StatefulNavigationShell.goBranch",
+              "params": [
+                "index",
+                "initialLocation"
+              ],
+              "returns": []
+            },
+            "destinations": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#NavigationDestination",
+                  "decl": "package:flutter/src/material/navigation_bar.dart#NavigationDestination",
+                  "args": {
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.notes",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.notes"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 17845
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/app_shell.dart",
+                        "line": 17
+                      }
+                    },
+                    "label": {
+                      "t": "literal",
+                      "value": "Notes",
+                      "span": {
+                        "file": "lib/app_shell.dart",
+                        "line": 17
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/app_shell.dart",
+                    "line": 17
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#NavigationDestination",
+                  "decl": "package:flutter/src/material/navigation_bar.dart#NavigationDestination",
+                  "args": {
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.settings",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.settings"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 22821
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/app_shell.dart",
+                        "line": 18
+                      }
+                    },
+                    "label": {
+                      "t": "literal",
+                      "value": "Settings",
+                      "span": {
+                        "file": "lib/app_shell.dart",
+                        "line": 18
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/app_shell.dart",
+                    "line": 18
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/app_shell.dart",
+            "line": 13
+          }
+        }
+      },
+      "span": {
+        "file": "lib/app_shell.dart",
+        "line": 11
+      }
+    },
+    "nav_go_router#AppShell.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "expr",
+          "source": "navigationShell",
+          "symbol": "nav_go_router#AppShell.navigationShell",
+          "decl": "package:nav_go_router/app_shell.dart#AppShell.navigationShell",
+          "type": "go_router#StatefulNavigationShell"
+        },
+        "bottomNavigationBar": {
+          "t": "invoke",
+          "symbol": "flutter#NavigationBar",
+          "decl": "package:flutter/src/material/navigation_bar.dart#NavigationBar",
+          "args": {
+            "selectedIndex": {
+              "t": "expr",
+              "source": "navigationShell.currentIndex",
+              "symbol": "go_router#StatefulNavigationShell.currentIndex",
+              "decl": "package:go_router/src/route.dart#StatefulNavigationShell.currentIndex",
+              "type": "dart:core#int"
+            },
+            "onDestinationSelected": {
+              "t": "closure",
+              "handle": "package:go_router/src/route.dart#StatefulNavigationShell.goBranch",
+              "symbol": "go_router#StatefulNavigationShell.goBranch",
+              "decl": "package:go_router/src/route.dart#StatefulNavigationShell.goBranch",
+              "params": [
+                "index",
+                "initialLocation"
+              ],
+              "returns": []
+            },
+            "destinations": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#NavigationDestination",
+                  "decl": "package:flutter/src/material/navigation_bar.dart#NavigationDestination",
+                  "args": {
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.notes",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.notes"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 17845
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/app_shell.dart",
+                        "line": 17
+                      }
+                    },
+                    "label": {
+                      "t": "literal",
+                      "value": "Notes",
+                      "span": {
+                        "file": "lib/app_shell.dart",
+                        "line": 17
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/app_shell.dart",
+                    "line": 17
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#NavigationDestination",
+                  "decl": "package:flutter/src/material/navigation_bar.dart#NavigationDestination",
+                  "args": {
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.settings",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.settings"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 22821
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/app_shell.dart",
+                        "line": 18
+                      }
+                    },
+                    "label": {
+                      "t": "literal",
+                      "value": "Settings",
+                      "span": {
+                        "file": "lib/app_shell.dart",
+                        "line": 18
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/app_shell.dart",
+                    "line": 18
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/app_shell.dart",
+            "line": 13
+          }
+        }
+      },
+      "span": {
+        "file": "lib/app_shell.dart",
+        "line": 11
+      }
+    },
+    "nav_go_router#BannerShell": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#MaterialBanner",
+                  "decl": "package:flutter/src/material/banner.dart#MaterialBanner",
+                  "args": {
+                    "content": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Beta",
+                          "span": {
+                            "file": "lib/banner_shell.dart",
+                            "line": 14
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/banner_shell.dart",
+                        "line": 14
+                      }
+                    },
+                    "actions": {
+                      "t": "list",
+                      "items": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#SizedBox",
+                          "decl": "package:flutter/src/widgets/basic.dart#SizedBox",
+                          "args": {},
+                          "span": {
+                            "file": "lib/banner_shell.dart",
+                            "line": 14
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/banner_shell.dart",
+                    "line": 14
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#Expanded",
+                  "decl": "package:flutter/src/widgets/basic.dart#Expanded",
+                  "args": {
+                    "child": {
+                      "t": "expr",
+                      "source": "child",
+                      "symbol": "nav_go_router#BannerShell.child",
+                      "decl": "package:nav_go_router/banner_shell.dart#BannerShell.child",
+                      "type": "flutter#Widget"
+                    }
+                  },
+                  "span": {
+                    "file": "lib/banner_shell.dart",
+                    "line": 15
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/banner_shell.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/banner_shell.dart",
+        "line": 11
+      }
+    },
+    "nav_go_router#BannerShell.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#MaterialBanner",
+                  "decl": "package:flutter/src/material/banner.dart#MaterialBanner",
+                  "args": {
+                    "content": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Beta",
+                          "span": {
+                            "file": "lib/banner_shell.dart",
+                            "line": 14
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/banner_shell.dart",
+                        "line": 14
+                      }
+                    },
+                    "actions": {
+                      "t": "list",
+                      "items": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#SizedBox",
+                          "decl": "package:flutter/src/widgets/basic.dart#SizedBox",
+                          "args": {},
+                          "span": {
+                            "file": "lib/banner_shell.dart",
+                            "line": 14
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/banner_shell.dart",
+                    "line": 14
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#Expanded",
+                  "decl": "package:flutter/src/widgets/basic.dart#Expanded",
+                  "args": {
+                    "child": {
+                      "t": "expr",
+                      "source": "child",
+                      "symbol": "nav_go_router#BannerShell.child",
+                      "decl": "package:nav_go_router/banner_shell.dart#BannerShell.child",
+                      "type": "flutter#Widget"
+                    }
+                  },
+                  "span": {
+                    "file": "lib/banner_shell.dart",
+                    "line": 15
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/banner_shell.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/banner_shell.dart",
+        "line": 11
+      }
+    },
+    "nav_go_router#main": {
+      "t": "invoke",
+      "symbol": "flutter#runApp",
+      "decl": "package:flutter/src/widgets/binding.dart#runApp",
+      "args": {
+        "0": {
+          "t": "invoke",
+          "symbol": "nav_go_router#NotesApp",
+          "decl": "package:nav_go_router/main.dart#NotesApp",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 5
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 5
+      }
+    },
+    "nav_go_router#NotesApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp.router",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "title": {
+          "t": "literal",
+          "value": "Notes",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 12
+          }
+        },
+        "routerConfig": {
+          "t": "expr",
+          "source": "router",
+          "symbol": "nav_go_router#router",
+          "decl": "package:nav_go_router/router.dart#router",
+          "type": "go_router#GoRouter"
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    },
+    "nav_go_router#NotesApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp.router",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "title": {
+          "t": "literal",
+          "value": "Notes",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 12
+          }
+        },
+        "routerConfig": {
+          "t": "expr",
+          "source": "router",
+          "symbol": "nav_go_router#router",
+          "decl": "package:nav_go_router/router.dart#router",
+          "type": "go_router#GoRouter"
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    },
+    "nav_go_router#_signInFirst": {
+      "t": "conditional",
+      "cond": {
+        "op": "or",
+        "args": [
+          {
+            "op": "test",
+            "value": {
+              "t": "expr",
+              "source": "session.signedIn",
+              "symbol": "nav_go_router#Session.signedIn",
+              "decl": "package:nav_go_router/session.dart#Session.signedIn",
+              "type": "dart:core#bool"
+            }
+          },
+          {
+            "op": "eq",
+            "left": {
+              "t": "expr",
+              "source": "state.matchedLocation",
+              "symbol": "go_router#GoRouterState.matchedLocation",
+              "decl": "package:go_router/src/state.dart#GoRouterState.matchedLocation",
+              "type": "dart:core#String"
+            },
+            "right": {
+              "t": "literal",
+              "value": "/sign-in",
+              "span": {
+                "file": "lib/router.dart",
+                "line": 17
+              }
+            }
+          }
+        ]
+      },
+      "source": "session.signedIn || state.matchedLocation == '/sign-in'",
+      "then": {
+        "t": "literal",
+        "value": null
+      },
+      "else": {
+        "t": "literal",
+        "value": "/sign-in",
+        "span": {
+          "file": "lib/router.dart",
+          "line": 18
+        }
+      },
+      "span": {
+        "file": "lib/router.dart",
+        "line": 17
+      }
+    },
+    "nav_go_router#AccountScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Account",
+                  "span": {
+                    "file": "lib/screens/account_screen.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/account_screen.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/account_screen.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#OutlinedButton",
+              "decl": "package:flutter/src/material/outlined_button.dart#OutlinedButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/account_screen.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "go_router#GoRouterHelper.go",
+                      "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.go",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      },
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "/",
+                          "span": {
+                            "file": "lib/screens/account_screen.dart",
+                            "line": 13
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/account_screen.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Sign out",
+                      "span": {
+                        "file": "lib/screens/account_screen.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/account_screen.dart",
+                    "line": 14
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/account_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/account_screen.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 9
+      }
+    },
+    "nav_go_router#AccountScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Account",
+                  "span": {
+                    "file": "lib/screens/account_screen.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/account_screen.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/account_screen.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#OutlinedButton",
+              "decl": "package:flutter/src/material/outlined_button.dart#OutlinedButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/account_screen.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "go_router#GoRouterHelper.go",
+                      "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.go",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      },
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "/",
+                          "span": {
+                            "file": "lib/screens/account_screen.dart",
+                            "line": 13
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/account_screen.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Sign out",
+                      "span": {
+                        "file": "lib/screens/account_screen.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/account_screen.dart",
+                    "line": 14
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/account_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/account_screen.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 9
+      }
+    },
+    "nav_go_router#HomeScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Notes",
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 12
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 12
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#ListView.builder",
+          "decl": "package:flutter/src/widgets/scroll_view.dart#ListView",
+          "args": {
+            "itemCount": {
+              "t": "expr",
+              "source": "_noteIds.length",
+              "symbol": "dart:core#List.length",
+              "decl": "dart:core#List.length",
+              "type": "dart:core#int"
+            },
+            "itemBuilder": {
+              "t": "closure",
+              "handle": "closure:lib/screens/home_screen.dart:15:22",
+              "params": [
+                "context",
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ListTile",
+                  "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "template",
+                          "parts": [
+                            {
+                              "t": "literal",
+                              "value": "Note "
+                            },
+                            {
+                              "t": "expr",
+                              "source": "id",
+                              "type": "dart:core#String"
+                            }
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 18
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 18
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/home_screen.dart:19:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "go_router#GoRouterHelper.push",
+                          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.push",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "template",
+                              "parts": [
+                                {
+                                  "t": "literal",
+                                  "value": "/notes/"
+                                },
+                                {
+                                  "t": "expr",
+                                  "source": "id",
+                                  "type": "dart:core#String"
+                                }
+                              ],
+                              "span": {
+                                "file": "lib/screens/home_screen.dart",
+                                "line": 19
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 19
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 17
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 13
+          }
+        },
+        "floatingActionButton": {
+          "t": "invoke",
+          "symbol": "flutter#FloatingActionButton",
+          "decl": "package:flutter/src/material/floating_action_button.dart#FloatingActionButton",
+          "args": {
+            "tooltip": {
+              "t": "literal",
+              "value": "New note",
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 24
+              }
+            },
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/screens/home_screen.dart:25:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "go_router#GoRouterHelper.pushNamed",
+                  "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.pushNamed",
+                  "receiver": {
+                    "t": "expr",
+                    "source": "context",
+                    "type": "flutter#BuildContext",
+                    "param": "context"
+                  },
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "newNote",
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 25
+                      }
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "type_args": [
+                    "dart:core#Object"
+                  ],
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 25
+                  }
+                }
+              ]
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Icon",
+              "decl": "package:flutter/src/widgets/icon.dart#Icon",
+              "args": {
+                "0": {
+                  "t": "const",
+                  "symbol": "flutter#Icons.add",
+                  "value": {
+                    "t": "expr",
+                    "source": "Icons.add"
+                  },
+                  "span": {
+                    "file": "package:flutter/src/material/icons.dart",
+                    "line": 1108
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 26
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 23
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 11
+      }
+    },
+    "nav_go_router#HomeScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Notes",
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 12
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 12
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#ListView.builder",
+          "decl": "package:flutter/src/widgets/scroll_view.dart#ListView",
+          "args": {
+            "itemCount": {
+              "t": "expr",
+              "source": "_noteIds.length",
+              "symbol": "dart:core#List.length",
+              "decl": "dart:core#List.length",
+              "type": "dart:core#int"
+            },
+            "itemBuilder": {
+              "t": "closure",
+              "handle": "closure:lib/screens/home_screen.dart:15:22",
+              "params": [
+                "context",
+                "index"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ListTile",
+                  "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "template",
+                          "parts": [
+                            {
+                              "t": "literal",
+                              "value": "Note "
+                            },
+                            {
+                              "t": "expr",
+                              "source": "id",
+                              "type": "dart:core#String"
+                            }
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 18
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 18
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/home_screen.dart:19:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "go_router#GoRouterHelper.push",
+                          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.push",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "template",
+                              "parts": [
+                                {
+                                  "t": "literal",
+                                  "value": "/notes/"
+                                },
+                                {
+                                  "t": "expr",
+                                  "source": "id",
+                                  "type": "dart:core#String"
+                                }
+                              ],
+                              "span": {
+                                "file": "lib/screens/home_screen.dart",
+                                "line": 19
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 19
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 17
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 13
+          }
+        },
+        "floatingActionButton": {
+          "t": "invoke",
+          "symbol": "flutter#FloatingActionButton",
+          "decl": "package:flutter/src/material/floating_action_button.dart#FloatingActionButton",
+          "args": {
+            "tooltip": {
+              "t": "literal",
+              "value": "New note",
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 24
+              }
+            },
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/screens/home_screen.dart:25:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "go_router#GoRouterHelper.pushNamed",
+                  "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.pushNamed",
+                  "receiver": {
+                    "t": "expr",
+                    "source": "context",
+                    "type": "flutter#BuildContext",
+                    "param": "context"
+                  },
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "newNote",
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 25
+                      }
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "type_args": [
+                    "dart:core#Object"
+                  ],
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 25
+                  }
+                }
+              ]
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Icon",
+              "decl": "package:flutter/src/widgets/icon.dart#Icon",
+              "args": {
+                "0": {
+                  "t": "const",
+                  "symbol": "flutter#Icons.add",
+                  "value": {
+                    "t": "expr",
+                    "source": "Icons.add"
+                  },
+                  "span": {
+                    "file": "package:flutter/src/material/icons.dart",
+                    "line": 1108
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 26
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 23
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 11
+      }
+    },
+    "nav_go_router#NewNoteScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "New note",
+                  "span": {
+                    "file": "lib/screens/new_note_screen.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/new_note_screen.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/new_note_screen.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#FilledButton",
+              "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/new_note_screen.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "go_router#GoRouterHelper.pop",
+                      "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.pop",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      },
+                      "args": {},
+                      "type_args": [
+                        "dart:core#Object"
+                      ],
+                      "span": {
+                        "file": "lib/screens/new_note_screen.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Save",
+                      "span": {
+                        "file": "lib/screens/new_note_screen.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/new_note_screen.dart",
+                    "line": 14
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/new_note_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/new_note_screen.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/new_note_screen.dart",
+        "line": 9
+      }
+    },
+    "nav_go_router#NewNoteScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "New note",
+                  "span": {
+                    "file": "lib/screens/new_note_screen.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/new_note_screen.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/new_note_screen.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#FilledButton",
+              "decl": "package:flutter/src/material/filled_button.dart#FilledButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/new_note_screen.dart:13:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "go_router#GoRouterHelper.pop",
+                      "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.pop",
+                      "receiver": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext",
+                        "param": "context"
+                      },
+                      "args": {},
+                      "type_args": [
+                        "dart:core#Object"
+                      ],
+                      "span": {
+                        "file": "lib/screens/new_note_screen.dart",
+                        "line": 13
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Save",
+                      "span": {
+                        "file": "lib/screens/new_note_screen.dart",
+                        "line": 14
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/new_note_screen.dart",
+                    "line": 14
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/new_note_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/new_note_screen.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/new_note_screen.dart",
+        "line": 9
+      }
+    },
+    "nav_go_router#NoteScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Note",
+                  "span": {
+                    "file": "lib/screens/note_screen.dart",
+                    "line": 11
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/note_screen.dart",
+                "line": 11
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/note_screen.dart",
+            "line": 11
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "template",
+                  "parts": [
+                    {
+                      "t": "literal",
+                      "value": "Note "
+                    },
+                    {
+                      "t": "expr",
+                      "source": "id",
+                      "symbol": "nav_go_router#NoteScreen.id",
+                      "decl": "package:nav_go_router/screens/note_screen.dart#NoteScreen.id",
+                      "type": "dart:core#String"
+                    }
+                  ],
+                  "span": {
+                    "file": "lib/screens/note_screen.dart",
+                    "line": 12
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/note_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/note_screen.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/note_screen.dart",
+        "line": 10
+      }
+    },
+    "nav_go_router#NoteScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Note",
+                  "span": {
+                    "file": "lib/screens/note_screen.dart",
+                    "line": 11
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/note_screen.dart",
+                "line": 11
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/note_screen.dart",
+            "line": 11
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "template",
+                  "parts": [
+                    {
+                      "t": "literal",
+                      "value": "Note "
+                    },
+                    {
+                      "t": "expr",
+                      "source": "id",
+                      "symbol": "nav_go_router#NoteScreen.id",
+                      "decl": "package:nav_go_router/screens/note_screen.dart#NoteScreen.id",
+                      "type": "dart:core#String"
+                    }
+                  ],
+                  "span": {
+                    "file": "lib/screens/note_screen.dart",
+                    "line": 12
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/note_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/note_screen.dart",
+            "line": 12
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/note_screen.dart",
+        "line": 10
+      }
+    },
+    "nav_go_router#PremiumScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Premium",
+                  "span": {
+                    "file": "lib/screens/premium_screen.dart",
+                    "line": 8
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/premium_screen.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/premium_screen.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/premium_screen.dart",
+        "line": 8
+      }
+    },
+    "nav_go_router#PremiumScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Premium",
+                  "span": {
+                    "file": "lib/screens/premium_screen.dart",
+                    "line": 8
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/premium_screen.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/premium_screen.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/premium_screen.dart",
+        "line": 8
+      }
+    },
+    "nav_go_router#SettingsScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Settings",
+                  "span": {
+                    "file": "lib/screens/settings_screen.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/settings_screen.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#ListView",
+          "decl": "package:flutter/src/widgets/scroll_view.dart#ListView",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ListTile",
+                  "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Account",
+                          "span": {
+                            "file": "lib/screens/settings_screen.dart",
+                            "line": 14
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/settings_screen.dart",
+                        "line": 14
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/settings_screen.dart:15:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "go_router#GoRouterHelper.push",
+                          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.push",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext",
+                            "param": "context"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "/settings/account",
+                              "span": {
+                                "file": "lib/screens/settings_screen.dart",
+                                "line": 15
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/settings_screen.dart",
+                            "line": 15
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/settings_screen.dart",
+                    "line": 13
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ListTile",
+                  "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Return",
+                          "span": {
+                            "file": "lib/screens/settings_screen.dart",
+                            "line": 20
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/settings_screen.dart",
+                        "line": 20
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/settings_screen.dart:21:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "go_router#GoRouterHelper.go",
+                          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.go",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext",
+                            "param": "context"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "GoRouterState.of(context).uri.queryParameters['from']",
+                              "type": "dart:core#String"
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/settings_screen.dart",
+                            "line": 21
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/settings_screen.dart",
+                    "line": 19
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 9
+      }
+    },
+    "nav_go_router#SettingsScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Settings",
+                  "span": {
+                    "file": "lib/screens/settings_screen.dart",
+                    "line": 10
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/settings_screen.dart",
+                "line": 10
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 10
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#ListView",
+          "decl": "package:flutter/src/widgets/scroll_view.dart#ListView",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ListTile",
+                  "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Account",
+                          "span": {
+                            "file": "lib/screens/settings_screen.dart",
+                            "line": 14
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/settings_screen.dart",
+                        "line": 14
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/settings_screen.dart:15:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "go_router#GoRouterHelper.push",
+                          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.push",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext",
+                            "param": "context"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "/settings/account",
+                              "span": {
+                                "file": "lib/screens/settings_screen.dart",
+                                "line": 15
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/settings_screen.dart",
+                            "line": 15
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/settings_screen.dart",
+                    "line": 13
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ListTile",
+                  "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Return",
+                          "span": {
+                            "file": "lib/screens/settings_screen.dart",
+                            "line": 20
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/settings_screen.dart",
+                        "line": 20
+                      }
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/settings_screen.dart:21:20",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "go_router#GoRouterHelper.go",
+                          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.go",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext",
+                            "param": "context"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "GoRouterState.of(context).uri.queryParameters['from']",
+                              "type": "dart:core#String"
+                            }
+                          },
+                          "span": {
+                            "file": "lib/screens/settings_screen.dart",
+                            "line": 21
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/settings_screen.dart",
+                    "line": 19
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 9
+      }
+    },
+    "nav_go_router#SignInScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Sign in",
+                  "span": {
+                    "file": "lib/screens/sign_in_screen.dart",
+                    "line": 9
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/sign_in_screen.dart",
+                "line": 9
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/sign_in_screen.dart",
+            "line": 9
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/sign_in_screen.dart",
+        "line": 9
+      }
+    },
+    "nav_go_router#SignInScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Sign in",
+                  "span": {
+                    "file": "lib/screens/sign_in_screen.dart",
+                    "line": 9
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/sign_in_screen.dart",
+                "line": 9
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/sign_in_screen.dart",
+            "line": 9
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/sign_in_screen.dart",
+        "line": 9
+      }
+    }
+  },
+  "values": {
+    "nav_go_router#router": {
+      "t": "const",
+      "symbol": "nav_go_router#router",
+      "value": {
+        "t": "invoke",
+        "symbol": "go_router#GoRouter",
+        "decl": "package:go_router/src/router.dart#GoRouter",
+        "args": {
+          "redirect": {
+            "t": "closure",
+            "handle": "package:nav_go_router/router.dart#_signInFirst",
+            "symbol": "nav_go_router#_signInFirst",
+            "decl": "package:nav_go_router/router.dart#_signInFirst",
+            "params": [
+              "context",
+              "state"
+            ],
+            "returns": [
+              {
+                "t": "conditional",
+                "cond": {
+                  "op": "or",
+                  "args": [
+                    {
+                      "op": "test",
+                      "value": {
+                        "t": "expr",
+                        "source": "session.signedIn",
+                        "symbol": "nav_go_router#Session.signedIn",
+                        "decl": "package:nav_go_router/session.dart#Session.signedIn",
+                        "type": "dart:core#bool"
+                      }
+                    },
+                    {
+                      "op": "eq",
+                      "left": {
+                        "t": "expr",
+                        "source": "state.matchedLocation",
+                        "symbol": "go_router#GoRouterState.matchedLocation",
+                        "decl": "package:go_router/src/state.dart#GoRouterState.matchedLocation",
+                        "type": "dart:core#String"
+                      },
+                      "right": {
+                        "t": "literal",
+                        "value": "/sign-in",
+                        "span": {
+                          "file": "lib/router.dart",
+                          "line": 17
+                        }
+                      }
+                    }
+                  ]
+                },
+                "source": "session.signedIn || state.matchedLocation == '/sign-in'",
+                "then": {
+                  "t": "literal",
+                  "value": null
+                },
+                "else": {
+                  "t": "literal",
+                  "value": "/sign-in",
+                  "span": {
+                    "file": "lib/router.dart",
+                    "line": 18
+                  }
+                },
+                "span": {
+                  "file": "lib/router.dart",
+                  "line": 17
+                }
+              }
+            ]
+          },
+          "routes": {
+            "t": "list",
+            "items": [
+              {
+                "t": "invoke",
+                "symbol": "go_router#GoRoute",
+                "decl": "package:go_router/src/route.dart#GoRoute",
+                "args": {
+                  "path": {
+                    "t": "literal",
+                    "value": "/sign-in",
+                    "span": {
+                      "file": "lib/router.dart",
+                      "line": 25
+                    }
+                  },
+                  "builder": {
+                    "t": "closure",
+                    "handle": "closure:lib/router.dart:26:16",
+                    "params": [
+                      "context",
+                      "state"
+                    ],
+                    "returns": [
+                      {
+                        "t": "invoke",
+                        "symbol": "nav_go_router#SignInScreen",
+                        "decl": "package:nav_go_router/screens/sign_in_screen.dart#SignInScreen",
+                        "args": {},
+                        "span": {
+                          "file": "lib/router.dart",
+                          "line": 26
+                        }
+                      }
+                    ]
+                  }
+                },
+                "span": {
+                  "file": "lib/router.dart",
+                  "line": 24
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "go_router#StatefulShellRoute.indexedStack",
+                "decl": "package:go_router/src/route.dart#StatefulShellRoute",
+                "args": {
+                  "builder": {
+                    "t": "closure",
+                    "handle": "closure:lib/router.dart:29:16",
+                    "params": [
+                      "context",
+                      "state",
+                      "navigationShell"
+                    ],
+                    "returns": [
+                      {
+                        "t": "invoke",
+                        "symbol": "nav_go_router#AppShell",
+                        "decl": "package:nav_go_router/app_shell.dart#AppShell",
+                        "args": {
+                          "navigationShell": {
+                            "t": "expr",
+                            "source": "navigationShell",
+                            "type": "go_router#StatefulNavigationShell"
+                          }
+                        },
+                        "span": {
+                          "file": "lib/router.dart",
+                          "line": 30
+                        }
+                      }
+                    ]
+                  },
+                  "branches": {
+                    "t": "list",
+                    "items": [
+                      {
+                        "t": "invoke",
+                        "symbol": "go_router#StatefulShellBranch",
+                        "decl": "package:go_router/src/route.dart#StatefulShellBranch",
+                        "args": {
+                          "routes": {
+                            "t": "list",
+                            "items": [
+                              {
+                                "t": "invoke",
+                                "symbol": "go_router#GoRoute",
+                                "decl": "package:go_router/src/route.dart#GoRoute",
+                                "args": {
+                                  "path": {
+                                    "t": "literal",
+                                    "value": "/",
+                                    "span": {
+                                      "file": "lib/router.dart",
+                                      "line": 35
+                                    }
+                                  },
+                                  "builder": {
+                                    "t": "closure",
+                                    "handle": "closure:lib/router.dart:36:24",
+                                    "params": [
+                                      "context",
+                                      "state"
+                                    ],
+                                    "returns": [
+                                      {
+                                        "t": "invoke",
+                                        "symbol": "nav_go_router#HomeScreen",
+                                        "decl": "package:nav_go_router/screens/home_screen.dart#HomeScreen",
+                                        "args": {},
+                                        "span": {
+                                          "file": "lib/router.dart",
+                                          "line": 36
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  "routes": {
+                                    "t": "list",
+                                    "items": [
+                                      {
+                                        "t": "invoke",
+                                        "symbol": "go_router#GoRoute",
+                                        "decl": "package:go_router/src/route.dart#GoRoute",
+                                        "args": {
+                                          "path": {
+                                            "t": "literal",
+                                            "value": "notes/:id",
+                                            "span": {
+                                              "file": "lib/router.dart",
+                                              "line": 39
+                                            }
+                                          },
+                                          "builder": {
+                                            "t": "closure",
+                                            "handle": "closure:lib/router.dart:40:28",
+                                            "params": [
+                                              "context",
+                                              "state"
+                                            ],
+                                            "returns": [
+                                              {
+                                                "t": "invoke",
+                                                "symbol": "nav_go_router#NoteScreen",
+                                                "decl": "package:nav_go_router/screens/note_screen.dart#NoteScreen",
+                                                "args": {
+                                                  "id": {
+                                                    "t": "expr",
+                                                    "source": "state.pathParameters['id']",
+                                                    "type": "dart:core#String"
+                                                  }
+                                                },
+                                                "span": {
+                                                  "file": "lib/router.dart",
+                                                  "line": 41
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/router.dart",
+                                          "line": 38
+                                        }
+                                      },
+                                      {
+                                        "t": "invoke",
+                                        "symbol": "go_router#GoRoute",
+                                        "decl": "package:go_router/src/route.dart#GoRoute",
+                                        "args": {
+                                          "path": {
+                                            "t": "literal",
+                                            "value": "new",
+                                            "span": {
+                                              "file": "lib/router.dart",
+                                              "line": 44
+                                            }
+                                          },
+                                          "name": {
+                                            "t": "literal",
+                                            "value": "newNote",
+                                            "span": {
+                                              "file": "lib/router.dart",
+                                              "line": 45
+                                            }
+                                          },
+                                          "builder": {
+                                            "t": "closure",
+                                            "handle": "closure:lib/router.dart:46:28",
+                                            "params": [
+                                              "context",
+                                              "state"
+                                            ],
+                                            "returns": [
+                                              {
+                                                "t": "invoke",
+                                                "symbol": "nav_go_router#NewNoteScreen",
+                                                "decl": "package:nav_go_router/screens/new_note_screen.dart#NewNoteScreen",
+                                                "args": {},
+                                                "span": {
+                                                  "file": "lib/router.dart",
+                                                  "line": 46
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/router.dart",
+                                          "line": 43
+                                        }
+                                      }
+                                    ]
+                                  }
+                                },
+                                "span": {
+                                  "file": "lib/router.dart",
+                                  "line": 34
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "span": {
+                          "file": "lib/router.dart",
+                          "line": 32
+                        }
+                      },
+                      {
+                        "t": "invoke",
+                        "symbol": "go_router#StatefulShellBranch",
+                        "decl": "package:go_router/src/route.dart#StatefulShellBranch",
+                        "args": {
+                          "routes": {
+                            "t": "list",
+                            "items": [
+                              {
+                                "t": "invoke",
+                                "symbol": "go_router#GoRoute",
+                                "decl": "package:go_router/src/route.dart#GoRoute",
+                                "args": {
+                                  "path": {
+                                    "t": "literal",
+                                    "value": "/settings",
+                                    "span": {
+                                      "file": "lib/router.dart",
+                                      "line": 55
+                                    }
+                                  },
+                                  "builder": {
+                                    "t": "closure",
+                                    "handle": "closure:lib/router.dart:56:24",
+                                    "params": [
+                                      "context",
+                                      "state"
+                                    ],
+                                    "returns": [
+                                      {
+                                        "t": "invoke",
+                                        "symbol": "nav_go_router#SettingsScreen",
+                                        "decl": "package:nav_go_router/screens/settings_screen.dart#SettingsScreen",
+                                        "args": {},
+                                        "span": {
+                                          "file": "lib/router.dart",
+                                          "line": 56
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  "routes": {
+                                    "t": "list",
+                                    "items": [
+                                      {
+                                        "t": "invoke",
+                                        "symbol": "go_router#GoRoute",
+                                        "decl": "package:go_router/src/route.dart#GoRoute",
+                                        "args": {
+                                          "path": {
+                                            "t": "literal",
+                                            "value": "account",
+                                            "span": {
+                                              "file": "lib/router.dart",
+                                              "line": 59
+                                            }
+                                          },
+                                          "builder": {
+                                            "t": "closure",
+                                            "handle": "closure:lib/router.dart:60:28",
+                                            "params": [
+                                              "context",
+                                              "state"
+                                            ],
+                                            "returns": [
+                                              {
+                                                "t": "invoke",
+                                                "symbol": "nav_go_router#AccountScreen",
+                                                "decl": "package:nav_go_router/screens/account_screen.dart#AccountScreen",
+                                                "args": {},
+                                                "span": {
+                                                  "file": "lib/router.dart",
+                                                  "line": 60
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/router.dart",
+                                          "line": 58
+                                        }
+                                      }
+                                    ]
+                                  }
+                                },
+                                "span": {
+                                  "file": "lib/router.dart",
+                                  "line": 54
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "span": {
+                          "file": "lib/router.dart",
+                          "line": 52
+                        }
+                      }
+                    ]
+                  }
+                },
+                "span": {
+                  "file": "lib/router.dart",
+                  "line": 28
+                }
+              },
+              {
+                "t": "invoke",
+                "symbol": "go_router#ShellRoute",
+                "decl": "package:go_router/src/route.dart#ShellRoute",
+                "args": {
+                  "builder": {
+                    "t": "closure",
+                    "handle": "closure:lib/router.dart:69:16",
+                    "params": [
+                      "context",
+                      "state",
+                      "child"
+                    ],
+                    "returns": [
+                      {
+                        "t": "invoke",
+                        "symbol": "nav_go_router#BannerShell",
+                        "decl": "package:nav_go_router/banner_shell.dart#BannerShell",
+                        "args": {
+                          "child": {
+                            "t": "expr",
+                            "source": "child",
+                            "type": "flutter#Widget"
+                          }
+                        },
+                        "span": {
+                          "file": "lib/router.dart",
+                          "line": 69
+                        }
+                      }
+                    ]
+                  },
+                  "routes": {
+                    "t": "list",
+                    "items": [
+                      {
+                        "t": "invoke",
+                        "symbol": "go_router#GoRoute",
+                        "decl": "package:go_router/src/route.dart#GoRoute",
+                        "args": {
+                          "path": {
+                            "t": "literal",
+                            "value": "/premium",
+                            "span": {
+                              "file": "lib/router.dart",
+                              "line": 72
+                            }
+                          },
+                          "redirect": {
+                            "t": "closure",
+                            "handle": "closure:lib/router.dart:73:21",
+                            "params": [
+                              "context",
+                              "state"
+                            ],
+                            "returns": [
+                              {
+                                "t": "conditional",
+                                "cond": {
+                                  "op": "test",
+                                  "value": {
+                                    "t": "expr",
+                                    "source": "session.isPremium",
+                                    "symbol": "nav_go_router#Session.isPremium",
+                                    "decl": "package:nav_go_router/session.dart#Session.isPremium",
+                                    "type": "dart:core#bool"
+                                  }
+                                },
+                                "source": "session.isPremium",
+                                "then": {
+                                  "t": "literal",
+                                  "value": null
+                                },
+                                "else": {
+                                  "t": "literal",
+                                  "value": "/",
+                                  "span": {
+                                    "file": "lib/router.dart",
+                                    "line": 73
+                                  }
+                                },
+                                "span": {
+                                  "file": "lib/router.dart",
+                                  "line": 73
+                                }
+                              }
+                            ]
+                          },
+                          "builder": {
+                            "t": "closure",
+                            "handle": "closure:lib/router.dart:74:20",
+                            "params": [
+                              "context",
+                              "state"
+                            ],
+                            "returns": [
+                              {
+                                "t": "invoke",
+                                "symbol": "nav_go_router#PremiumScreen",
+                                "decl": "package:nav_go_router/screens/premium_screen.dart#PremiumScreen",
+                                "args": {},
+                                "span": {
+                                  "file": "lib/router.dart",
+                                  "line": 74
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "span": {
+                          "file": "lib/router.dart",
+                          "line": 71
+                        }
+                      }
+                    ]
+                  }
+                },
+                "span": {
+                  "file": "lib/router.dart",
+                  "line": 68
+                }
+              }
+            ]
+          }
+        },
+        "span": {
+          "file": "lib/router.dart",
+          "line": 21
+        }
+      },
+      "span": {
+        "file": "lib/router.dart",
+        "line": 21
+      }
+    },
+    "nav_go_router#session": {
+      "t": "const",
+      "symbol": "nav_go_router#session",
+      "value": {
+        "t": "invoke",
+        "symbol": "nav_go_router#Session",
+        "decl": "package:nav_go_router/session.dart#Session",
+        "args": {},
+        "span": {
+          "file": "lib/session.dart",
+          "line": 7
+        }
+      },
+      "span": {
+        "file": "lib/session.dart",
+        "line": 7
+      }
+    }
+  },
+  "constructors": {},
+  "calls": {
+    "closure:lib/router.dart:26:16": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_go_router#SignInScreen",
+          "decl": "package:nav_go_router/screens/sign_in_screen.dart#SignInScreen",
+          "args": {},
+          "span": {
+            "file": "lib/router.dart",
+            "line": 26
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/router.dart:29:16": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_go_router#AppShell",
+          "decl": "package:nav_go_router/app_shell.dart#AppShell",
+          "args": {
+            "navigationShell": {
+              "t": "expr",
+              "source": "navigationShell",
+              "type": "go_router#StatefulNavigationShell"
+            }
+          },
+          "span": {
+            "file": "lib/router.dart",
+            "line": 30
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/router.dart:36:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_go_router#HomeScreen",
+          "decl": "package:nav_go_router/screens/home_screen.dart#HomeScreen",
+          "args": {},
+          "span": {
+            "file": "lib/router.dart",
+            "line": 36
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/router.dart:40:28": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_go_router#NoteScreen",
+          "decl": "package:nav_go_router/screens/note_screen.dart#NoteScreen",
+          "args": {
+            "id": {
+              "t": "expr",
+              "source": "state.pathParameters['id']",
+              "type": "dart:core#String"
+            }
+          },
+          "span": {
+            "file": "lib/router.dart",
+            "line": 41
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/router.dart:46:28": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_go_router#NewNoteScreen",
+          "decl": "package:nav_go_router/screens/new_note_screen.dart#NewNoteScreen",
+          "args": {},
+          "span": {
+            "file": "lib/router.dart",
+            "line": 46
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/router.dart:56:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_go_router#SettingsScreen",
+          "decl": "package:nav_go_router/screens/settings_screen.dart#SettingsScreen",
+          "args": {},
+          "span": {
+            "file": "lib/router.dart",
+            "line": 56
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/router.dart:60:28": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_go_router#AccountScreen",
+          "decl": "package:nav_go_router/screens/account_screen.dart#AccountScreen",
+          "args": {},
+          "span": {
+            "file": "lib/router.dart",
+            "line": 60
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/router.dart:69:16": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_go_router#BannerShell",
+          "decl": "package:nav_go_router/banner_shell.dart#BannerShell",
+          "args": {
+            "child": {
+              "t": "expr",
+              "source": "child",
+              "type": "flutter#Widget"
+            }
+          },
+          "span": {
+            "file": "lib/router.dart",
+            "line": 69
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/router.dart:73:21": [],
+    "closure:lib/router.dart:74:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "nav_go_router#PremiumScreen",
+          "decl": "package:nav_go_router/screens/premium_screen.dart#PremiumScreen",
+          "args": {},
+          "span": {
+            "file": "lib/router.dart",
+            "line": 74
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/account_screen.dart:13:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "go_router#GoRouterHelper.go",
+          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.go",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "/",
+              "span": {
+                "file": "lib/screens/account_screen.dart",
+                "line": 13
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/account_screen.dart",
+            "line": 13
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/home_screen.dart:15:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ListTile",
+          "decl": "package:flutter/src/material/list_tile.dart#ListTile",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "template",
+                  "parts": [
+                    {
+                      "t": "literal",
+                      "value": "Note "
+                    },
+                    {
+                      "t": "expr",
+                      "source": "id",
+                      "type": "dart:core#String"
+                    }
+                  ],
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 18
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 18
+              }
+            },
+            "onTap": {
+              "t": "closure",
+              "handle": "closure:lib/screens/home_screen.dart:19:20",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "go_router#GoRouterHelper.push",
+                  "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.push",
+                  "receiver": {
+                    "t": "expr",
+                    "source": "context",
+                    "type": "flutter#BuildContext"
+                  },
+                  "args": {
+                    "0": {
+                      "t": "template",
+                      "parts": [
+                        {
+                          "t": "literal",
+                          "value": "/notes/"
+                        },
+                        {
+                          "t": "expr",
+                          "source": "id",
+                          "type": "dart:core#String"
+                        }
+                      ],
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 19
+                      }
+                    }
+                  },
+                  "type": "dart:async#Future",
+                  "type_args": [
+                    "dart:core#Object"
+                  ],
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 19
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 17
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/home_screen.dart:19:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "go_router#GoRouterHelper.push",
+          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.push",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext"
+          },
+          "args": {
+            "0": {
+              "t": "template",
+              "parts": [
+                {
+                  "t": "literal",
+                  "value": "/notes/"
+                },
+                {
+                  "t": "expr",
+                  "source": "id",
+                  "type": "dart:core#String"
+                }
+              ],
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 19
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 19
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/home_screen.dart:25:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "go_router#GoRouterHelper.pushNamed",
+          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.pushNamed",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "newNote",
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 25
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 25
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/new_note_screen.dart:13:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "go_router#GoRouterHelper.pop",
+          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.pop",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {},
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/new_note_screen.dart",
+            "line": 13
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/settings_screen.dart:15:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "go_router#GoRouterHelper.push",
+          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.push",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "/settings/account",
+              "span": {
+                "file": "lib/screens/settings_screen.dart",
+                "line": 15
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 15
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/settings_screen.dart:21:20": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "go_router#GoRouterState.of",
+          "decl": "package:go_router/src/state.dart#GoRouterState.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            }
+          },
+          "type": "go_router#GoRouterState",
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 22
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "go_router#GoRouterHelper.go",
+          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.go",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "GoRouterState.of(context).uri.queryParameters['from']",
+              "type": "dart:core#String"
+            }
+          },
+          "span": {
+            "file": "lib/screens/settings_screen.dart",
+            "line": 21
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "package:go_router/src/route.dart#StatefulNavigationShell.goBranch": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "go_router#StatefulNavigationShellState.goBranch",
+          "decl": "package:go_router/src/route.dart#StatefulNavigationShellState.goBranch",
+          "receiver": {
+            "t": "expr",
+            "source": "route._shellStateKey.currentState",
+            "symbol": "flutter#GlobalKey.currentState",
+            "decl": "package:flutter/src/widgets/framework.dart#GlobalKey.currentState",
+            "type": "go_router#StatefulNavigationShellState"
+          },
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "index",
+              "type": "dart:core#int",
+              "param": "index"
+            },
+            "initialLocation": {
+              "t": "expr",
+              "source": "initialLocation",
+              "type": "dart:core#bool",
+              "param": "initialLocation"
+            }
+          },
+          "span": {
+            "file": "package:go_router/src/route.dart",
+            "line": 1259
+          }
+        },
+        "conditions": [
+          {
+            "op": "ne",
+            "left": {
+              "t": "expr",
+              "source": "route._shellStateKey.currentState",
+              "symbol": "flutter#GlobalKey.currentState",
+              "decl": "package:flutter/src/widgets/framework.dart#GlobalKey.currentState",
+              "type": "go_router#StatefulNavigationShellState"
+            },
+            "right": {
+              "t": "literal",
+              "value": null
+            },
+            "span": {
+              "file": "package:go_router/src/route.dart",
+              "line": 1258
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "go_router#StatefulNavigationShell._effectiveInitialBranchLocation",
+          "decl": "package:go_router/src/route.dart#StatefulNavigationShell._effectiveInitialBranchLocation",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "index",
+              "type": "dart:core#int",
+              "param": "index"
+            }
+          },
+          "type": "dart:core#String",
+          "span": {
+            "file": "package:go_router/src/route.dart",
+            "line": 1261
+          }
+        },
+        "conditions": [
+          {
+            "op": "eq",
+            "left": {
+              "t": "expr",
+              "source": "route._shellStateKey.currentState",
+              "symbol": "flutter#GlobalKey.currentState",
+              "decl": "package:flutter/src/widgets/framework.dart#GlobalKey.currentState",
+              "type": "go_router#StatefulNavigationShellState"
+            },
+            "right": {
+              "t": "literal",
+              "value": null
+            },
+            "span": {
+              "file": "package:go_router/src/route.dart",
+              "line": 1258
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "go_router#GoRouter.go",
+          "decl": "package:go_router/src/router.dart#GoRouter.go",
+          "receiver": {
+            "t": "expr",
+            "source": "_router",
+            "symbol": "go_router#StatefulNavigationShell._router",
+            "decl": "package:go_router/src/route.dart#StatefulNavigationShell._router",
+            "type": "go_router#GoRouter"
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "go_router#StatefulNavigationShell._effectiveInitialBranchLocation",
+              "decl": "package:go_router/src/route.dart#StatefulNavigationShell._effectiveInitialBranchLocation",
+              "args": {
+                "0": {
+                  "t": "expr",
+                  "source": "index",
+                  "type": "dart:core#int",
+                  "param": "index"
+                }
+              },
+              "type": "dart:core#String",
+              "span": {
+                "file": "package:go_router/src/route.dart",
+                "line": 1261
+              }
+            }
+          },
+          "span": {
+            "file": "package:go_router/src/route.dart",
+            "line": 1261
+          }
+        },
+        "conditions": [
+          {
+            "op": "eq",
+            "left": {
+              "t": "expr",
+              "source": "route._shellStateKey.currentState",
+              "symbol": "flutter#GlobalKey.currentState",
+              "decl": "package:flutter/src/widgets/framework.dart#GlobalKey.currentState",
+              "type": "go_router#StatefulNavigationShellState"
+            },
+            "right": {
+              "t": "literal",
+              "value": null
+            },
+            "span": {
+              "file": "package:go_router/src/route.dart",
+              "line": 1258
+            }
+          }
+        ]
+      }
+    ],
+    "package:nav_go_router/router.dart#_signInFirst": []
+  }
+}

@@ -1,0 +1,6 @@
+# The app says what fancy_ui's PillButton is: a profile rule wins over reading the package.
+roles:
+  button:
+    invoke: [+fancy_ui#PillButton]
+    label: [+arg.text]
+    handler: arg.onTap

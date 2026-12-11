@@ -1,0 +1,6 @@
+# The app's own flags, which no shipped profile can know about.
+conditions:
+  auth:
+    AuthState.isSignedIn: signed_in
+  plan:
+    UserState.isPremium: premium

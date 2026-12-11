@@ -1,0 +1,10 @@
+# share_plus: the system share sheet. Fixture: effects.
+activate_when: { package: share_plus }
+
+effects:
+  share:
+    - call:
+        - share_plus#Share.share
+        - share_plus#Share.shareXFiles
+        - share_plus#Share.shareUri
+        - share_plus#SharePlus.share

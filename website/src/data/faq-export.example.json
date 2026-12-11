@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "app": "shoply",
+  "app_version": "2.4.0",
+  "docs_revision": 3,
+  "locale": "en",
+  "generated_from": "9fceb02d0ae598e95dc970b74767f19372d61af8",
+  "faqs": [
+    {
+      "id": "faq.reset_your_password",
+      "kind": "how_to",
+      "question": "How do I reset my password?",
+      "questions": ["How do I reset my password?", "I forgot my password"],
+      "answer_markdown": "1. On the sign-in screen, tap **Forgot password?**.\n2. Type your **Email** and tap **Send link**.\n\nYou see \"Check your inbox\". Then [sign in](faq.sign_in) with the new one.",
+      "related": ["faq.sign_in"]
+    },
+    {
+      "id": "faq.sign_in",
+      "kind": "how_to",
+      "question": "How do I sign in?",
+      "questions": ["How do I sign in?", "Where do I log in?"],
+      "answer_markdown": "Type your email and password on the sign-in screen, then tap **Sign in**.",
+      "related": []
+    }
+  ]
+}

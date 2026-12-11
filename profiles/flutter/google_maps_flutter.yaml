@@ -1,0 +1,26 @@
+# google_maps_flutter: markers and shapes are values given to the GoogleMap widget,
+# each with its own onTap. Fixture: maps (OfficeMapScreen).
+activate_when: { package: google_maps_flutter }
+
+maps:
+  widgets:
+    - invoke: google_maps_flutter#GoogleMap
+      handle: arg.onMapCreated
+      tap: arg.onTap
+      long_press: arg.onLongPress
+      features: [arg.markers, arg.polygons, arg.polylines, arg.circles]
+  features:
+    # A marker's onTap runs even without consumeTapEvents.
+    - invoke: google_maps_flutter_platform_interface#Marker
+      id: arg.markerId.arg.0
+      label: arg.infoWindow.arg.title
+      handler: arg.onTap
+    # Shapes call onTap only with consumeTapEvents: true.
+    - invoke:
+        - google_maps_flutter_platform_interface#Polygon
+        - google_maps_flutter_platform_interface#Polyline
+        - google_maps_flutter_platform_interface#Circle
+      id: [arg.polygonId.arg.0, arg.polylineId.arg.0, arg.circleId.arg.0]
+      handler: arg.onTap
+      interactive: arg.consumeTapEvents
+      interactive_by_default: false

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kb-frontmatter.json",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^kb\\.(?:overview|navigation|limitations|screen\\.[\\p{L}\\p{N}_-]+|(?:screen|task|concept|setting|permission|troubleshooting)\\.[a-z0-9]+(?:_[a-z0-9]+)*)$"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "overview",
+        "navigation",
+        "limitations",
+        "screen",
+        "task",
+        "concept",
+        "setting",
+        "permission",
+        "troubleshooting"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "area": {
+      "type": "string",
+      "minLength": 1
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "grounded_in": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "approved"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "title",
+    "summary",
+    "questions",
+    "grounded_in",
+    "open_questions",
+    "status"
+  ],
+  "additionalProperties": false
+}

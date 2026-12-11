@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artifacts-gaps.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "kind": {
+        "type": "string",
+        "enum": [
+          "opaque_ui",
+          "orphan_screen",
+          "unexplained_string",
+          "unknown_route",
+          "unplaced_page",
+          "unread_declaration",
+          "unreached_declaration",
+          "unreached_ui",
+          "unreached_widget",
+          "unresolved_effect",
+          "unresolved_string"
+        ]
+      },
+      "detail": {
+        "type": "string",
+        "minLength": 1
+      },
+      "symbol": {
+        "type": "string",
+        "minLength": 1
+      },
+      "texts": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "opened_at": {
+        "minItems": 1,
+        "maxItems": 5,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "symbol",
+            "file",
+            "line"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "file": {
+        "type": "string",
+        "minLength": 1
+      },
+      "line": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 9007199254740991
+      }
+    },
+    "required": [
+      "kind",
+      "detail"
+    ],
+    "additionalProperties": false
+  }
+}

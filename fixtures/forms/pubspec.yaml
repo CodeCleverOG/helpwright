@@ -1,0 +1,11 @@
+name: forms
+description: Helpwright fixture. Forms (TextFormField labels, hints, input types, obscured input, inline and shared validators, a submit that validates, a catch-block error).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

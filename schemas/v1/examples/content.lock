@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "commit": "8ecf1a8c2f0e4b7d9a1c3e5f7b9d0a2c4e6f8a1b",
+  "app_version": "2.4.0",
+  "docs_revision": 3,
+  "faqs": {
+    "faq.reset_your_password": {
+      "file": "3f9a0c11",
+      "facts": [
+        {"ref":"action.forgot_password.send","meaning":"eafe4bf4","text":"d4a8d49b"},
+        {"ref":"action.login.forgot_password","meaning":"c4de9000","text":"bbe43b45"},
+        {"ref":"field.forgot_password.email","meaning":"4ab39e3a","text":"5681850c"},
+        {"ref":"message.reset_email_sent","meaning":"dc6b9fb7","text":"1f1be94f"},
+        {"ref":"screen.login","meaning":"759090ad","text":"0f521a75"}
+      ],
+      "code": [
+        {"file":"lib/reset.dart","line":3,"end":3,"hash":"52fc1cf3"}
+      ],
+      "code_deps": [
+        "lib/auth/forgot_password_screen.dart#_ForgotPasswordScreenState.build",
+        "lib/auth/reset_service.dart#ResetService.send",
+        "lib/reset.dart#sent"
+      ]
+    }
+  },
+  "fingerprints": {
+    "lib/auth/forgot_password_screen.dart#_ForgotPasswordScreenState.build": "9c1e4a7b20d35f86",
+    "lib/auth/reset_service.dart#ResetService.send": "41d0b8e3a6c2f957",
+    "lib/reset.dart#sent": "e07f3b9a5d1c2846"
+  }
+}

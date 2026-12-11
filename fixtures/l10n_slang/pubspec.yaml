@@ -1,0 +1,13 @@
+name: l10n_slang
+description: Helpwright fixture. slang (JSON files in a configured folder, a renamed translations class and variable, snake keys read as camel, braces placeholders, plurals, a linked text, a key one locale lacks; texts read as a global, through context and through Class.of) and an app method returning a template on its parameters.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  slang: 4.19.0
+  slang_flutter: 4.19.0

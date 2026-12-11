@@ -1,0 +1,12 @@
+name: nav_getx
+description: Helpwright fixture. GetX navigation (GetPage routes, Get.to/toNamed/offAllNamed, dialogs, sheets, snackbars) and GetX translations ('key'.tr).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.7.3

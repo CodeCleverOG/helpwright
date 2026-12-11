@@ -1,0 +1,11 @@
+name: fancy_ui
+description: A widget package with no Helpwright profile, standing in for a hosted one.
+publish_to: none
+version: 0.3.1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter

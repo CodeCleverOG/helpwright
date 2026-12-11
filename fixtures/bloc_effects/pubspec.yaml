@@ -1,0 +1,12 @@
+name: bloc_effects
+description: Helpwright fixture. flutter_bloc effects (a button adds an event, the bloc emits states, a BlocListener navigates or shows messages).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1

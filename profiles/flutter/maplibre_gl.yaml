@@ -1,0 +1,35 @@
+# maplibre_gl: layers are added on the controller the map hands out, and one handler
+# list receives every feature tap with the tapped layer's id (4th parameter).
+# Fixture: maps (TrailMapScreen, ParksMapScreen).
+activate_when: { package: maplibre_gl }
+
+maps:
+  widgets:
+    - invoke: maplibre_gl#MapLibreMap
+      handle: arg.onMapCreated
+      tap: arg.onMapClick
+      long_press: arg.onMapLongClick
+  features:
+    # addSymbolLayer(sourceId, layerId, properties, {enableInteraction = true})
+    - call:
+        - maplibre_gl#MapLibreMapController.addSymbolLayer
+        - maplibre_gl#MapLibreMapController.addLineLayer
+        - maplibre_gl#MapLibreMapController.addFillLayer
+        - maplibre_gl#MapLibreMapController.addFillExtrusionLayer
+        - maplibre_gl#MapLibreMapController.addCircleLayer
+        - maplibre_gl#MapLibreMapController.addLayer
+      id: arg.1
+      interactive: arg.enableInteraction
+      interactive_by_default: true
+    # Symbol annotations: no layer id; tapped through onSymbolTapped.
+    - call: maplibre_gl#MapLibreMapController.addSymbol
+      label: arg.0.arg.textField
+  handlers:
+    # (point, coordinates, id, layerId, annotation)
+    - call: dart:core#List.add
+      receiver: maplibre_gl#MapLibreMapController.onFeatureTapped
+      handler: arg.0
+      layer_param: 3
+    - call: maplibre_gl_platform_interface#ArgumentCallbacks.add
+      receiver: maplibre_gl#MapLibreMapController.onSymbolTapped
+      handler: arg.0

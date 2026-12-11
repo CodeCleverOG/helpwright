@@ -1,0 +1,16 @@
+name: l10n_regional
+description: Helpwright fixture. easy_localization with regional files only (en-US.json, de-DE.json) and a text written in code; the app's language is en-US, not the configured en.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  easy_localization: ^3.0.8
+  flutter:
+    sdk: flutter
+
+flutter:
+  assets:
+    - assets/translations/

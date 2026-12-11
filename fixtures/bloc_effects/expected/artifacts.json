@@ -1,0 +1,408 @@
+{
+  "nodes": [
+    {
+      "id": "action.login.forgot_password",
+      "kind": "action",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 40,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.forgot_password"
+    },
+    {
+      "id": "action.login.sign_in",
+      "kind": "action",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 35,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.sign_in"
+    },
+    {
+      "id": "condition.state.login_failure",
+      "kind": "condition",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 19,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "type": "state",
+      "expression": "state is LoginFailure"
+    },
+    {
+      "id": "condition.state.login_success",
+      "kind": "condition",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 14,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "type": "state",
+      "expression": "state is LoginSuccess"
+    },
+    {
+      "id": "condition.state.reset_email_sent",
+      "kind": "condition",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 23,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "type": "state",
+      "expression": "state is ResetEmailSent"
+    },
+    {
+      "id": "message.login.check_your_inbox",
+      "kind": "message",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 26,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.check_your_inbox"
+    },
+    {
+      "id": "message.login.wrong_email_or_password",
+      "kind": "message",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 21,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "type": "error",
+      "text": "string.lit.wrong_email_or_password"
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/home/home_screen.dart",
+        "line": 3,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.home",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.login",
+      "kind": "screen",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 7,
+        "symbol": "LoginScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.sign_in",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "string.lit.check_your_inbox",
+      "kind": "string",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 26,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Check your inbox"
+      }
+    },
+    {
+      "id": "string.lit.forgot_password",
+      "kind": "string",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 43,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Forgot password?"
+      }
+    },
+    {
+      "id": "string.lit.home",
+      "kind": "string",
+      "source": {
+        "file": "lib/home/home_screen.dart",
+        "line": 8,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Home"
+      }
+    },
+    {
+      "id": "string.lit.sign_in",
+      "kind": "string",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 30,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign in"
+      }
+    },
+    {
+      "id": "string.lit.wrong_email_or_password",
+      "kind": "string",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 21,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Wrong email or password"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.login.forgot_password",
+      "type": "triggers",
+      "to": "message.login.check_your_inbox",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 26,
+        "symbol": "LoginScreen.build",
+        "confidence": "traced"
+      },
+      "when": [
+        "condition.state.reset_email_sent"
+      ]
+    },
+    {
+      "from": "action.login.sign_in",
+      "type": "navigates_to",
+      "to": "screen.home",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 15,
+        "symbol": "LoginScreen.build",
+        "confidence": "traced"
+      },
+      "mode": "replace",
+      "via": "listener",
+      "when": [
+        "condition.state.login_success"
+      ]
+    },
+    {
+      "from": "action.login.sign_in",
+      "type": "triggers",
+      "to": "message.login.wrong_email_or_password",
+      "source": {
+        "file": "lib/login/login_screen.dart",
+        "line": 20,
+        "symbol": "LoginScreen.build",
+        "confidence": "traced"
+      },
+      "when": [
+        "condition.state.login_failure"
+      ]
+    },
+    {
+      "from": "screen.login",
+      "type": "contains",
+      "to": "action.login.forgot_password"
+    },
+    {
+      "from": "screen.login",
+      "type": "contains",
+      "to": "action.login.sign_in"
+    },
+    {
+      "from": "screen.login",
+      "type": "contains",
+      "to": "message.login.check_your_inbox"
+    },
+    {
+      "from": "screen.login",
+      "type": "contains",
+      "to": "message.login.wrong_email_or_password"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.login"
+      ],
+      "screens": [
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.login",
+              "hops": [
+                {
+                  "action": "action.login.sign_in",
+                  "to": "screen.home",
+                  "via": "listener"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.login",
+          "paths": [
+            {
+              "start": "screen.login",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [
+      {
+        "message": "message.login.wrong_email_or_password",
+        "screens": [
+          "screen.login"
+        ],
+        "triggers": [
+          "action.login.sign_in"
+        ],
+        "fields": [],
+        "conditions": [
+          "condition.state.login_failure"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LoginEvent",
+        "file": "lib/login/login_bloc.dart",
+        "line": 3
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LoginSubmitted",
+        "file": "lib/login/login_bloc.dart",
+        "line": 5
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "ResetRequested",
+        "file": "lib/login/login_bloc.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LoginState",
+        "file": "lib/login/login_bloc.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LoginInitial",
+        "file": "lib/login/login_bloc.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LoginLoading",
+        "file": "lib/login/login_bloc.dart",
+        "line": 13
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LoginSuccess",
+        "file": "lib/login/login_bloc.dart",
+        "line": 15
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LoginFailure",
+        "file": "lib/login/login_bloc.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "ResetEmailSent",
+        "file": "lib/login/login_bloc.dart",
+        "line": 19
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LoginBloc",
+        "file": "lib/login/login_bloc.dart",
+        "line": 21
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LoginPage",
+        "file": "lib/login/login_screen.dart",
+        "line": 54
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "LoginBloc._checkPassword",
+        "file": "lib/login/login_bloc.dart",
+        "line": 27
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "LoginBloc._onSubmitted",
+        "file": "lib/login/login_bloc.dart",
+        "line": 29
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "LoginPage.build",
+        "file": "lib/login/login_screen.dart",
+        "line": 58
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "BlocApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      }
+    ]
+  }
+}

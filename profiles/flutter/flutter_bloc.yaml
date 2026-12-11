@@ -1,0 +1,21 @@
+# flutter_bloc: a tap sends an event to a Bloc (or calls a Cubit's method), the store
+# emits states, and a BlocListener / BlocConsumer on that store reacts. The listener's effects
+# are the store's state-triggered effects (`traced`), under the listener's state checks.
+# Fixture: bloc_effects.
+activate_when: { package: [flutter_bloc, bloc] }
+
+state:
+  # context.read<LoginBloc>().add(LoginSubmitted()): the store is the receiver's type.
+  dispatch:
+    - { call: bloc#Bloc.add, event: arg.0, store: receiver }
+  # on<LoginSubmitted>(_onSubmitted) in the Bloc's constructor.
+  handlers:
+    - { call: bloc#Bloc.on, event: type_arg.0, handler: arg.0 }
+  # emit(LoginSuccess()) in a Bloc handler (Emitter) or a Cubit method.
+  emits:
+    - { call: [bloc#Emitter.call, bloc#BlocBase.emit, bloc#Bloc.emit], state: arg.0 }
+  listeners:
+    - invoke: [flutter_bloc#BlocListener, flutter_bloc#BlocConsumer]
+      store: [type_arg.0, arg.bloc]
+      listener: arg.listener
+      when: arg.listenWhen

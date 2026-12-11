@@ -1,0 +1,149 @@
+---
+title: Show the FAQs in your Flutter app
+description: "Bundle faq.json as an asset, load it, and show a list of questions with their answers, offline."
+---
+
+import { Steps, Aside } from '@astrojs/starlight/components';
+
+`helpwright export` writes the approved FAQs as one JSON file. Your app bundles it and shows the FAQs offline: no server, no network.
+
+<Steps>
+
+1. **Export straight into your assets**
+
+   ```bash
+   helpwright export --app-out assets/helpwright/faq.json
+   ```
+
+2. **Add it to `pubspec.yaml`**
+
+   ```yaml title="pubspec.yaml"
+   flutter:
+     assets:
+       - assets/helpwright/faq.json
+   ```
+
+3. **Add a Markdown widget**
+
+   Answers are Markdown (`answer_markdown`): numbered steps, **bold** button names, links. This sample uses [`flutter_markdown_plus`](https://pub.dev/packages/flutter_markdown_plus), the maintained successor of the discontinued `flutter_markdown`:
+
+   ```bash
+   flutter pub add flutter_markdown_plus
+   ```
+
+4. **Load the file and show it**
+
+</Steps>
+
+```dart title="lib/help/faq_screen.dart"
+import 'dart:convert';
+
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
+
+/// One FAQ from faq.json.
+class Faq {
+  const Faq({required this.id, required this.question, required this.answerMarkdown});
+
+  final String id;
+  final String question;
+  final String answerMarkdown;
+
+  factory Faq.fromJson(Map<String, dynamic> json) => Faq(
+        id: json['id'] as String,
+        question: json['question'] as String,
+        answerMarkdown: json['answer_markdown'] as String,
+      );
+}
+
+Future<List<Faq>> loadFaqs() async {
+  final text = await rootBundle.loadString('assets/helpwright/faq.json');
+  final data = jsonDecode(text) as Map<String, dynamic>;
+  return [
+    for (final item in data['faqs'] as List) Faq.fromJson(item as Map<String, dynamic>),
+  ];
+}
+
+/// The list of questions.
+class FaqScreen extends StatefulWidget {
+  const FaqScreen({super.key});
+
+  @override
+  State<FaqScreen> createState() => _FaqScreenState();
+}
+
+class _FaqScreenState extends State<FaqScreen> {
+  late final Future<List<Faq>> _faqs = loadFaqs();
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Help')),
+      body: FutureBuilder<List<Faq>>(
+        future: _faqs,
+        builder: (context, snapshot) {
+          final faqs = snapshot.data;
+          if (faqs == null) return const Center(child: CircularProgressIndicator());
+          return ListView(
+            children: [
+              for (final faq in faqs)
+                ListTile(
+                  title: Text(faq.question),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                    builder: (_) => FaqAnswerScreen(faq: faq, all: faqs),
+                  )),
+                ),
+            ],
+          );
+        },
+      ),
+    );
+  }
+}
+
+/// One answer. A link to another FAQ (such as `(faq.sign_in)`) opens that FAQ.
+class FaqAnswerScreen extends StatelessWidget {
+  const FaqAnswerScreen({super.key, required this.faq, required this.all});
+
+  final Faq faq;
+  final List<Faq> all;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text(faq.question)),
+      body: Markdown(
+        data: faq.answerMarkdown,
+        onTapLink: (text, href, title) {
+          final target = all.where((f) => f.id == href).firstOrNull;
+          if (target == null) return;
+          Navigator.of(context).push(MaterialPageRoute<void>(
+            builder: (_) => FaqAnswerScreen(faq: target, all: all),
+          ));
+        },
+      ),
+    );
+  }
+}
+```
+
+Open it from anywhere in your app:
+
+```dart
+Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const FaqScreen()));
+```
+
+## Going further
+
+The file has more than this sample uses ([every field](../../reference/export-formats/)):
+
+- `questions`: the other ways users ask the same thing. Use them to make a search box find the right FAQ.
+- `kind`: `how_to`, `problem` or `meaning`. Use it to group the list.
+- `related`: the ids of related FAQs, for a "See also" list.
+- `app_version` and `docs_revision`: the docs version, to show or log which answers the build carries.
+
+<Aside type="note" title="Coming soon">
+A ready-made **Flutter support package**, with FAQ and chat screens that follow your app's theme, is on the [roadmap](../../help/roadmap/).
+</Aside>

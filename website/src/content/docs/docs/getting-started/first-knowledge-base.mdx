@@ -1,0 +1,59 @@
+---
+title: Your first knowledge base
+description: "Install the skill for your agent, type /helpwright, and read what the agent wrote."
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+## 1. Install the skill
+
+Skip this if the installer already did it. In your app's root (the folder with `pubspec.yaml`):
+
+```bash
+helpwright skill install claude    # or cursor, codex, or several: claude codex
+```
+
+Commit the skill so your team gets it too. Add `--global` for all your projects. Run it again after updating Helpwright.
+
+| Agent | In the app | With `--global` |
+|---|---|---|
+| Claude Code | `.claude/skills/helpwright/` | `~/.claude/skills/helpwright/` |
+| Cursor | `.cursor/skills/helpwright/` and `.cursor/rules/helpwright.mdc` | `~/.cursor/skills/helpwright/` |
+| Codex | `.agents/skills/helpwright/` | `~/.agents/skills/helpwright/` |
+
+`--project <path>` installs into another app without `cd` (repeatable).
+
+## 2. Type `/helpwright`
+
+Open your app in your agent and type:
+
+```text
+/helpwright
+```
+
+In Cursor, type `@helpwright`. In Codex, `$helpwright`. Or say exactly what you want:
+
+```text
+/helpwright Write the user manual, then the FAQs.
+```
+
+## 3. What the agent does
+
+The agent prepares and scans the app, writes the knowledge base to `.helpwright/kb/` and the FAQs to `.helpwright/content/faq/`, and checks them with `helpwright validate`. A run takes 10 to 30 minutes.
+
+**Approve the `helpwright` commands** the agent runs when it asks.
+
+## 4. Read the report
+
+When it's done, read `.helpwright/kb/_report.md`: what it covered, what it read, and its notes for you.
+
+## Tips
+
+- **Cursor:** if `/helpwright` isn't offered, type `@helpwright`.
+- **Codex:** type `$helpwright`, or pick `helpwright` from `/skills` (restart Codex if it isn't listed). Codex asks before `helpwright prepare`, which fetches packages; allow it.
+- **If the scan stops** (the app doesn't build, or analyzer errors), the agent shows you the fix. Run it and ask again. See [Troubleshooting](../../help/troubleshooting/#the-scan-stops-exit-code-4).
+- **Tokens:** a mid-sized app uses about 6 to 30 million input tokens, almost all cached.
+
+<Aside type="tip" title="Next">
+Read the FAQs, then [export them](../approve-and-export/): the agent asks you to approve them first.
+</Aside>

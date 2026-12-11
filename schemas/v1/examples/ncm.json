@@ -1,0 +1,217 @@
+{
+  "tree": {
+    "t": "invoke",
+    "symbol": "flutter#Scaffold",
+    "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+    "args": {
+      "appBar": {
+        "t": "invoke",
+        "symbol": "flutter#AppBar",
+        "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+        "args": {
+          "title": {
+            "t": "invoke",
+            "symbol": "flutter#Text",
+            "decl": "package:flutter/src/widgets/text.dart#Text",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context.l10n.signIn",
+                "symbol": "shoply#AppLocalizations.signIn",
+                "decl": "package:shoply/l10n/app_localizations.dart#AppLocalizations.signIn",
+                "type": "dart:core#String"
+              }
+            },
+            "span": {
+              "file": "lib/features/auth/login_screen.dart",
+              "line": 5
+            }
+          }
+        },
+        "span": {
+          "file": "lib/features/auth/login_screen.dart",
+          "line": 5
+        }
+      },
+      "body": {
+        "t": "invoke",
+        "symbol": "flutter#Column",
+        "decl": "package:flutter/src/widgets/basic.dart#Column",
+        "args": {
+          "children": {
+            "t": "list",
+            "items": [
+              {
+                "t": "invoke",
+                "symbol": "shoply#EmailField",
+                "decl": "package:shoply/widgets/email_field.dart#EmailField",
+                "args": {},
+                "span": {
+                  "file": "lib/features/auth/login_screen.dart",
+                  "line": 7
+                }
+              },
+              {
+                "t": "conditional",
+                "cond": {
+                  "op": "not",
+                  "arg": {
+                    "op": "test",
+                    "value": {
+                      "t": "const",
+                      "symbol": "flutter#kIsWeb",
+                      "value": {
+                        "t": "literal",
+                        "value": false
+                      }
+                    }
+                  }
+                },
+                "source": "!kIsWeb",
+                "then": {
+                  "t": "invoke",
+                  "symbol": "shoply#PrimaryButton",
+                  "decl": "package:shoply/widgets/primary_button.dart#PrimaryButton",
+                  "args": {
+                    "label": {
+                      "t": "expr",
+                      "source": "context.l10n.forgotPassword",
+                      "symbol": "shoply#AppLocalizations.forgotPassword",
+                      "decl": "package:shoply/l10n/app_localizations.dart#AppLocalizations.forgotPassword",
+                      "type": "dart:core#String"
+                    },
+                    "onTap": {
+                      "t": "closure",
+                      "handle": "closure:lib/features/auth/login_screen.dart:11",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "go_router#GoRouterHelper.push",
+                          "decl": "package:go_router/src/misc/extensions.dart#GoRouterHelper.push",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "const",
+                              "symbol": "shoply#Routes.forgot",
+                              "value": {
+                                "t": "literal",
+                                "value": "/forgot-password"
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/features/auth/login_screen.dart",
+                            "line": 11
+                          }
+                        }
+                      ]
+                    },
+                    "style": {
+                      "t": "map",
+                      "entries": [
+                        {
+                          "key": {
+                            "t": "literal",
+                            "value": "tone"
+                          },
+                          "value": {
+                            "t": "literal",
+                            "value": "primary"
+                          },
+                          "span": {
+                            "file": "lib/features/auth/login_screen.dart",
+                            "line": 12
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "span": {
+                    "file": "lib/features/auth/login_screen.dart",
+                    "line": 9
+                  }
+                },
+                "else": null,
+                "span": {
+                  "file": "lib/features/auth/login_screen.dart",
+                  "line": 8
+                }
+              },
+              {
+                "t": "repeat",
+                "source": {
+                  "t": "expr",
+                  "source": "recentEmails",
+                  "type": "dart:core#List"
+                },
+                "item": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "template",
+                      "parts": [
+                        {
+                          "t": "literal",
+                          "value": "Use "
+                        },
+                        {
+                          "t": "expr",
+                          "source": "email",
+                          "type": "dart:core#String"
+                        }
+                      ]
+                    },
+                    "maxLines": {
+                      "t": "literal",
+                      "value": 1
+                    }
+                  },
+                  "span": {
+                    "file": "lib/features/auth/login_screen.dart",
+                    "line": 14
+                  }
+                },
+                "span": {
+                  "file": "lib/features/auth/login_screen.dart",
+                  "line": 13
+                }
+              },
+              {
+                "t": "ref",
+                "symbol": "shoply#_LoginScreenState._footer",
+                "decl": null,
+                "span": {
+                  "file": "lib/features/auth/login_screen.dart",
+                  "line": 16
+                }
+              },
+              {
+                "t": "opaque",
+                "source": "...extraWidgets.whereType<Widget>()",
+                "span": {
+                  "file": "lib/features/auth/login_screen.dart",
+                  "line": 17
+                }
+              }
+            ]
+          }
+        },
+        "span": {
+          "file": "lib/features/auth/login_screen.dart",
+          "line": 6
+        }
+      }
+    },
+    "span": {
+      "file": "lib/features/auth/login_screen.dart",
+      "line": 4
+    }
+  }
+}

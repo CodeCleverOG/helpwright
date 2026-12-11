@@ -1,0 +1,704 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import InstallCommand from '../components/InstallCommand.astro';
+import CodeWindow from '../components/CodeWindow.astro';
+import Feature from '../components/Feature.astro';
+import Stat from '../components/Stat.astro';
+import { siteConfig, withBase } from '../site.config';
+
+const quickstart = withBase('/docs/getting-started/quickstart/');
+
+// source: README "The knowledge base" (task section sample)
+const kbSample = `## Steps
+
+1. On the **Habits** tab, tap the plus (+) button [ref:action.habits.add].
+2. Type a **Name** [ref:field.new_habit.name] and tap **Save** [ref:action.new_habit.save].
+
+## If it doesn't work
+
+- You see "A habit with this name already exists." [ref:message.new_habit.duplicate_name]
+  Pick another name.
+- Reminders are only set while notifications are on [code:lib/habits/reminders.dart:42].`;
+
+// source: README "FAQs from the knowledge base" (JSON sample)
+const jsonSample = `{
+  "app_version": "2.4.0",
+  "docs_revision": 3,
+  "faqs": [
+    {
+      "question": "How do I add a habit?",
+      "answer_markdown": "1. On the **Habits** tab, tap the plus (+) button.\\n2. ..."
+    }
+  ]
+}`;
+
+// source: README "How it works" (the 7 steps table)
+const steps = [
+  { name: 'Scan', who: 'Helpwright', cmd: 'helpwright scan', text: 'Builds the app graph: every screen, button, text and path, without running the app and without AI. What it can’t work out is listed as a gap.' },
+  { name: 'Write', who: 'Your agent', text: 'Your agent writes the knowledge base from the app graph. It opens the code only where the graph falls short.' },
+  { name: 'Check', who: 'Helpwright', cmd: 'helpwright validate', text: 'Checks every citation, every link, and that nothing users can see is missing.' },
+  { name: 'FAQs', who: 'Your agent', text: 'The agent writes the FAQs from the knowledge base.' },
+  { name: 'Approve', who: 'You', cmd: 'helpwright approve', text: 'When you ask to export, you read each FAQ and say “approved” in the chat, or approve in your terminal.' },
+  { name: 'Export', who: 'Your agent', cmd: 'helpwright export', text: 'The FAQs as JSON for your app, the knowledge base for your support platform.' },
+  { name: 'Update', who: 'Helpwright + agent', cmd: 'helpwright diff', text: 'After a code change, finds what really changed and which pages and FAQs it touches. Only those are rewritten.' },
+];
+
+// source: README "Trust and privacy" (8 points, shortened)
+const trust = [
+  { t: 'Deterministic scan', d: 'No AI decides what is on a screen. Same code, same graph, byte for byte.' },
+  { t: 'Misses are written down', d: 'What Helpwright can’t work out becomes a gap with file and line. Nothing is guessed.' },
+  { t: 'Every fact has a source', d: '`helpwright validate` rejects a citation that doesn’t exist or doesn’t match.' },
+  { t: 'Coverage is checked', d: 'Validation fails while any screen, task, error or permission the scan found is missing.' },
+  { t: 'You approve', d: 'A FAQ is approved only when you say so: “approved” in the chat, or a typed yes in your terminal. The agent never approves on its own.' },
+  { t: 'Changes never ship silently', d: 'A FAQ whose code changed is flagged. After an edit, nothing is exported until it’s approved again.' },
+  { t: 'Your code stays on your machine', d: 'No server, no telemetry, no API key and no account.' },
+  { t: 'Everything is a file in git', d: 'The app graph, the manual, the FAQs and the approvals show up in your pull requests.' },
+];
+const inlineCode = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/`([^`]+)`/g, '<code>$1</code>');
+---
+
+<Base title={`${siteConfig.name} — ${siteConfig.tagline.replace(/\.$/, '')}`} path="/">
+  <Header />
+  <main id="main">
+    <!-- source: README top (title, subtitle, badges), "Get Started § 1" -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">
+            <span class="pill">{siteConfig.stage[0].toUpperCase() + siteConfig.stage.slice(1)}</span>
+            v{siteConfig.version} · Flutter today · React Native, Kotlin and Swift next
+          </p>
+          <h1 class="hero__title">
+            {siteConfig.tagline}
+          </h1>
+          <p class="hero__sub">
+            It turns your app’s code into a complete user manual, writes the FAQs from it, and keeps both up to date when the code changes.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href={quickstart}>Get started</a>
+            <a class="button button--ghost" href="#how-it-works">How it works</a>
+          </div>
+          <InstallCommand />
+          <ul class="hero__facts">
+            <li><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" /></svg>No API key</li>
+            <li><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" /></svg>Runs 100% local</li>
+            <li><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" /></svg>Works with Claude Code, Cursor, Codex</li>
+          </ul>
+        </div>
+
+        <!-- source: README "How it works" + "The knowledge base" sample (the Habits example) -->
+        <figure class="flow" aria-labelledby="flow-desc">
+          <figcaption id="flow-desc" class="sr-only">How one button becomes a FAQ: code, app graph, manual, FAQ.</figcaption>
+          <ol class="flow__list" role="list">
+            <li class="flow__step">
+              <p class="flow__label"><span>01</span> Code</p>
+              <p class="flow__meta">lib/habits/new_habit.dart</p>
+              <p class="flow__text mono">TextButton(onPressed: _save, child: Text(<span class="cite">'Save'</span>))</p>
+            </li>
+            <li class="flow__step">
+              <p class="flow__label"><span>02</span> App graph <code>helpwright scan</code></p>
+              <p class="flow__meta">action.new_habit.save</p>
+              <p class="flow__text mono">label <span class="cite">"Save"</span> · on New habit</p>
+            </li>
+            <li class="flow__step">
+              <p class="flow__label"><span>03</span> Manual <em>knowledge base</em></p>
+              <p class="flow__text">Type a <strong>Name</strong> and tap <strong>Save</strong> <span class="cite mono">[ref:action.new_habit.save]</span>.</p>
+            </li>
+            <li class="flow__step">
+              <p class="flow__label"><span>04</span> FAQ <em>you approve</em></p>
+              <p class="flow__text flow__q">How do I add a habit?</p>
+            </li>
+          </ol>
+        </figure>
+      </div>
+    </section>
+
+    <!-- source: README "How it works" steps 1, 3, 7; "Trust and privacy"; "Questions: Will an update rewrite my whole manual?" -->
+    <section class="section pillars" aria-labelledby="pillars-title">
+      <div class="wrap">
+        <h2 id="pillars-title" class="sr-only">Why it can be trusted</h2>
+        <div class="pillars__grid">
+          <Feature title="A deterministic app graph." icon="map">
+            <code>helpwright scan</code> reads your code with the compiler’s own tools, without running it and without AI. Same code, same graph. What it can’t work out is listed, with file and line.
+          </Feature>
+          <Feature title="A manual where every fact has a source." icon="cite">
+            Your agent writes the knowledge base from the app graph. Every UI text cites the scan or the exact line of code, and <code>helpwright validate</code> checks them.
+          </Feature>
+          <Feature title="Only what changed is rewritten." icon="diff">
+            After a code change, <code>helpwright diff</code> finds the pages and FAQs it touched. Everything else stays word for word, and stays approved.
+          </Feature>
+        </div>
+      </div>
+    </section>
+
+    <!-- source: README "The knowledge base", "FAQs from the knowledge base", "Use your docs with support tools" -->
+    <section class="section output" aria-labelledby="output-title">
+      <div class="wrap">
+        <p class="section__eyebrow">See what you get</p>
+        <h2 id="output-title" class="section__title">A manual your team can review, and answers your app can ship.</h2>
+        <div class="output__grid">
+          <div class="output__item">
+            <CodeWindow filename=".helpwright/kb/tasks/add_habit.md" code={kbSample} tint="cite" label="A task section of the knowledge base" />
+            <p class="output__caption"><code>[ref:…]</code> is a fact from the scan. <code>[code:…]</code> is the exact line the agent read. Helpwright checks both.</p>
+          </div>
+          <div class="output__item">
+            <CodeWindow filename=".helpwright/export/faq.json" code={jsonSample} tint="json" label="The exported FAQs for your app" />
+            <p class="output__caption">Citations removed. Stamped with your app’s version. Ready to bundle and show offline.</p>
+          </div>
+        </div>
+        <p class="output__more">
+          Also exported as <code>kb.docx</code>, <code>faq.docx</code> and Markdown for Intercom Fin, Freshdesk, Gorgias, HubSpot and any AI tool.{' '}
+          <a href={withBase('/docs/guides/support-tools/')}>Use with support tools →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- source: README "How it works" (7 steps) and top ("That's the whole interface") -->
+    <section class="section how" id="how-it-works" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="section__eyebrow">How it works</p>
+        <h2 id="how-title" class="section__title">Helpwright reads. Your agent writes. You approve.</h2>
+        <p class="section__lede">Helpwright’s own commands use no AI. The writing is done by the agent you already have, and nothing ships until a person says yes.</p>
+        <ol class="steps" role="list">
+          {
+            steps.map((s, i) => (
+              <li class={`step${s.who === 'You' ? ' step--you' : ''}`}>
+                <p class="step__num">{String(i + 1).padStart(2, '0')}</p>
+                <h3 class="step__name">
+                  {s.name} <span class="step__who">{s.who}</span>
+                </h3>
+                <p class="step__text">{s.text}</p>
+                {s.cmd && <code class="step__cmd">{s.cmd}</code>}
+              </li>
+            ))
+          }
+        </ol>
+        <p class="how__close">All of it starts with one command: <code>/helpwright</code></p>
+      </div>
+    </section>
+
+    <!-- source: README "Beta results" (numbers and footnote, exact) and top ("Tested on 19 real Flutter apps") -->
+    <section class="section results" aria-labelledby="results-title">
+      <div class="wrap">
+        <p class="section__eyebrow">Beta results</p>
+        <h2 id="results-title" class="section__title">Tested on real apps, graded by hand against the code.</h2>
+        <div class="results__grid">
+          <Stat value="19">real Flutter apps tested (11 new to Helpwright)</Stat>
+          <Stat value="98%">of ~210 facts checked by hand were right</Stat>
+          <Stat value="0">wrong FAQ answers in the latest runs on new apps</Stat>
+          <Stat value="Every">user-visible change caught in update tests</Stat>
+        </div>
+        <p class="results__foot">
+          Prepared questions were written from each app’s code before the run. “Wrong” means the code says otherwise; a few more answers were true but too broad. Beta numbers, November–December 2026; re-measured for each release.{' '}
+          <a href={withBase('/docs/reference/beta-results/')}>Full results →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- source: README "Trust and privacy" -->
+    <section class="section trust" aria-labelledby="trust-title">
+      <div class="wrap">
+        <p class="section__eyebrow">Built to be trusted</p>
+        <h2 id="trust-title" class="section__title">A wrong help center is worse than none.</h2>
+        <p class="section__lede">Helpwright is built so every answer can be checked.</p>
+        <ul class="trust__grid" role="list">
+          {
+            trust.map((item) => (
+              <li>
+                <h3>{item.t}</h3>
+                <p set:html={inlineCode(item.d)} />
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <!-- source: README top ("That's the whole interface"), "Get Started" -->
+    <section class="section cta" aria-labelledby="cta-title">
+      <div class="wrap cta__inner">
+        <h2 id="cta-title" class="cta__title">Type <code>/helpwright</code>. That’s the whole interface.</h2>
+        <p class="cta__sub">In Cursor, type <code>@helpwright</code>; in Codex, <code>$helpwright</code>. No Node.js, no API key, no account.</p>
+        <div class="cta__actions">
+          <a class="button button--primary" href={quickstart}>Get started</a>
+        </div>
+        <div class="cta__install"><InstallCommand /></div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Base>
+
+<style>
+  /* Hero */
+  .hero {
+    padding-block: clamp(3rem, 7vw, 6rem) clamp(4rem, 8vw, 7rem);
+  }
+  .hero__grid {
+    display: grid;
+    gap: 3.5rem;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+  }
+  @media (min-width: 64rem) {
+    .hero__grid {
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+      gap: 4rem;
+    }
+  }
+  .hero__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--ink-muted);
+    margin: 0 0 1.5rem;
+  }
+  .pill {
+    color: var(--accent);
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    padding: 0.05rem 0.55rem;
+  }
+  .hero__title {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: var(--text-display);
+    line-height: 1.07;
+    letter-spacing: -0.022em;
+    margin: 0 0 1.5rem;
+    text-wrap: balance;
+  }
+  .hero__sub {
+    font-size: 1.1875rem;
+    line-height: 1.55;
+    color: var(--ink-muted);
+    max-width: 38rem;
+    margin: 0 0 2rem;
+  }
+  .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.75rem;
+  }
+  .hero__copy :global(.install) {
+    max-width: 38rem;
+  }
+  .hero__facts {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    padding: 0;
+    margin: 1.5rem 0 0;
+    font-size: 0.9375rem;
+    color: var(--ink-muted);
+  }
+  .hero__facts li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .hero__facts svg {
+    color: var(--ok);
+    flex: none;
+  }
+
+  /* Hero illustration: code → app graph → manual → FAQ */
+  .flow {
+    margin: 0;
+    position: relative;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .flow__list {
+    /* --gap: space between cards; --shift: how far each card steps right;
+       --x: where a connector enters a card (under its step number). */
+    --gap: 1.75rem;
+    --shift: 1.5rem;
+    --x: 1.6rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--gap);
+  }
+  .flow__step {
+    position: relative;
+    background: var(--paper-raised);
+    border: var(--hairline);
+    border-radius: var(--radius);
+    padding: 0.9rem 1.1rem 1rem;
+    margin-left: 0;
+  }
+  .flow__step:nth-child(2) {
+    margin-left: var(--shift);
+  }
+  .flow__step:nth-child(3) {
+    margin-left: calc(var(--shift) * 2);
+  }
+  .flow__step:nth-child(4) {
+    margin-left: calc(var(--shift) * 3);
+  }
+  /* Connector between two cards: down from the number of the card above, a rounded step right,
+     then down into the number of this card, ending in a small arrowhead. */
+  .flow__step + .flow__step::before {
+    content: '';
+    position: absolute;
+    top: calc(-1 * var(--gap) - 1px);
+    left: calc(var(--x) - var(--shift));
+    width: calc(var(--shift) + 1px);
+    height: calc(var(--gap) / 2 + 1px);
+    border-left: 1px solid var(--rule-strong);
+    border-bottom: 1px solid var(--rule-strong);
+    border-bottom-left-radius: 6px;
+  }
+  .flow__step + .flow__step::after {
+    content: '';
+    position: absolute;
+    top: calc(-1 * var(--gap) / 2);
+    left: var(--x);
+    height: calc(var(--gap) / 2 - 5px);
+    border-left: 1px solid var(--rule-strong);
+    border-top-right-radius: 6px;
+  }
+  .flow__step + .flow__step > .flow__label::before {
+    content: '';
+    position: absolute;
+    top: -6px;
+    left: calc(var(--x) - 3.5px);
+    border: 4px solid transparent;
+    border-top: 5px solid var(--rule-strong);
+    border-bottom: 0;
+  }
+  .flow__label {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 0 0 0.4rem;
+  }
+  .flow__label span {
+    font-family: var(--font-mono);
+    color: var(--accent);
+    font-weight: 500;
+  }
+  .flow__label code,
+  .flow__label em {
+    font-family: var(--font-mono);
+    font-style: normal;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--ink-muted);
+    font-size: 0.75rem;
+    margin-left: auto;
+  }
+  .flow__meta {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+    margin: 0 0 0.2rem;
+    overflow-wrap: anywhere;
+  }
+  .flow__text {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  .flow__text.mono,
+  .mono {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+  }
+  .flow__q {
+    font-family: var(--font-display);
+    font-size: 1.375rem;
+    line-height: 1.25;
+  }
+  @media (max-width: 30rem) {
+    .flow__list {
+      --shift: 0rem;
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .flow__step {
+      animation: flow-step 8s infinite;
+    }
+    .flow__step:nth-child(2) {
+      animation-delay: 2s;
+    }
+    .flow__step:nth-child(3) {
+      animation-delay: 4s;
+    }
+    .flow__step:nth-child(4) {
+      animation-delay: 6s;
+    }
+    /* The connector leading into the highlighted card lights up with it. */
+    .flow__step + .flow__step::before,
+    .flow__step + .flow__step::after {
+      animation: flow-link 8s infinite;
+      animation-delay: inherit;
+    }
+    .flow__step + .flow__step > .flow__label::before {
+      animation: flow-arrow 8s infinite;
+      animation-delay: inherit;
+    }
+    .flow__step > .flow__label {
+      animation-delay: inherit;
+    }
+
+  }
+  @keyframes flow-link {
+    0%,
+    22% {
+      border-color: var(--accent);
+    }
+    28%,
+    100% {
+      border-color: var(--rule-strong);
+    }
+  }
+  @keyframes flow-arrow {
+    0%,
+    22% {
+      border-top-color: var(--accent);
+    }
+    28%,
+    100% {
+      border-top-color: var(--rule-strong);
+    }
+  }
+  @keyframes flow-step {
+    0%,
+    22% {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    28%,
+    100% {
+      border-color: var(--rule);
+      box-shadow: 0 0 0 3px transparent;
+    }
+  }
+
+  /* Pillars */
+  .pillars__grid {
+    display: grid;
+    gap: 2.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  }
+
+  /* Output */
+  .output__grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @media (min-width: 60rem) {
+    .output__grid {
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    }
+  }
+  .output__item {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .output__item :global(.window) {
+    flex: 1;
+  }
+  .output__caption {
+    color: var(--ink-muted);
+    font-size: 0.9375rem;
+    margin: 0.9rem 0 0;
+  }
+  .output__more {
+    margin: 2.5rem 0 0;
+    padding-top: 1.25rem;
+    border-top: var(--hairline);
+    color: var(--ink-muted);
+  }
+  .output__more a {
+    white-space: nowrap;
+    font-weight: 560;
+  }
+  :global(.output) code,
+  :global(.how) code,
+  :global(.trust) code,
+  :global(.results) code {
+    color: var(--ink);
+  }
+
+  /* How it works */
+  .steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    border-top: 1px solid var(--ink);
+  }
+  @media (min-width: 48rem) {
+    .steps {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 2rem;
+    }
+  }
+  @media (min-width: 72rem) {
+    .steps {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  .step {
+    padding: 1.25rem 0 1.5rem;
+    border-bottom: var(--hairline);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  .step__num {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--accent);
+    margin: 0;
+  }
+  .step__name {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    margin: 0;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .step__who {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--ink-muted);
+    border: var(--hairline);
+    border-radius: 999px;
+    padding: 0.05rem 0.5rem;
+    letter-spacing: 0.01em;
+  }
+  .step--you .step__who {
+    color: var(--on-accent);
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+  .step__text {
+    margin: 0;
+    color: var(--ink-muted);
+    font-size: 0.975rem;
+    line-height: 1.55;
+  }
+  .step__cmd {
+    margin-top: auto;
+    padding-top: 0.5rem;
+    font-size: 0.8125rem;
+  }
+  .how__close {
+    margin: 2.5rem 0 0;
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+  }
+  .how__close code {
+    font-size: 0.8em;
+    color: var(--accent) !important;
+  }
+
+  /* Results */
+  .results__grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  }
+  .results__foot {
+    margin: 2.5rem 0 0;
+    font-size: var(--text-small);
+    color: var(--ink-muted);
+    max-width: 70ch;
+  }
+  .results__foot a {
+    font-weight: 560;
+    white-space: nowrap;
+  }
+
+  /* Trust */
+  .trust__grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 2rem 2.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+  @media (min-width: 72rem) {
+    .trust__grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  .trust__grid li {
+    padding-top: 1rem;
+    border-top: var(--hairline);
+  }
+  .trust__grid h3 {
+    font-size: 1rem;
+    font-weight: 650;
+    margin: 0 0 0.35rem;
+  }
+  .trust__grid p {
+    margin: 0;
+    color: var(--ink-muted);
+    font-size: 0.9375rem;
+    line-height: 1.55;
+  }
+
+  /* CTA */
+  .cta {
+    background: var(--paper-raised);
+  }
+  .cta__inner {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .cta__title {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: var(--text-display);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin: 0 0 1rem;
+    text-wrap: balance;
+  }
+  .cta__title code {
+    font-size: 0.8em;
+    color: var(--accent);
+    font-weight: 500;
+  }
+  .cta__sub {
+    color: var(--ink-muted);
+    margin: 0 0 2rem;
+  }
+  .cta__actions {
+    margin-bottom: 1.5rem;
+  }
+  .cta__install {
+    width: min(100%, 38rem);
+    text-align: left;
+  }
+</style>

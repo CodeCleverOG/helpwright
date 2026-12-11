@@ -1,0 +1,4085 @@
+{
+  "files": [
+    "lib/cart_screen.dart",
+    "lib/checkout_screen.dart",
+    "lib/goodbye_screen.dart",
+    "lib/main.dart",
+    "lib/models.dart",
+    "lib/order_screen.dart",
+    "lib/shop_screen.dart"
+  ],
+  "declarations": {
+    "lib/cart_screen.dart": [
+      {
+        "decl": "package:state_provider/cart_screen.dart#CartScreen",
+        "symbol": "state_provider#CartScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/cart_screen.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:state_provider/cart_screen.dart#CartScreen.build",
+        "symbol": "state_provider#CartScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/cart_screen.dart",
+          "line": 10
+        }
+      }
+    ],
+    "lib/checkout_screen.dart": [
+      {
+        "decl": "package:state_provider/checkout_screen.dart#Task",
+        "symbol": "state_provider#Task",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#ChangeNotifier",
+          "flutter#Listenable"
+        ],
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:state_provider/checkout_screen.dart#Task.failed",
+        "symbol": "state_provider#Task.failed",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": false
+        },
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:state_provider/checkout_screen.dart#Task.run",
+        "symbol": "state_provider#Task.run",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 8
+        }
+      },
+      {
+        "decl": "package:state_provider/checkout_screen.dart#CheckoutScreen",
+        "symbol": "state_provider#CheckoutScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatefulWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 14
+        }
+      },
+      {
+        "decl": "package:state_provider/checkout_screen.dart#CheckoutScreen.createState",
+        "symbol": "state_provider#CheckoutScreen.createState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 18
+        }
+      },
+      {
+        "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState",
+        "symbol": "state_provider#_CheckoutScreenState",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#State"
+        ],
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 21
+        }
+      },
+      {
+        "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._payment",
+        "symbol": "state_provider#_CheckoutScreenState._payment",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 22
+        }
+      },
+      {
+        "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._shipping",
+        "symbol": "state_provider#_CheckoutScreenState._shipping",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 23
+        }
+      },
+      {
+        "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState.initState",
+        "symbol": "state_provider#_CheckoutScreenState.initState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 26
+        }
+      },
+      {
+        "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._onChanged",
+        "symbol": "state_provider#_CheckoutScreenState._onChanged",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 32
+        }
+      },
+      {
+        "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState.build",
+        "symbol": "state_provider#_CheckoutScreenState.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/checkout_screen.dart",
+          "line": 46
+        }
+      }
+    ],
+    "lib/goodbye_screen.dart": [
+      {
+        "decl": "package:state_provider/goodbye_screen.dart#GoodbyeScreen",
+        "symbol": "state_provider#GoodbyeScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/goodbye_screen.dart",
+          "line": 3
+        }
+      },
+      {
+        "decl": "package:state_provider/goodbye_screen.dart#GoodbyeScreen.build",
+        "symbol": "state_provider#GoodbyeScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/goodbye_screen.dart",
+          "line": 7
+        }
+      }
+    ],
+    "lib/main.dart": [
+      {
+        "decl": "package:state_provider/main.dart#main",
+        "symbol": "state_provider#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:state_provider/main.dart#ShopApp",
+        "symbol": "state_provider#ShopApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:state_provider/main.dart#ShopApp.build",
+        "symbol": "state_provider#ShopApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 13
+        }
+      }
+    ],
+    "lib/models.dart": [
+      {
+        "decl": "package:state_provider/models.dart#navigatorKey",
+        "symbol": "state_provider#navigatorKey",
+        "kind": "variable",
+        "supertypes": [],
+        "span": {
+          "file": "lib/models.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:state_provider/models.dart#Session",
+        "symbol": "state_provider#Session",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#ChangeNotifier",
+          "flutter#Listenable"
+        ],
+        "span": {
+          "file": "lib/models.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:state_provider/models.dart#Session.signedIn",
+        "symbol": "state_provider#Session.signedIn",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": true
+        },
+        "span": {
+          "file": "lib/models.dart",
+          "line": 8
+        }
+      },
+      {
+        "decl": "package:state_provider/models.dart#Session.signOut",
+        "symbol": "state_provider#Session.signOut",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/models.dart",
+          "line": 10
+        }
+      },
+      {
+        "decl": "package:state_provider/models.dart#Cart",
+        "symbol": "state_provider#Cart",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#ChangeNotifier",
+          "flutter#Listenable"
+        ],
+        "span": {
+          "file": "lib/models.dart",
+          "line": 16
+        }
+      },
+      {
+        "decl": "package:state_provider/models.dart#Cart.items",
+        "symbol": "state_provider#Cart.items",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/models.dart",
+          "line": 17
+        }
+      },
+      {
+        "decl": "package:state_provider/models.dart#Cart.add",
+        "symbol": "state_provider#Cart.add",
+        "kind": "method",
+        "supertypes": [],
+        "params": [
+          {
+            "name": "item",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/models.dart",
+          "line": 19
+        }
+      },
+      {
+        "decl": "package:state_provider/models.dart#Cart.open",
+        "symbol": "state_provider#Cart.open",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/models.dart",
+          "line": 24
+        }
+      }
+    ],
+    "lib/order_screen.dart": [
+      {
+        "decl": "package:state_provider/order_screen.dart#Command",
+        "symbol": "state_provider#Command",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#ChangeNotifier",
+          "flutter#Listenable"
+        ],
+        "params": [
+          {
+            "name": "_action",
+            "index": 0,
+            "field": "state_provider#Command._action"
+          }
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#Command._action",
+        "symbol": "state_provider#Command._action",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 8
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#Command.completed",
+        "symbol": "state_provider#Command.completed",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": false
+        },
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#Command.execute",
+        "symbol": "state_provider#Command.execute",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 11
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#OrderModel",
+        "symbol": "state_provider#OrderModel",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 18
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#OrderModel.place",
+        "symbol": "state_provider#OrderModel.place",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 19
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#OrderModel._place",
+        "symbol": "state_provider#OrderModel._place",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 21
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#OrderScreen",
+        "symbol": "state_provider#OrderScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "model",
+            "field": "state_provider#OrderScreen.model"
+          }
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 24
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#OrderScreen.model",
+        "symbol": "state_provider#OrderScreen.model",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 27
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#OrderScreen.build",
+        "symbol": "state_provider#OrderScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 30
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#_PlaceBar",
+        "symbol": "state_provider#_PlaceBar",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatefulWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "model",
+            "field": "state_provider#_PlaceBar.model"
+          }
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 51
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#_PlaceBar.model",
+        "symbol": "state_provider#_PlaceBar.model",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 54
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#_PlaceBar.createState",
+        "symbol": "state_provider#_PlaceBar.createState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 57
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#_PlaceBarState",
+        "symbol": "state_provider#_PlaceBarState",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#State"
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 60
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#_PlaceBarState.initState",
+        "symbol": "state_provider#_PlaceBarState.initState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 62
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#_PlaceBarState.dispose",
+        "symbol": "state_provider#_PlaceBarState.dispose",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 68
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#_PlaceBarState._onPlaced",
+        "symbol": "state_provider#_PlaceBarState._onPlaced",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 73
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#_PlaceBarState.build",
+        "symbol": "state_provider#_PlaceBarState.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 83
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#ReceiptScreen",
+        "symbol": "state_provider#ReceiptScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 91
+        }
+      },
+      {
+        "decl": "package:state_provider/order_screen.dart#ReceiptScreen.build",
+        "symbol": "state_provider#ReceiptScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/order_screen.dart",
+          "line": 95
+        }
+      }
+    ],
+    "lib/shop_screen.dart": [
+      {
+        "decl": "package:state_provider/shop_screen.dart#ShopScreen",
+        "symbol": "state_provider#ShopScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatefulWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/shop_screen.dart",
+          "line": 8
+        }
+      },
+      {
+        "decl": "package:state_provider/shop_screen.dart#ShopScreen.createState",
+        "symbol": "state_provider#ShopScreen.createState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/shop_screen.dart",
+          "line": 12
+        }
+      },
+      {
+        "decl": "package:state_provider/shop_screen.dart#_ShopScreenState",
+        "symbol": "state_provider#_ShopScreenState",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#State"
+        ],
+        "span": {
+          "file": "lib/shop_screen.dart",
+          "line": 15
+        }
+      },
+      {
+        "decl": "package:state_provider/shop_screen.dart#_ShopScreenState._session",
+        "symbol": "state_provider#_ShopScreenState._session",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/shop_screen.dart",
+          "line": 16
+        }
+      },
+      {
+        "decl": "package:state_provider/shop_screen.dart#_ShopScreenState.initState",
+        "symbol": "state_provider#_ShopScreenState.initState",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/shop_screen.dart",
+          "line": 19
+        }
+      },
+      {
+        "decl": "package:state_provider/shop_screen.dart#_ShopScreenState.dispose",
+        "symbol": "state_provider#_ShopScreenState.dispose",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/shop_screen.dart",
+          "line": 26
+        }
+      },
+      {
+        "decl": "package:state_provider/shop_screen.dart#_ShopScreenState._onSessionChanged",
+        "symbol": "state_provider#_ShopScreenState._onSessionChanged",
+        "kind": "method",
+        "supertypes": [],
+        "span": {
+          "file": "lib/shop_screen.dart",
+          "line": 31
+        }
+      },
+      {
+        "decl": "package:state_provider/shop_screen.dart#_ShopScreenState.build",
+        "symbol": "state_provider#_ShopScreenState.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/shop_screen.dart",
+          "line": 41
+        }
+      }
+    ]
+  },
+  "types": {
+    "state_provider#CartScreen": "state_provider#CartScreen",
+    "state_provider#CartScreen.build": "flutter#Widget",
+    "state_provider#Task": "state_provider#Task",
+    "state_provider#Task.failed": "dart:core#bool",
+    "state_provider#Task.run": null,
+    "state_provider#CheckoutScreen": "state_provider#CheckoutScreen",
+    "state_provider#CheckoutScreen.createState": "flutter#State",
+    "state_provider#_CheckoutScreenState": "state_provider#_CheckoutScreenState",
+    "state_provider#_CheckoutScreenState._payment": "state_provider#Task",
+    "state_provider#_CheckoutScreenState._shipping": "state_provider#Task",
+    "state_provider#_CheckoutScreenState.initState": null,
+    "state_provider#_CheckoutScreenState._onChanged": null,
+    "state_provider#_CheckoutScreenState.build": "flutter#Widget",
+    "state_provider#GoodbyeScreen": "state_provider#GoodbyeScreen",
+    "state_provider#GoodbyeScreen.build": "flutter#Widget",
+    "state_provider#main": null,
+    "state_provider#ShopApp": "state_provider#ShopApp",
+    "state_provider#ShopApp.build": "flutter#Widget",
+    "state_provider#navigatorKey": "flutter#GlobalKey",
+    "state_provider#Session": "state_provider#Session",
+    "state_provider#Session.signedIn": "dart:core#bool",
+    "state_provider#Session.signOut": null,
+    "state_provider#Cart": "state_provider#Cart",
+    "state_provider#Cart.items": "dart:core#List",
+    "state_provider#Cart.add": null,
+    "state_provider#Cart.open": null,
+    "state_provider#Command": "state_provider#Command",
+    "state_provider#Command._action": null,
+    "state_provider#Command.completed": "dart:core#bool",
+    "state_provider#Command.execute": "dart:async#Future",
+    "state_provider#OrderModel": "state_provider#OrderModel",
+    "state_provider#OrderModel.place": "state_provider#Command",
+    "state_provider#OrderModel._place": "dart:async#Future",
+    "state_provider#OrderScreen": "state_provider#OrderScreen",
+    "state_provider#OrderScreen.model": "state_provider#OrderModel",
+    "state_provider#OrderScreen.build": "flutter#Widget",
+    "state_provider#_PlaceBar": "state_provider#_PlaceBar",
+    "state_provider#_PlaceBar.model": "state_provider#OrderModel",
+    "state_provider#_PlaceBar.createState": "flutter#State",
+    "state_provider#_PlaceBarState": "state_provider#_PlaceBarState",
+    "state_provider#_PlaceBarState.initState": null,
+    "state_provider#_PlaceBarState.dispose": null,
+    "state_provider#_PlaceBarState._onPlaced": null,
+    "state_provider#_PlaceBarState.build": "flutter#Widget",
+    "state_provider#ReceiptScreen": "state_provider#ReceiptScreen",
+    "state_provider#ReceiptScreen.build": "flutter#Widget",
+    "state_provider#ShopScreen": "state_provider#ShopScreen",
+    "state_provider#ShopScreen.createState": "flutter#State",
+    "state_provider#_ShopScreenState": "state_provider#_ShopScreenState",
+    "state_provider#_ShopScreenState._session": "state_provider#Session",
+    "state_provider#_ShopScreenState.initState": null,
+    "state_provider#_ShopScreenState.dispose": null,
+    "state_provider#_ShopScreenState._onSessionChanged": null,
+    "state_provider#_ShopScreenState.build": "flutter#Widget"
+  },
+  "trees": {
+    "state_provider#CartScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Cart",
+                  "span": {
+                    "file": "lib/cart_screen.dart",
+                    "line": 12
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/cart_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/cart_screen.dart",
+            "line": 12
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "provider#Consumer",
+          "decl": "package:provider/src/consumer.dart#Consumer",
+          "args": {
+            "builder": {
+              "t": "closure",
+              "handle": "closure:lib/cart_screen.dart:14:18",
+              "params": [
+                "context",
+                "cart",
+                "child"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/cart_screen.dart:15:22",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Cart.add",
+                          "decl": "package:state_provider/models.dart#Cart.add",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "cart",
+                            "type": "state_provider#Cart"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "pear",
+                              "span": {
+                                "file": "lib/cart_screen.dart",
+                                "line": 15
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/cart_screen.dart",
+                            "line": 15
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Add pear",
+                          "span": {
+                            "file": "lib/cart_screen.dart",
+                            "line": 16
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/cart_screen.dart",
+                        "line": 16
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/cart_screen.dart",
+                    "line": 14
+                  }
+                }
+              ]
+            }
+          },
+          "type_args": [
+            "state_provider#Cart"
+          ],
+          "span": {
+            "file": "lib/cart_screen.dart",
+            "line": 13
+          }
+        }
+      },
+      "span": {
+        "file": "lib/cart_screen.dart",
+        "line": 11
+      }
+    },
+    "state_provider#CartScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Cart",
+                  "span": {
+                    "file": "lib/cart_screen.dart",
+                    "line": 12
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/cart_screen.dart",
+                "line": 12
+              }
+            }
+          },
+          "span": {
+            "file": "lib/cart_screen.dart",
+            "line": 12
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "provider#Consumer",
+          "decl": "package:provider/src/consumer.dart#Consumer",
+          "args": {
+            "builder": {
+              "t": "closure",
+              "handle": "closure:lib/cart_screen.dart:14:18",
+              "params": [
+                "context",
+                "cart",
+                "child"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/cart_screen.dart:15:22",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Cart.add",
+                          "decl": "package:state_provider/models.dart#Cart.add",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "cart",
+                            "type": "state_provider#Cart"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "pear",
+                              "span": {
+                                "file": "lib/cart_screen.dart",
+                                "line": 15
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/cart_screen.dart",
+                            "line": 15
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Add pear",
+                          "span": {
+                            "file": "lib/cart_screen.dart",
+                            "line": 16
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/cart_screen.dart",
+                        "line": 16
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/cart_screen.dart",
+                    "line": 14
+                  }
+                }
+              ]
+            }
+          },
+          "type_args": [
+            "state_provider#Cart"
+          ],
+          "span": {
+            "file": "lib/cart_screen.dart",
+            "line": 13
+          }
+        }
+      },
+      "span": {
+        "file": "lib/cart_screen.dart",
+        "line": 11
+      }
+    },
+    "state_provider#CheckoutScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Checkout",
+                  "span": {
+                    "file": "lib/checkout_screen.dart",
+                    "line": 48
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/checkout_screen.dart",
+                "line": 48
+              }
+            }
+          },
+          "span": {
+            "file": "lib/checkout_screen.dart",
+            "line": 48
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/checkout_screen.dart:52:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Task.run",
+                          "decl": "package:state_provider/checkout_screen.dart#Task.run",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "_payment",
+                            "symbol": "state_provider#_CheckoutScreenState._payment",
+                            "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._payment",
+                            "type": "state_provider#Task"
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 52
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Pay",
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 53
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/checkout_screen.dart",
+                        "line": 53
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/checkout_screen.dart",
+                    "line": 51
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/checkout_screen.dart:56:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Task.run",
+                          "decl": "package:state_provider/checkout_screen.dart#Task.run",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "_shipping",
+                            "symbol": "state_provider#_CheckoutScreenState._shipping",
+                            "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._shipping",
+                            "type": "state_provider#Task"
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 56
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Ship",
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 57
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/checkout_screen.dart",
+                        "line": 57
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/checkout_screen.dart",
+                    "line": 55
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/checkout_screen.dart",
+            "line": 49
+          }
+        }
+      },
+      "span": {
+        "file": "lib/checkout_screen.dart",
+        "line": 47
+      }
+    },
+    "state_provider#CheckoutScreen.createState": {
+      "t": "invoke",
+      "symbol": "state_provider#_CheckoutScreenState",
+      "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState",
+      "args": {},
+      "span": {
+        "file": "lib/checkout_screen.dart",
+        "line": 18
+      }
+    },
+    "state_provider#_CheckoutScreenState": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Checkout",
+                  "span": {
+                    "file": "lib/checkout_screen.dart",
+                    "line": 48
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/checkout_screen.dart",
+                "line": 48
+              }
+            }
+          },
+          "span": {
+            "file": "lib/checkout_screen.dart",
+            "line": 48
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/checkout_screen.dart:52:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Task.run",
+                          "decl": "package:state_provider/checkout_screen.dart#Task.run",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "_payment",
+                            "symbol": "state_provider#_CheckoutScreenState._payment",
+                            "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._payment",
+                            "type": "state_provider#Task"
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 52
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Pay",
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 53
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/checkout_screen.dart",
+                        "line": 53
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/checkout_screen.dart",
+                    "line": 51
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/checkout_screen.dart:56:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Task.run",
+                          "decl": "package:state_provider/checkout_screen.dart#Task.run",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "_shipping",
+                            "symbol": "state_provider#_CheckoutScreenState._shipping",
+                            "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._shipping",
+                            "type": "state_provider#Task"
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 56
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Ship",
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 57
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/checkout_screen.dart",
+                        "line": 57
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/checkout_screen.dart",
+                    "line": 55
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/checkout_screen.dart",
+            "line": 49
+          }
+        }
+      },
+      "span": {
+        "file": "lib/checkout_screen.dart",
+        "line": 47
+      }
+    },
+    "state_provider#_CheckoutScreenState.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Checkout",
+                  "span": {
+                    "file": "lib/checkout_screen.dart",
+                    "line": 48
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/checkout_screen.dart",
+                "line": 48
+              }
+            }
+          },
+          "span": {
+            "file": "lib/checkout_screen.dart",
+            "line": 48
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/checkout_screen.dart:52:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Task.run",
+                          "decl": "package:state_provider/checkout_screen.dart#Task.run",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "_payment",
+                            "symbol": "state_provider#_CheckoutScreenState._payment",
+                            "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._payment",
+                            "type": "state_provider#Task"
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 52
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Pay",
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 53
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/checkout_screen.dart",
+                        "line": 53
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/checkout_screen.dart",
+                    "line": 51
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/checkout_screen.dart:56:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Task.run",
+                          "decl": "package:state_provider/checkout_screen.dart#Task.run",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "_shipping",
+                            "symbol": "state_provider#_CheckoutScreenState._shipping",
+                            "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._shipping",
+                            "type": "state_provider#Task"
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 56
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Ship",
+                          "span": {
+                            "file": "lib/checkout_screen.dart",
+                            "line": 57
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/checkout_screen.dart",
+                        "line": 57
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/checkout_screen.dart",
+                    "line": 55
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/checkout_screen.dart",
+            "line": 49
+          }
+        }
+      },
+      "span": {
+        "file": "lib/checkout_screen.dart",
+        "line": 47
+      }
+    },
+    "state_provider#GoodbyeScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Signed out",
+                  "span": {
+                    "file": "lib/goodbye_screen.dart",
+                    "line": 8
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/goodbye_screen.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/goodbye_screen.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/goodbye_screen.dart",
+        "line": 8
+      }
+    },
+    "state_provider#GoodbyeScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Signed out",
+                  "span": {
+                    "file": "lib/goodbye_screen.dart",
+                    "line": 8
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/goodbye_screen.dart",
+                "line": 8
+              }
+            }
+          },
+          "span": {
+            "file": "lib/goodbye_screen.dart",
+            "line": 8
+          }
+        }
+      },
+      "span": {
+        "file": "lib/goodbye_screen.dart",
+        "line": 8
+      }
+    },
+    "state_provider#main": {
+      "t": "invoke",
+      "symbol": "flutter#runApp",
+      "decl": "package:flutter/src/widgets/binding.dart#runApp",
+      "args": {
+        "0": {
+          "t": "invoke",
+          "symbol": "state_provider#ShopApp",
+          "decl": "package:state_provider/main.dart#ShopApp",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 7
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 7
+      }
+    },
+    "state_provider#ShopApp": {
+      "t": "invoke",
+      "symbol": "provider#MultiProvider",
+      "decl": "package:provider/src/provider.dart#MultiProvider",
+      "args": {
+        "providers": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "provider#ChangeNotifierProvider",
+              "decl": "package:provider/src/change_notifier_provider.dart#ChangeNotifierProvider",
+              "args": {
+                "create": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:16:40",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "state_provider#Session",
+                      "decl": "package:state_provider/models.dart#Session",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 16
+                      }
+                    }
+                  ]
+                }
+              },
+              "type_args": [
+                "state_provider#Session"
+              ],
+              "span": {
+                "file": "lib/main.dart",
+                "line": 16
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "provider#ChangeNotifierProvider",
+              "decl": "package:provider/src/change_notifier_provider.dart#ChangeNotifierProvider",
+              "args": {
+                "create": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:17:40",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "state_provider#Cart",
+                      "decl": "package:state_provider/models.dart#Cart",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 17
+                      }
+                    }
+                  ]
+                }
+              },
+              "type_args": [
+                "state_provider#Cart"
+              ],
+              "span": {
+                "file": "lib/main.dart",
+                "line": 17
+              }
+            }
+          ]
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#MaterialApp",
+          "decl": "package:flutter/src/material/app.dart#MaterialApp",
+          "args": {
+            "navigatorKey": {
+              "t": "expr",
+              "source": "navigatorKey",
+              "symbol": "state_provider#navigatorKey",
+              "decl": "package:state_provider/models.dart#navigatorKey",
+              "type": "flutter#GlobalKey"
+            },
+            "home": {
+              "t": "invoke",
+              "symbol": "state_provider#ShopScreen",
+              "decl": "package:state_provider/shop_screen.dart#ShopScreen",
+              "args": {},
+              "span": {
+                "file": "lib/main.dart",
+                "line": 19
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 19
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 14
+      }
+    },
+    "state_provider#ShopApp.build": {
+      "t": "invoke",
+      "symbol": "provider#MultiProvider",
+      "decl": "package:provider/src/provider.dart#MultiProvider",
+      "args": {
+        "providers": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "provider#ChangeNotifierProvider",
+              "decl": "package:provider/src/change_notifier_provider.dart#ChangeNotifierProvider",
+              "args": {
+                "create": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:16:40",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "state_provider#Session",
+                      "decl": "package:state_provider/models.dart#Session",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 16
+                      }
+                    }
+                  ]
+                }
+              },
+              "type_args": [
+                "state_provider#Session"
+              ],
+              "span": {
+                "file": "lib/main.dart",
+                "line": 16
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "provider#ChangeNotifierProvider",
+              "decl": "package:provider/src/change_notifier_provider.dart#ChangeNotifierProvider",
+              "args": {
+                "create": {
+                  "t": "closure",
+                  "handle": "closure:lib/main.dart:17:40",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "state_provider#Cart",
+                      "decl": "package:state_provider/models.dart#Cart",
+                      "args": {},
+                      "span": {
+                        "file": "lib/main.dart",
+                        "line": 17
+                      }
+                    }
+                  ]
+                }
+              },
+              "type_args": [
+                "state_provider#Cart"
+              ],
+              "span": {
+                "file": "lib/main.dart",
+                "line": 17
+              }
+            }
+          ]
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#MaterialApp",
+          "decl": "package:flutter/src/material/app.dart#MaterialApp",
+          "args": {
+            "navigatorKey": {
+              "t": "expr",
+              "source": "navigatorKey",
+              "symbol": "state_provider#navigatorKey",
+              "decl": "package:state_provider/models.dart#navigatorKey",
+              "type": "flutter#GlobalKey"
+            },
+            "home": {
+              "t": "invoke",
+              "symbol": "state_provider#ShopScreen",
+              "decl": "package:state_provider/shop_screen.dart#ShopScreen",
+              "args": {},
+              "span": {
+                "file": "lib/main.dart",
+                "line": 19
+              }
+            }
+          },
+          "span": {
+            "file": "lib/main.dart",
+            "line": 19
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 14
+      }
+    },
+    "state_provider#OrderScreen": {
+      "t": "invoke",
+      "symbol": "flutter#PopScope",
+      "decl": "package:flutter/src/widgets/pop_scope.dart#PopScope",
+      "args": {
+        "canPop": {
+          "t": "literal",
+          "value": false
+        },
+        "onPopInvokedWithResult": {
+          "t": "closure",
+          "handle": "closure:lib/order_screen.dart:34:31",
+          "params": [
+            "didPop",
+            "result"
+          ],
+          "returns": []
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Scaffold",
+          "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+          "args": {
+            "appBar": {
+              "t": "invoke",
+              "symbol": "flutter#AppBar",
+              "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+              "args": {
+                "title": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Order",
+                      "span": {
+                        "file": "lib/order_screen.dart",
+                        "line": 44
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/order_screen.dart",
+                    "line": 44
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/order_screen.dart",
+                "line": 44
+              }
+            },
+            "body": {
+              "t": "invoke",
+              "symbol": "state_provider#_PlaceBar",
+              "decl": "package:state_provider/order_screen.dart#_PlaceBar",
+              "args": {
+                "model": {
+                  "t": "expr",
+                  "source": "model",
+                  "symbol": "state_provider#OrderScreen.model",
+                  "decl": "package:state_provider/order_screen.dart#OrderScreen.model",
+                  "type": "state_provider#OrderModel"
+                }
+              },
+              "span": {
+                "file": "lib/order_screen.dart",
+                "line": 45
+              }
+            }
+          },
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 43
+          }
+        }
+      },
+      "type_args": [
+        "dart:core#Object"
+      ],
+      "span": {
+        "file": "lib/order_screen.dart",
+        "line": 32
+      }
+    },
+    "state_provider#OrderScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#PopScope",
+      "decl": "package:flutter/src/widgets/pop_scope.dart#PopScope",
+      "args": {
+        "canPop": {
+          "t": "literal",
+          "value": false
+        },
+        "onPopInvokedWithResult": {
+          "t": "closure",
+          "handle": "closure:lib/order_screen.dart:34:31",
+          "params": [
+            "didPop",
+            "result"
+          ],
+          "returns": []
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Scaffold",
+          "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+          "args": {
+            "appBar": {
+              "t": "invoke",
+              "symbol": "flutter#AppBar",
+              "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+              "args": {
+                "title": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Order",
+                      "span": {
+                        "file": "lib/order_screen.dart",
+                        "line": 44
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/order_screen.dart",
+                    "line": 44
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/order_screen.dart",
+                "line": 44
+              }
+            },
+            "body": {
+              "t": "invoke",
+              "symbol": "state_provider#_PlaceBar",
+              "decl": "package:state_provider/order_screen.dart#_PlaceBar",
+              "args": {
+                "model": {
+                  "t": "expr",
+                  "source": "model",
+                  "symbol": "state_provider#OrderScreen.model",
+                  "decl": "package:state_provider/order_screen.dart#OrderScreen.model",
+                  "type": "state_provider#OrderModel"
+                }
+              },
+              "span": {
+                "file": "lib/order_screen.dart",
+                "line": 45
+              }
+            }
+          },
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 43
+          }
+        }
+      },
+      "type_args": [
+        "dart:core#Object"
+      ],
+      "span": {
+        "file": "lib/order_screen.dart",
+        "line": 32
+      }
+    },
+    "state_provider#_PlaceBar": {
+      "t": "invoke",
+      "symbol": "flutter#ElevatedButton",
+      "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+      "args": {
+        "onPressed": {
+          "t": "closure",
+          "handle": "package:state_provider/order_screen.dart#Command.execute",
+          "symbol": "state_provider#Command.execute",
+          "decl": "package:state_provider/order_screen.dart#Command.execute",
+          "params": [],
+          "returns": []
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Place order",
+              "span": {
+                "file": "lib/order_screen.dart",
+                "line": 86
+              }
+            }
+          },
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 86
+          }
+        }
+      },
+      "span": {
+        "file": "lib/order_screen.dart",
+        "line": 84
+      }
+    },
+    "state_provider#_PlaceBar.createState": {
+      "t": "invoke",
+      "symbol": "state_provider#_PlaceBarState",
+      "decl": "package:state_provider/order_screen.dart#_PlaceBarState",
+      "args": {},
+      "span": {
+        "file": "lib/order_screen.dart",
+        "line": 57
+      }
+    },
+    "state_provider#_PlaceBarState": {
+      "t": "invoke",
+      "symbol": "flutter#ElevatedButton",
+      "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+      "args": {
+        "onPressed": {
+          "t": "closure",
+          "handle": "package:state_provider/order_screen.dart#Command.execute",
+          "symbol": "state_provider#Command.execute",
+          "decl": "package:state_provider/order_screen.dart#Command.execute",
+          "params": [],
+          "returns": []
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Place order",
+              "span": {
+                "file": "lib/order_screen.dart",
+                "line": 86
+              }
+            }
+          },
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 86
+          }
+        }
+      },
+      "span": {
+        "file": "lib/order_screen.dart",
+        "line": 84
+      }
+    },
+    "state_provider#_PlaceBarState.build": {
+      "t": "invoke",
+      "symbol": "flutter#ElevatedButton",
+      "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+      "args": {
+        "onPressed": {
+          "t": "closure",
+          "handle": "package:state_provider/order_screen.dart#Command.execute",
+          "symbol": "state_provider#Command.execute",
+          "decl": "package:state_provider/order_screen.dart#Command.execute",
+          "params": [],
+          "returns": []
+        },
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Place order",
+              "span": {
+                "file": "lib/order_screen.dart",
+                "line": 86
+              }
+            }
+          },
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 86
+          }
+        }
+      },
+      "span": {
+        "file": "lib/order_screen.dart",
+        "line": 84
+      }
+    },
+    "state_provider#ReceiptScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Receipt",
+                  "span": {
+                    "file": "lib/order_screen.dart",
+                    "line": 96
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/order_screen.dart",
+                "line": 96
+              }
+            }
+          },
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 96
+          }
+        }
+      },
+      "span": {
+        "file": "lib/order_screen.dart",
+        "line": 96
+      }
+    },
+    "state_provider#ReceiptScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Receipt",
+                  "span": {
+                    "file": "lib/order_screen.dart",
+                    "line": 96
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/order_screen.dart",
+                "line": 96
+              }
+            }
+          },
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 96
+          }
+        }
+      },
+      "span": {
+        "file": "lib/order_screen.dart",
+        "line": 96
+      }
+    },
+    "state_provider#ShopScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Shop",
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 45
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/shop_screen.dart",
+                "line": 45
+              }
+            },
+            "actions": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IconButton",
+                  "decl": "package:flutter/src/material/icon_button.dart#IconButton",
+                  "args": {
+                    "tooltip": {
+                      "t": "literal",
+                      "value": "Cart",
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 48
+                      }
+                    },
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.shopping_cart",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.shopping_cart"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 23310
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 49
+                      }
+                    },
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "package:state_provider/models.dart#Cart.open",
+                      "symbol": "state_provider#Cart.open",
+                      "decl": "package:state_provider/models.dart#Cart.open",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 47
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 44
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/shop_screen.dart:57:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Cart.add",
+                          "decl": "package:state_provider/models.dart#Cart.add",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "provider#ReadContext.read",
+                            "decl": "package:provider/src/provider.dart#ReadContext.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "args": {},
+                            "type": "state_provider#Cart",
+                            "type_args": [
+                              "state_provider#Cart"
+                            ],
+                            "span": {
+                              "file": "lib/shop_screen.dart",
+                              "line": 57
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "apple",
+                              "span": {
+                                "file": "lib/shop_screen.dart",
+                                "line": 57
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 57
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Add apple",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 58
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 58
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 56
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/shop_screen.dart:61:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#Navigator.push",
+                          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.push",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "1": {
+                              "t": "invoke",
+                              "symbol": "flutter#MaterialPageRoute",
+                              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                              "args": {
+                                "builder": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/shop_screen.dart:64:26",
+                                  "params": [
+                                    "context"
+                                  ],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "state_provider#OrderScreen",
+                                      "decl": "package:state_provider/order_screen.dart#OrderScreen",
+                                      "args": {
+                                        "model": {
+                                          "t": "invoke",
+                                          "symbol": "state_provider#OrderModel",
+                                          "decl": "package:state_provider/order_screen.dart#OrderModel",
+                                          "args": {},
+                                          "span": {
+                                            "file": "lib/shop_screen.dart",
+                                            "line": 64
+                                          }
+                                        }
+                                      },
+                                      "span": {
+                                        "file": "lib/shop_screen.dart",
+                                        "line": 64
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              "span": {
+                                "file": "lib/shop_screen.dart",
+                                "line": 63
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 61
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Order",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 67
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 67
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 60
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/shop_screen.dart:70:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Session.signOut",
+                          "decl": "package:state_provider/models.dart#Session.signOut",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "provider#Provider.of",
+                            "decl": "package:provider/src/provider.dart#Provider.of",
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "context",
+                                "type": "flutter#BuildContext",
+                                "param": "context"
+                              },
+                              "listen": {
+                                "t": "literal",
+                                "value": false
+                              }
+                            },
+                            "type": "state_provider#Session",
+                            "type_args": [
+                              "state_provider#Session"
+                            ],
+                            "span": {
+                              "file": "lib/shop_screen.dart",
+                              "line": 71
+                            }
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 71
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Sign out",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 72
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 72
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 69
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 54
+          }
+        }
+      },
+      "span": {
+        "file": "lib/shop_screen.dart",
+        "line": 43
+      }
+    },
+    "state_provider#ShopScreen.createState": {
+      "t": "invoke",
+      "symbol": "state_provider#_ShopScreenState",
+      "decl": "package:state_provider/shop_screen.dart#_ShopScreenState",
+      "args": {},
+      "span": {
+        "file": "lib/shop_screen.dart",
+        "line": 12
+      }
+    },
+    "state_provider#_ShopScreenState": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Shop",
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 45
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/shop_screen.dart",
+                "line": 45
+              }
+            },
+            "actions": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IconButton",
+                  "decl": "package:flutter/src/material/icon_button.dart#IconButton",
+                  "args": {
+                    "tooltip": {
+                      "t": "literal",
+                      "value": "Cart",
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 48
+                      }
+                    },
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.shopping_cart",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.shopping_cart"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 23310
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 49
+                      }
+                    },
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "package:state_provider/models.dart#Cart.open",
+                      "symbol": "state_provider#Cart.open",
+                      "decl": "package:state_provider/models.dart#Cart.open",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 47
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 44
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/shop_screen.dart:57:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Cart.add",
+                          "decl": "package:state_provider/models.dart#Cart.add",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "provider#ReadContext.read",
+                            "decl": "package:provider/src/provider.dart#ReadContext.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "args": {},
+                            "type": "state_provider#Cart",
+                            "type_args": [
+                              "state_provider#Cart"
+                            ],
+                            "span": {
+                              "file": "lib/shop_screen.dart",
+                              "line": 57
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "apple",
+                              "span": {
+                                "file": "lib/shop_screen.dart",
+                                "line": 57
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 57
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Add apple",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 58
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 58
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 56
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/shop_screen.dart:61:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#Navigator.push",
+                          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.push",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "1": {
+                              "t": "invoke",
+                              "symbol": "flutter#MaterialPageRoute",
+                              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                              "args": {
+                                "builder": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/shop_screen.dart:64:26",
+                                  "params": [
+                                    "context"
+                                  ],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "state_provider#OrderScreen",
+                                      "decl": "package:state_provider/order_screen.dart#OrderScreen",
+                                      "args": {
+                                        "model": {
+                                          "t": "invoke",
+                                          "symbol": "state_provider#OrderModel",
+                                          "decl": "package:state_provider/order_screen.dart#OrderModel",
+                                          "args": {},
+                                          "span": {
+                                            "file": "lib/shop_screen.dart",
+                                            "line": 64
+                                          }
+                                        }
+                                      },
+                                      "span": {
+                                        "file": "lib/shop_screen.dart",
+                                        "line": 64
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              "span": {
+                                "file": "lib/shop_screen.dart",
+                                "line": 63
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 61
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Order",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 67
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 67
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 60
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/shop_screen.dart:70:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Session.signOut",
+                          "decl": "package:state_provider/models.dart#Session.signOut",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "provider#Provider.of",
+                            "decl": "package:provider/src/provider.dart#Provider.of",
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "context",
+                                "type": "flutter#BuildContext",
+                                "param": "context"
+                              },
+                              "listen": {
+                                "t": "literal",
+                                "value": false
+                              }
+                            },
+                            "type": "state_provider#Session",
+                            "type_args": [
+                              "state_provider#Session"
+                            ],
+                            "span": {
+                              "file": "lib/shop_screen.dart",
+                              "line": 71
+                            }
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 71
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Sign out",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 72
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 72
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 69
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 54
+          }
+        }
+      },
+      "span": {
+        "file": "lib/shop_screen.dart",
+        "line": 43
+      }
+    },
+    "state_provider#_ShopScreenState.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Shop",
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 45
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/shop_screen.dart",
+                "line": 45
+              }
+            },
+            "actions": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#IconButton",
+                  "decl": "package:flutter/src/material/icon_button.dart#IconButton",
+                  "args": {
+                    "tooltip": {
+                      "t": "literal",
+                      "value": "Cart",
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 48
+                      }
+                    },
+                    "icon": {
+                      "t": "invoke",
+                      "symbol": "flutter#Icon",
+                      "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                      "args": {
+                        "0": {
+                          "t": "const",
+                          "symbol": "flutter#Icons.shopping_cart",
+                          "value": {
+                            "t": "expr",
+                            "source": "Icons.shopping_cart"
+                          },
+                          "span": {
+                            "file": "package:flutter/src/material/icons.dart",
+                            "line": 23310
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 49
+                      }
+                    },
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "package:state_provider/models.dart#Cart.open",
+                      "symbol": "state_provider#Cart.open",
+                      "decl": "package:state_provider/models.dart#Cart.open",
+                      "params": [],
+                      "returns": []
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 47
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 44
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/shop_screen.dart:57:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Cart.add",
+                          "decl": "package:state_provider/models.dart#Cart.add",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "provider#ReadContext.read",
+                            "decl": "package:provider/src/provider.dart#ReadContext.read",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "args": {},
+                            "type": "state_provider#Cart",
+                            "type_args": [
+                              "state_provider#Cart"
+                            ],
+                            "span": {
+                              "file": "lib/shop_screen.dart",
+                              "line": 57
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "literal",
+                              "value": "apple",
+                              "span": {
+                                "file": "lib/shop_screen.dart",
+                                "line": 57
+                              }
+                            }
+                          },
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 57
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Add apple",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 58
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 58
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 56
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/shop_screen.dart:61:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "flutter#Navigator.push",
+                          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.push",
+                          "args": {
+                            "0": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "1": {
+                              "t": "invoke",
+                              "symbol": "flutter#MaterialPageRoute",
+                              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+                              "args": {
+                                "builder": {
+                                  "t": "closure",
+                                  "handle": "closure:lib/shop_screen.dart:64:26",
+                                  "params": [
+                                    "context"
+                                  ],
+                                  "returns": [
+                                    {
+                                      "t": "invoke",
+                                      "symbol": "state_provider#OrderScreen",
+                                      "decl": "package:state_provider/order_screen.dart#OrderScreen",
+                                      "args": {
+                                        "model": {
+                                          "t": "invoke",
+                                          "symbol": "state_provider#OrderModel",
+                                          "decl": "package:state_provider/order_screen.dart#OrderModel",
+                                          "args": {},
+                                          "span": {
+                                            "file": "lib/shop_screen.dart",
+                                            "line": 64
+                                          }
+                                        }
+                                      },
+                                      "span": {
+                                        "file": "lib/shop_screen.dart",
+                                        "line": 64
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              "span": {
+                                "file": "lib/shop_screen.dart",
+                                "line": 63
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 61
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Order",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 67
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 67
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 60
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#TextButton",
+                  "decl": "package:flutter/src/material/text_button.dart#TextButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/shop_screen.dart:70:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "state_provider#Session.signOut",
+                          "decl": "package:state_provider/models.dart#Session.signOut",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "provider#Provider.of",
+                            "decl": "package:provider/src/provider.dart#Provider.of",
+                            "args": {
+                              "0": {
+                                "t": "expr",
+                                "source": "context",
+                                "type": "flutter#BuildContext",
+                                "param": "context"
+                              },
+                              "listen": {
+                                "t": "literal",
+                                "value": false
+                              }
+                            },
+                            "type": "state_provider#Session",
+                            "type_args": [
+                              "state_provider#Session"
+                            ],
+                            "span": {
+                              "file": "lib/shop_screen.dart",
+                              "line": 71
+                            }
+                          },
+                          "args": {},
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 71
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Sign out",
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 72
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 72
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/shop_screen.dart",
+                    "line": 69
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 54
+          }
+        }
+      },
+      "span": {
+        "file": "lib/shop_screen.dart",
+        "line": 43
+      }
+    }
+  },
+  "values": {
+    "state_provider#navigatorKey": {
+      "t": "const",
+      "symbol": "state_provider#navigatorKey",
+      "value": {
+        "t": "invoke",
+        "symbol": "flutter#GlobalKey",
+        "decl": "package:flutter/src/widgets/framework.dart#GlobalKey",
+        "args": {},
+        "type_args": [
+          "flutter#NavigatorState"
+        ],
+        "span": {
+          "file": "lib/models.dart",
+          "line": 5
+        }
+      },
+      "span": {
+        "file": "lib/models.dart",
+        "line": 5
+      }
+    }
+  },
+  "constructors": {},
+  "calls": {
+    "closure:lib/cart_screen.dart:14:18": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ElevatedButton",
+          "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+          "args": {
+            "onPressed": {
+              "t": "closure",
+              "handle": "closure:lib/cart_screen.dart:15:22",
+              "params": [],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "state_provider#Cart.add",
+                  "decl": "package:state_provider/models.dart#Cart.add",
+                  "receiver": {
+                    "t": "expr",
+                    "source": "cart",
+                    "type": "state_provider#Cart"
+                  },
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "pear",
+                      "span": {
+                        "file": "lib/cart_screen.dart",
+                        "line": 15
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/cart_screen.dart",
+                    "line": 15
+                  }
+                }
+              ]
+            },
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Add pear",
+                  "span": {
+                    "file": "lib/cart_screen.dart",
+                    "line": 16
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/cart_screen.dart",
+                "line": 16
+              }
+            }
+          },
+          "span": {
+            "file": "lib/cart_screen.dart",
+            "line": 14
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/cart_screen.dart:15:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#Cart.add",
+          "decl": "package:state_provider/models.dart#Cart.add",
+          "receiver": {
+            "t": "expr",
+            "source": "cart",
+            "type": "state_provider#Cart"
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "pear",
+              "span": {
+                "file": "lib/cart_screen.dart",
+                "line": 15
+              }
+            }
+          },
+          "span": {
+            "file": "lib/cart_screen.dart",
+            "line": 15
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/checkout_screen.dart:52:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#Task.run",
+          "decl": "package:state_provider/checkout_screen.dart#Task.run",
+          "receiver": {
+            "t": "expr",
+            "source": "_payment",
+            "symbol": "state_provider#_CheckoutScreenState._payment",
+            "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._payment",
+            "type": "state_provider#Task"
+          },
+          "args": {},
+          "span": {
+            "file": "lib/checkout_screen.dart",
+            "line": 52
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/checkout_screen.dart:56:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#Task.run",
+          "decl": "package:state_provider/checkout_screen.dart#Task.run",
+          "receiver": {
+            "t": "expr",
+            "source": "_shipping",
+            "symbol": "state_provider#_CheckoutScreenState._shipping",
+            "decl": "package:state_provider/checkout_screen.dart#_CheckoutScreenState._shipping",
+            "type": "state_provider#Task"
+          },
+          "args": {},
+          "span": {
+            "file": "lib/checkout_screen.dart",
+            "line": 56
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/main.dart:16:40": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#Session",
+          "decl": "package:state_provider/models.dart#Session",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 16
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/main.dart:17:40": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#Cart",
+          "decl": "package:state_provider/models.dart#Cart",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 17
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/models.dart:26:40": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#CartScreen",
+          "decl": "package:state_provider/cart_screen.dart#CartScreen",
+          "args": {},
+          "span": {
+            "file": "lib/models.dart",
+            "line": 26
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/order_screen.dart:34:31": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#showDialog",
+          "decl": "package:flutter/src/material/dialog.dart#showDialog",
+          "args": {
+            "context": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "builder": {
+              "t": "closure",
+              "handle": "closure:lib/order_screen.dart:38:22",
+              "params": [
+                "context"
+              ],
+              "returns": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#AlertDialog",
+                  "decl": "package:flutter/src/material/dialog.dart#AlertDialog",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Leave without ordering?",
+                          "span": {
+                            "file": "lib/order_screen.dart",
+                            "line": 39
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/order_screen.dart",
+                        "line": 39
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/order_screen.dart",
+                    "line": 39
+                  }
+                }
+              ]
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 36
+          }
+        },
+        "conditions": [
+          {
+            "op": "not",
+            "arg": {
+              "op": "test",
+              "value": {
+                "t": "expr",
+                "source": "didPop",
+                "type": "dart:core#bool"
+              }
+            },
+            "span": {
+              "file": "lib/order_screen.dart",
+              "line": 35
+            }
+          }
+        ]
+      }
+    ],
+    "closure:lib/order_screen.dart:38:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#AlertDialog",
+          "decl": "package:flutter/src/material/dialog.dart#AlertDialog",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Leave without ordering?",
+                  "span": {
+                    "file": "lib/order_screen.dart",
+                    "line": 39
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/order_screen.dart",
+                "line": 39
+              }
+            }
+          },
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 39
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/shop_screen.dart:57:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "provider#ReadContext.read",
+          "decl": "package:provider/src/provider.dart#ReadContext.read",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {},
+          "type": "state_provider#Cart",
+          "type_args": [
+            "state_provider#Cart"
+          ],
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 57
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#Cart.add",
+          "decl": "package:state_provider/models.dart#Cart.add",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "provider#ReadContext.read",
+            "decl": "package:provider/src/provider.dart#ReadContext.read",
+            "receiver": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "args": {},
+            "type": "state_provider#Cart",
+            "type_args": [
+              "state_provider#Cart"
+            ],
+            "span": {
+              "file": "lib/shop_screen.dart",
+              "line": 57
+            }
+          },
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "apple",
+              "span": {
+                "file": "lib/shop_screen.dart",
+                "line": 57
+              }
+            }
+          },
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 57
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/shop_screen.dart:61:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Navigator.push",
+          "decl": "package:flutter/src/widgets/navigator.dart#Navigator.push",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "1": {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPageRoute",
+              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/shop_screen.dart:64:26",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "state_provider#OrderScreen",
+                      "decl": "package:state_provider/order_screen.dart#OrderScreen",
+                      "args": {
+                        "model": {
+                          "t": "invoke",
+                          "symbol": "state_provider#OrderModel",
+                          "decl": "package:state_provider/order_screen.dart#OrderModel",
+                          "args": {},
+                          "span": {
+                            "file": "lib/shop_screen.dart",
+                            "line": 64
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/shop_screen.dart",
+                        "line": 64
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/shop_screen.dart",
+                "line": 63
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 61
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/shop_screen.dart:64:26": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#OrderScreen",
+          "decl": "package:state_provider/order_screen.dart#OrderScreen",
+          "args": {
+            "model": {
+              "t": "invoke",
+              "symbol": "state_provider#OrderModel",
+              "decl": "package:state_provider/order_screen.dart#OrderModel",
+              "args": {},
+              "span": {
+                "file": "lib/shop_screen.dart",
+                "line": 64
+              }
+            }
+          },
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 64
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/shop_screen.dart:70:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "provider#Provider.of",
+          "decl": "package:provider/src/provider.dart#Provider.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "listen": {
+              "t": "literal",
+              "value": false
+            }
+          },
+          "type": "state_provider#Session",
+          "type_args": [
+            "state_provider#Session"
+          ],
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 71
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#Session.signOut",
+          "decl": "package:state_provider/models.dart#Session.signOut",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "provider#Provider.of",
+            "decl": "package:provider/src/provider.dart#Provider.of",
+            "args": {
+              "0": {
+                "t": "expr",
+                "source": "context",
+                "type": "flutter#BuildContext",
+                "param": "context"
+              },
+              "listen": {
+                "t": "literal",
+                "value": false
+              }
+            },
+            "type": "state_provider#Session",
+            "type_args": [
+              "state_provider#Session"
+            ],
+            "span": {
+              "file": "lib/shop_screen.dart",
+              "line": 71
+            }
+          },
+          "args": {},
+          "span": {
+            "file": "lib/shop_screen.dart",
+            "line": 71
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "package:state_provider/models.dart#Cart.open": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#NavigatorState.push",
+          "decl": "package:flutter/src/widgets/navigator.dart#NavigatorState.push",
+          "receiver": {
+            "t": "expr",
+            "source": "navigatorKey.currentState",
+            "symbol": "flutter#GlobalKey.currentState",
+            "decl": "package:flutter/src/widgets/framework.dart#GlobalKey.currentState",
+            "type": "flutter#NavigatorState"
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "flutter#MaterialPageRoute",
+              "decl": "package:flutter/src/material/page.dart#MaterialPageRoute",
+              "args": {
+                "builder": {
+                  "t": "closure",
+                  "handle": "closure:lib/models.dart:26:40",
+                  "params": [
+                    "context"
+                  ],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "state_provider#CartScreen",
+                      "decl": "package:state_provider/cart_screen.dart#CartScreen",
+                      "args": {},
+                      "span": {
+                        "file": "lib/models.dart",
+                        "line": 26
+                      }
+                    }
+                  ]
+                }
+              },
+              "span": {
+                "file": "lib/models.dart",
+                "line": 26
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/models.dart",
+            "line": 25
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "package:state_provider/order_screen.dart#Command.execute": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#Command._action",
+          "decl": "package:state_provider/order_screen.dart#Command._action",
+          "args": {},
+          "type": "dart:async#Future",
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 12
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "state_provider#Command.completed",
+          "decl": "package:state_provider/order_screen.dart#Command.completed",
+          "args": {
+            "value": {
+              "t": "literal",
+              "value": true
+            }
+          },
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 13
+          }
+        },
+        "conditions": [],
+        "set": true
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#ChangeNotifier.notifyListeners",
+          "decl": "package:flutter/src/foundation/change_notifier.dart#ChangeNotifier.notifyListeners",
+          "args": {},
+          "span": {
+            "file": "lib/order_screen.dart",
+            "line": 14
+          }
+        },
+        "conditions": []
+      }
+    ]
+  }
+}

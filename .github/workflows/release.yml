@@ -1,0 +1,181 @@
+# Builds Helpwright's downloads when a version is published, and nothing else: no tests (run
+# `pnpm check:full` before tagging) and never on pushes or pull requests.
+#
+#   git tag v0.1.0 && git push origin v0.1.0
+#
+# Each platform's two files (`helpwright` and `helpwright_dart_helper`) are built on a machine of that
+# platform, because the helper is compiled machine code. `install.sh` and `install.ps1` download
+# the archives this writes: keep their names in step (a test checks it). Each archive also holds
+# `LICENSE`, `NOTICE` and `THIRD-PARTY-NOTICES`.
+#
+# Each archive gets a GitHub build attestation that `gh attestation verify` checks. It is signed in a
+# job of its own, which runs no code from this repository or its dependencies: the build job never
+# holds the signing token. It needs a public repository (or a plan with attestations), so the first
+# real check is the first public release.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build ${{ matrix.target }}
+    strategy:
+      # Every platform runs to the end, so one run shows every platform that fails. The release
+      # still needs all five.
+      fail-fast: false
+      matrix:
+        include:
+          - { os: macos-15, target: macos-arm64 }
+          - { os: macos-15-intel, target: macos-x64 }
+          # The oldest supported Ubuntu, so the binaries run on older Linux too.
+          - { os: ubuntu-22.04, target: linux-x64 }
+          - { os: ubuntu-22.04-arm, target: linux-arm64 }
+          - { os: windows-2022, target: windows-x64 }
+    runs-on: ${{ matrix.os }}
+    # No signing token here: this job runs dependencies' install scripts, the build and the built
+    # programs. The attest job signs what it uploads.
+    permissions:
+      contents: read
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+
+      # The Dart SDK of Flutter 3.41.8; the helper needs Dart only, not Flutter.
+      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1.8.2
+        with:
+          sdk: '3.11.5'
+
+      - name: The tag is the version, and CHANGELOG.md has its dated section
+        run: |
+          version="$(node -p "require('./packages/cli/package.json').version")"
+          if [ "$GITHUB_REF_NAME" != "v$version" ]; then
+            echo "The tag $GITHUB_REF_NAME is not v$version (packages/cli/package.json)." >&2
+            exit 1
+          fi
+          if ! grep -q "^## $version " CHANGELOG.md; then
+            echo "CHANGELOG.md has no section for $version." >&2
+            exit 1
+          fi
+          if grep -q "^## $version .*unreleased" CHANGELOG.md; then
+            echo "CHANGELOG.md still calls $version unreleased: give it the release date." >&2
+            exit 1
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      # pnpm itself, at the version package.json pins (packageManager).
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      # The licenses of what the two programs bundle, written to dist/THIRD-PARTY-NOTICES.
+      - run: pnpm notices
+
+      - name: Pack
+        run: |
+          # No version in the name: the install scripts fetch releases/latest/download/<name>.
+          name="helpwright-${{ matrix.target }}"
+          mkdir -p "out/$name"
+          if [ "$RUNNER_OS" = Windows ]; then exe=.exe; else exe=; fi
+          cp "dist/helpwright$exe" "dist/helpwright_dart_helper$exe" "out/$name/"
+          # Every archive carries Helpwright's license and the third-party notices; the install
+          # scripts copy only the two programs. A missing file fails the step.
+          cp LICENSE NOTICE dist/THIRD-PARTY-NOTICES "out/$name/"
+          [ "$("out/$name/helpwright$exe" --version | tr -d '\r')" = "helpwright $VERSION" ]
+          [ "$("out/$name/helpwright_dart_helper$exe" --version | tr -d '\r')" = "helpwright_dart_helper $VERSION" ]
+          if [ "$RUNNER_OS" = Windows ]; then
+            (cd out && 7z a -tzip "../$name.zip" "$name" > /dev/null)
+          elif [ "$RUNNER_OS" = macOS ]; then
+            # Without macOS's file data (com.apple.provenance), which GNU tar warns about on Linux.
+            tar --no-xattrs --no-mac-metadata -czf "$name.tar.gz" -C out "$name"
+          else
+            tar --no-xattrs -czf "$name.tar.gz" -C out "$name"
+          fi
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ matrix.target }}
+          path: helpwright-${{ matrix.target }}.*
+          if-no-files-found: error
+
+  # Signs every archive the build uploaded. Only this job holds the signing token, and it runs no
+  # code from this repository or its dependencies: no checkout, no run steps.
+  attest:
+    name: Attest the archives
+    needs: build
+    runs-on: ubuntu-24.04
+    # A job's own list replaces the workflow's.
+    permissions:
+      contents: read
+      # The token the attestation is signed with.
+      id-token: write
+      # Stores the signed attestation in this repository.
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: release
+          merge-multiple: true
+
+      # Records that this workflow, in this repository, built the archive. Anyone can check a download
+      # with `gh attestation verify` (see the README). Where attestations are unavailable (a private
+      # repository on a plan without them) the step fails rather than being skipped, so a release is
+      # never published without one.
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: release/helpwright-*
+
+  release:
+    name: Publish the release
+    # After the attestations, so a release is never published without them.
+    needs: [build, attest]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: release
+          merge-multiple: true
+
+      - name: Checksums and notes
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          (cd release && sha256sum helpwright-* > SHA256SUMS && cat SHA256SUMS)
+          # The version's section of CHANGELOG.md, without its heading.
+          awk -v v="## $version " 'index($0, v) == 1 { on = 1; next } /^## / { on = 0 } on' \
+            CHANGELOG.md > notes.md
+          grep -q . notes.md
+
+      # A re-run (after one platform failed) uploads the files again into the release it made.
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A version with a hyphen (0.2.0-beta.1) is a pre-release, which GitHub's latest release,
+          # and so the install scripts, skip.
+          case "${GITHUB_REF_NAME#v}" in
+            *-*) prerelease=true ;;
+            *) prerelease=false ;;
+          esac
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" release/* --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" release/* --prerelease="$prerelease" \
+              --title "helpwright ${GITHUB_REF_NAME#v}" --notes-file notes.md
+          fi

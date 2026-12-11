@@ -1,0 +1,292 @@
+---
+/**
+ * The install command, built from src/site.config.ts (never hard-coded in pages).
+ *   <InstallCommand />                      tabs: macOS/Linux · Windows
+ *   <InstallCommand os="unix" />            one command
+ *   <InstallCommand skill />                install with the skill (--skill claude --global --project …)
+ *   <InstallCommand skill agents="claude,codex" />
+ *   <InstallCommand uninstall />            the installer's uninstall form
+ * Without JS: both commands show as plain selectable text. With JS: tabs + a copy button.
+ */
+import { siteConfig, installSh, installPs1 } from '../site.config';
+
+interface Props {
+  os?: 'unix' | 'windows';
+  skill?: boolean;
+  agents?: string;
+  uninstall?: boolean;
+  note?: boolean;
+}
+const { os, skill = false, agents = 'claude', uninstall = false, note = true } = Astro.props;
+
+let unix = `curl -fsSL ${installSh} | sh`;
+let windows = `irm ${installPs1} | iex`;
+if (skill) {
+  unix = `curl -fsSL ${installSh} | sh -s -- --skill ${agents} --global --project ~/apps/my_app`;
+  windows = `& ([scriptblock]::Create((irm ${installPs1}))) -Skill ${agents} -Global -Project C:\\apps\\my_app`;
+}
+if (uninstall) {
+  unix = `curl -fsSL ${installSh} | sh -s -- --uninstall`;
+  windows = `$env:HELPWRIGHT_UNINSTALL = '1'; irm ${installPs1} | iex`;
+}
+
+const panels = [
+  { id: 'unix', label: 'macOS / Linux', prompt: '$', command: unix },
+  { id: 'windows', label: 'Windows (PowerShell)', prompt: 'PS>', command: windows },
+].filter((p) => !os || p.id === os);
+const uid = `install-${Math.random().toString(36).slice(2, 8)}`;
+const tabbed = panels.length > 1;
+---
+
+<helpwright-install class="install not-content" data-tabbed={tabbed ? '' : undefined}>
+  {
+    tabbed && (
+      <div class="install__tabs" role="tablist" aria-label="Operating system" hidden>
+        {panels.map((p, i) => (
+          <button
+            type="button"
+            role="tab"
+            id={`${uid}-tab-${p.id}`}
+            aria-controls={`${uid}-panel-${p.id}`}
+            aria-selected={i === 0 ? 'true' : 'false'}
+            tabindex={i === 0 ? 0 : -1}
+            data-os={p.id}
+          >
+            {p.label}
+          </button>
+        ))}
+      </div>
+    )
+  }
+  {
+    panels.map((p) => (
+      <div
+        class="install__panel"
+        id={`${uid}-panel-${p.id}`}
+        role={tabbed ? 'tabpanel' : undefined}
+        aria-labelledby={tabbed ? `${uid}-tab-${p.id}` : undefined}
+        data-os={p.id}
+      >
+        {tabbed && <p class="install__label">{p.label}</p>}
+        <div class="install__row">
+          <pre class="install__code"><span class="install__prompt" aria-hidden="true">{p.prompt}</span><code>{p.command}</code></pre>
+          <button type="button" class="install__copy" data-command={p.command} hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2" /><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" /></svg>
+            <span class="install__copy-label">Copy</span>
+          </button>
+        </div>
+      </div>
+    ))
+  }
+  <span class="sr-only" aria-live="polite" data-live></span>
+  {
+    note && !siteConfig.repo && (
+      <p class="install__note">
+        Public release coming soon: <code>&lt;repo&gt;</code> becomes the real address on launch.
+      </p>
+    )
+  }
+</helpwright-install>
+
+<script>
+  const PREF = 'helpwright-install-os';
+  class HelpwrightInstall extends HTMLElement {
+    connectedCallback() {
+      const tabs = [...this.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+      const panels = [...this.querySelectorAll<HTMLElement>('.install__panel')];
+      const live = this.querySelector<HTMLElement>('[data-live]');
+      if (tabs.length) {
+        this.querySelector('[role="tablist"]')?.removeAttribute('hidden');
+        this.classList.add('is-tabbed');
+        const select = (os: string, focus = false) => {
+          tabs.forEach((t) => {
+            const on = t.dataset.os === os;
+            t.setAttribute('aria-selected', String(on));
+            t.tabIndex = on ? 0 : -1;
+            if (on && focus) t.focus();
+          });
+          panels.forEach((p) => (p.hidden = p.dataset.os !== os));
+        };
+        let initial = 'unix';
+        try {
+          initial = localStorage.getItem(PREF) || (/Win/.test(navigator.platform) ? 'windows' : 'unix');
+        } catch {}
+        select(initial);
+        tabs.forEach((t, i) => {
+          t.addEventListener('click', () => {
+            select(t.dataset.os!);
+            try {
+              localStorage.setItem(PREF, t.dataset.os!);
+            } catch {}
+          });
+          t.addEventListener('keydown', (e) => {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            e.preventDefault();
+            const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+            select(next.dataset.os!, true);
+          });
+        });
+      }
+      // Clipboard API first; a hidden textarea + execCommand where it is blocked (permissions, old browsers).
+      const copy = async (text: string) => {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.append(ta);
+          ta.select();
+          const ok = document.execCommand('copy');
+          ta.remove();
+          return ok;
+        }
+      };
+      this.querySelectorAll<HTMLButtonElement>('.install__copy').forEach((btn) => {
+        btn.hidden = false;
+        const label = btn.querySelector('.install__copy-label')!;
+        btn.addEventListener('click', async () => {
+          const focused = document.activeElement as HTMLElement | null;
+          const ok = await copy(btn.dataset.command || '');
+          focused?.focus();
+          if (ok) {
+            label.textContent = 'Copied';
+            btn.classList.add('is-copied');
+            if (live) live.textContent = 'Command copied to the clipboard';
+            setTimeout(() => {
+              label.textContent = 'Copy';
+              btn.classList.remove('is-copied');
+              if (live) live.textContent = '';
+            }, 2000);
+          } else if (live) {
+            live.textContent = 'Could not copy: select the command and copy it by hand';
+          }
+        });
+      });
+    }
+  }
+  if (!customElements.get('helpwright-install')) customElements.define('helpwright-install', HelpwrightInstall);
+</script>
+
+<style>
+  .install {
+    display: block;
+    max-width: 100%;
+    margin-block: 1rem;
+  }
+  .install__tabs {
+    display: flex;
+    gap: 0.25rem;
+    border-bottom: var(--hairline);
+    margin-bottom: -1px;
+  }
+  .install__tabs button {
+    font: inherit;
+    font-size: var(--text-small);
+    color: var(--ink-muted);
+    background: none;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-radius: var(--radius) var(--radius) 0 0;
+    padding: 0.4rem 0.8rem;
+    cursor: pointer;
+    margin: 0;
+  }
+  .install__tabs button[aria-selected='true'] {
+    color: var(--ink);
+    background: var(--code-bg);
+    border-color: var(--rule);
+    font-weight: 600;
+  }
+  .install__label {
+    font-size: var(--text-small);
+    color: var(--ink-muted);
+    margin: 0.75rem 0 0.25rem;
+  }
+  .install.is-tabbed .install__label {
+    display: none;
+  }
+  .install__row {
+    display: flex;
+    align-items: stretch;
+    background: var(--code-bg);
+    border: var(--hairline);
+    border-radius: var(--radius);
+    margin: 0;
+  }
+  .install.is-tabbed .install__row {
+    border-top-left-radius: 0;
+  }
+  .install__code {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 0.75rem 1rem;
+    overflow-x: auto;
+    font-family: var(--font-mono);
+    font-size: var(--text-mono);
+    line-height: 1.6;
+    color: var(--ink);
+    background: none;
+    border: 0;
+    white-space: pre;
+  }
+  .install__code code {
+    font: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+    color: inherit;
+  }
+  .install__prompt {
+    color: var(--ink-faint);
+    margin-right: 0.6em;
+    user-select: none;
+  }
+  .install__copy {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font: inherit;
+    font-size: var(--text-small);
+    color: var(--ink-muted);
+    background: none;
+    border: 0;
+    border-left: var(--hairline);
+    padding: 0 0.9rem;
+    cursor: pointer;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    margin: 0;
+    flex: none;
+  }
+  .install__copy:hover {
+    color: var(--accent);
+  }
+  .install__copy.is-copied {
+    color: var(--ok);
+  }
+  .install__copy[hidden] {
+    display: none;
+  }
+  .install__note {
+    margin: 0.5rem 0 0;
+    font-size: var(--text-small);
+    color: var(--ink-muted);
+  }
+  .install__note code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+  }
+  @media (max-width: 30rem) {
+    .install__copy-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+    }
+  }
+</style>

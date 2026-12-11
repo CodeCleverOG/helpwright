@@ -1,0 +1,385 @@
+{
+  "nodes": [
+    {
+      "id": "action.plots.harvest_log",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 32,
+        "symbol": "PlotsPage.build",
+        "confidence": "inferred"
+      },
+      "element": "list_item",
+      "label": "string.lit.harvest_log"
+    },
+    {
+      "id": "action.plots.seeds",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 31,
+        "symbol": "PlotsPage.build",
+        "confidence": "inferred"
+      },
+      "element": "list_item",
+      "label": "string.lit.seeds"
+    },
+    {
+      "id": "action.welcome.pick_a_plot",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 12,
+        "symbol": "WelcomePage.build",
+        "confidence": "inferred"
+      },
+      "element": "list_item",
+      "label": "string.lit.pick_a_plot"
+    },
+    {
+      "id": "condition.opaque.welcome_71fdeb17",
+      "kind": "condition",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 15,
+        "symbol": "_firstPage",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "plot == null"
+    },
+    {
+      "id": "screen.harvest",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 48,
+        "symbol": "HarvestPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.harvest_log",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.plots",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 20,
+        "symbol": "PlotsPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.plots",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.seeds",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 39,
+        "symbol": "SeedsPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.seeds",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.welcome",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 5,
+        "symbol": "WelcomePage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.welcome",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "string.lit.harvest_log",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 32,
+        "symbol": "PlotsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Harvest log"
+      }
+    },
+    {
+      "id": "string.lit.pick_a_plot",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 13,
+        "symbol": "WelcomePage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Pick a plot"
+      }
+    },
+    {
+      "id": "string.lit.plots",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 28,
+        "symbol": "PlotsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Plots"
+      }
+    },
+    {
+      "id": "string.lit.seeds",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 31,
+        "symbol": "PlotsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Seeds"
+      }
+    },
+    {
+      "id": "string.lit.welcome",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages.dart",
+        "line": 11,
+        "symbol": "WelcomePage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.plots.harvest_log",
+      "type": "navigates_to",
+      "to": "screen.harvest",
+      "source": {
+        "file": "lib/tiles.dart",
+        "line": 31,
+        "symbol": "RouteTile.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.plots.seeds",
+      "type": "navigates_to",
+      "to": "screen.seeds",
+      "source": {
+        "file": "lib/tiles.dart",
+        "line": 15,
+        "symbol": "PageTile.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.welcome.pick_a_plot",
+      "type": "navigates_to",
+      "to": "screen.plots",
+      "source": {
+        "file": "lib/tiles.dart",
+        "line": 15,
+        "symbol": "PageTile.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "screen.plots",
+      "type": "contains",
+      "to": "action.plots.harvest_log"
+    },
+    {
+      "from": "screen.plots",
+      "type": "contains",
+      "to": "action.plots.seeds"
+    },
+    {
+      "from": "screen.welcome",
+      "type": "contains",
+      "to": "action.welcome.pick_a_plot"
+    },
+    {
+      "from": "screen.welcome",
+      "type": "gated_by",
+      "to": "condition.opaque.welcome_71fdeb17",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 15,
+        "symbol": "_firstPage",
+        "confidence": "exact"
+      }
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.plots",
+        "screen.welcome"
+      ],
+      "screens": [
+        {
+          "screen": "screen.harvest",
+          "paths": [
+            {
+              "start": "screen.plots",
+              "hops": [
+                {
+                  "action": "action.plots.harvest_log",
+                  "to": "screen.harvest"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.plots",
+          "paths": [
+            {
+              "start": "screen.plots",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.seeds",
+          "paths": [
+            {
+              "start": "screen.plots",
+              "hops": [
+                {
+                  "action": "action.plots.seeds",
+                  "to": "screen.seeds"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.welcome",
+          "paths": [
+            {
+              "start": "screen.welcome",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "GardenApp._shell",
+        "texts": [
+          "Garden"
+        ],
+        "file": "lib/main.dart",
+        "line": 32
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "WelcomePage.build",
+        "texts": [
+          "new"
+        ],
+        "file": "lib/pages.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "GardenApp.start",
+        "file": "lib/main.dart",
+        "line": 24
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "PlotsPage.plot",
+        "file": "lib/pages.dart",
+        "line": 23
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "PageTile.title",
+        "file": "lib/tiles.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "PageTile.page",
+        "file": "lib/tiles.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "RouteTile.title",
+        "file": "lib/tiles.dart",
+        "line": 24
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "RouteTile.route",
+        "file": "lib/tiles.dart",
+        "line": 25
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "GardenApp.build",
+        "file": "lib/main.dart",
+        "line": 27
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "GardenApp._shell",
+        "file": "lib/main.dart",
+        "line": 31
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "HarvestPage.route",
+        "file": "lib/pages.dart",
+        "line": 51
+      }
+    ]
+  }
+}

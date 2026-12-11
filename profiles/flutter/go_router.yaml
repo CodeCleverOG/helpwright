@@ -1,0 +1,53 @@
+# go_router: route tables, shells and tab branches, guards, and context/router
+# navigation. Fixture: nav_go_router. Child route paths are relative to their parent's.
+activate_when: { package: go_router }
+
+screens:
+  routes:
+    - invoke: [go_router#GoRouter, go_router#GoRouter.routingConfig]
+      children: arg.routes
+      initial: arg.initialLocation
+      redirect: arg.redirect
+    - invoke: go_router#GoRoute
+      path: arg.path
+      name: arg.name
+      # pageBuilder returns a Page (MaterialPage, NoTransitionPage, …) that holds the screen.
+      target: [arg.builder.returns, arg.pageBuilder.returns.arg.child]
+      children: arg.routes
+      redirect: arg.redirect
+    - invoke: go_router#ShellRoute
+      shell: [arg.builder.returns, arg.pageBuilder.returns.arg.child]
+      children: arg.routes
+    # A shell whose branches are tabs: the shell's destinations are the nav sections, in order.
+    - invoke: [go_router#StatefulShellRoute, go_router#StatefulShellRoute.indexedStack]
+      shell: [arg.builder.returns, arg.pageBuilder.returns.arg.child]
+      branches: arg.branches
+    - invoke: go_router#StatefulShellBranch
+      children: arg.routes
+      initial: arg.initialLocation
+
+effects:
+  # go = replace the stack (fixtures/README.md § Effects); pop closes.
+  close:
+    - call: [go_router#GoRouterHelper.pop, go_router#GoRouter.pop]
+  navigate:
+    - { call: [go_router#GoRouterHelper.go, go_router#GoRouter.go], route: arg.0, mode: replace }
+    - call: [go_router#GoRouterHelper.goNamed, go_router#GoRouter.goNamed]
+      name: arg.0
+      mode: replace
+    - { call: [go_router#GoRouterHelper.push, go_router#GoRouter.push], route: arg.0 }
+    - { call: [go_router#GoRouterHelper.pushNamed, go_router#GoRouter.pushNamed], name: arg.0 }
+    - call:
+        - go_router#GoRouterHelper.pushReplacement
+        - go_router#GoRouterHelper.replace
+        - go_router#GoRouter.pushReplacement
+        - go_router#GoRouter.replace
+      route: arg.0
+      mode: replace
+    - call:
+        - go_router#GoRouterHelper.pushReplacementNamed
+        - go_router#GoRouterHelper.replaceNamed
+        - go_router#GoRouter.pushReplacementNamed
+        - go_router#GoRouter.replaceNamed
+      name: arg.0
+      mode: replace

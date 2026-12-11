@@ -1,0 +1,22 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import { siteConfig, repoUrl } from '../../site.config';
+---
+
+<Default><slot /></Default>
+<p class="helpwright-docs-footer">
+  {siteConfig.name} {siteConfig.version} · {siteConfig.stage}
+  {siteConfig.license && <> · {siteConfig.license}</>}
+  {repoUrl && <> · <a href={repoUrl}>GitHub</a></>}
+  · No cookies, no analytics.
+</p>
+
+<style>
+  .helpwright-docs-footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: var(--hairline);
+    font-size: var(--sl-text-xs);
+    color: var(--ink-muted);
+  }
+</style>

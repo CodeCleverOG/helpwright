@@ -1,0 +1,639 @@
+{
+  "nodes": [
+    {
+      "id": "action.sign_up.create_account",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 79,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.create_account",
+      "reaches": [
+        {
+          "symbol": "Api.register",
+          "file": "lib/api.dart",
+          "line": 2
+        },
+        {
+          "symbol": "_SignUpScreenState._submit",
+          "file": "lib/screens/sign_up_screen.dart",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "field.sign_up.about_you",
+      "kind": "field",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 70,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "label": "string.lit.about_you",
+      "input_type": "multiline",
+      "required": false,
+      "secure": false
+    },
+    {
+      "id": "field.sign_up.email",
+      "kind": "field",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 50,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "label": "string.lit.email",
+      "hint": "string.lit.you_example_com",
+      "input_type": "email",
+      "required": true,
+      "secure": false
+    },
+    {
+      "id": "field.sign_up.name",
+      "kind": "field",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 45,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "label": "string.lit.name",
+      "input_type": "name",
+      "required": true,
+      "secure": false
+    },
+    {
+      "id": "field.sign_up.password",
+      "kind": "field",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 63,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "label": "string.lit.password",
+      "input_type": "text",
+      "required": true,
+      "secure": true
+    },
+    {
+      "id": "field.sign_up.phone_optional",
+      "kind": "field",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 75,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "label": "string.lit.phone_optional",
+      "input_type": "phone",
+      "required": false,
+      "secure": false
+    },
+    {
+      "id": "message.sign_up.could_not_create_account",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 33,
+        "symbol": "_SignUpScreenState._submit",
+        "confidence": "exact"
+      },
+      "type": "error",
+      "text": "string.lit.could_not_create_account"
+    },
+    {
+      "id": "screen.sign_up",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 7,
+        "symbol": "SignUpScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.create_account",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.welcome",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/welcome_screen.dart",
+        "line": 3,
+        "symbol": "WelcomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.welcome",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.lit.about_you",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 71,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "About you"
+      }
+    },
+    {
+      "id": "string.lit.could_not_create_account",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 33,
+        "symbol": "_SignUpScreenState._submit",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Could not create account"
+      }
+    },
+    {
+      "id": "string.lit.create_account",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 40,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Create account"
+      }
+    },
+    {
+      "id": "string.lit.email",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 53,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Email"
+      }
+    },
+    {
+      "id": "string.lit.enter_a_valid_email",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 59,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Enter a valid email"
+      }
+    },
+    {
+      "id": "string.lit.enter_your_email",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 58,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Enter your email"
+      }
+    },
+    {
+      "id": "string.lit.name",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 46,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Name"
+      }
+    },
+    {
+      "id": "string.lit.password",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 65,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Password"
+      }
+    },
+    {
+      "id": "string.lit.phone_optional",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 76,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Phone (optional)"
+      }
+    },
+    {
+      "id": "string.lit.this_field_is_required",
+      "kind": "string",
+      "source": {
+        "file": "lib/validators.dart",
+        "line": 3,
+        "symbol": "Validators.required",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "This field is required"
+      }
+    },
+    {
+      "id": "string.lit.use_at_least_8_characters",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 68,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Use at least 8 characters"
+      }
+    },
+    {
+      "id": "string.lit.welcome",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/welcome_screen.dart",
+        "line": 8,
+        "symbol": "WelcomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome"
+      }
+    },
+    {
+      "id": "string.lit.you_example_com",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 54,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "you@example.com"
+      }
+    },
+    {
+      "id": "validation.sign_up.email_custom",
+      "kind": "validation",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 59,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "rule": "custom",
+      "message": "string.lit.enter_a_valid_email"
+    },
+    {
+      "id": "validation.sign_up.email_required",
+      "kind": "validation",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 58,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "rule": "required",
+      "message": "string.lit.enter_your_email"
+    },
+    {
+      "id": "validation.sign_up.name_required",
+      "kind": "validation",
+      "source": {
+        "file": "lib/validators.dart",
+        "line": 3,
+        "symbol": "Validators.required",
+        "confidence": "exact"
+      },
+      "rule": "required",
+      "message": "string.lit.this_field_is_required"
+    },
+    {
+      "id": "validation.sign_up.password_min_length",
+      "kind": "validation",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 68,
+        "symbol": "_SignUpScreenState.build",
+        "confidence": "exact"
+      },
+      "rule": "min_length:8",
+      "message": "string.lit.use_at_least_8_characters"
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.sign_up.create_account",
+      "type": "navigates_to",
+      "to": "screen.welcome",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 25,
+        "symbol": "_SignUpScreenState._submit",
+        "confidence": "exact"
+      },
+      "mode": "replace"
+    },
+    {
+      "from": "action.sign_up.create_account",
+      "type": "triggers",
+      "to": "message.sign_up.could_not_create_account",
+      "source": {
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 33,
+        "symbol": "_SignUpScreenState._submit",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "field.sign_up.email",
+      "type": "validates",
+      "to": "validation.sign_up.email_custom"
+    },
+    {
+      "from": "field.sign_up.email",
+      "type": "validates",
+      "to": "validation.sign_up.email_required"
+    },
+    {
+      "from": "field.sign_up.name",
+      "type": "validates",
+      "to": "validation.sign_up.name_required"
+    },
+    {
+      "from": "field.sign_up.password",
+      "type": "validates",
+      "to": "validation.sign_up.password_min_length"
+    },
+    {
+      "from": "screen.sign_up",
+      "type": "contains",
+      "to": "action.sign_up.create_account"
+    },
+    {
+      "from": "screen.sign_up",
+      "type": "contains",
+      "to": "field.sign_up.about_you"
+    },
+    {
+      "from": "screen.sign_up",
+      "type": "contains",
+      "to": "field.sign_up.email"
+    },
+    {
+      "from": "screen.sign_up",
+      "type": "contains",
+      "to": "field.sign_up.name"
+    },
+    {
+      "from": "screen.sign_up",
+      "type": "contains",
+      "to": "field.sign_up.password"
+    },
+    {
+      "from": "screen.sign_up",
+      "type": "contains",
+      "to": "field.sign_up.phone_optional"
+    },
+    {
+      "from": "screen.sign_up",
+      "type": "contains",
+      "to": "message.sign_up.could_not_create_account"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.sign_up"
+      ],
+      "screens": [
+        {
+          "screen": "screen.sign_up",
+          "paths": [
+            {
+              "start": "screen.sign_up",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.welcome",
+          "paths": [
+            {
+              "start": "screen.sign_up",
+              "hops": [
+                {
+                  "action": "action.sign_up.create_account",
+                  "to": "screen.welcome"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [
+      {
+        "id": "flow.sign_up.create_account",
+        "steps": [
+          "screen.sign_up",
+          "field.sign_up.name",
+          "field.sign_up.email",
+          "field.sign_up.password",
+          "field.sign_up.about_you",
+          "field.sign_up.phone_optional",
+          "action.sign_up.create_account"
+        ],
+        "end_reason": "submit"
+      }
+    ],
+    "errors": [
+      {
+        "message": "message.sign_up.could_not_create_account",
+        "screens": [
+          "screen.sign_up"
+        ],
+        "triggers": [
+          "action.sign_up.create_account"
+        ],
+        "fields": [],
+        "conditions": []
+      },
+      {
+        "message": "validation.sign_up.email_custom",
+        "screens": [
+          "screen.sign_up"
+        ],
+        "triggers": [
+          "action.sign_up.create_account"
+        ],
+        "fields": [
+          "field.sign_up.email"
+        ],
+        "conditions": []
+      },
+      {
+        "message": "validation.sign_up.email_required",
+        "screens": [
+          "screen.sign_up"
+        ],
+        "triggers": [
+          "action.sign_up.create_account"
+        ],
+        "fields": [
+          "field.sign_up.email"
+        ],
+        "conditions": []
+      },
+      {
+        "message": "validation.sign_up.name_required",
+        "screens": [
+          "screen.sign_up"
+        ],
+        "triggers": [
+          "action.sign_up.create_account"
+        ],
+        "fields": [
+          "field.sign_up.name"
+        ],
+        "conditions": []
+      },
+      {
+        "message": "validation.sign_up.password_min_length",
+        "screens": [
+          "screen.sign_up"
+        ],
+        "triggers": [
+          "action.sign_up.create_account"
+        ],
+        "fields": [
+          "field.sign_up.password"
+        ],
+        "conditions": []
+      }
+    ],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "Api.register",
+        "texts": [
+          "@test.invalid"
+        ],
+        "file": "lib/api.dart",
+        "line": 3
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "Api.register",
+        "texts": [
+          "rejected"
+        ],
+        "file": "lib/api.dart",
+        "line": 3
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Api",
+        "file": "lib/api.dart",
+        "line": 1
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_SignUpScreenState._formKey",
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 15
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_SignUpScreenState._email",
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 16
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_SignUpScreenState._password",
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_SignUpScreenState._api",
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Api.register",
+        "file": "lib/api.dart",
+        "line": 2
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "FormsApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "SignUpScreen.createState",
+        "file": "lib/screens/sign_up_screen.dart",
+        "line": 11
+      }
+    ]
+  }
+}

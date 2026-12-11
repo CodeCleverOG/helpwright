@@ -1,0 +1,13 @@
+name: messages_packages
+description: Helpwright fixture. Messages from packages (fluttertoast, flutter_smart_dialog), through the app's own helper and in a catch block, and a dialog SmartDialog opens.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fluttertoast: ^9.0.0
+  flutter_smart_dialog: ^4.9.8

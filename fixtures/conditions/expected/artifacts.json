@@ -1,0 +1,1601 @@
+{
+  "nodes": [
+    {
+      "id": "action.home.export_pdf",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 29,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.export_pdf"
+    },
+    {
+      "id": "action.home.manage_subscription",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 46,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.manage_subscription"
+    },
+    {
+      "id": "action.home.open_system_settings",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 51,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.open_system_settings"
+    },
+    {
+      "id": "action.home.restore_purchases",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 41,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.restore_purchases"
+    },
+    {
+      "id": "action.home.scan",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 19,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.lit.scan",
+      "icon": "document_scanner",
+      "slot": "appBar.actions"
+    },
+    {
+      "id": "action.home.try_beta_features",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 56,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.try_beta_features"
+    },
+    {
+      "id": "action.home.upgrade_to_export",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 31,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.upgrade_to_export"
+    },
+    {
+      "id": "action.layout.archive",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 71,
+        "symbol": "LayoutScreen._list",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.archive"
+    },
+    {
+      "id": "action.layout.export",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 48,
+        "symbol": "LayoutScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.export",
+      "reaches": [
+        {
+          "symbol": "LayoutScreen._export",
+          "file": "lib/screens/layout_screen.dart",
+          "line": 58
+        }
+      ]
+    },
+    {
+      "id": "action.layout.help",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 19,
+        "symbol": "LayoutScreen._help",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.help"
+    },
+    {
+      "id": "action.layout.share",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 45,
+        "symbol": "LayoutScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "share"
+    },
+    {
+      "id": "action.layout.share_2",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 47,
+        "symbol": "LayoutScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "icon_button",
+      "label": null,
+      "icon": "share"
+    },
+    {
+      "id": "action.layout.tips",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 26,
+        "symbol": "LayoutScreen._tips",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.tips"
+    },
+    {
+      "id": "action.login.sign_in",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/login_screen.dart",
+        "line": 13,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.sign_in",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "AuthState.isSignedIn"
+        }
+      ],
+      "reaches": [
+        {
+          "symbol": "AuthState.signIn",
+          "file": "lib/state.dart",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "id": "action.sort.newest",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 44,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.newest",
+      "reaches": [
+        {
+          "symbol": "SortScreen._sort",
+          "file": "lib/screens/sort_screen.dart",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "id": "action.sort.notes",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 60,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.notes-28a939dc"
+    },
+    {
+      "id": "action.sort.oldest",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 48,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.oldest",
+      "reaches": [
+        {
+          "symbol": "SortScreen._sort",
+          "file": "lib/screens/sort_screen.dart",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "id": "action.sort.open_newest",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 52,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.open_newest",
+      "reaches": [
+        {
+          "symbol": "SortScreen._open",
+          "file": "lib/screens/sort_screen.dart",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "id": "action.sort.open_oldest",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 56,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.open_oldest",
+      "reaches": [
+        {
+          "symbol": "SortScreen._open",
+          "file": "lib/screens/sort_screen.dart",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "id": "condition.auth.signed_in",
+      "kind": "condition",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 17,
+        "symbol": "GatedApp.build",
+        "confidence": "exact"
+      },
+      "type": "auth",
+      "expression": "auth == signed_in"
+    },
+    {
+      "id": "condition.opaque.home_18a4ba4e",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 55,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "user.betaEnabled"
+    },
+    {
+      "id": "condition.opaque.layout_42e78373",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 44,
+        "symbol": "LayoutScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "wide"
+    },
+    {
+      "id": "condition.opaque.layout_5f8316b4",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 59,
+        "symbol": "LayoutScreen._export",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!items.isEmpty"
+    },
+    {
+      "id": "condition.opaque.layout_b17f5c1b",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 42,
+        "symbol": "LayoutScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "notes.isEmpty"
+    },
+    {
+      "id": "condition.plan.not_premium",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 28,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "plan",
+      "expression": "plan != premium"
+    },
+    {
+      "id": "condition.plan.premium",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 28,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "plan",
+      "expression": "plan == premium"
+    },
+    {
+      "id": "condition.platform.android",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 45,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "platform",
+      "expression": "platform == android",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "condition.platform.ios",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 40,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "platform",
+      "expression": "platform == ios",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": "condition.platform.not_web",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 18,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "type": "platform",
+      "expression": "platform != web",
+      "platforms": [
+        "android",
+        "ios",
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "message.layout.archived",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 106,
+        "symbol": "_NoteCard.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.archived"
+    },
+    {
+      "id": "message.layout.exported",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 65,
+        "symbol": "LayoutScreen._export",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.exported"
+    },
+    {
+      "id": "message.layout.exporting",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 62,
+        "symbol": "LayoutScreen._export",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.exporting"
+    },
+    {
+      "id": "message.layout.link_copied",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 123,
+        "symbol": "_ShareButton.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.link_copied"
+    },
+    {
+      "id": "message.layout.long_press_a_note_to_pin_it",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 28,
+        "symbol": "LayoutScreen._tips",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.long_press_a_note_to_pin_it"
+    },
+    {
+      "id": "message.layout.swipe_a_note_to_archive_it",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 22,
+        "symbol": "LayoutScreen._help",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.swipe_a_note_to_archive_it"
+    },
+    {
+      "id": "message.sort.newest_first",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 20,
+        "symbol": "SortScreen._sort",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.newest_first"
+    },
+    {
+      "id": "message.sort.oldest_first",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 24,
+        "symbol": "SortScreen._sort",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.oldest_first"
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 9,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.documents",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.layout",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 14,
+        "symbol": "LayoutScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.notes-28a939dc",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.notes-8ee63587"
+        },
+        {
+          "text": "string.lit.no_notes_yet",
+          "when": [
+            "condition.opaque.layout_b17f5c1b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "screen.login",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/login_screen.dart",
+        "line": 5,
+        "symbol": "LoginScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.welcome",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.sort",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 12,
+        "symbol": "SortScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.sort",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.upgrade",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/upgrade_screen.dart",
+        "line": 3,
+        "symbol": "UpgradeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.go_premium",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.lit.archive",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 107,
+        "symbol": "_NoteCard.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Archive"
+      }
+    },
+    {
+      "id": "string.lit.archived",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 106,
+        "symbol": "_NoteCard.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Archived"
+      }
+    },
+    {
+      "id": "string.lit.documents",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 16,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Documents"
+      }
+    },
+    {
+      "id": "string.lit.export",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 50,
+        "symbol": "LayoutScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Export"
+      }
+    },
+    {
+      "id": "string.lit.export_pdf",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 29,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Export PDF"
+      }
+    },
+    {
+      "id": "string.lit.exported",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 65,
+        "symbol": "LayoutScreen._export",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Exported"
+      }
+    },
+    {
+      "id": "string.lit.exporting",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 62,
+        "symbol": "LayoutScreen._export",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Exporting"
+      }
+    },
+    {
+      "id": "string.lit.go_premium",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/upgrade_screen.dart",
+        "line": 8,
+        "symbol": "UpgradeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Go premium"
+      }
+    },
+    {
+      "id": "string.lit.help",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 23,
+        "symbol": "LayoutScreen._help",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Help"
+      }
+    },
+    {
+      "id": "string.lit.link_copied",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 123,
+        "symbol": "_ShareButton.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Link copied"
+      }
+    },
+    {
+      "id": "string.lit.long_press_a_note_to_pin_it",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 28,
+        "symbol": "LayoutScreen._tips",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Long-press a note to pin it"
+      }
+    },
+    {
+      "id": "string.lit.manage_subscription",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 48,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Manage subscription"
+      }
+    },
+    {
+      "id": "string.lit.newest",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 46,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Newest"
+      }
+    },
+    {
+      "id": "string.lit.newest_first",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 20,
+        "symbol": "SortScreen._sort",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Newest first"
+      }
+    },
+    {
+      "id": "string.lit.no_notes_yet",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 42,
+        "symbol": "LayoutScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "No notes yet"
+      }
+    },
+    {
+      "id": "string.lit.notes-28a939dc",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 38,
+        "symbol": "LayoutScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Notes"
+      }
+    },
+    {
+      "id": "string.lit.notes-8ee63587",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 41,
+        "symbol": "LayoutScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "NOTES"
+      }
+    },
+    {
+      "id": "string.lit.oldest",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 50,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Oldest"
+      }
+    },
+    {
+      "id": "string.lit.oldest_first",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 24,
+        "symbol": "SortScreen._sort",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Oldest first"
+      }
+    },
+    {
+      "id": "string.lit.open_newest",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 54,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open newest"
+      }
+    },
+    {
+      "id": "string.lit.open_oldest",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 58,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open oldest"
+      }
+    },
+    {
+      "id": "string.lit.open_system_settings",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 53,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open system settings"
+      }
+    },
+    {
+      "id": "string.lit.restore_purchases",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 43,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Restore purchases"
+      }
+    },
+    {
+      "id": "string.lit.scan",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 20,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Scan"
+      }
+    },
+    {
+      "id": "string.lit.sign_in",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/login_screen.dart",
+        "line": 15,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign in"
+      }
+    },
+    {
+      "id": "string.lit.sort",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 41,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sort"
+      }
+    },
+    {
+      "id": "string.lit.swipe_a_note_to_archive_it",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 22,
+        "symbol": "LayoutScreen._help",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Swipe a note to archive it"
+      }
+    },
+    {
+      "id": "string.lit.tips",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 30,
+        "symbol": "LayoutScreen._tips",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Tips"
+      }
+    },
+    {
+      "id": "string.lit.try_beta_features",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 56,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Try beta features"
+      }
+    },
+    {
+      "id": "string.lit.upgrade_to_export",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 38,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Upgrade to export"
+      }
+    },
+    {
+      "id": "string.lit.welcome",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/login_screen.dart",
+        "line": 11,
+        "symbol": "LoginScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.home.export_pdf",
+      "type": "gated_by",
+      "to": "condition.plan.premium",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 28,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.manage_subscription",
+      "type": "gated_by",
+      "to": "condition.platform.android",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 45,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.manage_subscription",
+      "type": "gated_by",
+      "to": "condition.platform.not_web",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 45,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.open_system_settings",
+      "type": "gated_by",
+      "to": "condition.platform.android",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 50,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.restore_purchases",
+      "type": "gated_by",
+      "to": "condition.platform.ios",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 40,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.restore_purchases",
+      "type": "gated_by",
+      "to": "condition.platform.not_web",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 40,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.scan",
+      "type": "gated_by",
+      "to": "condition.platform.not_web",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 18,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.try_beta_features",
+      "type": "gated_by",
+      "to": "condition.opaque.home_18a4ba4e",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 55,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.upgrade_to_export",
+      "type": "gated_by",
+      "to": "condition.plan.not_premium",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 28,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.upgrade_to_export",
+      "type": "navigates_to",
+      "to": "screen.upgrade",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 32,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.layout.archive",
+      "type": "triggers",
+      "to": "message.layout.archived",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 106,
+        "symbol": "_NoteCard.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.layout.export",
+      "type": "triggers",
+      "to": "message.layout.exported",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 65,
+        "symbol": "LayoutScreen._export",
+        "confidence": "exact"
+      },
+      "when": [
+        "condition.opaque.layout_5f8316b4"
+      ]
+    },
+    {
+      "from": "action.layout.export",
+      "type": "triggers",
+      "to": "message.layout.exporting",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 62,
+        "symbol": "LayoutScreen._export",
+        "confidence": "exact"
+      },
+      "when": [
+        "condition.opaque.layout_5f8316b4"
+      ]
+    },
+    {
+      "from": "action.layout.help",
+      "type": "triggers",
+      "to": "message.layout.swipe_a_note_to_archive_it",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 22,
+        "symbol": "LayoutScreen._help",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.layout.share",
+      "type": "gated_by",
+      "to": "condition.opaque.layout_42e78373",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 44,
+        "symbol": "LayoutScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.layout.share",
+      "type": "triggers",
+      "to": "message.layout.link_copied",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 123,
+        "symbol": "_ShareButton.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.layout.share_2",
+      "type": "gated_by",
+      "to": "condition.plan.premium",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 47,
+        "symbol": "LayoutScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.layout.share_2",
+      "type": "triggers",
+      "to": "message.layout.link_copied",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 123,
+        "symbol": "_ShareButton.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.layout.tips",
+      "type": "triggers",
+      "to": "message.layout.long_press_a_note_to_pin_it",
+      "source": {
+        "file": "lib/screens/layout_screen.dart",
+        "line": 27,
+        "symbol": "LayoutScreen._tips",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.sort.newest",
+      "type": "triggers",
+      "to": "message.sort.newest_first",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 20,
+        "symbol": "SortScreen._sort",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.sort.notes",
+      "type": "navigates_to",
+      "to": "screen.layout",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 61,
+        "symbol": "SortScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.sort.oldest",
+      "type": "triggers",
+      "to": "message.sort.oldest_first",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 24,
+        "symbol": "SortScreen._sort",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.sort.open_newest",
+      "type": "navigates_to",
+      "to": "screen.upgrade",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 33,
+        "symbol": "SortScreen._open",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.sort.open_oldest",
+      "type": "navigates_to",
+      "to": "screen.login",
+      "source": {
+        "file": "lib/screens/sort_screen.dart",
+        "line": 33,
+        "symbol": "SortScreen._open",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.export_pdf"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.manage_subscription"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.open_system_settings"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.restore_purchases"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.scan"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.try_beta_features"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.upgrade_to_export"
+    },
+    {
+      "from": "screen.home",
+      "type": "gated_by",
+      "to": "condition.auth.signed_in",
+      "source": {
+        "file": "lib/main.dart",
+        "line": 17,
+        "symbol": "GatedApp.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "action.layout.archive"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "action.layout.export"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "action.layout.help"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "action.layout.share"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "action.layout.share_2"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "action.layout.tips"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "message.layout.archived"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "message.layout.exported"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "message.layout.exporting"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "message.layout.link_copied"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "message.layout.long_press_a_note_to_pin_it"
+    },
+    {
+      "from": "screen.layout",
+      "type": "contains",
+      "to": "message.layout.swipe_a_note_to_archive_it"
+    },
+    {
+      "from": "screen.login",
+      "type": "contains",
+      "to": "action.login.sign_in"
+    },
+    {
+      "from": "screen.sort",
+      "type": "contains",
+      "to": "action.sort.newest"
+    },
+    {
+      "from": "screen.sort",
+      "type": "contains",
+      "to": "action.sort.notes"
+    },
+    {
+      "from": "screen.sort",
+      "type": "contains",
+      "to": "action.sort.oldest"
+    },
+    {
+      "from": "screen.sort",
+      "type": "contains",
+      "to": "action.sort.open_newest"
+    },
+    {
+      "from": "screen.sort",
+      "type": "contains",
+      "to": "action.sort.open_oldest"
+    },
+    {
+      "from": "screen.sort",
+      "type": "contains",
+      "to": "message.sort.newest_first"
+    },
+    {
+      "from": "screen.sort",
+      "type": "contains",
+      "to": "message.sort.oldest_first"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home",
+        "screen.login"
+      ],
+      "roots": [
+        "screen.sort"
+      ],
+      "screens": [
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.layout",
+          "paths": [
+            {
+              "start": "screen.sort",
+              "hops": [
+                {
+                  "action": "action.sort.notes",
+                  "to": "screen.layout"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.login",
+          "paths": [
+            {
+              "start": "screen.login",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.sort",
+          "paths": [
+            {
+              "start": "screen.sort",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.upgrade",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.upgrade_to_export",
+                  "to": "screen.upgrade"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.sort",
+        "file": "lib/screens/sort_screen.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "SortScreen._notes",
+        "texts": [
+          "Note {i}"
+        ],
+        "file": "lib/screens/sort_screen.dart",
+        "line": 36
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "UserState",
+        "file": "lib/state.dart",
+        "line": 12
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "enum",
+        "symbol": "SortOrder",
+        "file": "lib/screens/sort_screen.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "LayoutScreen.notes",
+        "file": "lib/screens/layout_screen.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_NoteCard.title",
+        "file": "lib/screens/layout_screen.dart",
+        "line": 95
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AuthState.isSignedIn",
+        "file": "lib/state.dart",
+        "line": 4
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "UserState.isPremium",
+        "file": "lib/state.dart",
+        "line": 13
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "UserState.betaEnabled",
+        "file": "lib/state.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "SortScreen._notes",
+        "file": "lib/screens/sort_screen.dart",
+        "line": 36
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "user",
+        "file": "lib/state.dart",
+        "line": 18
+      }
+    ]
+  }
+}

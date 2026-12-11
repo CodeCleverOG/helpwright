@@ -1,0 +1,24 @@
+{
+  "home": {
+    "title": "Einkaufsliste",
+    "add_item": "Artikel hinzufügen",
+    "greeting(param=name)": "Hallo, {name}",
+    "items": {
+      "one": "{n} Artikel",
+      "other": "{n} Artikel"
+    },
+    "empty": "@:home.title ist leer"
+  },
+  "add": {
+    "title": "Neuer Artikel",
+    "save": "Speichern",
+    "invalid": "Name ist ungültig",
+    "check": "Prüfen"
+  },
+  "dialogs": {
+    "remove": {
+      "title": "Artikel entfernen?",
+      "confirm": "Entfernen"
+    }
+  }
+}

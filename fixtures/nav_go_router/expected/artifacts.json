@@ -1,0 +1,897 @@
+{
+  "nodes": [
+    {
+      "id": "action.account.sign_out",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 12,
+        "symbol": "AccountScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.sign_out"
+    },
+    {
+      "id": "action.home.list_item",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 17,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.note_id"
+    },
+    {
+      "id": "action.home.new_note",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 23,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "fab",
+      "label": "string.lit.new_note",
+      "icon": "add",
+      "slot": "floatingActionButton"
+    },
+    {
+      "id": "action.new_note.save",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/new_note_screen.dart",
+        "line": 12,
+        "symbol": "NewNoteScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.save",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.settings.account",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 13,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.account"
+    },
+    {
+      "id": "action.settings.return",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 19,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.return",
+      "unresolved": [
+        {
+          "part": "effect",
+          "reason": "not_found",
+          "symbol": "go_router#GoRouterState.of",
+          "file": "lib/screens/settings_screen.dart",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "id": "condition.opaque.home_549623b0",
+      "kind": "condition",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 17,
+        "symbol": "_signInFirst",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!session.signedIn"
+    },
+    {
+      "id": "condition.opaque.home_fc1c5802",
+      "kind": "condition",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 17,
+        "symbol": "_signInFirst",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!(state.matchedLocation == '/sign-in')"
+    },
+    {
+      "id": "condition.opaque.premium_1a132743",
+      "kind": "condition",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 73,
+        "symbol": "router",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!session.isPremium"
+    },
+    {
+      "id": "condition.opaque.premium_77153d6e",
+      "kind": "condition",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 73,
+        "symbol": "router",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "session.isPremium"
+    },
+    {
+      "id": "nav_section.notes",
+      "kind": "nav_section",
+      "source": {
+        "file": "lib/app_shell.dart",
+        "line": 17,
+        "symbol": "AppShell.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "label": "string.lit.notes",
+      "icon": "notes"
+    },
+    {
+      "id": "nav_section.settings",
+      "kind": "nav_section",
+      "source": {
+        "file": "lib/app_shell.dart",
+        "line": 18,
+        "symbol": "AppShell.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "label": "string.lit.settings",
+      "icon": "settings"
+    },
+    {
+      "id": "route_group.settings",
+      "kind": "route_group",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 55,
+        "symbol": "router",
+        "confidence": "exact"
+      },
+      "prefix": "/settings"
+    },
+    {
+      "id": "screen.account",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 4,
+        "symbol": "AccountScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.account",
+      "routes": [
+        "/settings/account"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 4,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": "string.lit.notes",
+      "routes": [
+        "/"
+      ],
+      "entry": true
+    },
+    {
+      "id": "screen.new_note",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/new_note_screen.dart",
+        "line": 4,
+        "symbol": "NewNoteScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.new_note",
+      "routes": [
+        "/new"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.note",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/note_screen.dart",
+        "line": 3,
+        "symbol": "NoteScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.note",
+      "routes": [
+        "/notes/:id"
+      ],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.note_id"
+        }
+      ]
+    },
+    {
+      "id": "screen.premium",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/premium_screen.dart",
+        "line": 3,
+        "symbol": "PremiumScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.premium",
+      "routes": [
+        "/premium"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.settings",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 4,
+        "symbol": "SettingsScreen",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": "string.lit.settings",
+      "routes": [
+        "/settings"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.sign_in",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/sign_in_screen.dart",
+        "line": 4,
+        "symbol": "SignInScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.sign_in",
+      "routes": [
+        "/sign-in"
+      ],
+      "entry": false
+    },
+    {
+      "id": "string.lit.account",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 10,
+        "symbol": "AccountScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Account"
+      }
+    },
+    {
+      "id": "string.lit.new_note",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 24,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "New note"
+      }
+    },
+    {
+      "id": "string.lit.note",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/note_screen.dart",
+        "line": 11,
+        "symbol": "NoteScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Note"
+      }
+    },
+    {
+      "id": "string.lit.note_id",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 18,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Note {id}"
+      },
+      "params": [
+        "id"
+      ]
+    },
+    {
+      "id": "string.lit.notes",
+      "kind": "string",
+      "source": {
+        "file": "lib/app_shell.dart",
+        "line": 17,
+        "symbol": "AppShell.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Notes"
+      }
+    },
+    {
+      "id": "string.lit.premium",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/premium_screen.dart",
+        "line": 8,
+        "symbol": "PremiumScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Premium"
+      }
+    },
+    {
+      "id": "string.lit.return",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 20,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Return"
+      }
+    },
+    {
+      "id": "string.lit.save",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/new_note_screen.dart",
+        "line": 14,
+        "symbol": "NewNoteScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Save"
+      }
+    },
+    {
+      "id": "string.lit.settings",
+      "kind": "string",
+      "source": {
+        "file": "lib/app_shell.dart",
+        "line": 18,
+        "symbol": "AppShell.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Settings"
+      }
+    },
+    {
+      "id": "string.lit.sign_in",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/sign_in_screen.dart",
+        "line": 9,
+        "symbol": "SignInScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign in"
+      }
+    },
+    {
+      "id": "string.lit.sign_out",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 14,
+        "symbol": "AccountScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign out"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.account.sign_out",
+      "type": "navigates_to",
+      "to": "screen.home",
+      "source": {
+        "file": "lib/screens/account_screen.dart",
+        "line": 13,
+        "symbol": "AccountScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "replace"
+    },
+    {
+      "from": "action.home.list_item",
+      "type": "navigates_to",
+      "to": "screen.note",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 19,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.new_note",
+      "type": "navigates_to",
+      "to": "screen.new_note",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 25,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.settings.account",
+      "type": "navigates_to",
+      "to": "screen.account",
+      "source": {
+        "file": "lib/screens/settings_screen.dart",
+        "line": 15,
+        "symbol": "SettingsScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "screen.account",
+      "type": "contains",
+      "to": "action.account.sign_out"
+    },
+    {
+      "from": "screen.account",
+      "type": "in_group",
+      "to": "route_group.settings"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.list_item"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.new_note"
+    },
+    {
+      "from": "screen.home",
+      "type": "navigates_to",
+      "to": "screen.sign_in",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 18,
+        "symbol": "_signInFirst",
+        "confidence": "exact"
+      },
+      "mode": "replace",
+      "via": "redirect",
+      "when": [
+        "condition.opaque.home_549623b0",
+        "condition.opaque.home_fc1c5802"
+      ]
+    },
+    {
+      "from": "screen.home",
+      "type": "reached_via",
+      "to": "nav_section.notes",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 32,
+        "symbol": "router",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.new_note",
+      "type": "contains",
+      "to": "action.new_note.save"
+    },
+    {
+      "from": "screen.premium",
+      "type": "gated_by",
+      "to": "condition.opaque.premium_77153d6e",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 73,
+        "symbol": "router",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.premium",
+      "type": "navigates_to",
+      "to": "screen.home",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 73,
+        "symbol": "router",
+        "confidence": "exact"
+      },
+      "mode": "replace",
+      "via": "redirect",
+      "when": [
+        "condition.opaque.premium_1a132743"
+      ]
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.account"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.return"
+    },
+    {
+      "from": "screen.settings",
+      "type": "in_group",
+      "to": "route_group.settings"
+    },
+    {
+      "from": "screen.settings",
+      "type": "reached_via",
+      "to": "nav_section.settings",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 52,
+        "symbol": "router",
+        "confidence": "exact"
+      }
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "nav_section.notes",
+        "nav_section.settings"
+      ],
+      "roots": [
+        "screen.premium"
+      ],
+      "screens": [
+        {
+          "screen": "screen.account",
+          "paths": [
+            {
+              "start": "nav_section.settings",
+              "hops": [
+                {
+                  "action": "action.settings.account",
+                  "to": "screen.account"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "nav_section.notes",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.new_note",
+          "paths": [
+            {
+              "start": "nav_section.notes",
+              "hops": [
+                {
+                  "action": "action.home.new_note",
+                  "to": "screen.new_note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.note",
+          "paths": [
+            {
+              "start": "nav_section.notes",
+              "hops": [
+                {
+                  "action": "action.home.list_item",
+                  "to": "screen.note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.premium",
+          "paths": [
+            {
+              "start": "screen.premium",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.settings",
+          "paths": [
+            {
+              "start": "nav_section.settings",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.sign_in",
+          "paths": [
+            {
+              "start": "nav_section.notes",
+              "hops": [
+                {
+                  "action": "screen.home",
+                  "to": "screen.sign_in",
+                  "via": "redirect"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.premium",
+        "opened_at": [
+          {
+            "symbol": "router",
+            "file": "lib/router.dart",
+            "line": 72
+          }
+        ],
+        "file": "lib/screens/premium_screen.dart",
+        "line": 3
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "NotesApp.build",
+        "texts": [
+          "Notes"
+        ],
+        "file": "lib/main.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_signInFirst",
+        "texts": [
+          "/sign-in"
+        ],
+        "file": "lib/router.dart",
+        "line": 17
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_signInFirst",
+        "texts": [
+          "/sign-in"
+        ],
+        "file": "lib/router.dart",
+        "line": 18
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "router",
+        "texts": [
+          "/"
+        ],
+        "file": "lib/router.dart",
+        "line": 73
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeScreen._noteIds",
+        "texts": [
+          "1"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 7
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeScreen._noteIds",
+        "texts": [
+          "2"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 7
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeScreen._noteIds",
+        "texts": [
+          "3"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 7
+      },
+      {
+        "kind": "unknown_route",
+        "detail": "effects.navigate route",
+        "file": "lib/screens/settings_screen.dart",
+        "line": 21
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "BannerShell",
+        "file": "lib/banner_shell.dart",
+        "line": 4
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Session",
+        "file": "lib/session.dart",
+        "line": 2
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AppShell.navigationShell",
+        "file": "lib/app_shell.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "BannerShell.child",
+        "file": "lib/banner_shell.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "HomeScreen._noteIds",
+        "file": "lib/screens/home_screen.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "NoteScreen.id",
+        "file": "lib/screens/note_screen.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Session.isPremium",
+        "file": "lib/session.dart",
+        "line": 3
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Session.signedIn",
+        "file": "lib/session.dart",
+        "line": 4
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "BannerShell.build",
+        "file": "lib/banner_shell.dart",
+        "line": 10
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "NotesApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "session",
+        "file": "lib/session.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "navigate",
+        "symbol": "SettingsScreen.build",
+        "file": "lib/screens/settings_screen.dart",
+        "line": 21
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "text",
+        "symbol": "BannerShell.build",
+        "texts": [
+          "Beta"
+        ],
+        "file": "lib/banner_shell.dart",
+        "line": 14
+      },
+      {
+        "kind": "unresolved_effect",
+        "detail": "not recognized: go_router#GoRouterState.of",
+        "file": "lib/screens/settings_screen.dart",
+        "line": 22
+      }
+    ]
+  }
+}

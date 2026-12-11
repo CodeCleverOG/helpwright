@@ -1,0 +1,13 @@
+# flutter_smart_dialog: SmartDialog.showToast / showNotify are messages,
+# SmartDialog.show opens a dialog with the content its builder returns, dismiss closes it.
+# Fixture: messages_packages.
+activate_when: { package: flutter_smart_dialog }
+
+effects:
+  close:
+    - call: flutter_smart_dialog#SmartDialog.dismiss
+  dialog:
+    - { call: flutter_smart_dialog#SmartDialog.show, content: arg.builder.returns }
+  message:
+    - { call: flutter_smart_dialog#SmartDialog.showToast, text: arg.0, type: info }
+    - { call: flutter_smart_dialog#SmartDialog.showNotify, text: arg.msg, type: info }

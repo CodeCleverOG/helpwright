@@ -1,0 +1,1120 @@
+{
+  "nodes": [
+    {
+      "id": "action.block.ok",
+      "kind": "action",
+      "source": {
+        "file": "fancy_ui/lib/src/dialogs.dart",
+        "line": 25,
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.ok",
+      "slot": "actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.clear_inbox.ok",
+      "kind": "action",
+      "source": {
+        "file": "fancy_ui/lib/src/dialogs.dart",
+        "line": 25,
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.ok",
+      "slot": "actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.compose.send",
+      "kind": "action",
+      "source": {
+        "file": "lib/compose_screen.dart",
+        "line": 12,
+        "symbol": "ComposeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.send"
+    },
+    {
+      "id": "action.inbox.block",
+      "kind": "action",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 38,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.block-279f456e"
+    },
+    {
+      "id": "action.inbox.button",
+      "kind": "action",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 45,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": null,
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "native_code",
+          "symbol": "flutter#UiKitView",
+          "candidates": [
+            "string.lit.archive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "action.inbox.check_in",
+      "kind": "action",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 91,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.check_in"
+    },
+    {
+      "id": "action.inbox.clear",
+      "kind": "action",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 29,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.clear"
+    },
+    {
+      "id": "action.inbox.compose",
+      "kind": "action",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 20,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.compose"
+    },
+    {
+      "id": "action.inbox.report",
+      "kind": "action",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 33,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.report-85d64006"
+    },
+    {
+      "id": "action.inbox.share",
+      "kind": "action",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 43,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.share",
+      "unresolved": [
+        {
+          "part": "effect",
+          "reason": "native_code",
+          "symbol": "flutter#MethodChannel.invokeMethod"
+        }
+      ]
+    },
+    {
+      "id": "action.inbox.sign_out",
+      "kind": "action",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 52,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.sign_out"
+    },
+    {
+      "id": "action.inbox.starred",
+      "kind": "action",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 44,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.starred"
+    },
+    {
+      "id": "action.inbox.sync",
+      "kind": "action",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 76,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.sync",
+      "unresolved": [
+        {
+          "part": "effect",
+          "reason": "runtime_value",
+          "symbol": "package_widgets#onSynced",
+          "file": "lib/inbox_screen.dart",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "id": "action.report.ok",
+      "kind": "action",
+      "source": {
+        "file": "fancy_ui/lib/src/dialogs.dart",
+        "line": 25,
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.ok",
+      "slot": "actions",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "condition.opaque.inbox_57d9052e",
+      "kind": "condition",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 58,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "Outcome.fold runs onDone"
+    },
+    {
+      "id": "condition.opaque.inbox_7c8fd1c5",
+      "kind": "condition",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 58,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "Outcome.fold runs onFailure"
+    },
+    {
+      "id": "condition.opaque.inbox_7c8fd1c5_2",
+      "kind": "condition",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 81,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "Outcome.fold runs onFailure"
+    },
+    {
+      "id": "condition.opaque.inbox_7c8fd1c5_3",
+      "kind": "condition",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 96,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "Outcome.fold runs onFailure"
+    },
+    {
+      "id": "condition.opaque.inbox_e9db9aa3",
+      "kind": "condition",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 41,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "isAdmin"
+    },
+    {
+      "id": "message.inbox.archived",
+      "kind": "message",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 49,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.archived"
+    },
+    {
+      "id": "message.inbox.careful",
+      "kind": "message",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 36,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "type": "info",
+      "text": "string.lit.careful"
+    },
+    {
+      "id": "message.inbox.error_message",
+      "kind": "message",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 72,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "type": "error",
+      "text": null
+    },
+    {
+      "id": "message.inbox.message",
+      "kind": "message",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 61,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": null
+    },
+    {
+      "id": "message.inbox.not_checked_in",
+      "kind": "message",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 99,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.not_checked_in"
+    },
+    {
+      "id": "screen.block",
+      "kind": "screen",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 41,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "type": "dialog",
+      "title": "string.lit.block-ac02f2e5",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.clear_inbox",
+      "kind": "screen",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 31,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "type": "dialog",
+      "title": "string.lit.clear_inbox",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.compose",
+      "kind": "screen",
+      "source": {
+        "file": "lib/compose_screen.dart",
+        "line": 4,
+        "symbol": "ComposeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.compose",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.inbox",
+      "kind": "screen",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 9,
+        "symbol": "InboxScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.inbox",
+      "routes": [],
+      "entry": true,
+      "texts": [
+        {
+          "text": "string.lit.tips"
+        }
+      ]
+    },
+    {
+      "id": "screen.report",
+      "kind": "screen",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 36,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "type": "dialog",
+      "title": "string.lit.report-28368834",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.sync_failed",
+      "kind": "screen",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 85,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.lit.sync_failed",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.lit.archive",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 46,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Archive"
+      }
+    },
+    {
+      "id": "string.lit.archived",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 49,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Archived"
+      }
+    },
+    {
+      "id": "string.lit.block-279f456e",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 39,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Block"
+      }
+    },
+    {
+      "id": "string.lit.block-ac02f2e5",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 41,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Block?"
+      }
+    },
+    {
+      "id": "string.lit.careful",
+      "kind": "string",
+      "source": {
+        "file": "fancy_ui/lib/src/dialogs.dart",
+        "line": 14,
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Careful"
+      }
+    },
+    {
+      "id": "string.lit.check_in",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 92,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Check in"
+      }
+    },
+    {
+      "id": "string.lit.clear",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 30,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Clear"
+      }
+    },
+    {
+      "id": "string.lit.clear_inbox",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 31,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Clear inbox?"
+      }
+    },
+    {
+      "id": "string.lit.compose",
+      "kind": "string",
+      "source": {
+        "file": "lib/compose_screen.dart",
+        "line": 11,
+        "symbol": "ComposeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Compose"
+      }
+    },
+    {
+      "id": "string.lit.inbox",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 17,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Inbox"
+      }
+    },
+    {
+      "id": "string.lit.not_checked_in",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 99,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Not checked in"
+      }
+    },
+    {
+      "id": "string.lit.ok",
+      "kind": "string",
+      "source": {
+        "file": "fancy_ui/lib/src/dialogs.dart",
+        "line": 27,
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "OK"
+      }
+    },
+    {
+      "id": "string.lit.report-28368834",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 36,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Report?"
+      }
+    },
+    {
+      "id": "string.lit.report-85d64006",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 34,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Report"
+      }
+    },
+    {
+      "id": "string.lit.send",
+      "kind": "string",
+      "source": {
+        "file": "lib/compose_screen.dart",
+        "line": 12,
+        "symbol": "ComposeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Send"
+      }
+    },
+    {
+      "id": "string.lit.share",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 43,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Share"
+      }
+    },
+    {
+      "id": "string.lit.sign_out",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 53,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sign out"
+      }
+    },
+    {
+      "id": "string.lit.starred",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 44,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Starred"
+      }
+    },
+    {
+      "id": "string.lit.sync",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 77,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sync"
+      }
+    },
+    {
+      "id": "string.lit.sync_failed",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 85,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sync failed"
+      }
+    },
+    {
+      "id": "string.lit.tips",
+      "kind": "string",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 51,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Tips"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.inbox.block",
+      "type": "navigates_to",
+      "to": "screen.block",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 41,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.inbox.block",
+      "type": "triggers",
+      "to": "message.inbox.careful",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 41,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "when": [
+        "condition.opaque.inbox_e9db9aa3"
+      ]
+    },
+    {
+      "from": "action.inbox.button",
+      "type": "triggers",
+      "to": "message.inbox.archived",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 49,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.inbox.check_in",
+      "type": "triggers",
+      "to": "message.inbox.not_checked_in",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 99,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "when": [
+        "condition.opaque.inbox_7c8fd1c5_3"
+      ]
+    },
+    {
+      "from": "action.inbox.clear",
+      "type": "navigates_to",
+      "to": "screen.clear_inbox",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 31,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.inbox.compose",
+      "type": "navigates_to",
+      "to": "screen.compose",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 22,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.inbox.report",
+      "type": "navigates_to",
+      "to": "screen.report",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 36,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.inbox.report",
+      "type": "triggers",
+      "to": "message.inbox.careful",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 36,
+        "symbol": "InboxScreen.build",
+        "confidence": "inferred"
+      }
+    },
+    {
+      "from": "action.inbox.sign_out",
+      "type": "navigates_to",
+      "to": "screen.compose",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 62,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "replace",
+      "when": [
+        "condition.opaque.inbox_57d9052e"
+      ]
+    },
+    {
+      "from": "action.inbox.sign_out",
+      "type": "triggers",
+      "to": "message.inbox.error_message",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 72,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.inbox.sign_out",
+      "type": "triggers",
+      "to": "message.inbox.message",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 61,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "when": [
+        "condition.opaque.inbox_7c8fd1c5"
+      ]
+    },
+    {
+      "from": "action.inbox.sync",
+      "type": "navigates_to",
+      "to": "screen.sync_failed",
+      "source": {
+        "file": "lib/inbox_screen.dart",
+        "line": 82,
+        "symbol": "InboxScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "dialog",
+      "when": [
+        "condition.opaque.inbox_7c8fd1c5_2"
+      ]
+    },
+    {
+      "from": "screen.block",
+      "type": "contains",
+      "to": "action.block.ok"
+    },
+    {
+      "from": "screen.clear_inbox",
+      "type": "contains",
+      "to": "action.clear_inbox.ok"
+    },
+    {
+      "from": "screen.compose",
+      "type": "contains",
+      "to": "action.compose.send"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.block"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.button"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.check_in"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.clear"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.compose"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.report"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.share"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.sign_out"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.starred"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "action.inbox.sync"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "message.inbox.archived"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "message.inbox.careful"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "message.inbox.error_message"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "message.inbox.message"
+    },
+    {
+      "from": "screen.inbox",
+      "type": "contains",
+      "to": "message.inbox.not_checked_in"
+    },
+    {
+      "from": "screen.report",
+      "type": "contains",
+      "to": "action.report.ok"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.inbox"
+      ],
+      "screens": [
+        {
+          "screen": "screen.block",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.block",
+                  "to": "screen.block"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.clear_inbox",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.clear",
+                  "to": "screen.clear_inbox"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.compose",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.compose",
+                  "to": "screen.compose"
+                }
+              ]
+            },
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.sign_out",
+                  "to": "screen.compose"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.inbox",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.report",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.report",
+                  "to": "screen.report"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.sync_failed",
+          "paths": [
+            {
+              "start": "screen.inbox",
+              "hops": [
+                {
+                  "action": "action.inbox.sync",
+                  "to": "screen.sync_failed"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [
+      {
+        "message": "message.inbox.error_message",
+        "screens": [
+          "screen.inbox"
+        ],
+        "triggers": [
+          "action.inbox.sign_out"
+        ],
+        "fields": [],
+        "conditions": []
+      }
+    ],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "InboxScreen.build",
+        "texts": [
+          "Compose"
+        ],
+        "file": "lib/inbox_screen.dart",
+        "line": 21
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "InboxScreen.isAdmin",
+        "file": "lib/inbox_screen.dart",
+        "line": 12
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "MailApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "onSynced",
+        "file": "lib/inbox_screen.dart",
+        "line": 7
+      },
+      {
+        "kind": "unresolved_effect",
+        "detail": "flutter#MethodChannel.invokeMethod",
+        "file": "fancy_ui/lib/src/share.dart",
+        "line": 8
+      },
+      {
+        "kind": "unresolved_effect",
+        "detail": "handed-in function: package_widgets#onSynced",
+        "file": "lib/inbox_screen.dart",
+        "line": 87
+      }
+    ]
+  }
+}

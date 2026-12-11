@@ -1,0 +1,899 @@
+{
+  "nodes": [
+    {
+      "id": "action.home.open_library",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 28,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.open_library"
+    },
+    {
+      "id": "action.home.open_note",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 20,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.open_note"
+    },
+    {
+      "id": "action.home.open_profile",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 16,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.open_profile"
+    },
+    {
+      "id": "action.home.open_vault",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 24,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.open_vault"
+    },
+    {
+      "id": "action.library.reading",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 34,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.reading",
+      "icon": "menu_book"
+    },
+    {
+      "id": "action.library.shelf",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 30,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.shelf",
+      "icon": "shelves"
+    },
+    {
+      "id": "action.note.close",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/note_screen.dart",
+        "line": 15,
+        "symbol": "NoteScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.close",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.profile.log_out",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 15,
+        "symbol": "ProfileScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.log_out"
+    },
+    {
+      "id": "condition.opaque.vault_c5f57921",
+      "kind": "condition",
+      "source": {
+        "file": "lib/vault_guard.dart",
+        "line": 16,
+        "symbol": "VaultGuard.onNavigation",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!vault.unlocked"
+    },
+    {
+      "id": "nav_section.reading",
+      "kind": "nav_section",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 34,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "label": "string.lit.reading",
+      "icon": "menu_book"
+    },
+    {
+      "id": "nav_section.shelf",
+      "kind": "nav_section",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 30,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "label": "string.lit.shelf",
+      "icon": "shelves"
+    },
+    {
+      "id": "route_group.library",
+      "kind": "route_group",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 20,
+        "symbol": "AppRouter.routes",
+        "confidence": "exact"
+      },
+      "prefix": "/library"
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 7,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.home",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.library",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 10,
+        "symbol": "LibraryScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [
+        "/library"
+      ],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.library"
+        }
+      ]
+    },
+    {
+      "id": "screen.note",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/note_screen.dart",
+        "line": 5,
+        "symbol": "NoteScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.note",
+      "routes": [
+        "/notes/:id"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.profile",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 7,
+        "symbol": "ProfileScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.profile",
+      "routes": [
+        "/profile"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.reading",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 78,
+        "symbol": "ReadingScreen",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [
+        "/library/reading"
+      ],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.now_reading"
+        }
+      ]
+    },
+    {
+      "id": "screen.shelf",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 70,
+        "symbol": "ShelfScreen",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [
+        "/library/shelf"
+      ],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.your_books"
+        }
+      ]
+    },
+    {
+      "id": "screen.unlock",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/vault_screens.dart",
+        "line": 17,
+        "symbol": "UnlockScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.unlock",
+      "routes": [
+        "/unlock"
+      ],
+      "entry": false
+    },
+    {
+      "id": "screen.vault",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/vault_screens.dart",
+        "line": 6,
+        "symbol": "VaultScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.vault",
+      "routes": [
+        "/vault"
+      ],
+      "entry": false
+    },
+    {
+      "id": "string.lit.close",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/note_screen.dart",
+        "line": 17,
+        "symbol": "NoteScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Close"
+      }
+    },
+    {
+      "id": "string.lit.home",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 13,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Home"
+      }
+    },
+    {
+      "id": "string.lit.library",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 21,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Library"
+      }
+    },
+    {
+      "id": "string.lit.log_out",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 17,
+        "symbol": "ProfileScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Log out"
+      }
+    },
+    {
+      "id": "string.lit.note",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/note_screen.dart",
+        "line": 13,
+        "symbol": "NoteScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Note"
+      }
+    },
+    {
+      "id": "string.lit.now_reading",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 83,
+        "symbol": "ReadingScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Now reading"
+      }
+    },
+    {
+      "id": "string.lit.open_library",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 30,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open library"
+      }
+    },
+    {
+      "id": "string.lit.open_note",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 22,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open note"
+      }
+    },
+    {
+      "id": "string.lit.open_profile",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 18,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open profile"
+      }
+    },
+    {
+      "id": "string.lit.open_vault",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 26,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open vault"
+      }
+    },
+    {
+      "id": "string.lit.profile",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 13,
+        "symbol": "ProfileScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Profile"
+      }
+    },
+    {
+      "id": "string.lit.reading",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 36,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "string.lit.shelf",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 32,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Shelf"
+      }
+    },
+    {
+      "id": "string.lit.unlock",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/vault_screens.dart",
+        "line": 22,
+        "symbol": "UnlockScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Unlock"
+      }
+    },
+    {
+      "id": "string.lit.vault",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/vault_screens.dart",
+        "line": 11,
+        "symbol": "VaultScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Vault"
+      }
+    },
+    {
+      "id": "string.lit.your_books",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 74,
+        "symbol": "ShelfScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Your books"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.home.open_library",
+      "type": "navigates_to",
+      "to": "screen.library",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 29,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.open_note",
+      "type": "navigates_to",
+      "to": "screen.note",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 21,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.open_profile",
+      "type": "navigates_to",
+      "to": "screen.profile",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 17,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.open_vault",
+      "type": "navigates_to",
+      "to": "screen.vault",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 25,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.library.reading",
+      "type": "navigates_to",
+      "to": "screen.reading",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 34,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.library.shelf",
+      "type": "navigates_to",
+      "to": "screen.shelf",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 30,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.profile.log_out",
+      "type": "navigates_to",
+      "to": "screen.home",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 16,
+        "symbol": "ProfileScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "replace"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.open_library"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.open_note"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.open_profile"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.open_vault"
+    },
+    {
+      "from": "screen.library",
+      "type": "contains",
+      "to": "action.library.reading"
+    },
+    {
+      "from": "screen.library",
+      "type": "contains",
+      "to": "action.library.shelf"
+    },
+    {
+      "from": "screen.library",
+      "type": "in_group",
+      "to": "route_group.library"
+    },
+    {
+      "from": "screen.note",
+      "type": "contains",
+      "to": "action.note.close"
+    },
+    {
+      "from": "screen.profile",
+      "type": "contains",
+      "to": "action.profile.log_out"
+    },
+    {
+      "from": "screen.reading",
+      "type": "in_group",
+      "to": "route_group.library"
+    },
+    {
+      "from": "screen.reading",
+      "type": "reached_via",
+      "to": "nav_section.reading",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 16,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.shelf",
+      "type": "in_group",
+      "to": "route_group.library"
+    },
+    {
+      "from": "screen.shelf",
+      "type": "reached_via",
+      "to": "nav_section.shelf",
+      "source": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 16,
+        "symbol": "LibraryScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.vault",
+      "type": "navigates_to",
+      "to": "screen.unlock",
+      "source": {
+        "file": "lib/vault_guard.dart",
+        "line": 19,
+        "symbol": "VaultGuard.onNavigation",
+        "confidence": "exact"
+      },
+      "mode": "push",
+      "via": "redirect",
+      "when": [
+        "condition.opaque.vault_c5f57921"
+      ]
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home"
+      ],
+      "screens": [
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.library",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.open_library",
+                  "to": "screen.library"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.note",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.open_note",
+                  "to": "screen.note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.profile",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.open_profile",
+                  "to": "screen.profile"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.reading",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.open_library",
+                  "to": "screen.library"
+                },
+                {
+                  "action": "action.library.reading",
+                  "to": "screen.reading"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.shelf",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.open_library",
+                  "to": "screen.library"
+                },
+                {
+                  "action": "action.library.shelf",
+                  "to": "screen.shelf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.unlock",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.open_vault",
+                  "to": "screen.vault"
+                },
+                {
+                  "action": "screen.vault",
+                  "to": "screen.unlock",
+                  "via": "redirect"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.vault",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.open_vault",
+                  "to": "screen.vault"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "NotesApp.build",
+        "texts": [
+          "Notes"
+        ],
+        "file": "lib/main.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "Vault",
+        "file": "lib/vault_guard.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "NotesApp._router",
+        "file": "lib/main.dart",
+        "line": 10
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AppRouter._vaultGuard",
+        "file": "lib/router.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "LibraryBar.tabs",
+        "file": "lib/screens/library_screens.dart",
+        "line": 54
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "NoteScreen.id",
+        "file": "lib/screens/note_screen.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Vault.unlocked",
+        "file": "lib/vault_guard.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "NotesApp.build",
+        "file": "lib/main.dart",
+        "line": 13
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "vault",
+        "file": "lib/vault_guard.dart",
+        "line": 10
+      }
+    ]
+  }
+}

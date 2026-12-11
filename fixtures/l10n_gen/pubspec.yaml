@@ -1,0 +1,16 @@
+name: l10n_gen
+description: Helpwright fixture. Flutter gen-l10n (ARB files, AppLocalizations.of, a context.l10n extension, placeholders, plurals, a missing translation).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+flutter:
+  generate: true

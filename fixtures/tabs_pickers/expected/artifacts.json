@@ -1,0 +1,1288 @@
+{
+  "nodes": [
+    {
+      "id": "action.cupertino_tabs.profile",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 13,
+        "symbol": "CupertinoTabsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.profile"
+    },
+    {
+      "id": "action.cupertino_tabs.settings",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 17,
+        "symbol": "CupertinoTabsScreen.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.settings"
+    },
+    {
+      "id": "action.onboarding.ready",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 37,
+        "symbol": "_OnboardingScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.ready",
+      "reaches": [
+        {
+          "symbol": "_OnboardingScreenState._go",
+          "file": "lib/screens/onboarding_screen.dart",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "id": "action.onboarding.welcome",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 36,
+        "symbol": "_OnboardingScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.welcome",
+      "reaches": [
+        {
+          "symbol": "_OnboardingScreenState._go",
+          "file": "lib/screens/onboarding_screen.dart",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "id": "action.place_list.cafe",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 36,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "list_item",
+      "label": "string.lit.cafe"
+    },
+    {
+      "id": "action.segments.account",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 56,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.account"
+    },
+    {
+      "id": "action.segments.list",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 29,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.list"
+    },
+    {
+      "id": "action.segments.map",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 30,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.map"
+    },
+    {
+      "id": "action.segments.mark_synced",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 47,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.mark_synced",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_SegmentsScreenState._synced"
+        }
+      ]
+    },
+    {
+      "id": "action.segments.mark_unsynced",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 51,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.mark_unsynced",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_SegmentsScreenState._synced"
+        }
+      ]
+    },
+    {
+      "id": "action.segments.refresh",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 40,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.refresh",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_SegmentsScreenState._loading"
+        }
+      ]
+    },
+    {
+      "id": "action.segments.tour",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 65,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.tour"
+    },
+    {
+      "id": "action.settings.imperial",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 49,
+        "symbol": "_SettingsTabState.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.imperial"
+    },
+    {
+      "id": "action.settings.metric",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 49,
+        "symbol": "_SettingsTabState.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.metric"
+    },
+    {
+      "id": "condition.opaque.segments_31036d0b",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 44,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!_loading"
+    },
+    {
+      "id": "condition.opaque.segments_32e02bd4",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 55,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "_synced == null"
+    },
+    {
+      "id": "condition.opaque.segments_93bde628",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 44,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "_loading"
+    },
+    {
+      "id": "condition.opaque.segments_c657c284",
+      "kind": "condition",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 55,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!(_synced == null)"
+    },
+    {
+      "id": "screen.cupertino_tabs",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 5,
+        "symbol": "CupertinoTabsScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.cupertino_tabs_profile",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 24,
+        "symbol": "CupertinoTabsScreen.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.your_profile"
+        }
+      ]
+    },
+    {
+      "id": "screen.onboarding",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 4,
+        "symbol": "OnboardingScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.tour",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.onboarding_ready",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 45,
+        "symbol": "_OnboardingScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.you_are_all_set"
+        }
+      ]
+    },
+    {
+      "id": "screen.onboarding_welcome",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 44,
+        "symbol": "_OnboardingScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.welcome_to_places"
+        }
+      ]
+    },
+    {
+      "id": "screen.place_list",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 80,
+        "symbol": "PlaceList",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.segments",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 9,
+        "symbol": "SegmentsScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.places",
+      "routes": [],
+      "entry": true,
+      "texts": [
+        {
+          "text": "string.lit.loading",
+          "when": [
+            "condition.opaque.segments_93bde628"
+          ]
+        },
+        {
+          "text": "string.lit.up_to_date",
+          "when": [
+            "condition.opaque.segments_31036d0b"
+          ]
+        },
+        {
+          "text": "string.lit.never_synced",
+          "when": [
+            "condition.opaque.segments_32e02bd4"
+          ]
+        },
+        {
+          "text": "string.lit.sync_status",
+          "when": [
+            "condition.opaque.segments_c657c284"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "screen.segments_map",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 37,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.map_of_places"
+        }
+      ]
+    },
+    {
+      "id": "screen.settings",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 31,
+        "symbol": "SettingsTab",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.settings_imperial",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 63,
+        "symbol": "_SettingsTabState.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.miles"
+        }
+      ]
+    },
+    {
+      "id": "screen.settings_metric",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 63,
+        "symbol": "_SettingsTabState.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.kilometres"
+        }
+      ]
+    },
+    {
+      "id": "string.lit.account",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 63,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Account"
+      }
+    },
+    {
+      "id": "string.lit.cafe",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 85,
+        "symbol": "PlaceList.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Cafe"
+      }
+    },
+    {
+      "id": "string.lit.imperial",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 49,
+        "symbol": "_SettingsTabState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Imperial"
+      }
+    },
+    {
+      "id": "string.lit.kilometres",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 63,
+        "symbol": "_SettingsTabState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Kilometres"
+      }
+    },
+    {
+      "id": "string.lit.list",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 29,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "List"
+      }
+    },
+    {
+      "id": "string.lit.loading",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 44,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Loading…"
+      }
+    },
+    {
+      "id": "string.lit.map",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 30,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Map"
+      }
+    },
+    {
+      "id": "string.lit.map_of_places",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 37,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Map of places"
+      }
+    },
+    {
+      "id": "string.lit.mark_synced",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 49,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Mark synced"
+      }
+    },
+    {
+      "id": "string.lit.mark_unsynced",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 53,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Mark unsynced"
+      }
+    },
+    {
+      "id": "string.lit.metric",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 49,
+        "symbol": "_SettingsTabState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Metric"
+      }
+    },
+    {
+      "id": "string.lit.miles",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 63,
+        "symbol": "_SettingsTabState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Miles"
+      }
+    },
+    {
+      "id": "string.lit.never_synced",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 55,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Never synced"
+      }
+    },
+    {
+      "id": "string.lit.places",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 24,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Places"
+      }
+    },
+    {
+      "id": "string.lit.profile",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 15,
+        "symbol": "CupertinoTabsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Profile"
+      }
+    },
+    {
+      "id": "string.lit.ready",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 37,
+        "symbol": "_OnboardingScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Ready"
+      }
+    },
+    {
+      "id": "string.lit.refresh",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 42,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Refresh"
+      }
+    },
+    {
+      "id": "string.lit.settings",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 19,
+        "symbol": "CupertinoTabsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Settings"
+      }
+    },
+    {
+      "id": "string.lit.sync_status",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 93,
+        "symbol": "SyncStatus.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sync status"
+      }
+    },
+    {
+      "id": "string.lit.tour",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 31,
+        "symbol": "_OnboardingScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Tour"
+      }
+    },
+    {
+      "id": "string.lit.up_to_date",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 44,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Up to date"
+      }
+    },
+    {
+      "id": "string.lit.welcome",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 36,
+        "symbol": "_OnboardingScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome"
+      }
+    },
+    {
+      "id": "string.lit.welcome_to_places",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 44,
+        "symbol": "_OnboardingScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome to Places"
+      }
+    },
+    {
+      "id": "string.lit.you_are_all_set",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 45,
+        "symbol": "_OnboardingScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "You are all set"
+      }
+    },
+    {
+      "id": "string.lit.your_profile",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 24,
+        "symbol": "CupertinoTabsScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Your profile"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.cupertino_tabs.profile",
+      "type": "navigates_to",
+      "to": "screen.cupertino_tabs_profile",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 13,
+        "symbol": "CupertinoTabsScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.cupertino_tabs.settings",
+      "type": "navigates_to",
+      "to": "screen.settings",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 17,
+        "symbol": "CupertinoTabsScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.onboarding.ready",
+      "type": "navigates_to",
+      "to": "screen.onboarding_ready",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 15,
+        "symbol": "_OnboardingScreenState._go",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.onboarding.welcome",
+      "type": "navigates_to",
+      "to": "screen.onboarding_welcome",
+      "source": {
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 15,
+        "symbol": "_OnboardingScreenState._go",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.segments.account",
+      "type": "navigates_to",
+      "to": "screen.cupertino_tabs",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 57,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.segments.list",
+      "type": "navigates_to",
+      "to": "screen.place_list",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 29,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.segments.map",
+      "type": "navigates_to",
+      "to": "screen.segments_map",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 30,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.segments.tour",
+      "type": "navigates_to",
+      "to": "screen.onboarding",
+      "source": {
+        "file": "lib/screens/segments_screen.dart",
+        "line": 66,
+        "symbol": "_SegmentsScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.settings.imperial",
+      "type": "navigates_to",
+      "to": "screen.settings_imperial",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 49,
+        "symbol": "_SettingsTabState.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.settings.metric",
+      "type": "navigates_to",
+      "to": "screen.settings_metric",
+      "source": {
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 49,
+        "symbol": "_SettingsTabState.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "screen.cupertino_tabs",
+      "type": "contains",
+      "to": "action.cupertino_tabs.profile"
+    },
+    {
+      "from": "screen.cupertino_tabs",
+      "type": "contains",
+      "to": "action.cupertino_tabs.settings"
+    },
+    {
+      "from": "screen.onboarding",
+      "type": "contains",
+      "to": "action.onboarding.ready"
+    },
+    {
+      "from": "screen.onboarding",
+      "type": "contains",
+      "to": "action.onboarding.welcome"
+    },
+    {
+      "from": "screen.place_list",
+      "type": "contains",
+      "to": "action.place_list.cafe"
+    },
+    {
+      "from": "screen.segments",
+      "type": "contains",
+      "to": "action.segments.account"
+    },
+    {
+      "from": "screen.segments",
+      "type": "contains",
+      "to": "action.segments.list"
+    },
+    {
+      "from": "screen.segments",
+      "type": "contains",
+      "to": "action.segments.map"
+    },
+    {
+      "from": "screen.segments",
+      "type": "contains",
+      "to": "action.segments.mark_synced"
+    },
+    {
+      "from": "screen.segments",
+      "type": "contains",
+      "to": "action.segments.mark_unsynced"
+    },
+    {
+      "from": "screen.segments",
+      "type": "contains",
+      "to": "action.segments.refresh"
+    },
+    {
+      "from": "screen.segments",
+      "type": "contains",
+      "to": "action.segments.tour"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.imperial"
+    },
+    {
+      "from": "screen.settings",
+      "type": "contains",
+      "to": "action.settings.metric"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.segments"
+      ],
+      "screens": [
+        {
+          "screen": "screen.cupertino_tabs",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": [
+                {
+                  "action": "action.segments.account",
+                  "to": "screen.cupertino_tabs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.cupertino_tabs_profile",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": [
+                {
+                  "action": "action.segments.account",
+                  "to": "screen.cupertino_tabs"
+                },
+                {
+                  "action": "action.cupertino_tabs.profile",
+                  "to": "screen.cupertino_tabs_profile"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.onboarding",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": [
+                {
+                  "action": "action.segments.tour",
+                  "to": "screen.onboarding"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.onboarding_ready",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": [
+                {
+                  "action": "action.segments.tour",
+                  "to": "screen.onboarding"
+                },
+                {
+                  "action": "action.onboarding.ready",
+                  "to": "screen.onboarding_ready"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.onboarding_welcome",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": [
+                {
+                  "action": "action.segments.tour",
+                  "to": "screen.onboarding"
+                },
+                {
+                  "action": "action.onboarding.welcome",
+                  "to": "screen.onboarding_welcome"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.place_list",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": [
+                {
+                  "action": "action.segments.list",
+                  "to": "screen.place_list"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.segments",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.segments_map",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": [
+                {
+                  "action": "action.segments.map",
+                  "to": "screen.segments_map"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.settings",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": [
+                {
+                  "action": "action.segments.account",
+                  "to": "screen.cupertino_tabs"
+                },
+                {
+                  "action": "action.cupertino_tabs.settings",
+                  "to": "screen.settings"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.settings_imperial",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": [
+                {
+                  "action": "action.segments.account",
+                  "to": "screen.cupertino_tabs"
+                },
+                {
+                  "action": "action.cupertino_tabs.settings",
+                  "to": "screen.settings"
+                },
+                {
+                  "action": "action.settings.imperial",
+                  "to": "screen.settings_imperial"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.settings_metric",
+          "paths": [
+            {
+              "start": "screen.segments",
+              "hops": [
+                {
+                  "action": "action.segments.account",
+                  "to": "screen.cupertino_tabs"
+                },
+                {
+                  "action": "action.cupertino_tabs.settings",
+                  "to": "screen.settings"
+                },
+                {
+                  "action": "action.settings.metric",
+                  "to": "screen.settings_metric"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "opaque_ui",
+        "detail": "2 choices that pick no views found",
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 53
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "enum",
+        "symbol": "Layout",
+        "file": "lib/screens/segments_screen.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_SettingsTabState._unit",
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 40
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_SettingsTabState._size",
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 41
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_OnboardingScreenState._pages",
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 12
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_SegmentsScreenState._synced",
+        "file": "lib/screens/segments_screen.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_SegmentsScreenState._layout",
+        "file": "lib/screens/segments_screen.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_SegmentsScreenState._loading",
+        "file": "lib/screens/segments_screen.dart",
+        "line": 19
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "PickersApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "SettingsTab.createState",
+        "file": "lib/screens/cupertino_tabs_screen.dart",
+        "line": 35
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "OnboardingScreen.createState",
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_OnboardingScreenState.dispose",
+        "file": "lib/screens/onboarding_screen.dart",
+        "line": 23
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "SegmentsScreen.createState",
+        "file": "lib/screens/segments_screen.dart",
+        "line": 13
+      }
+    ]
+  }
+}

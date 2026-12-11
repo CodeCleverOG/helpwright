@@ -1,0 +1,44 @@
+---
+title: The .helpwright/ folder
+description: "What Helpwright keeps in your app's .helpwright/ folder, what goes in git, and how to remove Helpwright from an app."
+---
+
+import { FileTree } from '@astrojs/starlight/components';
+
+Everything Helpwright and your agent write lives in one folder at your app's root. It's all files, so the app graph, the manual, the FAQs and the approvals show up in your pull requests.
+
+<FileTree>
+- .helpwright/
+  - helpwright.yaml settings (optional to edit)
+  - artifacts/ the scan's app graph and gaps
+  - kb/ the knowledge base
+    - _report.md
+    - …
+  - content/
+    - faq/ the FAQs
+  - content.lock approvals
+  - export/
+    - faq.json for your app
+    - support/
+      - kb.docx
+      - kb.md
+      - faq.docx
+      - faq.md
+  - cache/ speeds up the next scan
+</FileTree>
+
+| Path | What | In git |
+|---|---|---|
+| `helpwright.yaml` | Settings (optional to edit) | yes |
+| `artifacts/` | The scan's app graph and gaps. Never edit: every scan rewrites it | yes |
+| `kb/` | The knowledge base, and `_report.md` | yes |
+| `content/faq/` | The FAQs | yes |
+| `content.lock` | Approvals, and what each FAQ rests on | yes |
+| `export/faq.json` | The FAQs for your app | your choice |
+| `export/support/` | The manual and the FAQs for your support platform (`kb.docx`, `kb.md`, `faq.docx`, `faq.md`) | your choice |
+| `cache/` | Speeds up the next scan | no |
+
+## Removing Helpwright
+
+- **From an app:** delete `.helpwright/` and the skill folder ([where it is](../../getting-started/first-knowledge-base/#1-install-the-skill)).
+- **From your computer:** `helpwright uninstall` ([details](../../getting-started/installation/#uninstall)).

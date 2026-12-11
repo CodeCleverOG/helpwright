@@ -1,0 +1,486 @@
+{
+  "nodes": [
+    {
+      "id": "action.add.save",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 14,
+        "symbol": "AddScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.add.save",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.home.add",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 25,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "fab",
+      "label": "string.home.add",
+      "slot": "floatingActionButton"
+    },
+    {
+      "id": "action.home.language",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 15,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "element": "icon_button",
+      "label": "string.home.language",
+      "icon": "language",
+      "slot": "appBar.actions"
+    },
+    {
+      "id": "action.language.english",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 44,
+        "symbol": "LanguageDialog.build",
+        "confidence": "exact"
+      },
+      "element": "menu_item",
+      "label": "string.lit.english",
+      "unresolved": [
+        {
+          "part": "effect",
+          "reason": "not_found",
+          "symbol": "easy_localization#BuildContextEasyLocalizationExtension.setLocale",
+          "file": "lib/screens/home_screen.dart",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "id": "action.language.français",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 48,
+        "symbol": "LanguageDialog.build",
+        "confidence": "exact"
+      },
+      "element": "menu_item",
+      "label": "string.lit.français",
+      "unresolved": [
+        {
+          "part": "effect",
+          "reason": "not_found",
+          "symbol": "easy_localization#BuildContextEasyLocalizationExtension.setLocale",
+          "file": "lib/screens/home_screen.dart",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "id": "message.add.saved",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 17,
+        "symbol": "AddScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.add.saved"
+    },
+    {
+      "id": "screen.add",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 6,
+        "symbol": "AddScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.add.title",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.home",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 6,
+        "symbol": "HomeScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.home.title",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.language",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 36,
+        "symbol": "LanguageDialog",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": "string.home.language",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.add.save",
+      "kind": "string",
+      "source": {
+        "file": "assets/translations/en.json",
+        "line": 9,
+        "confidence": "exact"
+      },
+      "key": "add.save",
+      "values": {
+        "en": "Save",
+        "fr": "Enregistrer"
+      }
+    },
+    {
+      "id": "string.add.saved",
+      "kind": "string",
+      "source": {
+        "file": "assets/translations/en.json",
+        "line": 10,
+        "confidence": "exact"
+      },
+      "key": "add.saved",
+      "values": {
+        "en": "Saved {name}",
+        "fr": "{name} enregistré"
+      },
+      "params": [
+        "name"
+      ]
+    },
+    {
+      "id": "string.add.title",
+      "kind": "string",
+      "source": {
+        "file": "assets/translations/en.json",
+        "line": 8,
+        "confidence": "exact"
+      },
+      "key": "add.title",
+      "values": {
+        "en": "New item",
+        "fr": "Nouvel élément"
+      }
+    },
+    {
+      "id": "string.home.add",
+      "kind": "string",
+      "source": {
+        "file": "assets/translations/en.json",
+        "line": 4,
+        "confidence": "exact"
+      },
+      "key": "home.add",
+      "values": {
+        "en": "Add item",
+        "fr": "Ajouter un élément"
+      }
+    },
+    {
+      "id": "string.home.language",
+      "kind": "string",
+      "source": {
+        "file": "assets/translations/en.json",
+        "line": 5,
+        "confidence": "exact"
+      },
+      "key": "home.language",
+      "values": {
+        "en": "Language",
+        "fr": "Langue"
+      }
+    },
+    {
+      "id": "string.home.title",
+      "kind": "string",
+      "source": {
+        "file": "assets/translations/en.json",
+        "line": 3,
+        "confidence": "exact"
+      },
+      "key": "home.title",
+      "values": {
+        "en": "Home",
+        "fr": "Accueil"
+      }
+    },
+    {
+      "id": "string.lit.english",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 46,
+        "symbol": "LanguageDialog.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "English"
+      }
+    },
+    {
+      "id": "string.lit.français",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 50,
+        "symbol": "LanguageDialog.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Français"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.add.save",
+      "type": "triggers",
+      "to": "message.add.saved",
+      "source": {
+        "file": "lib/screens/add_screen.dart",
+        "line": 16,
+        "symbol": "AddScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home.add",
+      "type": "navigates_to",
+      "to": "screen.add",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 26,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.home.language",
+      "type": "navigates_to",
+      "to": "screen.language",
+      "source": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 18,
+        "symbol": "HomeScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "screen.add",
+      "type": "contains",
+      "to": "action.add.save"
+    },
+    {
+      "from": "screen.add",
+      "type": "contains",
+      "to": "message.add.saved"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.add"
+    },
+    {
+      "from": "screen.home",
+      "type": "contains",
+      "to": "action.home.language"
+    },
+    {
+      "from": "screen.language",
+      "type": "contains",
+      "to": "action.language.english"
+    },
+    {
+      "from": "screen.language",
+      "type": "contains",
+      "to": "action.language.français"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home"
+      ],
+      "screens": [
+        {
+          "screen": "screen.add",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.add",
+                  "to": "screen.add"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.home",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.language",
+          "paths": [
+            {
+              "start": "screen.home",
+              "hops": [
+                {
+                  "action": "action.home.language",
+                  "to": "screen.language"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "en"
+        ],
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "fr"
+        ],
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "assets/translations"
+        ],
+        "file": "lib/main.dart",
+        "line": 12
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "main",
+        "texts": [
+          "en"
+        ],
+        "file": "lib/main.dart",
+        "line": 13
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "HomeScreen.build",
+        "texts": [
+          "{home.language}"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 16
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "LanguageDialog.build",
+        "texts": [
+          "en"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 45
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "LanguageDialog.build",
+        "texts": [
+          "fr"
+        ],
+        "file": "lib/screens/home_screen.dart",
+        "line": 49
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "extension",
+        "symbol": "AppText",
+        "file": "lib/l10n.dart",
+        "line": 4
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "function",
+        "symbol": "translate",
+        "file": "lib/l10n.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "getter",
+        "symbol": "AppText.t",
+        "file": "lib/l10n.dart",
+        "line": 5
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ItemsApp.build",
+        "file": "lib/main.dart",
+        "line": 23
+      },
+      {
+        "kind": "unresolved_effect",
+        "detail": "not recognized: easy_localization#BuildContextEasyLocalizationExtension.setLocale",
+        "file": "lib/screens/home_screen.dart",
+        "line": 45
+      },
+      {
+        "kind": "unresolved_effect",
+        "detail": "not recognized: easy_localization#BuildContextEasyLocalizationExtension.setLocale",
+        "file": "lib/screens/home_screen.dart",
+        "line": 49
+      }
+    ]
+  }
+}

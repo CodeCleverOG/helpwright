@@ -1,0 +1,455 @@
+{
+  "nodes": [
+    {
+      "id": "action.about_dialog_box.close",
+      "kind": "action",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 53,
+        "symbol": "AboutDialogBox.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.close",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.sync.about",
+      "kind": "action",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 37,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.about"
+    },
+    {
+      "id": "action.sync.copy_link",
+      "kind": "action",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 26,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.copy_link"
+    },
+    {
+      "id": "action.sync.send_report",
+      "kind": "action",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 30,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.send_report"
+    },
+    {
+      "id": "action.sync.sync_now",
+      "kind": "action",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 25,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.sync_now",
+      "reaches": [
+        {
+          "symbol": "SyncScreen._sync",
+          "file": "lib/sync_screen.dart",
+          "line": 10
+        },
+        {
+          "symbol": "Utils.showErrorToast",
+          "file": "lib/utils.dart",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "id": "message.sync.could_not_sync",
+      "kind": "message",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 15,
+        "symbol": "SyncScreen._sync",
+        "confidence": "exact"
+      },
+      "type": "error",
+      "text": "string.lit.could_not_sync"
+    },
+    {
+      "id": "message.sync.link_copied",
+      "kind": "message",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 27,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.link_copied"
+    },
+    {
+      "id": "message.sync.report_sent",
+      "kind": "message",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 31,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.report_sent"
+    },
+    {
+      "id": "message.sync.synced",
+      "kind": "message",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 13,
+        "symbol": "SyncScreen._sync",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.synced"
+    },
+    {
+      "id": "screen.about_dialog_box",
+      "kind": "screen",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 48,
+        "symbol": "AboutDialogBox",
+        "confidence": "exact"
+      },
+      "type": "dialog",
+      "title": null,
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.sync",
+      "kind": "screen",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 7,
+        "symbol": "SyncScreen",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.sync",
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "string.lit.about",
+      "kind": "string",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 40,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "About"
+      }
+    },
+    {
+      "id": "string.lit.close",
+      "kind": "string",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 55,
+        "symbol": "AboutDialogBox.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Close"
+      }
+    },
+    {
+      "id": "string.lit.copy_link",
+      "kind": "string",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 28,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Copy link"
+      }
+    },
+    {
+      "id": "string.lit.could_not_sync",
+      "kind": "string",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 15,
+        "symbol": "SyncScreen._sync",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Could not sync"
+      }
+    },
+    {
+      "id": "string.lit.link_copied",
+      "kind": "string",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 27,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Link copied"
+      }
+    },
+    {
+      "id": "string.lit.report_sent",
+      "kind": "string",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 32,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Report sent"
+      }
+    },
+    {
+      "id": "string.lit.send_report",
+      "kind": "string",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 35,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Send report"
+      }
+    },
+    {
+      "id": "string.lit.sync",
+      "kind": "string",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 22,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sync"
+      }
+    },
+    {
+      "id": "string.lit.sync_now",
+      "kind": "string",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 25,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sync now"
+      }
+    },
+    {
+      "id": "string.lit.synced",
+      "kind": "string",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 13,
+        "symbol": "SyncScreen._sync",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Synced"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.sync.about",
+      "type": "navigates_to",
+      "to": "screen.about_dialog_box",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 39,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      },
+      "mode": "dialog"
+    },
+    {
+      "from": "action.sync.copy_link",
+      "type": "triggers",
+      "to": "message.sync.link_copied",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 27,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.sync.send_report",
+      "type": "triggers",
+      "to": "message.sync.report_sent",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 31,
+        "symbol": "SyncScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.sync.sync_now",
+      "type": "triggers",
+      "to": "message.sync.could_not_sync",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 15,
+        "symbol": "SyncScreen._sync",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.sync.sync_now",
+      "type": "triggers",
+      "to": "message.sync.synced",
+      "source": {
+        "file": "lib/sync_screen.dart",
+        "line": 13,
+        "symbol": "SyncScreen._sync",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.about_dialog_box",
+      "type": "contains",
+      "to": "action.about_dialog_box.close"
+    },
+    {
+      "from": "screen.sync",
+      "type": "contains",
+      "to": "action.sync.about"
+    },
+    {
+      "from": "screen.sync",
+      "type": "contains",
+      "to": "action.sync.copy_link"
+    },
+    {
+      "from": "screen.sync",
+      "type": "contains",
+      "to": "action.sync.send_report"
+    },
+    {
+      "from": "screen.sync",
+      "type": "contains",
+      "to": "action.sync.sync_now"
+    },
+    {
+      "from": "screen.sync",
+      "type": "contains",
+      "to": "message.sync.could_not_sync"
+    },
+    {
+      "from": "screen.sync",
+      "type": "contains",
+      "to": "message.sync.link_copied"
+    },
+    {
+      "from": "screen.sync",
+      "type": "contains",
+      "to": "message.sync.report_sent"
+    },
+    {
+      "from": "screen.sync",
+      "type": "contains",
+      "to": "message.sync.synced"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.sync"
+      ],
+      "screens": [
+        {
+          "screen": "screen.about_dialog_box",
+          "paths": [
+            {
+              "start": "screen.sync",
+              "hops": [
+                {
+                  "action": "action.sync.about",
+                  "to": "screen.about_dialog_box"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.sync",
+          "paths": [
+            {
+              "start": "screen.sync",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [
+      {
+        "message": "message.sync.could_not_sync",
+        "screens": [
+          "screen.sync"
+        ],
+        "triggers": [
+          "action.sync.sync_now"
+        ],
+        "fields": [],
+        "conditions": []
+      }
+    ],
+    "gaps": [
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "SyncApp.build",
+        "file": "lib/main.dart",
+        "line": 12
+      }
+    ]
+  }
+}

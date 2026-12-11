@@ -1,0 +1,1390 @@
+{
+  "nodes": [
+    {
+      "id": "action.build.got_it",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages/details_page.dart",
+        "line": 18,
+        "symbol": "DetailsPage.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.got_it",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.details.got_it",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages/details_page.dart",
+        "line": 13,
+        "symbol": "DetailsPage.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.got_it",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.details.more_tips",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages/details_page.dart",
+        "line": 14,
+        "symbol": "DetailsPage.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.more_tips"
+    },
+    {
+      "id": "action.export.save_as_csv",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 81,
+        "symbol": "_ExportPageState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.save_as_csv",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_ExportPageState._done"
+        }
+      ]
+    },
+    {
+      "id": "action.filter.apply",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 131,
+        "symbol": "FilterSheet.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.apply",
+      "effects": [
+        {
+          "kind": "close"
+        }
+      ]
+    },
+    {
+      "id": "action.gate.open_details",
+      "kind": "action",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 53,
+        "symbol": "appRouter",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.open_details"
+    },
+    {
+      "id": "action.gate.show_intro",
+      "kind": "action",
+      "source": {
+        "file": "lib/router.dart",
+        "line": 53,
+        "symbol": "appRouter",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.show_intro"
+    },
+    {
+      "id": "action.intro.get_started",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages/intro_page.dart",
+        "line": 12,
+        "symbol": "IntroPage.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.get_started"
+    },
+    {
+      "id": "action.reports.export",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 48,
+        "symbol": "ReportsPage.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.export"
+    },
+    {
+      "id": "action.sort_bar.filter",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 161,
+        "symbol": "SortBar.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.filter"
+    },
+    {
+      "id": "action.sort_bar.sort",
+      "kind": "action",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 151,
+        "symbol": "SortBar.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.sort"
+    },
+    {
+      "id": "condition.opaque.export_076c003f",
+      "kind": "condition",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 78,
+        "symbol": "_ExportPageState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "_done"
+    },
+    {
+      "id": "condition.opaque.export_2832a2ba",
+      "kind": "condition",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 78,
+        "symbol": "_ExportPageState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "!_done"
+    },
+    {
+      "id": "condition.opaque.gate_1ff535d7",
+      "kind": "condition",
+      "source": {
+        "file": "lib/pages/gate.dart",
+        "line": 27,
+        "symbol": "_GateState.build",
+        "confidence": "exact"
+      },
+      "type": "opaque",
+      "expression": "_ready"
+    },
+    {
+      "id": "screen.about",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/box_pages.dart",
+        "line": 35,
+        "symbol": "AboutPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [
+        "/about"
+      ],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.about_this_app"
+        }
+      ]
+    },
+    {
+      "id": "screen.archive",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/box_pages.dart",
+        "line": 3,
+        "symbol": "ArchivePage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [
+        "/box/:kind"
+      ],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.archived_notes"
+        }
+      ]
+    },
+    {
+      "id": "screen.build",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/details_page.dart",
+        "line": 17,
+        "symbol": "DetailsPage.build",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.tap_a_note_to_open_it"
+        }
+      ]
+    },
+    {
+      "id": "screen.details",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/details_page.dart",
+        "line": 5,
+        "symbol": "DetailsPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [
+        "/details"
+      ],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.all_the_details"
+        },
+        {
+          "text": "string.lit.swipe_to_go_back"
+        }
+      ]
+    },
+    {
+      "id": "screen.export",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 66,
+        "symbol": "ExportPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.export",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.saved_to_your_files",
+          "when": [
+            "condition.opaque.export_076c003f"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "screen.filter",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 126,
+        "symbol": "FilterSheet",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.filter"
+        }
+      ]
+    },
+    {
+      "id": "screen.gate",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/gate.dart",
+        "line": 4,
+        "symbol": "Gate",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [
+        "/"
+      ],
+      "entry": true,
+      "texts": [
+        {
+          "text": "string.lit.welcome_home",
+          "when": [
+            "condition.opaque.gate_1ff535d7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "screen.intro",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/intro_page.dart",
+        "line": 4,
+        "symbol": "IntroPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [
+        "/intro"
+      ],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.how_it_works"
+        }
+      ]
+    },
+    {
+      "id": "screen.reports",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 43,
+        "symbol": "ReportsPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.reports",
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.monthly_totals"
+        }
+      ]
+    },
+    {
+      "id": "screen.settings",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/box_pages.dart",
+        "line": 27,
+        "symbol": "SettingsPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [
+        "/settings"
+      ],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.your_settings"
+        }
+      ]
+    },
+    {
+      "id": "screen.sheet_frame",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 108,
+        "symbol": "SheetFrame",
+        "confidence": "exact"
+      },
+      "type": "sheet",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.newest_first"
+        }
+      ]
+    },
+    {
+      "id": "screen.sort_bar",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 142,
+        "symbol": "SortBar",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": "string.lit.sort",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.trash",
+      "kind": "screen",
+      "source": {
+        "file": "lib/pages/box_pages.dart",
+        "line": 11,
+        "symbol": "TrashPage",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [
+        "/box/:kind"
+      ],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.deleted_notes"
+        }
+      ]
+    },
+    {
+      "id": "string.lit.about_this_app",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/box_pages.dart",
+        "line": 40,
+        "symbol": "AboutPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "About this app"
+      }
+    },
+    {
+      "id": "string.lit.all_the_details",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/details_page.dart",
+        "line": 12,
+        "symbol": "DetailsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "All the details"
+      }
+    },
+    {
+      "id": "string.lit.apply",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 135,
+        "symbol": "FilterSheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Apply"
+      }
+    },
+    {
+      "id": "string.lit.archived_notes",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/box_pages.dart",
+        "line": 8,
+        "symbol": "ArchivePage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Archived notes"
+      }
+    },
+    {
+      "id": "string.lit.deleted_notes",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/box_pages.dart",
+        "line": 16,
+        "symbol": "TrashPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Deleted notes"
+      }
+    },
+    {
+      "id": "string.lit.export",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 57,
+        "symbol": "ReportsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Export"
+      }
+    },
+    {
+      "id": "string.lit.filter",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 132,
+        "symbol": "FilterSheet.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Filter"
+      }
+    },
+    {
+      "id": "string.lit.get_started",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/intro_page.dart",
+        "line": 14,
+        "symbol": "IntroPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Get started"
+      }
+    },
+    {
+      "id": "string.lit.got_it",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/tip_list.dart",
+        "line": 16,
+        "symbol": "TipList.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Got it"
+      }
+    },
+    {
+      "id": "string.lit.how_it_works",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/intro_page.dart",
+        "line": 11,
+        "symbol": "IntroPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "How it works"
+      }
+    },
+    {
+      "id": "string.lit.monthly_totals",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 52,
+        "symbol": "ReportsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Monthly totals"
+      }
+    },
+    {
+      "id": "string.lit.more_tips",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/details_page.dart",
+        "line": 22,
+        "symbol": "DetailsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "More tips"
+      }
+    },
+    {
+      "id": "string.lit.newest_first",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 156,
+        "symbol": "SortBar.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Newest first"
+      }
+    },
+    {
+      "id": "string.lit.open_details",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/home_page.dart",
+        "line": 14,
+        "symbol": "HomePage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Open details"
+      }
+    },
+    {
+      "id": "string.lit.reports",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 49,
+        "symbol": "ReportsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Reports"
+      }
+    },
+    {
+      "id": "string.lit.save_as_csv",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 85,
+        "symbol": "_ExportPageState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Save as CSV"
+      }
+    },
+    {
+      "id": "string.lit.saved_to_your_files",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 79,
+        "symbol": "_ExportPageState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Saved to your files"
+      }
+    },
+    {
+      "id": "string.lit.show_intro",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/home_page.dart",
+        "line": 18,
+        "symbol": "HomePage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Show intro"
+      }
+    },
+    {
+      "id": "string.lit.sort",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 148,
+        "symbol": "SortBar.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sort"
+      }
+    },
+    {
+      "id": "string.lit.swipe_to_go_back",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/details_page.dart",
+        "line": 13,
+        "symbol": "DetailsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Swipe to go back"
+      }
+    },
+    {
+      "id": "string.lit.tap_a_note_to_open_it",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/details_page.dart",
+        "line": 18,
+        "symbol": "DetailsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Tap a note to open it"
+      }
+    },
+    {
+      "id": "string.lit.welcome_home",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/home_page.dart",
+        "line": 11,
+        "symbol": "HomePage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Welcome home"
+      }
+    },
+    {
+      "id": "string.lit.your_settings",
+      "kind": "string",
+      "source": {
+        "file": "lib/pages/box_pages.dart",
+        "line": 32,
+        "symbol": "SettingsPage.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Your settings"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.details.more_tips",
+      "type": "navigates_to",
+      "to": "screen.build",
+      "source": {
+        "file": "lib/pages/details_page.dart",
+        "line": 15,
+        "symbol": "DetailsPage.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.export.save_as_csv",
+      "type": "gated_by",
+      "to": "condition.opaque.export_2832a2ba",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 78,
+        "symbol": "_ExportPageState.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.gate.open_details",
+      "type": "gated_by",
+      "to": "condition.opaque.gate_1ff535d7",
+      "source": {
+        "file": "lib/pages/gate.dart",
+        "line": 27,
+        "symbol": "_GateState.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.gate.open_details",
+      "type": "navigates_to",
+      "to": "screen.details",
+      "source": {
+        "file": "lib/pages/home_page.dart",
+        "line": 13,
+        "symbol": "HomePage.build",
+        "confidence": "exact"
+      },
+      "mode": "replace"
+    },
+    {
+      "from": "action.gate.show_intro",
+      "type": "gated_by",
+      "to": "condition.opaque.gate_1ff535d7",
+      "source": {
+        "file": "lib/pages/gate.dart",
+        "line": 27,
+        "symbol": "_GateState.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.gate.show_intro",
+      "type": "navigates_to",
+      "to": "screen.intro",
+      "source": {
+        "file": "lib/pages/home_page.dart",
+        "line": 17,
+        "symbol": "HomePage.build",
+        "confidence": "exact"
+      },
+      "mode": "replace"
+    },
+    {
+      "from": "action.intro.get_started",
+      "type": "navigates_to",
+      "to": "screen.gate",
+      "source": {
+        "file": "lib/pages/intro_page.dart",
+        "line": 13,
+        "symbol": "IntroPage.build",
+        "confidence": "exact"
+      },
+      "mode": "replace"
+    },
+    {
+      "from": "action.reports.export",
+      "type": "navigates_to",
+      "to": "screen.export",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 56,
+        "symbol": "ReportsPage.build",
+        "confidence": "exact"
+      },
+      "mode": "push"
+    },
+    {
+      "from": "action.sort_bar.filter",
+      "type": "navigates_to",
+      "to": "screen.filter",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 162,
+        "symbol": "SortBar.build",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "action.sort_bar.sort",
+      "type": "navigates_to",
+      "to": "screen.sheet_frame",
+      "source": {
+        "file": "lib/pages/framed_pages.dart",
+        "line": 152,
+        "symbol": "SortBar.build",
+        "confidence": "exact"
+      },
+      "mode": "sheet"
+    },
+    {
+      "from": "screen.build",
+      "type": "contains",
+      "to": "action.build.got_it"
+    },
+    {
+      "from": "screen.details",
+      "type": "contains",
+      "to": "action.details.got_it"
+    },
+    {
+      "from": "screen.details",
+      "type": "contains",
+      "to": "action.details.more_tips"
+    },
+    {
+      "from": "screen.export",
+      "type": "contains",
+      "to": "action.export.save_as_csv"
+    },
+    {
+      "from": "screen.filter",
+      "type": "contains",
+      "to": "action.filter.apply"
+    },
+    {
+      "from": "screen.gate",
+      "type": "contains",
+      "to": "action.gate.open_details"
+    },
+    {
+      "from": "screen.gate",
+      "type": "contains",
+      "to": "action.gate.show_intro"
+    },
+    {
+      "from": "screen.intro",
+      "type": "contains",
+      "to": "action.intro.get_started"
+    },
+    {
+      "from": "screen.reports",
+      "type": "contains",
+      "to": "action.reports.export"
+    },
+    {
+      "from": "screen.sort_bar",
+      "type": "contains",
+      "to": "action.sort_bar.filter"
+    },
+    {
+      "from": "screen.sort_bar",
+      "type": "contains",
+      "to": "action.sort_bar.sort"
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.gate"
+      ],
+      "roots": [
+        "screen.about",
+        "screen.archive",
+        "screen.reports",
+        "screen.settings",
+        "screen.sort_bar",
+        "screen.trash"
+      ],
+      "screens": [
+        {
+          "screen": "screen.about",
+          "paths": [
+            {
+              "start": "screen.about",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.archive",
+          "paths": [
+            {
+              "start": "screen.archive",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.build",
+          "paths": [
+            {
+              "start": "screen.gate",
+              "hops": [
+                {
+                  "action": "action.gate.open_details",
+                  "to": "screen.details"
+                },
+                {
+                  "action": "action.details.more_tips",
+                  "to": "screen.build"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.details",
+          "paths": [
+            {
+              "start": "screen.gate",
+              "hops": [
+                {
+                  "action": "action.gate.open_details",
+                  "to": "screen.details"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.export",
+          "paths": [
+            {
+              "start": "screen.reports",
+              "hops": [
+                {
+                  "action": "action.reports.export",
+                  "to": "screen.export"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.filter",
+          "paths": [
+            {
+              "start": "screen.sort_bar",
+              "hops": [
+                {
+                  "action": "action.sort_bar.filter",
+                  "to": "screen.filter"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.gate",
+          "paths": [
+            {
+              "start": "screen.gate",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.intro",
+          "paths": [
+            {
+              "start": "screen.gate",
+              "hops": [
+                {
+                  "action": "action.gate.show_intro",
+                  "to": "screen.intro"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.reports",
+          "paths": [
+            {
+              "start": "screen.reports",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.settings",
+          "paths": [
+            {
+              "start": "screen.settings",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.sheet_frame",
+          "paths": [
+            {
+              "start": "screen.sort_bar",
+              "hops": [
+                {
+                  "action": "action.sort_bar.sort",
+                  "to": "screen.sheet_frame"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.sort_bar",
+          "paths": [
+            {
+              "start": "screen.sort_bar",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.trash",
+          "paths": [
+            {
+              "start": "screen.trash",
+              "hops": []
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.about",
+        "file": "lib/pages/box_pages.dart",
+        "line": 35
+      },
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.archive",
+        "file": "lib/pages/box_pages.dart",
+        "line": 3
+      },
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.reports",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 43
+      },
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.settings",
+        "file": "lib/pages/box_pages.dart",
+        "line": 27
+      },
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.sort_bar",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 142
+      },
+      {
+        "kind": "orphan_screen",
+        "detail": "screen.trash",
+        "file": "lib/pages/box_pages.dart",
+        "line": 11
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ExportPageState.build",
+        "texts": [
+          "Export"
+        ],
+        "file": "lib/pages/framed_pages.dart",
+        "line": 82
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "SortBar.build",
+        "texts": [
+          "Sort by"
+        ],
+        "file": "lib/pages/framed_pages.dart",
+        "line": 155
+      },
+      {
+        "kind": "unexplained_string",
+        "detail": "string",
+        "symbol": "_ThemedAppState._app",
+        "texts": [
+          "Wrappers"
+        ],
+        "file": "lib/themed_app.dart",
+        "line": 24
+      },
+      {
+        "kind": "unplaced_page",
+        "detail": "LegacyPage",
+        "file": "lib/router.dart",
+        "line": 57
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LegacyPage",
+        "file": "lib/pages/box_pages.dart",
+        "line": 19
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "SplitReports",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 92
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "LoggedRoute",
+        "file": "lib/router.dart",
+        "line": 42
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "_ThemedAppState",
+        "file": "lib/themed_app.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AppFrame.title",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AppFrame.body",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "EdgeGuard.child",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 25
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ExportPageState._done",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 74
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "SheetFrame.title",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 111
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "SheetFrame.body",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 112
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "Gate.builder",
+        "file": "lib/pages/gate.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_GateState._ready",
+        "file": "lib/pages/gate.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "TipList.tips",
+        "file": "lib/pages/tip_list.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AppRoute.useFade",
+        "file": "lib/router.dart",
+        "line": 38
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "ThemedApp.router",
+        "file": "lib/themed_app.dart",
+        "line": 8
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ThemedAppState._dark",
+        "file": "lib/themed_app.dart",
+        "line": 15
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "App.build",
+        "file": "lib/main.dart",
+        "line": 15
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "LegacyPage.build",
+        "file": "lib/pages/box_pages.dart",
+        "line": 23
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ExportPage.createState",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 70
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "SplitReports.build",
+        "file": "lib/pages/framed_pages.dart",
+        "line": 96
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "Gate.createState",
+        "file": "lib/pages/gate.dart",
+        "line": 10
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_GateState.initState",
+        "file": "lib/pages/gate.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ThemedApp.createState",
+        "file": "lib/themed_app.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_ThemedAppState.build",
+        "file": "lib/themed_app.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_ThemedAppState._app",
+        "file": "lib/themed_app.dart",
+        "line": 22
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "variable",
+        "symbol": "moreRoutes",
+        "file": "lib/router.dart",
+        "line": 71
+      },
+      {
+        "kind": "unreached_ui",
+        "detail": "text",
+        "symbol": "LegacyPage.build",
+        "texts": [
+          "The old screen"
+        ],
+        "file": "lib/pages/box_pages.dart",
+        "line": 24
+      }
+    ]
+  }
+}

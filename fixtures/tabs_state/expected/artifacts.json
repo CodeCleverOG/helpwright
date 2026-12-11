@@ -1,0 +1,916 @@
+{
+  "nodes": [
+    {
+      "id": "action.feed.most_popular",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 23,
+        "symbol": "FeedScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.most_popular"
+    },
+    {
+      "id": "action.feed.newest_first",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 23,
+        "symbol": "FeedScreen.build",
+        "confidence": "exact"
+      },
+      "element": "button",
+      "label": "string.lit.newest_first"
+    },
+    {
+      "id": "action.home_shell.feed",
+      "kind": "action",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 25,
+        "symbol": "_HomeShellState.build",
+        "confidence": "inferred"
+      },
+      "element": "tab",
+      "label": "string.lit.feed",
+      "icon": "home"
+    },
+    {
+      "id": "action.home_shell.profile",
+      "kind": "action",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 27,
+        "symbol": "_HomeShellState.build",
+        "confidence": "inferred"
+      },
+      "element": "tab",
+      "label": "string.lit.profile",
+      "icon": "person"
+    },
+    {
+      "id": "action.home_shell.topics",
+      "kind": "action",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 26,
+        "symbol": "_HomeShellState.build",
+        "confidence": "inferred"
+      },
+      "element": "tab",
+      "label": "string.lit.topics",
+      "icon": "tag"
+    },
+    {
+      "id": "action.profile.bookmark",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 55,
+        "symbol": "_ProfileTabs.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": null,
+      "icon": "bookmark"
+    },
+    {
+      "id": "action.profile.posts",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 54,
+        "symbol": "_ProfileTabs.build",
+        "confidence": "exact"
+      },
+      "element": "tab",
+      "label": "string.lit.posts"
+    },
+    {
+      "id": "action.saved_list.clear",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 34,
+        "symbol": "_ProfileScreenState.build",
+        "confidence": "inferred"
+      },
+      "element": "button",
+      "label": "string.lit.clear"
+    },
+    {
+      "id": "action.topics.list_item",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/topics_screen.dart",
+        "line": 30,
+        "symbol": "_TopicsScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": null,
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_TopicsScreenState._followed"
+        }
+      ],
+      "unresolved": [
+        {
+          "part": "label",
+          "reason": "runtime_value"
+        }
+      ]
+    },
+    {
+      "id": "action.topics.science",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/topics_screen.dart",
+        "line": 24,
+        "symbol": "_TopicsScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.science",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_TopicsScreenState._followed"
+        }
+      ]
+    },
+    {
+      "id": "action.topics.world",
+      "kind": "action",
+      "source": {
+        "file": "lib/screens/topics_screen.dart",
+        "line": 24,
+        "symbol": "_TopicsScreenState.build",
+        "confidence": "exact"
+      },
+      "element": "list_item",
+      "label": "string.lit.world",
+      "effects": [
+        {
+          "kind": "change",
+          "target": "_TopicsScreenState._followed"
+        }
+      ]
+    },
+    {
+      "id": "message.feed.sorted_most_popular",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 26,
+        "symbol": "FeedScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.sorted_most_popular"
+    },
+    {
+      "id": "message.feed.sorted_newest_first",
+      "kind": "message",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 26,
+        "symbol": "FeedScreen.build",
+        "confidence": "exact"
+      },
+      "type": "info",
+      "text": "string.lit.sorted_newest_first"
+    },
+    {
+      "id": "nav_section.feed",
+      "kind": "nav_section",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 25,
+        "symbol": "_HomeShellState.build",
+        "confidence": "inferred"
+      },
+      "type": "tab",
+      "label": "string.lit.feed",
+      "icon": "home"
+    },
+    {
+      "id": "nav_section.profile",
+      "kind": "nav_section",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 27,
+        "symbol": "_HomeShellState.build",
+        "confidence": "inferred"
+      },
+      "type": "tab",
+      "label": "string.lit.profile",
+      "icon": "person"
+    },
+    {
+      "id": "nav_section.topics",
+      "kind": "nav_section",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 26,
+        "symbol": "_HomeShellState.build",
+        "confidence": "inferred"
+      },
+      "type": "tab",
+      "label": "string.lit.topics",
+      "icon": "tag"
+    },
+    {
+      "id": "screen.feed",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 13,
+        "symbol": "FeedScreen",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": "string.lit.feed",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.home_shell",
+      "kind": "screen",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 10,
+        "symbol": "HomeShell",
+        "confidence": "exact"
+      },
+      "type": "page",
+      "title": null,
+      "routes": [],
+      "entry": true
+    },
+    {
+      "id": "screen.profile",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 5,
+        "symbol": "ProfileScreen",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": "string.lit.profile",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "screen.profile_posts",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 33,
+        "symbol": "_ProfileScreenState.build",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.signed_out"
+        }
+      ]
+    },
+    {
+      "id": "screen.saved_list",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 61,
+        "symbol": "SavedList",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": null,
+      "routes": [],
+      "entry": false,
+      "texts": [
+        {
+          "text": "string.lit.nothing_saved_yet"
+        }
+      ]
+    },
+    {
+      "id": "screen.topics",
+      "kind": "screen",
+      "source": {
+        "file": "lib/screens/topics_screen.dart",
+        "line": 7,
+        "symbol": "TopicsScreen",
+        "confidence": "exact"
+      },
+      "type": "tab",
+      "title": "string.lit.topics",
+      "routes": [],
+      "entry": false
+    },
+    {
+      "id": "string.lit.clear",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 71,
+        "symbol": "SavedList.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Clear"
+      }
+    },
+    {
+      "id": "string.lit.feed",
+      "kind": "string",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 25,
+        "symbol": "_HomeShellState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Feed"
+      }
+    },
+    {
+      "id": "string.lit.most_popular",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 6,
+        "symbol": "SortOrder",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Most popular"
+      }
+    },
+    {
+      "id": "string.lit.newest_first",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 5,
+        "symbol": "SortOrder",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Newest first"
+      }
+    },
+    {
+      "id": "string.lit.nothing_saved_yet",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 70,
+        "symbol": "SavedList.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Nothing saved yet"
+      }
+    },
+    {
+      "id": "string.lit.posts",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 54,
+        "symbol": "_ProfileTabs.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Posts"
+      }
+    },
+    {
+      "id": "string.lit.profile",
+      "kind": "string",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 27,
+        "symbol": "_HomeShellState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Profile"
+      }
+    },
+    {
+      "id": "string.lit.science",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/topics_screen.dart",
+        "line": 3,
+        "symbol": "_topics",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Science"
+      }
+    },
+    {
+      "id": "string.lit.signed_out",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 33,
+        "symbol": "_ProfileScreenState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Signed out"
+      }
+    },
+    {
+      "id": "string.lit.sorted_most_popular",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 26,
+        "symbol": "FeedScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sorted: Most popular"
+      }
+    },
+    {
+      "id": "string.lit.sorted_newest_first",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 26,
+        "symbol": "FeedScreen.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Sorted: Newest first"
+      }
+    },
+    {
+      "id": "string.lit.topics",
+      "kind": "string",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 26,
+        "symbol": "_HomeShellState.build",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "Topics"
+      }
+    },
+    {
+      "id": "string.lit.world",
+      "kind": "string",
+      "source": {
+        "file": "lib/screens/topics_screen.dart",
+        "line": 3,
+        "symbol": "_topics",
+        "confidence": "exact"
+      },
+      "key": null,
+      "values": {
+        "en": "World"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "action.feed.most_popular",
+      "type": "triggers",
+      "to": "message.feed.sorted_most_popular",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 26,
+        "symbol": "FeedScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.feed.newest_first",
+      "type": "triggers",
+      "to": "message.feed.sorted_newest_first",
+      "source": {
+        "file": "lib/screens/feed_screen.dart",
+        "line": 26,
+        "symbol": "FeedScreen.build",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "action.home_shell.feed",
+      "type": "navigates_to",
+      "to": "screen.feed",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 25,
+        "symbol": "_HomeShellState.build",
+        "confidence": "inferred"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.home_shell.profile",
+      "type": "navigates_to",
+      "to": "screen.profile",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 27,
+        "symbol": "_HomeShellState.build",
+        "confidence": "inferred"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.home_shell.topics",
+      "type": "navigates_to",
+      "to": "screen.topics",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 26,
+        "symbol": "_HomeShellState.build",
+        "confidence": "inferred"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.profile.bookmark",
+      "type": "navigates_to",
+      "to": "screen.saved_list",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 55,
+        "symbol": "_ProfileTabs.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.profile.posts",
+      "type": "navigates_to",
+      "to": "screen.profile_posts",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 54,
+        "symbol": "_ProfileTabs.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "action.saved_list.clear",
+      "type": "navigates_to",
+      "to": "screen.profile_posts",
+      "source": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 34,
+        "symbol": "_ProfileScreenState.build",
+        "confidence": "exact"
+      },
+      "mode": "tab"
+    },
+    {
+      "from": "screen.feed",
+      "type": "contains",
+      "to": "action.feed.most_popular"
+    },
+    {
+      "from": "screen.feed",
+      "type": "contains",
+      "to": "action.feed.newest_first"
+    },
+    {
+      "from": "screen.feed",
+      "type": "contains",
+      "to": "message.feed.sorted_most_popular"
+    },
+    {
+      "from": "screen.feed",
+      "type": "contains",
+      "to": "message.feed.sorted_newest_first"
+    },
+    {
+      "from": "screen.feed",
+      "type": "reached_via",
+      "to": "nav_section.feed",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 20,
+        "symbol": "_HomeShellState._pages",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.home_shell",
+      "type": "contains",
+      "to": "action.home_shell.feed"
+    },
+    {
+      "from": "screen.home_shell",
+      "type": "contains",
+      "to": "action.home_shell.profile"
+    },
+    {
+      "from": "screen.home_shell",
+      "type": "contains",
+      "to": "action.home_shell.topics"
+    },
+    {
+      "from": "screen.profile",
+      "type": "contains",
+      "to": "action.profile.bookmark"
+    },
+    {
+      "from": "screen.profile",
+      "type": "contains",
+      "to": "action.profile.posts"
+    },
+    {
+      "from": "screen.profile",
+      "type": "reached_via",
+      "to": "nav_section.profile",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 20,
+        "symbol": "_HomeShellState._pages",
+        "confidence": "exact"
+      }
+    },
+    {
+      "from": "screen.saved_list",
+      "type": "contains",
+      "to": "action.saved_list.clear"
+    },
+    {
+      "from": "screen.topics",
+      "type": "contains",
+      "to": "action.topics.list_item"
+    },
+    {
+      "from": "screen.topics",
+      "type": "contains",
+      "to": "action.topics.science"
+    },
+    {
+      "from": "screen.topics",
+      "type": "contains",
+      "to": "action.topics.world"
+    },
+    {
+      "from": "screen.topics",
+      "type": "reached_via",
+      "to": "nav_section.topics",
+      "source": {
+        "file": "lib/home_shell.dart",
+        "line": 20,
+        "symbol": "_HomeShellState._pages",
+        "confidence": "exact"
+      }
+    }
+  ],
+  "derived": {
+    "paths": {
+      "entries": [
+        "screen.home_shell"
+      ],
+      "screens": [
+        {
+          "screen": "screen.feed",
+          "paths": [
+            {
+              "start": "screen.home_shell",
+              "hops": [
+                {
+                  "action": "action.home_shell.feed",
+                  "to": "screen.feed"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.home_shell",
+          "paths": [
+            {
+              "start": "screen.home_shell",
+              "hops": []
+            }
+          ]
+        },
+        {
+          "screen": "screen.profile",
+          "paths": [
+            {
+              "start": "screen.home_shell",
+              "hops": [
+                {
+                  "action": "action.home_shell.profile",
+                  "to": "screen.profile"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.profile_posts",
+          "paths": [
+            {
+              "start": "screen.home_shell",
+              "hops": [
+                {
+                  "action": "action.home_shell.profile",
+                  "to": "screen.profile"
+                },
+                {
+                  "action": "action.profile.posts",
+                  "to": "screen.profile_posts"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.saved_list",
+          "paths": [
+            {
+              "start": "screen.home_shell",
+              "hops": [
+                {
+                  "action": "action.home_shell.profile",
+                  "to": "screen.profile"
+                },
+                {
+                  "action": "action.profile.bookmark",
+                  "to": "screen.saved_list"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "screen": "screen.topics",
+          "paths": [
+            {
+              "start": "screen.home_shell",
+              "hops": [
+                {
+                  "action": "action.home_shell.topics",
+                  "to": "screen.topics"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "flows": [],
+    "errors": [],
+    "gaps": [
+      {
+        "kind": "unreached_declaration",
+        "detail": "class",
+        "symbol": "NavItem",
+        "file": "lib/widgets/app_bottom_nav.dart",
+        "line": 3
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_HomeShellState._index",
+        "file": "lib/home_shell.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "SortOrder.label",
+        "file": "lib/screens/feed_screen.dart",
+        "line": 10
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ProfileScreenState._tabs",
+        "file": "lib/screens/profile_screen.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_ProfileTabs.controller",
+        "file": "lib/screens/profile_screen.dart",
+        "line": 47
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "SavedList.onClear",
+        "file": "lib/screens/profile_screen.dart",
+        "line": 64
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "_TopicsScreenState._followed",
+        "file": "lib/screens/topics_screen.dart",
+        "line": 15
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "NavItem.label",
+        "file": "lib/widgets/app_bottom_nav.dart",
+        "line": 6
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "NavItem.icon",
+        "file": "lib/widgets/app_bottom_nav.dart",
+        "line": 7
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AppBottomNav.index",
+        "file": "lib/widgets/app_bottom_nav.dart",
+        "line": 18
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AppBottomNav.items",
+        "file": "lib/widgets/app_bottom_nav.dart",
+        "line": 19
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "field",
+        "symbol": "AppBottomNav.onChanged",
+        "file": "lib/widgets/app_bottom_nav.dart",
+        "line": 20
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "HomeShell.createState",
+        "file": "lib/home_shell.dart",
+        "line": 14
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "NewsApp.build",
+        "file": "lib/main.dart",
+        "line": 11
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "ProfileScreen.createState",
+        "file": "lib/screens/profile_screen.dart",
+        "line": 9
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "_ProfileScreenState.dispose",
+        "file": "lib/screens/profile_screen.dart",
+        "line": 17
+      },
+      {
+        "kind": "unreached_declaration",
+        "detail": "method",
+        "symbol": "TopicsScreen.createState",
+        "file": "lib/screens/topics_screen.dart",
+        "line": 11
+      }
+    ]
+  }
+}

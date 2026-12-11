@@ -1,0 +1,11 @@
+# animated_bottom_navigation_bar: the builder bar draws each destination from its
+# position, so it has one destination per page of the list its `activeIndex` picks
+# (`pages.elementAt(_index)`, `IndexedStack(index: _index)`). Fixture: tabs_index.
+activate_when: { package: animated_bottom_navigation_bar }
+
+screens:
+  tabs:
+    - invoke: animated_bottom_navigation_bar#AnimatedBottomNavigationBar.builder
+      item: arg.tabBuilder
+      index: arg.activeIndex
+      handler: arg.onTap

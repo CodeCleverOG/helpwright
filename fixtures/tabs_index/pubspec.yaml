@@ -1,0 +1,12 @@
+name: tabs_index
+description: Helpwright fixture. Tabs picked by an index the bar sets - a `NavigationBar` built from an enum's `values` whose index picks an `IndexedStack` inside a builder, a package bar that builds each destination from its position (animated_bottom_navigation_bar) and picks `pages.elementAt(index)`, and the same bar reading another field (no tabs).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  animated_bottom_navigation_bar: ^1.4.0

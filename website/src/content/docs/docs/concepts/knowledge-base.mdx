@@ -1,0 +1,59 @@
+---
+title: The knowledge base
+description: "Your app's user manual in a fixed format, where every piece of UI text cites its source."
+---
+
+import CodeWindow from '~/components/CodeWindow.astro';
+
+The knowledge base is the heart of Helpwright: your app's **user manual**, in a fixed format that people and AI can both rely on. Your agent writes it to `.helpwright/kb/`.
+
+## Sections
+
+| Section | What it holds |
+|---|---|
+| **Overview** | What the app is for and its main areas |
+| **Navigation** | Where the app opens, its tabs and menus |
+| **Screens** | Every page and tab, with its dialogs and sheets |
+| **Tasks** | Steps, the result, and what to do when it fails |
+| **Concepts** | What the app's own words mean |
+| **Settings** | Every preference and what it changes |
+| **Permissions** | Why the app asks, and what happens if you say no |
+| **Troubleshooting** | Problems not tied to one task |
+| **Limitations** | What users can't do, and what is unknown |
+
+## Citations
+
+Every piece of UI text carries its source. A task section looks like this:
+
+<CodeWindow filename=".helpwright/kb/tasks/add_habit.md" tint="cite" code={`## Steps
+
+1. On the **Habits** tab, tap the plus (+) button [ref:action.habits.add].
+2. Type a **Name** [ref:field.new_habit.name] and tap **Save** [ref:action.new_habit.save].
+
+## If it doesn't work
+
+- You see "A habit with this name already exists." [ref:message.new_habit.duplicate_name]
+  Pick another name.
+- Reminders are only set while notifications are on [code:lib/habits/reminders.dart:42].`} />
+
+- `[ref:…]` is a fact from the scan. `[code:…]` is the exact line the agent read.
+- Helpwright checks both: the words must be the app's real words, and the line must exist.
+- It's plain Markdown in your repository: easy to read, review and edit.
+
+## Checked by `helpwright validate`
+
+`helpwright validate` checks the knowledge base and the FAQs against the format, the app graph and the code:
+
+- every citation exists and matches,
+- every link works,
+- every screen, task, error and permission the scan found is covered.
+
+Each error names the file, the line and how to fix it. Your agent runs it until it reports no errors. See [`helpwright validate` fails](../../help/troubleshooting/#helpwright-validate-fails-exit-code-3).
+
+## Editing it yourself
+
+The knowledge base is Markdown files: edit them like any other file. `helpwright validate` checks your edits too.
+
+## One knowledge base, many outputs
+
+FAQs today; help articles, a help center and an in-app chatbot next ([roadmap](../../help/roadmap/)). They all come from the same approved source, so they never contradict each other.

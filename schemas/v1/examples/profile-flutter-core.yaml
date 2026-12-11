@@ -1,0 +1,56 @@
+# Abridged flutter/core profile module (the real one is written in).
+detect: { file: pubspec.yaml, contains: 'sdk: flutter' }
+
+roles:
+  button:
+    invoke:
+      [flutter#ElevatedButton, flutter#TextButton, flutter#OutlinedButton, flutter#FilledButton]
+    label: [arg.child.text, arg.tooltip]
+    handler: arg.onPressed
+  icon_button:
+    invoke: flutter#IconButton
+    label: arg.tooltip
+    icon: arg.icon.arg.0
+    handler: arg.onPressed
+  fab:
+    invoke: flutter#FloatingActionButton
+    label: [arg.tooltip, arg.child.text]
+    handler: arg.onPressed
+  toggle:
+    invoke: [flutter#Switch, flutter#SwitchListTile]
+    label: arg.title.text
+    value: arg.value
+    handler: arg.onChanged
+  field:
+    invoke: [flutter#TextField, flutter#TextFormField]
+    label: arg.decoration.arg.labelText
+    hint: arg.decoration.arg.hintText
+    secure: arg.obscureText
+    validator: arg.validator
+  text:
+    invoke: flutter#Text
+    text: arg.0
+
+screens:
+  containers: [flutter#Scaffold, flutter#CupertinoPageScaffold]
+  title:
+    - arg.appBar > flutter#AppBar.arg.title.text
+    - arg.navigationBar > flutter#CupertinoNavigationBar.arg.middle.text
+
+effects:
+  navigate:
+    - { call: flutter#Navigator.push, to: arg.1.arg.builder.returns }
+    - { call: flutter#Navigator.pushNamed, route: arg.1 }
+    - { call: flutter#Navigator.pushReplacementNamed, route: arg.1, mode: replace }
+  dialog:
+    - { call: flutter#showDialog, content: arg.builder.returns }
+  sheet:
+    - { call: flutter#showModalBottomSheet, content: arg.builder.returns }
+  message:
+    - { invoke: flutter#SnackBar, text: arg.content.text }
+
+conditions:
+  platform:
+    flutter#kIsWeb: web
+    dart:io#Platform.isIOS: ios
+    dart:io#Platform.isAndroid: android

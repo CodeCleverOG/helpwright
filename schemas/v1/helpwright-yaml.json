@@ -1,0 +1,1794 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "helpwright-yaml.json",
+  "type": "object",
+  "properties": {
+    "extends": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]+$"
+    },
+    "apps": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "root": {
+            "anyOf": [
+              {
+                "type": "string",
+                "const": "."
+              },
+              {
+                "type": "string",
+                "minLength": 1
+              }
+            ]
+          },
+          "extends": {
+            "type": "string",
+            "pattern": "^[a-z0-9_-]+$"
+          }
+        },
+        "required": [
+          "root"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "roles": {
+      "type": "object",
+      "properties": {
+        "button": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "icon": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "long_press": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "double_tap": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "drag": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "icon_button": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "icon": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "long_press": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "double_tap": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "drag": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "fab": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "icon": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "long_press": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "double_tap": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "drag": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "list_item": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "icon": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "long_press": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "double_tap": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "drag": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "menu_item": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "icon": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "long_press": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "double_tap": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "drag": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "tab": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "icon": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "long_press": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "double_tap": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "drag": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "link": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "icon": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "long_press": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "double_tap": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "drag": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "swipe": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "pull_to_refresh": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "toggle": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "value": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "slider": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "value": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "min": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "max": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "divisions": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "field": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "label": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "hint": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "helper": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "handler": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "input_type": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "secure": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "validator": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "text": {
+          "type": "object",
+          "properties": {
+            "invoke": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "call": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "annotation": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+                  }
+                }
+              ]
+            },
+            "text": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "required": [
+            "text"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "conditions": {
+      "type": "object",
+      "properties": {
+        "platform": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+          },
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "android",
+                  "ios",
+                  "web",
+                  "macos",
+                  "windows",
+                  "linux"
+                ]
+              },
+              {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "android",
+                    "ios",
+                    "web",
+                    "macos",
+                    "windows",
+                    "linux"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "auth": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "plan": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "role": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "flag": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "permission": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "state": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^\\+?(?:[A-Za-z0-9_:.@/-]+#)?[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)?$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "exclude": {
+      "type": "object",
+      "properties": {
+        "paths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "screens": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "default_locale": {
+      "default": "en",
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(?:[_-][A-Za-z0-9]{2,8})*$"
+    },
+    "features": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$"
+      },
+      "additionalProperties": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^(?:screen)(?:\\.[\\p{L}\\p{N}_-]+)+$"
+        }
+      }
+    },
+    "build": {
+      "default": {
+        "on_stale": "block"
+      },
+      "type": "object",
+      "properties": {
+        "on_stale": {
+          "default": "block",
+          "type": "string",
+          "enum": [
+            "block",
+            "exclude"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "check": {
+      "default": "warn",
+      "type": "string",
+      "enum": [
+        "warn",
+        "block"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

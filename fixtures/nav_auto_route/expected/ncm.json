@@ -1,0 +1,4945 @@
+{
+  "files": [
+    "lib/main.dart",
+    "lib/router.dart",
+    "lib/router.gr.dart",
+    "lib/screens/home_screen.dart",
+    "lib/screens/library_screens.dart",
+    "lib/screens/note_screen.dart",
+    "lib/screens/profile_screen.dart",
+    "lib/screens/vault_screens.dart",
+    "lib/vault_guard.dart"
+  ],
+  "declarations": {
+    "lib/main.dart": [
+      {
+        "decl": "package:nav_auto_route/main.dart#main",
+        "symbol": "nav_auto_route#main",
+        "kind": "function",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/main.dart#NotesApp",
+        "symbol": "nav_auto_route#NotesApp",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/main.dart#NotesApp._router",
+        "symbol": "nav_auto_route#NotesApp._router",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 10
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/main.dart#NotesApp.build",
+        "symbol": "nav_auto_route#NotesApp.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/main.dart",
+          "line": 13
+        }
+      }
+    ],
+    "lib/router.dart": [
+      {
+        "decl": "package:nav_auto_route/router.dart#AppRouter",
+        "symbol": "nav_auto_route#AppRouter",
+        "kind": "class",
+        "supertypes": [
+          "auto_route#RootStackRouter",
+          "auto_route#RoutingController",
+          "auto_route#StackRouter",
+          "dart:core#Object",
+          "flutter#ChangeNotifier",
+          "flutter#Listenable"
+        ],
+        "annotations": [
+          "auto_route#AutoRouterConfig"
+        ],
+        "span": {
+          "file": "lib/router.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.dart#AppRouter._vaultGuard",
+        "symbol": "nav_auto_route#AppRouter._vaultGuard",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.dart",
+          "line": 9
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.dart#AppRouter.routes",
+        "symbol": "nav_auto_route#AppRouter.routes",
+        "kind": "field",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/router.dart",
+          "line": 12
+        }
+      }
+    ],
+    "lib/router.gr.dart": [
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#HomeRoute",
+        "symbol": "nav_auto_route#HomeRoute",
+        "kind": "class",
+        "supertypes": [
+          "auto_route#PageRouteInfo",
+          "dart:core#Object"
+        ],
+        "params": [
+          {
+            "name": "children",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 23
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#HomeRoute.name",
+        "symbol": "nav_auto_route#HomeRoute.name",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": "HomeRoute"
+        },
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 27
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#HomeRoute.page",
+        "symbol": "nav_auto_route#HomeRoute.page",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 29
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#LibraryRoute",
+        "symbol": "nav_auto_route#LibraryRoute",
+        "kind": "class",
+        "supertypes": [
+          "auto_route#PageRouteInfo",
+          "dart:core#Object"
+        ],
+        "params": [
+          {
+            "name": "children",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 39
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#LibraryRoute.name",
+        "symbol": "nav_auto_route#LibraryRoute.name",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": "LibraryRoute"
+        },
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 43
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#LibraryRoute.page",
+        "symbol": "nav_auto_route#LibraryRoute.page",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 45
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#NoteRoute",
+        "symbol": "nav_auto_route#NoteRoute",
+        "kind": "class",
+        "supertypes": [
+          "auto_route#PageRouteInfo",
+          "dart:core#Object"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "id"
+          },
+          {
+            "name": "children",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 55
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#NoteRoute.name",
+        "symbol": "nav_auto_route#NoteRoute.name",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": "NoteRoute"
+        },
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 64
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#NoteRoute.page",
+        "symbol": "nav_auto_route#NoteRoute.page",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 66
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#NoteRouteArgs",
+        "symbol": "nav_auto_route#NoteRouteArgs",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "field": "nav_auto_route#NoteRouteArgs.key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "id",
+            "field": "nav_auto_route#NoteRouteArgs.id"
+          }
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 78
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#NoteRouteArgs.key",
+        "symbol": "nav_auto_route#NoteRouteArgs.key",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": null
+        },
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 81
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#NoteRouteArgs.id",
+        "symbol": "nav_auto_route#NoteRouteArgs.id",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 83
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#NoteRouteArgs.toString",
+        "symbol": "nav_auto_route#NoteRouteArgs.toString",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 86
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#NoteRouteArgs.hashCode",
+        "symbol": "nav_auto_route#NoteRouteArgs.hashCode",
+        "kind": "getter",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 98
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#ProfileRoute",
+        "symbol": "nav_auto_route#ProfileRoute",
+        "kind": "class",
+        "supertypes": [
+          "auto_route#PageRouteInfo",
+          "dart:core#Object"
+        ],
+        "params": [
+          {
+            "name": "children",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 103
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#ProfileRoute.name",
+        "symbol": "nav_auto_route#ProfileRoute.name",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": "ProfileRoute"
+        },
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 107
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#ProfileRoute.page",
+        "symbol": "nav_auto_route#ProfileRoute.page",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 109
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#ReadingRoute",
+        "symbol": "nav_auto_route#ReadingRoute",
+        "kind": "class",
+        "supertypes": [
+          "auto_route#PageRouteInfo",
+          "dart:core#Object"
+        ],
+        "params": [
+          {
+            "name": "children",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 119
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#ReadingRoute.name",
+        "symbol": "nav_auto_route#ReadingRoute.name",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": "ReadingRoute"
+        },
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 123
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#ReadingRoute.page",
+        "symbol": "nav_auto_route#ReadingRoute.page",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 125
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#ShelfRoute",
+        "symbol": "nav_auto_route#ShelfRoute",
+        "kind": "class",
+        "supertypes": [
+          "auto_route#PageRouteInfo",
+          "dart:core#Object"
+        ],
+        "params": [
+          {
+            "name": "children",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 135
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#ShelfRoute.name",
+        "symbol": "nav_auto_route#ShelfRoute.name",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": "ShelfRoute"
+        },
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 139
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#ShelfRoute.page",
+        "symbol": "nav_auto_route#ShelfRoute.page",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 141
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#UnlockRoute",
+        "symbol": "nav_auto_route#UnlockRoute",
+        "kind": "class",
+        "supertypes": [
+          "auto_route#PageRouteInfo",
+          "dart:core#Object"
+        ],
+        "params": [
+          {
+            "name": "children",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 151
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#UnlockRoute.name",
+        "symbol": "nav_auto_route#UnlockRoute.name",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": "UnlockRoute"
+        },
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 155
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#UnlockRoute.page",
+        "symbol": "nav_auto_route#UnlockRoute.page",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 157
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#VaultRoute",
+        "symbol": "nav_auto_route#VaultRoute",
+        "kind": "class",
+        "supertypes": [
+          "auto_route#PageRouteInfo",
+          "dart:core#Object"
+        ],
+        "params": [
+          {
+            "name": "children",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 167
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#VaultRoute.name",
+        "symbol": "nav_auto_route#VaultRoute.name",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": "VaultRoute"
+        },
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 171
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/router.gr.dart#VaultRoute.page",
+        "symbol": "nav_auto_route#VaultRoute.page",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/router.gr.dart",
+          "line": 173
+        }
+      }
+    ],
+    "lib/screens/home_screen.dart": [
+      {
+        "decl": "package:nav_auto_route/screens/home_screen.dart#HomeScreen",
+        "symbol": "nav_auto_route#HomeScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "annotations": [
+          "auto_route#RoutePage"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/home_screen.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/home_screen.dart#HomeScreen.build",
+        "symbol": "nav_auto_route#HomeScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/home_screen.dart",
+          "line": 11
+        }
+      }
+    ],
+    "lib/screens/library_screens.dart": [
+      {
+        "decl": "package:nav_auto_route/screens/library_screens.dart#LibraryScreen",
+        "symbol": "nav_auto_route#LibraryScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "annotations": [
+          "auto_route#RoutePage"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/library_screens.dart",
+          "line": 10
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/library_screens.dart#LibraryScreen.build",
+        "symbol": "nav_auto_route#LibraryScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/library_screens.dart",
+          "line": 14
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/library_screens.dart#LibraryBar",
+        "symbol": "nav_auto_route#LibraryBar",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "tabs",
+            "field": "nav_auto_route#LibraryBar.tabs"
+          }
+        ],
+        "span": {
+          "file": "lib/screens/library_screens.dart",
+          "line": 51
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/library_screens.dart#LibraryBar.tabs",
+        "symbol": "nav_auto_route#LibraryBar.tabs",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/screens/library_screens.dart",
+          "line": 54
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/library_screens.dart#LibraryBar.build",
+        "symbol": "nav_auto_route#LibraryBar.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/library_screens.dart",
+          "line": 57
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/library_screens.dart#ShelfScreen",
+        "symbol": "nav_auto_route#ShelfScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "annotations": [
+          "auto_route#RoutePage"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/library_screens.dart",
+          "line": 70
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/library_screens.dart#ShelfScreen.build",
+        "symbol": "nav_auto_route#ShelfScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/library_screens.dart",
+          "line": 74
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/library_screens.dart#ReadingScreen",
+        "symbol": "nav_auto_route#ReadingScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "annotations": [
+          "auto_route#RoutePage"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/library_screens.dart",
+          "line": 78
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/library_screens.dart#ReadingScreen.build",
+        "symbol": "nav_auto_route#ReadingScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/library_screens.dart",
+          "line": 82
+        }
+      }
+    ],
+    "lib/screens/note_screen.dart": [
+      {
+        "decl": "package:nav_auto_route/screens/note_screen.dart#NoteScreen",
+        "symbol": "nav_auto_route#NoteScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "annotations": [
+          "auto_route#RoutePage"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          },
+          {
+            "name": "id",
+            "field": "nav_auto_route#NoteScreen.id"
+          }
+        ],
+        "span": {
+          "file": "lib/screens/note_screen.dart",
+          "line": 5
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/note_screen.dart#NoteScreen.id",
+        "symbol": "nav_auto_route#NoteScreen.id",
+        "kind": "field",
+        "supertypes": [],
+        "span": {
+          "file": "lib/screens/note_screen.dart",
+          "line": 8
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/note_screen.dart#NoteScreen.build",
+        "symbol": "nav_auto_route#NoteScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/note_screen.dart",
+          "line": 11
+        }
+      }
+    ],
+    "lib/screens/profile_screen.dart": [
+      {
+        "decl": "package:nav_auto_route/screens/profile_screen.dart#ProfileScreen",
+        "symbol": "nav_auto_route#ProfileScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "annotations": [
+          "auto_route#RoutePage"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/profile_screen.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/profile_screen.dart#ProfileScreen.build",
+        "symbol": "nav_auto_route#ProfileScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/profile_screen.dart",
+          "line": 11
+        }
+      }
+    ],
+    "lib/screens/vault_screens.dart": [
+      {
+        "decl": "package:nav_auto_route/screens/vault_screens.dart#VaultScreen",
+        "symbol": "nav_auto_route#VaultScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "annotations": [
+          "auto_route#RoutePage"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/vault_screens.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/vault_screens.dart#VaultScreen.build",
+        "symbol": "nav_auto_route#VaultScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/vault_screens.dart",
+          "line": 10
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/vault_screens.dart#UnlockScreen",
+        "symbol": "nav_auto_route#UnlockScreen",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object",
+          "flutter#Diagnosticable",
+          "flutter#DiagnosticableTree",
+          "flutter#StatelessWidget",
+          "flutter#Widget"
+        ],
+        "annotations": [
+          "auto_route#RoutePage"
+        ],
+        "params": [
+          {
+            "name": "key",
+            "default": {
+              "t": "literal",
+              "value": null
+            }
+          }
+        ],
+        "span": {
+          "file": "lib/screens/vault_screens.dart",
+          "line": 17
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/screens/vault_screens.dart#UnlockScreen.build",
+        "symbol": "nav_auto_route#UnlockScreen.build",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "context",
+            "index": 0
+          }
+        ],
+        "span": {
+          "file": "lib/screens/vault_screens.dart",
+          "line": 21
+        }
+      }
+    ],
+    "lib/vault_guard.dart": [
+      {
+        "decl": "package:nav_auto_route/vault_guard.dart#Vault",
+        "symbol": "nav_auto_route#Vault",
+        "kind": "class",
+        "supertypes": [
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/vault_guard.dart",
+          "line": 6
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/vault_guard.dart#Vault.unlocked",
+        "symbol": "nav_auto_route#Vault.unlocked",
+        "kind": "field",
+        "supertypes": [],
+        "initial": {
+          "t": "literal",
+          "value": false
+        },
+        "span": {
+          "file": "lib/vault_guard.dart",
+          "line": 7
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/vault_guard.dart#vault",
+        "symbol": "nav_auto_route#vault",
+        "kind": "variable",
+        "supertypes": [],
+        "span": {
+          "file": "lib/vault_guard.dart",
+          "line": 10
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/vault_guard.dart#VaultGuard",
+        "symbol": "nav_auto_route#VaultGuard",
+        "kind": "class",
+        "supertypes": [
+          "auto_route#AutoRouteGuard",
+          "dart:core#Object"
+        ],
+        "span": {
+          "file": "lib/vault_guard.dart",
+          "line": 13
+        }
+      },
+      {
+        "decl": "package:nav_auto_route/vault_guard.dart#VaultGuard.onNavigation",
+        "symbol": "nav_auto_route#VaultGuard.onNavigation",
+        "kind": "method",
+        "supertypes": [],
+        "annotations": [
+          "dart:core#override"
+        ],
+        "params": [
+          {
+            "name": "resolver",
+            "index": 0
+          },
+          {
+            "name": "router",
+            "index": 1
+          }
+        ],
+        "span": {
+          "file": "lib/vault_guard.dart",
+          "line": 15
+        }
+      }
+    ]
+  },
+  "types": {
+    "nav_auto_route#main": null,
+    "nav_auto_route#NotesApp": "nav_auto_route#NotesApp",
+    "nav_auto_route#NotesApp._router": "nav_auto_route#AppRouter",
+    "nav_auto_route#NotesApp.build": "flutter#Widget",
+    "nav_auto_route#AppRouter": "nav_auto_route#AppRouter",
+    "nav_auto_route#AppRouter._vaultGuard": "nav_auto_route#VaultGuard",
+    "nav_auto_route#AppRouter.routes": "dart:core#List",
+    "nav_auto_route#HomeRoute": "nav_auto_route#HomeRoute",
+    "nav_auto_route#HomeRoute.name": "dart:core#String",
+    "nav_auto_route#HomeRoute.page": "auto_route#PageInfo",
+    "nav_auto_route#LibraryRoute": "nav_auto_route#LibraryRoute",
+    "nav_auto_route#LibraryRoute.name": "dart:core#String",
+    "nav_auto_route#LibraryRoute.page": "auto_route#PageInfo",
+    "nav_auto_route#NoteRoute": "nav_auto_route#NoteRoute",
+    "nav_auto_route#NoteRoute.name": "dart:core#String",
+    "nav_auto_route#NoteRoute.page": "auto_route#PageInfo",
+    "nav_auto_route#NoteRouteArgs": "nav_auto_route#NoteRouteArgs",
+    "nav_auto_route#NoteRouteArgs.key": "flutter#Key",
+    "nav_auto_route#NoteRouteArgs.id": "dart:core#int",
+    "nav_auto_route#NoteRouteArgs.toString": "dart:core#String",
+    "nav_auto_route#NoteRouteArgs.hashCode": "dart:core#int",
+    "nav_auto_route#ProfileRoute": "nav_auto_route#ProfileRoute",
+    "nav_auto_route#ProfileRoute.name": "dart:core#String",
+    "nav_auto_route#ProfileRoute.page": "auto_route#PageInfo",
+    "nav_auto_route#ReadingRoute": "nav_auto_route#ReadingRoute",
+    "nav_auto_route#ReadingRoute.name": "dart:core#String",
+    "nav_auto_route#ReadingRoute.page": "auto_route#PageInfo",
+    "nav_auto_route#ShelfRoute": "nav_auto_route#ShelfRoute",
+    "nav_auto_route#ShelfRoute.name": "dart:core#String",
+    "nav_auto_route#ShelfRoute.page": "auto_route#PageInfo",
+    "nav_auto_route#UnlockRoute": "nav_auto_route#UnlockRoute",
+    "nav_auto_route#UnlockRoute.name": "dart:core#String",
+    "nav_auto_route#UnlockRoute.page": "auto_route#PageInfo",
+    "nav_auto_route#VaultRoute": "nav_auto_route#VaultRoute",
+    "nav_auto_route#VaultRoute.name": "dart:core#String",
+    "nav_auto_route#VaultRoute.page": "auto_route#PageInfo",
+    "nav_auto_route#HomeScreen": "nav_auto_route#HomeScreen",
+    "nav_auto_route#HomeScreen.build": "flutter#Widget",
+    "nav_auto_route#LibraryScreen": "nav_auto_route#LibraryScreen",
+    "nav_auto_route#LibraryScreen.build": "flutter#Widget",
+    "nav_auto_route#LibraryBar": "nav_auto_route#LibraryBar",
+    "nav_auto_route#LibraryBar.tabs": "auto_route#TabsRouter",
+    "nav_auto_route#LibraryBar.build": "flutter#Widget",
+    "nav_auto_route#ShelfScreen": "nav_auto_route#ShelfScreen",
+    "nav_auto_route#ShelfScreen.build": "flutter#Widget",
+    "nav_auto_route#ReadingScreen": "nav_auto_route#ReadingScreen",
+    "nav_auto_route#ReadingScreen.build": "flutter#Widget",
+    "nav_auto_route#NoteScreen": "nav_auto_route#NoteScreen",
+    "nav_auto_route#NoteScreen.id": "dart:core#int",
+    "nav_auto_route#NoteScreen.build": "flutter#Widget",
+    "nav_auto_route#ProfileScreen": "nav_auto_route#ProfileScreen",
+    "nav_auto_route#ProfileScreen.build": "flutter#Widget",
+    "nav_auto_route#VaultScreen": "nav_auto_route#VaultScreen",
+    "nav_auto_route#VaultScreen.build": "flutter#Widget",
+    "nav_auto_route#UnlockScreen": "nav_auto_route#UnlockScreen",
+    "nav_auto_route#UnlockScreen.build": "flutter#Widget",
+    "nav_auto_route#Vault": "nav_auto_route#Vault",
+    "nav_auto_route#Vault.unlocked": "dart:core#bool",
+    "nav_auto_route#vault": "nav_auto_route#Vault",
+    "nav_auto_route#VaultGuard": "nav_auto_route#VaultGuard",
+    "nav_auto_route#VaultGuard.onNavigation": null
+  },
+  "trees": {
+    "nav_auto_route#main": {
+      "t": "invoke",
+      "symbol": "flutter#runApp",
+      "decl": "package:flutter/src/widgets/binding.dart#runApp",
+      "args": {
+        "0": {
+          "t": "invoke",
+          "symbol": "nav_auto_route#NotesApp",
+          "decl": "package:nav_auto_route/main.dart#NotesApp",
+          "args": {},
+          "span": {
+            "file": "lib/main.dart",
+            "line": 5
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 5
+      }
+    },
+    "nav_auto_route#NotesApp": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp.router",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "title": {
+          "t": "literal",
+          "value": "Notes",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 14
+          }
+        },
+        "routerConfig": {
+          "t": "invoke",
+          "symbol": "auto_route#RootStackRouter.config",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#RootStackRouter.config",
+          "receiver": {
+            "t": "expr",
+            "source": "_router",
+            "symbol": "nav_auto_route#NotesApp._router",
+            "decl": "package:nav_auto_route/main.dart#NotesApp._router",
+            "type": "nav_auto_route#AppRouter"
+          },
+          "args": {},
+          "type": "flutter#RouterConfig",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 14
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 14
+      }
+    },
+    "nav_auto_route#NotesApp.build": {
+      "t": "invoke",
+      "symbol": "flutter#MaterialApp.router",
+      "decl": "package:flutter/src/material/app.dart#MaterialApp",
+      "args": {
+        "title": {
+          "t": "literal",
+          "value": "Notes",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 14
+          }
+        },
+        "routerConfig": {
+          "t": "invoke",
+          "symbol": "auto_route#RootStackRouter.config",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#RootStackRouter.config",
+          "receiver": {
+            "t": "expr",
+            "source": "_router",
+            "symbol": "nav_auto_route#NotesApp._router",
+            "decl": "package:nav_auto_route/main.dart#NotesApp._router",
+            "type": "nav_auto_route#AppRouter"
+          },
+          "args": {},
+          "type": "flutter#RouterConfig",
+          "span": {
+            "file": "lib/main.dart",
+            "line": 14
+          }
+        }
+      },
+      "span": {
+        "file": "lib/main.dart",
+        "line": 14
+      }
+    },
+    "nav_auto_route#HomeRoute": {
+      "t": "invoke",
+      "symbol": "auto_route#PageRouteInfo",
+      "decl": "package:auto_route/src/route/page_route_info.dart#PageRouteInfo",
+      "args": {
+        "0": {
+          "t": "const",
+          "symbol": "nav_auto_route#HomeRoute.name",
+          "value": {
+            "t": "literal",
+            "value": "HomeRoute"
+          },
+          "span": {
+            "file": "lib/router.gr.dart",
+            "line": 27
+          }
+        },
+        "initialChildren": {
+          "t": "expr",
+          "source": "children",
+          "type": "dart:core#List",
+          "param": "children"
+        }
+      },
+      "span": {
+        "file": "lib/router.gr.dart",
+        "line": 24
+      }
+    },
+    "nav_auto_route#LibraryRoute": {
+      "t": "invoke",
+      "symbol": "auto_route#PageRouteInfo",
+      "decl": "package:auto_route/src/route/page_route_info.dart#PageRouteInfo",
+      "args": {
+        "0": {
+          "t": "const",
+          "symbol": "nav_auto_route#LibraryRoute.name",
+          "value": {
+            "t": "literal",
+            "value": "LibraryRoute"
+          },
+          "span": {
+            "file": "lib/router.gr.dart",
+            "line": 43
+          }
+        },
+        "initialChildren": {
+          "t": "expr",
+          "source": "children",
+          "type": "dart:core#List",
+          "param": "children"
+        }
+      },
+      "span": {
+        "file": "lib/router.gr.dart",
+        "line": 40
+      }
+    },
+    "nav_auto_route#NoteRoute": {
+      "t": "invoke",
+      "symbol": "auto_route#PageRouteInfo",
+      "decl": "package:auto_route/src/route/page_route_info.dart#PageRouteInfo",
+      "args": {
+        "0": {
+          "t": "const",
+          "symbol": "nav_auto_route#NoteRoute.name",
+          "value": {
+            "t": "literal",
+            "value": "NoteRoute"
+          },
+          "span": {
+            "file": "lib/router.gr.dart",
+            "line": 64
+          }
+        },
+        "args": {
+          "t": "invoke",
+          "symbol": "nav_auto_route#NoteRouteArgs",
+          "decl": "package:nav_auto_route/router.gr.dart#NoteRouteArgs",
+          "args": {
+            "key": {
+              "t": "expr",
+              "source": "key",
+              "type": "flutter#Key",
+              "param": "key"
+            },
+            "id": {
+              "t": "expr",
+              "source": "id",
+              "type": "dart:core#int",
+              "param": "id"
+            }
+          },
+          "span": {
+            "file": "lib/router.gr.dart",
+            "line": 59
+          }
+        },
+        "rawPathParams": {
+          "t": "map",
+          "entries": [
+            {
+              "key": {
+                "t": "literal",
+                "value": "id",
+                "span": {
+                  "file": "lib/router.gr.dart",
+                  "line": 60
+                }
+              },
+              "value": {
+                "t": "expr",
+                "source": "id",
+                "type": "dart:core#int",
+                "param": "id"
+              },
+              "span": {
+                "file": "lib/router.gr.dart",
+                "line": 60
+              }
+            }
+          ]
+        },
+        "initialChildren": {
+          "t": "expr",
+          "source": "children",
+          "type": "dart:core#List",
+          "param": "children"
+        }
+      },
+      "span": {
+        "file": "lib/router.gr.dart",
+        "line": 56
+      }
+    },
+    "nav_auto_route#NoteRouteArgs.toString": {
+      "t": "template",
+      "parts": [
+        {
+          "t": "literal",
+          "value": "NoteRouteArgs{key: "
+        },
+        {
+          "t": "expr",
+          "source": "key",
+          "symbol": "nav_auto_route#NoteRouteArgs.key",
+          "decl": "package:nav_auto_route/router.gr.dart#NoteRouteArgs.key",
+          "type": "flutter#Key"
+        },
+        {
+          "t": "literal",
+          "value": ", id: "
+        },
+        {
+          "t": "expr",
+          "source": "id",
+          "symbol": "nav_auto_route#NoteRouteArgs.id",
+          "decl": "package:nav_auto_route/router.gr.dart#NoteRouteArgs.id",
+          "type": "dart:core#int"
+        },
+        {
+          "t": "literal",
+          "value": "}"
+        }
+      ],
+      "span": {
+        "file": "lib/router.gr.dart",
+        "line": 87
+      }
+    },
+    "nav_auto_route#NoteRouteArgs.hashCode": {
+      "t": "expr",
+      "source": "key.hashCode ^ id.hashCode",
+      "type": "dart:core#int"
+    },
+    "nav_auto_route#ProfileRoute": {
+      "t": "invoke",
+      "symbol": "auto_route#PageRouteInfo",
+      "decl": "package:auto_route/src/route/page_route_info.dart#PageRouteInfo",
+      "args": {
+        "0": {
+          "t": "const",
+          "symbol": "nav_auto_route#ProfileRoute.name",
+          "value": {
+            "t": "literal",
+            "value": "ProfileRoute"
+          },
+          "span": {
+            "file": "lib/router.gr.dart",
+            "line": 107
+          }
+        },
+        "initialChildren": {
+          "t": "expr",
+          "source": "children",
+          "type": "dart:core#List",
+          "param": "children"
+        }
+      },
+      "span": {
+        "file": "lib/router.gr.dart",
+        "line": 104
+      }
+    },
+    "nav_auto_route#ReadingRoute": {
+      "t": "invoke",
+      "symbol": "auto_route#PageRouteInfo",
+      "decl": "package:auto_route/src/route/page_route_info.dart#PageRouteInfo",
+      "args": {
+        "0": {
+          "t": "const",
+          "symbol": "nav_auto_route#ReadingRoute.name",
+          "value": {
+            "t": "literal",
+            "value": "ReadingRoute"
+          },
+          "span": {
+            "file": "lib/router.gr.dart",
+            "line": 123
+          }
+        },
+        "initialChildren": {
+          "t": "expr",
+          "source": "children",
+          "type": "dart:core#List",
+          "param": "children"
+        }
+      },
+      "span": {
+        "file": "lib/router.gr.dart",
+        "line": 120
+      }
+    },
+    "nav_auto_route#ShelfRoute": {
+      "t": "invoke",
+      "symbol": "auto_route#PageRouteInfo",
+      "decl": "package:auto_route/src/route/page_route_info.dart#PageRouteInfo",
+      "args": {
+        "0": {
+          "t": "const",
+          "symbol": "nav_auto_route#ShelfRoute.name",
+          "value": {
+            "t": "literal",
+            "value": "ShelfRoute"
+          },
+          "span": {
+            "file": "lib/router.gr.dart",
+            "line": 139
+          }
+        },
+        "initialChildren": {
+          "t": "expr",
+          "source": "children",
+          "type": "dart:core#List",
+          "param": "children"
+        }
+      },
+      "span": {
+        "file": "lib/router.gr.dart",
+        "line": 136
+      }
+    },
+    "nav_auto_route#UnlockRoute": {
+      "t": "invoke",
+      "symbol": "auto_route#PageRouteInfo",
+      "decl": "package:auto_route/src/route/page_route_info.dart#PageRouteInfo",
+      "args": {
+        "0": {
+          "t": "const",
+          "symbol": "nav_auto_route#UnlockRoute.name",
+          "value": {
+            "t": "literal",
+            "value": "UnlockRoute"
+          },
+          "span": {
+            "file": "lib/router.gr.dart",
+            "line": 155
+          }
+        },
+        "initialChildren": {
+          "t": "expr",
+          "source": "children",
+          "type": "dart:core#List",
+          "param": "children"
+        }
+      },
+      "span": {
+        "file": "lib/router.gr.dart",
+        "line": 152
+      }
+    },
+    "nav_auto_route#VaultRoute": {
+      "t": "invoke",
+      "symbol": "auto_route#PageRouteInfo",
+      "decl": "package:auto_route/src/route/page_route_info.dart#PageRouteInfo",
+      "args": {
+        "0": {
+          "t": "const",
+          "symbol": "nav_auto_route#VaultRoute.name",
+          "value": {
+            "t": "literal",
+            "value": "VaultRoute"
+          },
+          "span": {
+            "file": "lib/router.gr.dart",
+            "line": 171
+          }
+        },
+        "initialChildren": {
+          "t": "expr",
+          "source": "children",
+          "type": "dart:core#List",
+          "param": "children"
+        }
+      },
+      "span": {
+        "file": "lib/router.gr.dart",
+        "line": 168
+      }
+    },
+    "nav_auto_route#HomeScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Home",
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 13
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 13
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 13
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/home_screen.dart:17:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "auto_route#StackRouter.push",
+                          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.push",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "auto_route#AutoRouterX.router",
+                            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "args": {},
+                            "type": "auto_route#StackRouter",
+                            "span": {
+                              "file": "lib/screens/home_screen.dart",
+                              "line": 17
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_auto_route#ProfileRoute",
+                              "decl": "package:nav_auto_route/router.gr.dart#ProfileRoute",
+                              "args": {},
+                              "span": {
+                                "file": "lib/screens/home_screen.dart",
+                                "line": 17
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 17
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Open profile",
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 18
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 18
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 16
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/home_screen.dart:21:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "auto_route#AutoRouterX.pushRoute",
+                          "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.pushRoute",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext",
+                            "param": "context"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_auto_route#NoteRoute",
+                              "decl": "package:nav_auto_route/router.gr.dart#NoteRoute",
+                              "args": {
+                                "id": {
+                                  "t": "literal",
+                                  "value": 7
+                                }
+                              },
+                              "span": {
+                                "file": "lib/screens/home_screen.dart",
+                                "line": 21
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 21
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Open note",
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 22
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 22
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 20
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/home_screen.dart:25:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "auto_route#StackRouter.push",
+                          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.push",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "auto_route#AutoRouterX.router",
+                            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "args": {},
+                            "type": "auto_route#StackRouter",
+                            "span": {
+                              "file": "lib/screens/home_screen.dart",
+                              "line": 25
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_auto_route#VaultRoute",
+                              "decl": "package:nav_auto_route/router.gr.dart#VaultRoute",
+                              "args": {},
+                              "span": {
+                                "file": "lib/screens/home_screen.dart",
+                                "line": 25
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 25
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Open vault",
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 26
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 26
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 24
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/home_screen.dart:29:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "auto_route#StackRouter.push",
+                          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.push",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "auto_route#AutoRouterX.router",
+                            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "args": {},
+                            "type": "auto_route#StackRouter",
+                            "span": {
+                              "file": "lib/screens/home_screen.dart",
+                              "line": 29
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_auto_route#LibraryRoute",
+                              "decl": "package:nav_auto_route/router.gr.dart#LibraryRoute",
+                              "args": {},
+                              "span": {
+                                "file": "lib/screens/home_screen.dart",
+                                "line": 29
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 29
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Open library",
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 30
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 30
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 28
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 14
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 12
+      }
+    },
+    "nav_auto_route#HomeScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Home",
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 13
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 13
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 13
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Column",
+          "decl": "package:flutter/src/widgets/basic.dart#Column",
+          "args": {
+            "children": {
+              "t": "list",
+              "items": [
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/home_screen.dart:17:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "auto_route#StackRouter.push",
+                          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.push",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "auto_route#AutoRouterX.router",
+                            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "args": {},
+                            "type": "auto_route#StackRouter",
+                            "span": {
+                              "file": "lib/screens/home_screen.dart",
+                              "line": 17
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_auto_route#ProfileRoute",
+                              "decl": "package:nav_auto_route/router.gr.dart#ProfileRoute",
+                              "args": {},
+                              "span": {
+                                "file": "lib/screens/home_screen.dart",
+                                "line": 17
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 17
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Open profile",
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 18
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 18
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 16
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/home_screen.dart:21:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "auto_route#AutoRouterX.pushRoute",
+                          "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.pushRoute",
+                          "receiver": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext",
+                            "param": "context"
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_auto_route#NoteRoute",
+                              "decl": "package:nav_auto_route/router.gr.dart#NoteRoute",
+                              "args": {
+                                "id": {
+                                  "t": "literal",
+                                  "value": 7
+                                }
+                              },
+                              "span": {
+                                "file": "lib/screens/home_screen.dart",
+                                "line": 21
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 21
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Open note",
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 22
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 22
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 20
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/home_screen.dart:25:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "auto_route#StackRouter.push",
+                          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.push",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "auto_route#AutoRouterX.router",
+                            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "args": {},
+                            "type": "auto_route#StackRouter",
+                            "span": {
+                              "file": "lib/screens/home_screen.dart",
+                              "line": 25
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_auto_route#VaultRoute",
+                              "decl": "package:nav_auto_route/router.gr.dart#VaultRoute",
+                              "args": {},
+                              "span": {
+                                "file": "lib/screens/home_screen.dart",
+                                "line": 25
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 25
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Open vault",
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 26
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 26
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 24
+                  }
+                },
+                {
+                  "t": "invoke",
+                  "symbol": "flutter#ElevatedButton",
+                  "decl": "package:flutter/src/material/elevated_button.dart#ElevatedButton",
+                  "args": {
+                    "onPressed": {
+                      "t": "closure",
+                      "handle": "closure:lib/screens/home_screen.dart:29:24",
+                      "params": [],
+                      "returns": [
+                        {
+                          "t": "invoke",
+                          "symbol": "auto_route#StackRouter.push",
+                          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.push",
+                          "receiver": {
+                            "t": "invoke",
+                            "symbol": "auto_route#AutoRouterX.router",
+                            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+                            "receiver": {
+                              "t": "expr",
+                              "source": "context",
+                              "type": "flutter#BuildContext",
+                              "param": "context"
+                            },
+                            "args": {},
+                            "type": "auto_route#StackRouter",
+                            "span": {
+                              "file": "lib/screens/home_screen.dart",
+                              "line": 29
+                            }
+                          },
+                          "args": {
+                            "0": {
+                              "t": "invoke",
+                              "symbol": "nav_auto_route#LibraryRoute",
+                              "decl": "package:nav_auto_route/router.gr.dart#LibraryRoute",
+                              "args": {},
+                              "span": {
+                                "file": "lib/screens/home_screen.dart",
+                                "line": 29
+                              }
+                            }
+                          },
+                          "type": "dart:async#Future",
+                          "type_args": [
+                            "dart:core#Object"
+                          ],
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 29
+                          }
+                        }
+                      ]
+                    },
+                    "child": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Open library",
+                          "span": {
+                            "file": "lib/screens/home_screen.dart",
+                            "line": 30
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/home_screen.dart",
+                        "line": 30
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/home_screen.dart",
+                    "line": 28
+                  }
+                }
+              ]
+            }
+          },
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 14
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/home_screen.dart",
+        "line": 12
+      }
+    },
+    "nav_auto_route#LibraryScreen": {
+      "t": "invoke",
+      "symbol": "auto_route#AutoTabsRouter",
+      "decl": "package:auto_route/src/router/widgets/auto_tabs_router.dart#AutoTabsRouter",
+      "args": {
+        "routes": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "nav_auto_route#ShelfRoute",
+              "decl": "package:nav_auto_route/router.gr.dart#ShelfRoute",
+              "args": {},
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 16
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "nav_auto_route#ReadingRoute",
+              "decl": "package:nav_auto_route/router.gr.dart#ReadingRoute",
+              "args": {},
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 16
+              }
+            }
+          ]
+        },
+        "builder": {
+          "t": "closure",
+          "handle": "closure:lib/screens/library_screens.dart:17:16",
+          "params": [
+            "context",
+            "child"
+          ],
+          "returns": [
+            {
+              "t": "invoke",
+              "symbol": "flutter#Scaffold",
+              "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+              "args": {
+                "appBar": {
+                  "t": "invoke",
+                  "symbol": "flutter#AppBar",
+                  "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Library",
+                          "span": {
+                            "file": "lib/screens/library_screens.dart",
+                            "line": 21
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/library_screens.dart",
+                        "line": 21
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 21
+                  }
+                },
+                "body": {
+                  "t": "conditional",
+                  "cond": {
+                    "op": "gt",
+                    "left": {
+                      "t": "expr",
+                      "source": "MediaQuery.sizeOf(context).width",
+                      "symbol": "dart:ui#Size.width",
+                      "decl": "dart:ui#Size.width",
+                      "type": "dart:core#double"
+                    },
+                    "right": {
+                      "t": "literal",
+                      "value": 600
+                    }
+                  },
+                  "source": "wide",
+                  "then": {
+                    "t": "invoke",
+                    "symbol": "flutter#Row",
+                    "decl": "package:flutter/src/widgets/basic.dart#Row",
+                    "args": {
+                      "children": {
+                        "t": "list",
+                        "items": [
+                          {
+                            "t": "invoke",
+                            "symbol": "flutter#NavigationRail",
+                            "decl": "package:flutter/src/material/navigation_rail.dart#NavigationRail",
+                            "args": {
+                              "selectedIndex": {
+                                "t": "expr",
+                                "source": "tabs.activeIndex",
+                                "symbol": "auto_route#TabsRouter.activeIndex",
+                                "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.activeIndex",
+                                "type": "dart:core#int"
+                              },
+                              "onDestinationSelected": {
+                                "t": "closure",
+                                "handle": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex",
+                                "symbol": "auto_route#TabsRouter.setActiveIndex",
+                                "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex",
+                                "params": [
+                                  "index",
+                                  "notify"
+                                ],
+                                "returns": []
+                              },
+                              "destinations": {
+                                "t": "list",
+                                "items": [
+                                  {
+                                    "t": "invoke",
+                                    "symbol": "flutter#NavigationRailDestination",
+                                    "decl": "package:flutter/src/material/navigation_rail.dart#NavigationRailDestination",
+                                    "args": {
+                                      "icon": {
+                                        "t": "invoke",
+                                        "symbol": "flutter#Icon",
+                                        "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                                        "args": {
+                                          "0": {
+                                            "t": "const",
+                                            "symbol": "flutter#Icons.shelves",
+                                            "value": {
+                                              "t": "expr",
+                                              "source": "Icons.shelves"
+                                            },
+                                            "span": {
+                                              "file": "package:flutter/src/material/icons.dart",
+                                              "line": 23211
+                                            }
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/screens/library_screens.dart",
+                                          "line": 31
+                                        }
+                                      },
+                                      "label": {
+                                        "t": "invoke",
+                                        "symbol": "flutter#Text",
+                                        "decl": "package:flutter/src/widgets/text.dart#Text",
+                                        "args": {
+                                          "0": {
+                                            "t": "literal",
+                                            "value": "Shelf",
+                                            "span": {
+                                              "file": "lib/screens/library_screens.dart",
+                                              "line": 32
+                                            }
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/screens/library_screens.dart",
+                                          "line": 32
+                                        }
+                                      }
+                                    },
+                                    "span": {
+                                      "file": "lib/screens/library_screens.dart",
+                                      "line": 30
+                                    }
+                                  },
+                                  {
+                                    "t": "invoke",
+                                    "symbol": "flutter#NavigationRailDestination",
+                                    "decl": "package:flutter/src/material/navigation_rail.dart#NavigationRailDestination",
+                                    "args": {
+                                      "icon": {
+                                        "t": "invoke",
+                                        "symbol": "flutter#Icon",
+                                        "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                                        "args": {
+                                          "0": {
+                                            "t": "const",
+                                            "symbol": "flutter#Icons.menu_book",
+                                            "value": {
+                                              "t": "expr",
+                                              "source": "Icons.menu_book"
+                                            },
+                                            "span": {
+                                              "file": "package:flutter/src/material/icons.dart",
+                                              "line": 16071
+                                            }
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/screens/library_screens.dart",
+                                          "line": 35
+                                        }
+                                      },
+                                      "label": {
+                                        "t": "invoke",
+                                        "symbol": "flutter#Text",
+                                        "decl": "package:flutter/src/widgets/text.dart#Text",
+                                        "args": {
+                                          "0": {
+                                            "t": "literal",
+                                            "value": "Reading",
+                                            "span": {
+                                              "file": "lib/screens/library_screens.dart",
+                                              "line": 36
+                                            }
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/screens/library_screens.dart",
+                                          "line": 36
+                                        }
+                                      }
+                                    },
+                                    "span": {
+                                      "file": "lib/screens/library_screens.dart",
+                                      "line": 34
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            "span": {
+                              "file": "lib/screens/library_screens.dart",
+                              "line": 26
+                            }
+                          },
+                          {
+                            "t": "invoke",
+                            "symbol": "flutter#Expanded",
+                            "decl": "package:flutter/src/widgets/basic.dart#Expanded",
+                            "args": {
+                              "child": {
+                                "t": "expr",
+                                "source": "child",
+                                "type": "flutter#Widget"
+                              }
+                            },
+                            "span": {
+                              "file": "lib/screens/library_screens.dart",
+                              "line": 40
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    "span": {
+                      "file": "lib/screens/library_screens.dart",
+                      "line": 24
+                    }
+                  },
+                  "else": {
+                    "t": "expr",
+                    "source": "child",
+                    "type": "flutter#Widget"
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 23
+                  }
+                },
+                "bottomNavigationBar": {
+                  "t": "conditional",
+                  "cond": {
+                    "op": "gt",
+                    "left": {
+                      "t": "expr",
+                      "source": "MediaQuery.sizeOf(context).width",
+                      "symbol": "dart:ui#Size.width",
+                      "decl": "dart:ui#Size.width",
+                      "type": "dart:core#double"
+                    },
+                    "right": {
+                      "t": "literal",
+                      "value": 600
+                    }
+                  },
+                  "source": "wide",
+                  "then": {
+                    "t": "literal",
+                    "value": null
+                  },
+                  "else": {
+                    "t": "invoke",
+                    "symbol": "nav_auto_route#LibraryBar",
+                    "decl": "package:nav_auto_route/screens/library_screens.dart#LibraryBar",
+                    "args": {
+                      "tabs": {
+                        "t": "invoke",
+                        "symbol": "auto_route#AutoTabsRouter.of",
+                        "decl": "package:auto_route/src/router/widgets/auto_tabs_router.dart#AutoTabsRouter.of",
+                        "args": {
+                          "0": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext"
+                          }
+                        },
+                        "type": "auto_route#TabsRouter",
+                        "span": {
+                          "file": "lib/screens/library_screens.dart",
+                          "line": 18
+                        }
+                      }
+                    },
+                    "span": {
+                      "file": "lib/screens/library_screens.dart",
+                      "line": 44
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 44
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 20
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 15
+      }
+    },
+    "nav_auto_route#LibraryScreen.build": {
+      "t": "invoke",
+      "symbol": "auto_route#AutoTabsRouter",
+      "decl": "package:auto_route/src/router/widgets/auto_tabs_router.dart#AutoTabsRouter",
+      "args": {
+        "routes": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "nav_auto_route#ShelfRoute",
+              "decl": "package:nav_auto_route/router.gr.dart#ShelfRoute",
+              "args": {},
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 16
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "nav_auto_route#ReadingRoute",
+              "decl": "package:nav_auto_route/router.gr.dart#ReadingRoute",
+              "args": {},
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 16
+              }
+            }
+          ]
+        },
+        "builder": {
+          "t": "closure",
+          "handle": "closure:lib/screens/library_screens.dart:17:16",
+          "params": [
+            "context",
+            "child"
+          ],
+          "returns": [
+            {
+              "t": "invoke",
+              "symbol": "flutter#Scaffold",
+              "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+              "args": {
+                "appBar": {
+                  "t": "invoke",
+                  "symbol": "flutter#AppBar",
+                  "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+                  "args": {
+                    "title": {
+                      "t": "invoke",
+                      "symbol": "flutter#Text",
+                      "decl": "package:flutter/src/widgets/text.dart#Text",
+                      "args": {
+                        "0": {
+                          "t": "literal",
+                          "value": "Library",
+                          "span": {
+                            "file": "lib/screens/library_screens.dart",
+                            "line": 21
+                          }
+                        }
+                      },
+                      "span": {
+                        "file": "lib/screens/library_screens.dart",
+                        "line": 21
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 21
+                  }
+                },
+                "body": {
+                  "t": "conditional",
+                  "cond": {
+                    "op": "gt",
+                    "left": {
+                      "t": "expr",
+                      "source": "MediaQuery.sizeOf(context).width",
+                      "symbol": "dart:ui#Size.width",
+                      "decl": "dart:ui#Size.width",
+                      "type": "dart:core#double"
+                    },
+                    "right": {
+                      "t": "literal",
+                      "value": 600
+                    }
+                  },
+                  "source": "wide",
+                  "then": {
+                    "t": "invoke",
+                    "symbol": "flutter#Row",
+                    "decl": "package:flutter/src/widgets/basic.dart#Row",
+                    "args": {
+                      "children": {
+                        "t": "list",
+                        "items": [
+                          {
+                            "t": "invoke",
+                            "symbol": "flutter#NavigationRail",
+                            "decl": "package:flutter/src/material/navigation_rail.dart#NavigationRail",
+                            "args": {
+                              "selectedIndex": {
+                                "t": "expr",
+                                "source": "tabs.activeIndex",
+                                "symbol": "auto_route#TabsRouter.activeIndex",
+                                "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.activeIndex",
+                                "type": "dart:core#int"
+                              },
+                              "onDestinationSelected": {
+                                "t": "closure",
+                                "handle": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex",
+                                "symbol": "auto_route#TabsRouter.setActiveIndex",
+                                "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex",
+                                "params": [
+                                  "index",
+                                  "notify"
+                                ],
+                                "returns": []
+                              },
+                              "destinations": {
+                                "t": "list",
+                                "items": [
+                                  {
+                                    "t": "invoke",
+                                    "symbol": "flutter#NavigationRailDestination",
+                                    "decl": "package:flutter/src/material/navigation_rail.dart#NavigationRailDestination",
+                                    "args": {
+                                      "icon": {
+                                        "t": "invoke",
+                                        "symbol": "flutter#Icon",
+                                        "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                                        "args": {
+                                          "0": {
+                                            "t": "const",
+                                            "symbol": "flutter#Icons.shelves",
+                                            "value": {
+                                              "t": "expr",
+                                              "source": "Icons.shelves"
+                                            },
+                                            "span": {
+                                              "file": "package:flutter/src/material/icons.dart",
+                                              "line": 23211
+                                            }
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/screens/library_screens.dart",
+                                          "line": 31
+                                        }
+                                      },
+                                      "label": {
+                                        "t": "invoke",
+                                        "symbol": "flutter#Text",
+                                        "decl": "package:flutter/src/widgets/text.dart#Text",
+                                        "args": {
+                                          "0": {
+                                            "t": "literal",
+                                            "value": "Shelf",
+                                            "span": {
+                                              "file": "lib/screens/library_screens.dart",
+                                              "line": 32
+                                            }
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/screens/library_screens.dart",
+                                          "line": 32
+                                        }
+                                      }
+                                    },
+                                    "span": {
+                                      "file": "lib/screens/library_screens.dart",
+                                      "line": 30
+                                    }
+                                  },
+                                  {
+                                    "t": "invoke",
+                                    "symbol": "flutter#NavigationRailDestination",
+                                    "decl": "package:flutter/src/material/navigation_rail.dart#NavigationRailDestination",
+                                    "args": {
+                                      "icon": {
+                                        "t": "invoke",
+                                        "symbol": "flutter#Icon",
+                                        "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                                        "args": {
+                                          "0": {
+                                            "t": "const",
+                                            "symbol": "flutter#Icons.menu_book",
+                                            "value": {
+                                              "t": "expr",
+                                              "source": "Icons.menu_book"
+                                            },
+                                            "span": {
+                                              "file": "package:flutter/src/material/icons.dart",
+                                              "line": 16071
+                                            }
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/screens/library_screens.dart",
+                                          "line": 35
+                                        }
+                                      },
+                                      "label": {
+                                        "t": "invoke",
+                                        "symbol": "flutter#Text",
+                                        "decl": "package:flutter/src/widgets/text.dart#Text",
+                                        "args": {
+                                          "0": {
+                                            "t": "literal",
+                                            "value": "Reading",
+                                            "span": {
+                                              "file": "lib/screens/library_screens.dart",
+                                              "line": 36
+                                            }
+                                          }
+                                        },
+                                        "span": {
+                                          "file": "lib/screens/library_screens.dart",
+                                          "line": 36
+                                        }
+                                      }
+                                    },
+                                    "span": {
+                                      "file": "lib/screens/library_screens.dart",
+                                      "line": 34
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            "span": {
+                              "file": "lib/screens/library_screens.dart",
+                              "line": 26
+                            }
+                          },
+                          {
+                            "t": "invoke",
+                            "symbol": "flutter#Expanded",
+                            "decl": "package:flutter/src/widgets/basic.dart#Expanded",
+                            "args": {
+                              "child": {
+                                "t": "expr",
+                                "source": "child",
+                                "type": "flutter#Widget"
+                              }
+                            },
+                            "span": {
+                              "file": "lib/screens/library_screens.dart",
+                              "line": 40
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    "span": {
+                      "file": "lib/screens/library_screens.dart",
+                      "line": 24
+                    }
+                  },
+                  "else": {
+                    "t": "expr",
+                    "source": "child",
+                    "type": "flutter#Widget"
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 23
+                  }
+                },
+                "bottomNavigationBar": {
+                  "t": "conditional",
+                  "cond": {
+                    "op": "gt",
+                    "left": {
+                      "t": "expr",
+                      "source": "MediaQuery.sizeOf(context).width",
+                      "symbol": "dart:ui#Size.width",
+                      "decl": "dart:ui#Size.width",
+                      "type": "dart:core#double"
+                    },
+                    "right": {
+                      "t": "literal",
+                      "value": 600
+                    }
+                  },
+                  "source": "wide",
+                  "then": {
+                    "t": "literal",
+                    "value": null
+                  },
+                  "else": {
+                    "t": "invoke",
+                    "symbol": "nav_auto_route#LibraryBar",
+                    "decl": "package:nav_auto_route/screens/library_screens.dart#LibraryBar",
+                    "args": {
+                      "tabs": {
+                        "t": "invoke",
+                        "symbol": "auto_route#AutoTabsRouter.of",
+                        "decl": "package:auto_route/src/router/widgets/auto_tabs_router.dart#AutoTabsRouter.of",
+                        "args": {
+                          "0": {
+                            "t": "expr",
+                            "source": "context",
+                            "type": "flutter#BuildContext"
+                          }
+                        },
+                        "type": "auto_route#TabsRouter",
+                        "span": {
+                          "file": "lib/screens/library_screens.dart",
+                          "line": 18
+                        }
+                      }
+                    },
+                    "span": {
+                      "file": "lib/screens/library_screens.dart",
+                      "line": 44
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 44
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 20
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 15
+      }
+    },
+    "nav_auto_route#LibraryBar": {
+      "t": "invoke",
+      "symbol": "flutter#BottomNavigationBar",
+      "decl": "package:flutter/src/material/bottom_navigation_bar.dart#BottomNavigationBar",
+      "args": {
+        "currentIndex": {
+          "t": "expr",
+          "source": "tabs.activeIndex",
+          "symbol": "auto_route#TabsRouter.activeIndex",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.activeIndex",
+          "type": "dart:core#int"
+        },
+        "onTap": {
+          "t": "closure",
+          "handle": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex",
+          "symbol": "auto_route#TabsRouter.setActiveIndex",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex",
+          "params": [
+            "index",
+            "notify"
+          ],
+          "returns": []
+        },
+        "items": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "flutter#BottomNavigationBarItem",
+              "decl": "package:flutter/src/widgets/bottom_navigation_bar_item.dart#BottomNavigationBarItem",
+              "args": {
+                "icon": {
+                  "t": "invoke",
+                  "symbol": "flutter#Icon",
+                  "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                  "args": {
+                    "0": {
+                      "t": "const",
+                      "symbol": "flutter#Icons.shelves",
+                      "value": {
+                        "t": "expr",
+                        "source": "Icons.shelves"
+                      },
+                      "span": {
+                        "file": "package:flutter/src/material/icons.dart",
+                        "line": 23211
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 62
+                  }
+                },
+                "label": {
+                  "t": "literal",
+                  "value": "Shelf",
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 62
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 62
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "flutter#BottomNavigationBarItem",
+              "decl": "package:flutter/src/widgets/bottom_navigation_bar_item.dart#BottomNavigationBarItem",
+              "args": {
+                "icon": {
+                  "t": "invoke",
+                  "symbol": "flutter#Icon",
+                  "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                  "args": {
+                    "0": {
+                      "t": "const",
+                      "symbol": "flutter#Icons.menu_book",
+                      "value": {
+                        "t": "expr",
+                        "source": "Icons.menu_book"
+                      },
+                      "span": {
+                        "file": "package:flutter/src/material/icons.dart",
+                        "line": 16071
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 63
+                  }
+                },
+                "label": {
+                  "t": "literal",
+                  "value": "Reading",
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 63
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 63
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 58
+      }
+    },
+    "nav_auto_route#LibraryBar.build": {
+      "t": "invoke",
+      "symbol": "flutter#BottomNavigationBar",
+      "decl": "package:flutter/src/material/bottom_navigation_bar.dart#BottomNavigationBar",
+      "args": {
+        "currentIndex": {
+          "t": "expr",
+          "source": "tabs.activeIndex",
+          "symbol": "auto_route#TabsRouter.activeIndex",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.activeIndex",
+          "type": "dart:core#int"
+        },
+        "onTap": {
+          "t": "closure",
+          "handle": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex",
+          "symbol": "auto_route#TabsRouter.setActiveIndex",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex",
+          "params": [
+            "index",
+            "notify"
+          ],
+          "returns": []
+        },
+        "items": {
+          "t": "list",
+          "items": [
+            {
+              "t": "invoke",
+              "symbol": "flutter#BottomNavigationBarItem",
+              "decl": "package:flutter/src/widgets/bottom_navigation_bar_item.dart#BottomNavigationBarItem",
+              "args": {
+                "icon": {
+                  "t": "invoke",
+                  "symbol": "flutter#Icon",
+                  "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                  "args": {
+                    "0": {
+                      "t": "const",
+                      "symbol": "flutter#Icons.shelves",
+                      "value": {
+                        "t": "expr",
+                        "source": "Icons.shelves"
+                      },
+                      "span": {
+                        "file": "package:flutter/src/material/icons.dart",
+                        "line": 23211
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 62
+                  }
+                },
+                "label": {
+                  "t": "literal",
+                  "value": "Shelf",
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 62
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 62
+              }
+            },
+            {
+              "t": "invoke",
+              "symbol": "flutter#BottomNavigationBarItem",
+              "decl": "package:flutter/src/widgets/bottom_navigation_bar_item.dart#BottomNavigationBarItem",
+              "args": {
+                "icon": {
+                  "t": "invoke",
+                  "symbol": "flutter#Icon",
+                  "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                  "args": {
+                    "0": {
+                      "t": "const",
+                      "symbol": "flutter#Icons.menu_book",
+                      "value": {
+                        "t": "expr",
+                        "source": "Icons.menu_book"
+                      },
+                      "span": {
+                        "file": "package:flutter/src/material/icons.dart",
+                        "line": 16071
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 63
+                  }
+                },
+                "label": {
+                  "t": "literal",
+                  "value": "Reading",
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 63
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 63
+              }
+            }
+          ]
+        }
+      },
+      "span": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 58
+      }
+    },
+    "nav_auto_route#ShelfScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Your books",
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 74
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/library_screens.dart",
+            "line": 74
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 74
+      }
+    },
+    "nav_auto_route#ShelfScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Your books",
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 74
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/library_screens.dart",
+            "line": 74
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 74
+      }
+    },
+    "nav_auto_route#ReadingScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Now reading",
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 83
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/library_screens.dart",
+            "line": 83
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 83
+      }
+    },
+    "nav_auto_route#ReadingScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Center",
+      "decl": "package:flutter/src/widgets/basic.dart#Center",
+      "args": {
+        "child": {
+          "t": "invoke",
+          "symbol": "flutter#Text",
+          "decl": "package:flutter/src/widgets/text.dart#Text",
+          "args": {
+            "0": {
+              "t": "literal",
+              "value": "Now reading",
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 83
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/library_screens.dart",
+            "line": 83
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/library_screens.dart",
+        "line": 83
+      }
+    },
+    "nav_auto_route#NoteScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Note",
+                  "span": {
+                    "file": "lib/screens/note_screen.dart",
+                    "line": 13
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/note_screen.dart",
+                "line": 13
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/note_screen.dart",
+            "line": 13
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/note_screen.dart:16:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "auto_route#StackRouter.maybePop",
+                      "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.maybePop",
+                      "receiver": {
+                        "t": "invoke",
+                        "symbol": "auto_route#AutoRouterX.router",
+                        "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+                        "receiver": {
+                          "t": "expr",
+                          "source": "context",
+                          "type": "flutter#BuildContext",
+                          "param": "context"
+                        },
+                        "args": {},
+                        "type": "auto_route#StackRouter",
+                        "span": {
+                          "file": "lib/screens/note_screen.dart",
+                          "line": 16
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:async#Future",
+                      "type_args": [
+                        "dart:core#Object"
+                      ],
+                      "span": {
+                        "file": "lib/screens/note_screen.dart",
+                        "line": 16
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Close",
+                      "span": {
+                        "file": "lib/screens/note_screen.dart",
+                        "line": 17
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/note_screen.dart",
+                    "line": 17
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/note_screen.dart",
+                "line": 15
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/note_screen.dart",
+            "line": 14
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/note_screen.dart",
+        "line": 12
+      }
+    },
+    "nav_auto_route#NoteScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Note",
+                  "span": {
+                    "file": "lib/screens/note_screen.dart",
+                    "line": 13
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/note_screen.dart",
+                "line": 13
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/note_screen.dart",
+            "line": 13
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/note_screen.dart:16:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "auto_route#StackRouter.maybePop",
+                      "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.maybePop",
+                      "receiver": {
+                        "t": "invoke",
+                        "symbol": "auto_route#AutoRouterX.router",
+                        "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+                        "receiver": {
+                          "t": "expr",
+                          "source": "context",
+                          "type": "flutter#BuildContext",
+                          "param": "context"
+                        },
+                        "args": {},
+                        "type": "auto_route#StackRouter",
+                        "span": {
+                          "file": "lib/screens/note_screen.dart",
+                          "line": 16
+                        }
+                      },
+                      "args": {},
+                      "type": "dart:async#Future",
+                      "type_args": [
+                        "dart:core#Object"
+                      ],
+                      "span": {
+                        "file": "lib/screens/note_screen.dart",
+                        "line": 16
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Close",
+                      "span": {
+                        "file": "lib/screens/note_screen.dart",
+                        "line": 17
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/note_screen.dart",
+                    "line": 17
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/note_screen.dart",
+                "line": 15
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/note_screen.dart",
+            "line": 14
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/note_screen.dart",
+        "line": 12
+      }
+    },
+    "nav_auto_route#ProfileScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Profile",
+                  "span": {
+                    "file": "lib/screens/profile_screen.dart",
+                    "line": 13
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/profile_screen.dart",
+                "line": 13
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/profile_screen.dart",
+            "line": 13
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/profile_screen.dart:16:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "auto_route#StackRouter.replace",
+                      "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.replace",
+                      "receiver": {
+                        "t": "invoke",
+                        "symbol": "auto_route#AutoRouterX.router",
+                        "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+                        "receiver": {
+                          "t": "expr",
+                          "source": "context",
+                          "type": "flutter#BuildContext",
+                          "param": "context"
+                        },
+                        "args": {},
+                        "type": "auto_route#StackRouter",
+                        "span": {
+                          "file": "lib/screens/profile_screen.dart",
+                          "line": 16
+                        }
+                      },
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "nav_auto_route#HomeRoute",
+                          "decl": "package:nav_auto_route/router.gr.dart#HomeRoute",
+                          "args": {},
+                          "span": {
+                            "file": "lib/screens/profile_screen.dart",
+                            "line": 16
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "type_args": [
+                        "dart:core#Object"
+                      ],
+                      "span": {
+                        "file": "lib/screens/profile_screen.dart",
+                        "line": 16
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Log out",
+                      "span": {
+                        "file": "lib/screens/profile_screen.dart",
+                        "line": 17
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/profile_screen.dart",
+                    "line": 17
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/profile_screen.dart",
+                "line": 15
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/profile_screen.dart",
+            "line": 14
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 12
+      }
+    },
+    "nav_auto_route#ProfileScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Profile",
+                  "span": {
+                    "file": "lib/screens/profile_screen.dart",
+                    "line": 13
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/profile_screen.dart",
+                "line": 13
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/profile_screen.dart",
+            "line": 13
+          }
+        },
+        "body": {
+          "t": "invoke",
+          "symbol": "flutter#Center",
+          "decl": "package:flutter/src/widgets/basic.dart#Center",
+          "args": {
+            "child": {
+              "t": "invoke",
+              "symbol": "flutter#TextButton",
+              "decl": "package:flutter/src/material/text_button.dart#TextButton",
+              "args": {
+                "onPressed": {
+                  "t": "closure",
+                  "handle": "closure:lib/screens/profile_screen.dart:16:22",
+                  "params": [],
+                  "returns": [
+                    {
+                      "t": "invoke",
+                      "symbol": "auto_route#StackRouter.replace",
+                      "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.replace",
+                      "receiver": {
+                        "t": "invoke",
+                        "symbol": "auto_route#AutoRouterX.router",
+                        "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+                        "receiver": {
+                          "t": "expr",
+                          "source": "context",
+                          "type": "flutter#BuildContext",
+                          "param": "context"
+                        },
+                        "args": {},
+                        "type": "auto_route#StackRouter",
+                        "span": {
+                          "file": "lib/screens/profile_screen.dart",
+                          "line": 16
+                        }
+                      },
+                      "args": {
+                        "0": {
+                          "t": "invoke",
+                          "symbol": "nav_auto_route#HomeRoute",
+                          "decl": "package:nav_auto_route/router.gr.dart#HomeRoute",
+                          "args": {},
+                          "span": {
+                            "file": "lib/screens/profile_screen.dart",
+                            "line": 16
+                          }
+                        }
+                      },
+                      "type": "dart:async#Future",
+                      "type_args": [
+                        "dart:core#Object"
+                      ],
+                      "span": {
+                        "file": "lib/screens/profile_screen.dart",
+                        "line": 16
+                      }
+                    }
+                  ]
+                },
+                "child": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Log out",
+                      "span": {
+                        "file": "lib/screens/profile_screen.dart",
+                        "line": 17
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/profile_screen.dart",
+                    "line": 17
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/profile_screen.dart",
+                "line": 15
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/profile_screen.dart",
+            "line": 14
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/profile_screen.dart",
+        "line": 12
+      }
+    },
+    "nav_auto_route#VaultScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Vault",
+                  "span": {
+                    "file": "lib/screens/vault_screens.dart",
+                    "line": 11
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/vault_screens.dart",
+                "line": 11
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/vault_screens.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/vault_screens.dart",
+        "line": 11
+      }
+    },
+    "nav_auto_route#VaultScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Vault",
+                  "span": {
+                    "file": "lib/screens/vault_screens.dart",
+                    "line": 11
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/vault_screens.dart",
+                "line": 11
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/vault_screens.dart",
+            "line": 11
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/vault_screens.dart",
+        "line": 11
+      }
+    },
+    "nav_auto_route#UnlockScreen": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Unlock",
+                  "span": {
+                    "file": "lib/screens/vault_screens.dart",
+                    "line": 22
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/vault_screens.dart",
+                "line": 22
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/vault_screens.dart",
+            "line": 22
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/vault_screens.dart",
+        "line": 22
+      }
+    },
+    "nav_auto_route#UnlockScreen.build": {
+      "t": "invoke",
+      "symbol": "flutter#Scaffold",
+      "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+      "args": {
+        "appBar": {
+          "t": "invoke",
+          "symbol": "flutter#AppBar",
+          "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+          "args": {
+            "title": {
+              "t": "invoke",
+              "symbol": "flutter#Text",
+              "decl": "package:flutter/src/widgets/text.dart#Text",
+              "args": {
+                "0": {
+                  "t": "literal",
+                  "value": "Unlock",
+                  "span": {
+                    "file": "lib/screens/vault_screens.dart",
+                    "line": 22
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/vault_screens.dart",
+                "line": 22
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/vault_screens.dart",
+            "line": 22
+          }
+        }
+      },
+      "span": {
+        "file": "lib/screens/vault_screens.dart",
+        "line": 22
+      }
+    }
+  },
+  "values": {
+    "nav_auto_route#vault": {
+      "t": "const",
+      "symbol": "nav_auto_route#vault",
+      "value": {
+        "t": "invoke",
+        "symbol": "nav_auto_route#Vault",
+        "decl": "package:nav_auto_route/vault_guard.dart#Vault",
+        "args": {},
+        "span": {
+          "file": "lib/vault_guard.dart",
+          "line": 10
+        }
+      },
+      "span": {
+        "file": "lib/vault_guard.dart",
+        "line": 10
+      }
+    }
+  },
+  "constructors": {},
+  "calls": {
+    "closure:lib/screens/home_screen.dart:17:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "auto_route#StackRouter.push",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.push",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "auto_route#AutoRouterX.router",
+            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+            "receiver": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "args": {},
+            "type": "auto_route#StackRouter",
+            "span": {
+              "file": "lib/screens/home_screen.dart",
+              "line": 17
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "nav_auto_route#ProfileRoute",
+              "decl": "package:nav_auto_route/router.gr.dart#ProfileRoute",
+              "args": {},
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 17
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 17
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/home_screen.dart:21:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "auto_route#AutoRouterX.pushRoute",
+          "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.pushRoute",
+          "receiver": {
+            "t": "expr",
+            "source": "context",
+            "type": "flutter#BuildContext",
+            "param": "context"
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "nav_auto_route#NoteRoute",
+              "decl": "package:nav_auto_route/router.gr.dart#NoteRoute",
+              "args": {
+                "id": {
+                  "t": "literal",
+                  "value": 7
+                }
+              },
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 21
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 21
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/home_screen.dart:25:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "auto_route#StackRouter.push",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.push",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "auto_route#AutoRouterX.router",
+            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+            "receiver": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "args": {},
+            "type": "auto_route#StackRouter",
+            "span": {
+              "file": "lib/screens/home_screen.dart",
+              "line": 25
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "nav_auto_route#VaultRoute",
+              "decl": "package:nav_auto_route/router.gr.dart#VaultRoute",
+              "args": {},
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 25
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 25
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/home_screen.dart:29:24": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "auto_route#StackRouter.push",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.push",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "auto_route#AutoRouterX.router",
+            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+            "receiver": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "args": {},
+            "type": "auto_route#StackRouter",
+            "span": {
+              "file": "lib/screens/home_screen.dart",
+              "line": 29
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "nav_auto_route#LibraryRoute",
+              "decl": "package:nav_auto_route/router.gr.dart#LibraryRoute",
+              "args": {},
+              "span": {
+                "file": "lib/screens/home_screen.dart",
+                "line": 29
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/home_screen.dart",
+            "line": 29
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/library_screens.dart:17:16": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "auto_route#AutoTabsRouter.of",
+          "decl": "package:auto_route/src/router/widgets/auto_tabs_router.dart#AutoTabsRouter.of",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext"
+            }
+          },
+          "type": "auto_route#TabsRouter",
+          "span": {
+            "file": "lib/screens/library_screens.dart",
+            "line": 18
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#MediaQuery.sizeOf",
+          "decl": "package:flutter/src/widgets/media_query.dart#MediaQuery.sizeOf",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext"
+            }
+          },
+          "type": "dart:ui#Size",
+          "span": {
+            "file": "lib/screens/library_screens.dart",
+            "line": 19
+          }
+        },
+        "conditions": []
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#Scaffold",
+          "decl": "package:flutter/src/material/scaffold.dart#Scaffold",
+          "args": {
+            "appBar": {
+              "t": "invoke",
+              "symbol": "flutter#AppBar",
+              "decl": "package:flutter/src/material/app_bar.dart#AppBar",
+              "args": {
+                "title": {
+                  "t": "invoke",
+                  "symbol": "flutter#Text",
+                  "decl": "package:flutter/src/widgets/text.dart#Text",
+                  "args": {
+                    "0": {
+                      "t": "literal",
+                      "value": "Library",
+                      "span": {
+                        "file": "lib/screens/library_screens.dart",
+                        "line": 21
+                      }
+                    }
+                  },
+                  "span": {
+                    "file": "lib/screens/library_screens.dart",
+                    "line": 21
+                  }
+                }
+              },
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 21
+              }
+            },
+            "body": {
+              "t": "conditional",
+              "cond": {
+                "op": "gt",
+                "left": {
+                  "t": "expr",
+                  "source": "MediaQuery.sizeOf(context).width",
+                  "symbol": "dart:ui#Size.width",
+                  "decl": "dart:ui#Size.width",
+                  "type": "dart:core#double"
+                },
+                "right": {
+                  "t": "literal",
+                  "value": 600
+                }
+              },
+              "source": "wide",
+              "then": {
+                "t": "invoke",
+                "symbol": "flutter#Row",
+                "decl": "package:flutter/src/widgets/basic.dart#Row",
+                "args": {
+                  "children": {
+                    "t": "list",
+                    "items": [
+                      {
+                        "t": "invoke",
+                        "symbol": "flutter#NavigationRail",
+                        "decl": "package:flutter/src/material/navigation_rail.dart#NavigationRail",
+                        "args": {
+                          "selectedIndex": {
+                            "t": "expr",
+                            "source": "tabs.activeIndex",
+                            "symbol": "auto_route#TabsRouter.activeIndex",
+                            "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.activeIndex",
+                            "type": "dart:core#int"
+                          },
+                          "onDestinationSelected": {
+                            "t": "closure",
+                            "handle": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex",
+                            "symbol": "auto_route#TabsRouter.setActiveIndex",
+                            "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex",
+                            "params": [
+                              "index",
+                              "notify"
+                            ],
+                            "returns": []
+                          },
+                          "destinations": {
+                            "t": "list",
+                            "items": [
+                              {
+                                "t": "invoke",
+                                "symbol": "flutter#NavigationRailDestination",
+                                "decl": "package:flutter/src/material/navigation_rail.dart#NavigationRailDestination",
+                                "args": {
+                                  "icon": {
+                                    "t": "invoke",
+                                    "symbol": "flutter#Icon",
+                                    "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                                    "args": {
+                                      "0": {
+                                        "t": "const",
+                                        "symbol": "flutter#Icons.shelves",
+                                        "value": {
+                                          "t": "expr",
+                                          "source": "Icons.shelves"
+                                        },
+                                        "span": {
+                                          "file": "package:flutter/src/material/icons.dart",
+                                          "line": 23211
+                                        }
+                                      }
+                                    },
+                                    "span": {
+                                      "file": "lib/screens/library_screens.dart",
+                                      "line": 31
+                                    }
+                                  },
+                                  "label": {
+                                    "t": "invoke",
+                                    "symbol": "flutter#Text",
+                                    "decl": "package:flutter/src/widgets/text.dart#Text",
+                                    "args": {
+                                      "0": {
+                                        "t": "literal",
+                                        "value": "Shelf",
+                                        "span": {
+                                          "file": "lib/screens/library_screens.dart",
+                                          "line": 32
+                                        }
+                                      }
+                                    },
+                                    "span": {
+                                      "file": "lib/screens/library_screens.dart",
+                                      "line": 32
+                                    }
+                                  }
+                                },
+                                "span": {
+                                  "file": "lib/screens/library_screens.dart",
+                                  "line": 30
+                                }
+                              },
+                              {
+                                "t": "invoke",
+                                "symbol": "flutter#NavigationRailDestination",
+                                "decl": "package:flutter/src/material/navigation_rail.dart#NavigationRailDestination",
+                                "args": {
+                                  "icon": {
+                                    "t": "invoke",
+                                    "symbol": "flutter#Icon",
+                                    "decl": "package:flutter/src/widgets/icon.dart#Icon",
+                                    "args": {
+                                      "0": {
+                                        "t": "const",
+                                        "symbol": "flutter#Icons.menu_book",
+                                        "value": {
+                                          "t": "expr",
+                                          "source": "Icons.menu_book"
+                                        },
+                                        "span": {
+                                          "file": "package:flutter/src/material/icons.dart",
+                                          "line": 16071
+                                        }
+                                      }
+                                    },
+                                    "span": {
+                                      "file": "lib/screens/library_screens.dart",
+                                      "line": 35
+                                    }
+                                  },
+                                  "label": {
+                                    "t": "invoke",
+                                    "symbol": "flutter#Text",
+                                    "decl": "package:flutter/src/widgets/text.dart#Text",
+                                    "args": {
+                                      "0": {
+                                        "t": "literal",
+                                        "value": "Reading",
+                                        "span": {
+                                          "file": "lib/screens/library_screens.dart",
+                                          "line": 36
+                                        }
+                                      }
+                                    },
+                                    "span": {
+                                      "file": "lib/screens/library_screens.dart",
+                                      "line": 36
+                                    }
+                                  }
+                                },
+                                "span": {
+                                  "file": "lib/screens/library_screens.dart",
+                                  "line": 34
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "span": {
+                          "file": "lib/screens/library_screens.dart",
+                          "line": 26
+                        }
+                      },
+                      {
+                        "t": "invoke",
+                        "symbol": "flutter#Expanded",
+                        "decl": "package:flutter/src/widgets/basic.dart#Expanded",
+                        "args": {
+                          "child": {
+                            "t": "expr",
+                            "source": "child",
+                            "type": "flutter#Widget"
+                          }
+                        },
+                        "span": {
+                          "file": "lib/screens/library_screens.dart",
+                          "line": 40
+                        }
+                      }
+                    ]
+                  }
+                },
+                "span": {
+                  "file": "lib/screens/library_screens.dart",
+                  "line": 24
+                }
+              },
+              "else": {
+                "t": "expr",
+                "source": "child",
+                "type": "flutter#Widget"
+              },
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 23
+              }
+            },
+            "bottomNavigationBar": {
+              "t": "conditional",
+              "cond": {
+                "op": "gt",
+                "left": {
+                  "t": "expr",
+                  "source": "MediaQuery.sizeOf(context).width",
+                  "symbol": "dart:ui#Size.width",
+                  "decl": "dart:ui#Size.width",
+                  "type": "dart:core#double"
+                },
+                "right": {
+                  "t": "literal",
+                  "value": 600
+                }
+              },
+              "source": "wide",
+              "then": {
+                "t": "literal",
+                "value": null
+              },
+              "else": {
+                "t": "invoke",
+                "symbol": "nav_auto_route#LibraryBar",
+                "decl": "package:nav_auto_route/screens/library_screens.dart#LibraryBar",
+                "args": {
+                  "tabs": {
+                    "t": "invoke",
+                    "symbol": "auto_route#AutoTabsRouter.of",
+                    "decl": "package:auto_route/src/router/widgets/auto_tabs_router.dart#AutoTabsRouter.of",
+                    "args": {
+                      "0": {
+                        "t": "expr",
+                        "source": "context",
+                        "type": "flutter#BuildContext"
+                      }
+                    },
+                    "type": "auto_route#TabsRouter",
+                    "span": {
+                      "file": "lib/screens/library_screens.dart",
+                      "line": 18
+                    }
+                  }
+                },
+                "span": {
+                  "file": "lib/screens/library_screens.dart",
+                  "line": 44
+                }
+              },
+              "span": {
+                "file": "lib/screens/library_screens.dart",
+                "line": 44
+              }
+            }
+          },
+          "span": {
+            "file": "lib/screens/library_screens.dart",
+            "line": 20
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/note_screen.dart:16:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "auto_route#StackRouter.maybePop",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.maybePop",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "auto_route#AutoRouterX.router",
+            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+            "receiver": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "args": {},
+            "type": "auto_route#StackRouter",
+            "span": {
+              "file": "lib/screens/note_screen.dart",
+              "line": 16
+            }
+          },
+          "args": {},
+          "type": "dart:async#Future",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/note_screen.dart",
+            "line": 16
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:lib/screens/profile_screen.dart:16:22": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "auto_route#StackRouter.replace",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#StackRouter.replace",
+          "receiver": {
+            "t": "invoke",
+            "symbol": "auto_route#AutoRouterX.router",
+            "decl": "package:auto_route/src/router/auto_router_x.dart#AutoRouterX.router",
+            "receiver": {
+              "t": "expr",
+              "source": "context",
+              "type": "flutter#BuildContext",
+              "param": "context"
+            },
+            "args": {},
+            "type": "auto_route#StackRouter",
+            "span": {
+              "file": "lib/screens/profile_screen.dart",
+              "line": 16
+            }
+          },
+          "args": {
+            "0": {
+              "t": "invoke",
+              "symbol": "nav_auto_route#HomeRoute",
+              "decl": "package:nav_auto_route/router.gr.dart#HomeRoute",
+              "args": {},
+              "span": {
+                "file": "lib/screens/profile_screen.dart",
+                "line": 16
+              }
+            }
+          },
+          "type": "dart:async#Future",
+          "type_args": [
+            "dart:core#Object"
+          ],
+          "span": {
+            "file": "lib/screens/profile_screen.dart",
+            "line": 16
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "closure:package:auto_route/src/router/controller/routing_controller.dart:713:58": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "auto_route#RoutingController.notifyAll",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#RoutingController.notifyAll",
+          "args": {},
+          "span": {
+            "file": "package:auto_route/src/router/controller/routing_controller.dart",
+            "line": 714
+          }
+        },
+        "conditions": []
+      }
+    ],
+    "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.setActiveIndex": [
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "auto_route#TabsRouter.preload",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.preload",
+          "args": {
+            "0": {
+              "t": "expr",
+              "source": "index",
+              "type": "dart:core#int",
+              "param": "index"
+            }
+          },
+          "type": "dart:core#bool",
+          "span": {
+            "file": "package:auto_route/src/router/controller/routing_controller.dart",
+            "line": 708
+          }
+        },
+        "conditions": [
+          {
+            "op": "ne",
+            "left": {
+              "t": "expr",
+              "source": "_activeIndex",
+              "symbol": "auto_route#TabsRouter._activeIndex",
+              "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter._activeIndex",
+              "type": "dart:core#int"
+            },
+            "right": {
+              "t": "expr",
+              "source": "index",
+              "type": "dart:core#int",
+              "param": "index"
+            },
+            "span": {
+              "file": "package:auto_route/src/router/controller/routing_controller.dart",
+              "line": 707
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "flutter#SchedulerBinding.addPostFrameCallback",
+          "decl": "package:flutter/src/scheduler/binding.dart#SchedulerBinding.addPostFrameCallback",
+          "receiver": {
+            "t": "expr",
+            "source": "SchedulerBinding.instance",
+            "symbol": "flutter#SchedulerBinding.instance",
+            "decl": "package:flutter/src/scheduler/binding.dart#SchedulerBinding.instance",
+            "type": "flutter#SchedulerBinding"
+          },
+          "args": {
+            "0": {
+              "t": "closure",
+              "handle": "closure:package:auto_route/src/router/controller/routing_controller.dart:713:58",
+              "params": [
+                "_"
+              ],
+              "returns": []
+            }
+          },
+          "span": {
+            "file": "package:auto_route/src/router/controller/routing_controller.dart",
+            "line": 713
+          }
+        },
+        "conditions": [
+          {
+            "op": "ne",
+            "left": {
+              "t": "expr",
+              "source": "_activeIndex",
+              "symbol": "auto_route#TabsRouter._activeIndex",
+              "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter._activeIndex",
+              "type": "dart:core#int"
+            },
+            "right": {
+              "t": "expr",
+              "source": "index",
+              "type": "dart:core#int",
+              "param": "index"
+            },
+            "span": {
+              "file": "package:auto_route/src/router/controller/routing_controller.dart",
+              "line": 707
+            }
+          },
+          {
+            "op": "test",
+            "value": {
+              "t": "expr",
+              "source": "notify",
+              "type": "dart:core#bool",
+              "param": "notify"
+            },
+            "span": {
+              "file": "package:auto_route/src/router/controller/routing_controller.dart",
+              "line": 711
+            }
+          },
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "test",
+                "value": {
+                  "t": "invoke",
+                  "symbol": "auto_route#TabsRouter.preload",
+                  "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.preload",
+                  "args": {
+                    "0": {
+                      "t": "expr",
+                      "source": "index",
+                      "type": "dart:core#int",
+                      "param": "index"
+                    }
+                  },
+                  "type": "dart:core#bool",
+                  "span": {
+                    "file": "package:auto_route/src/router/controller/routing_controller.dart",
+                    "line": 708
+                  }
+                }
+              },
+              {
+                "op": "ne",
+                "left": {
+                  "t": "expr",
+                  "source": "SchedulerBinding.instance.schedulerPhase",
+                  "symbol": "flutter#SchedulerBinding.schedulerPhase",
+                  "decl": "package:flutter/src/scheduler/binding.dart#SchedulerBinding.schedulerPhase",
+                  "type": "flutter#SchedulerPhase"
+                },
+                "right": {
+                  "t": "const",
+                  "symbol": "flutter#SchedulerPhase.idle",
+                  "value": {
+                    "t": "invoke",
+                    "symbol": "flutter#SchedulerPhase",
+                    "decl": "package:flutter/src/scheduler/binding.dart#SchedulerPhase",
+                    "args": {},
+                    "span": {
+                      "file": "package:flutter/src/scheduler/binding.dart",
+                      "line": 166
+                    }
+                  },
+                  "span": {
+                    "file": "package:flutter/src/scheduler/binding.dart",
+                    "line": 166
+                  }
+                }
+              }
+            ],
+            "span": {
+              "file": "package:auto_route/src/router/controller/routing_controller.dart",
+              "line": 712
+            }
+          }
+        ]
+      },
+      {
+        "call": {
+          "t": "invoke",
+          "symbol": "auto_route#RoutingController.notifyAll",
+          "decl": "package:auto_route/src/router/controller/routing_controller.dart#RoutingController.notifyAll",
+          "args": {},
+          "span": {
+            "file": "package:auto_route/src/router/controller/routing_controller.dart",
+            "line": 717
+          }
+        },
+        "conditions": [
+          {
+            "op": "ne",
+            "left": {
+              "t": "expr",
+              "source": "_activeIndex",
+              "symbol": "auto_route#TabsRouter._activeIndex",
+              "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter._activeIndex",
+              "type": "dart:core#int"
+            },
+            "right": {
+              "t": "expr",
+              "source": "index",
+              "type": "dart:core#int",
+              "param": "index"
+            },
+            "span": {
+              "file": "package:auto_route/src/router/controller/routing_controller.dart",
+              "line": 707
+            }
+          },
+          {
+            "op": "test",
+            "value": {
+              "t": "expr",
+              "source": "notify",
+              "type": "dart:core#bool",
+              "param": "notify"
+            },
+            "span": {
+              "file": "package:auto_route/src/router/controller/routing_controller.dart",
+              "line": 711
+            }
+          },
+          {
+            "op": "not",
+            "arg": {
+              "op": "and",
+              "args": [
+                {
+                  "op": "test",
+                  "value": {
+                    "t": "invoke",
+                    "symbol": "auto_route#TabsRouter.preload",
+                    "decl": "package:auto_route/src/router/controller/routing_controller.dart#TabsRouter.preload",
+                    "args": {
+                      "0": {
+                        "t": "expr",
+                        "source": "index",
+                        "type": "dart:core#int",
+                        "param": "index"
+                      }
+                    },
+                    "type": "dart:core#bool",
+                    "span": {
+                      "file": "package:auto_route/src/router/controller/routing_controller.dart",
+                      "line": 708
+                    }
+                  }
+                },
+                {
+                  "op": "ne",
+                  "left": {
+                    "t": "expr",
+                    "source": "SchedulerBinding.instance.schedulerPhase",
+                    "symbol": "flutter#SchedulerBinding.schedulerPhase",
+                    "decl": "package:flutter/src/scheduler/binding.dart#SchedulerBinding.schedulerPhase",
+                    "type": "flutter#SchedulerPhase"
+                  },
+                  "right": {
+                    "t": "const",
+                    "symbol": "flutter#SchedulerPhase.idle",
+                    "value": {
+                      "t": "invoke",
+                      "symbol": "flutter#SchedulerPhase",
+                      "decl": "package:flutter/src/scheduler/binding.dart#SchedulerPhase",
+                      "args": {},
+                      "span": {
+                        "file": "package:flutter/src/scheduler/binding.dart",
+                        "line": 166
+                      }
+                    },
+                    "span": {
+                      "file": "package:flutter/src/scheduler/binding.dart",
+                      "line": 166
+                    }
+                  }
+                }
+              ]
+            },
+            "span": {
+              "file": "package:auto_route/src/router/controller/routing_controller.dart",
+              "line": 712
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
