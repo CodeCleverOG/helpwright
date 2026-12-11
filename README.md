@@ -12,7 +12,7 @@ and keeps both up to date when the code changes.
 
 <br>
 
-[![Version](https://img.shields.io/badge/version-0.1.0%20beta-A6461A.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.1.0-A6461A.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![No API key](https://img.shields.io/badge/API%20key-not%20needed-brightgreen.svg)](#trust-and-privacy)
 [![No server](https://img.shields.io/badge/no%20server%20·%20no%20telemetry-brightgreen.svg)](#trust-and-privacy)
@@ -46,11 +46,11 @@ When the code changes, Helpwright finds the pages and FAQs the change touched, a
 
 That's the whole interface. Type it in your agent, and Helpwright does what your app needs next.
 
-> **Tested on 19 real Flutter apps.** 98% of the facts we checked by hand were right, and every user-visible change was caught in update tests. [See the results →](#beta-results)
+> **Tested on 19 real Flutter apps.** 98% of the facts we checked by hand were right, and every user-visible change was caught in update tests. [See the results →](#test-results)
 
 <br>
 
-**Contents** · [Get Started](#get-started) · [Why Helpwright](#why-helpwright) · [How it works](#how-it-works) · [The knowledge base](#the-knowledge-base) · [FAQs](#faqs-from-the-knowledge-base) · [Where each file goes](#where-each-file-goes) · [Beta results](#beta-results) · [Trust and privacy](#trust-and-privacy) · [Your agent](#works-with-your-agent) · [Stacks](#one-engine-every-stack) · [What's next](#whats-next) · [Detailed guide](#detailed-guide) · [Troubleshooting](#troubleshooting) · [Questions](#questions) · [Build from source](#build-from-source) · [License](#license)
+**Contents** · [Get Started](#get-started) · [Why Helpwright](#why-helpwright) · [How it works](#how-it-works) · [The knowledge base](#the-knowledge-base) · [FAQs](#faqs-from-the-knowledge-base) · [Where each file goes](#where-each-file-goes) · [Test results](#test-results) · [Trust and privacy](#trust-and-privacy) · [Your agent](#works-with-your-agent) · [Stacks](#one-engine-every-stack) · [What's next](#whats-next) · [Detailed guide](#detailed-guide) · [Troubleshooting](#troubleshooting) · [Questions](#questions) · [Build from source](#build-from-source) · [License](#license)
 
 <br>
 
@@ -309,7 +309,7 @@ After the app changes and the agent updates the docs, export again, then replace
 
 <br>
 
-## Beta results
+## Test results
 
 We tested Helpwright on **19 real Flutter apps** (15 open source), from a handful of screens to more than a hundred. **11 were new to Helpwright**: we scanned them without opening the code first. All runs used Claude Code with Claude Sonnet, and every result was graded by hand against the code.
 
@@ -324,7 +324,7 @@ We tested Helpwright on **19 real Flutter apps** (15 open source), from a handfu
 | **Scan** | Same code, scanned twice | **Byte-identical**, all 19 apps |
 |  | Full run (scan, knowledge base, FAQs) | 10 to 30 minutes |
 
-<sub>Prepared questions were written from each app's code before the run. "Wrong" means the code says otherwise; a few more answers were true but too broad. Beta numbers, November–December 2026; re-measured for each release.</sub>
+<sub>Prepared questions were written from each app's code before the run. "Wrong" means the code says otherwise; a few more answers were true but too broad. Numbers from tests run in November–December 2026; re-measured for each release.</sub>
 
 <br>
 
