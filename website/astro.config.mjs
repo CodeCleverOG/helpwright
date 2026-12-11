@@ -105,9 +105,9 @@ export default defineConfig({
           projectName: siteConfig.name,
           description: siteConfig.description,
           details:
-            'Helpwright is in beta (version ' +
+            'Helpwright ' +
             siteConfig.version +
-            '), for Flutter apps. It runs on your machine with your own AI agent (Claude Code, Cursor or Codex): no API key, no account, no server, no telemetry.',
+            ' supports Flutter apps. It runs on your machine with your own AI agent (Claude Code, Cursor or Codex): no API key, no account, no server, no telemetry.',
         }),
       ],
     }),
