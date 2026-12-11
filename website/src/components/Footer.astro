@@ -7,7 +7,7 @@ import { siteConfig, repoUrl, withBase } from '../site.config';
   <div class="wrap site-footer__inner">
     <div class="site-footer__brand">
       <Wordmark href={withBase('/')} />
-      <p>{siteConfig.version} · {siteConfig.stage}{siteConfig.license && <> · {siteConfig.license}</>}</p>
+      <p>{siteConfig.version}{siteConfig.license && <> · {siteConfig.license}</>}</p>
     </div>
     <nav class="site-footer__nav" aria-label="Footer">
       <a href={withBase('/docs/')}>Docs</a>

@@ -5,7 +5,7 @@ import { siteConfig, repoUrl } from '../../site.config';
 
 <Default><slot /></Default>
 <p class="helpwright-docs-footer">
-  {siteConfig.name} {siteConfig.version} · {siteConfig.stage}
+  {siteConfig.name} {siteConfig.version}
   {siteConfig.license && <> · {siteConfig.license}</>}
   {repoUrl && <> · <a href={repoUrl}>GitHub</a></>}
   · No cookies, no analytics.

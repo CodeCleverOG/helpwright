@@ -68,7 +68,6 @@ const inlineCode = (s: string) =>
       <div class="wrap hero__grid">
         <div class="hero__copy">
           <p class="hero__eyebrow">
-            <span class="pill">{siteConfig.stage[0].toUpperCase() + siteConfig.stage.slice(1)}</span>
             v{siteConfig.version} · Flutter today · React Native, Kotlin and Swift next
           </p>
           <h1 class="hero__title">
@@ -257,12 +256,6 @@ const inlineCode = (s: string) =>
     font-size: 0.8125rem;
     color: var(--ink-muted);
     margin: 0 0 1.5rem;
-  }
-  .pill {
-    color: var(--accent);
-    border: 1px solid currentColor;
-    border-radius: 999px;
-    padding: 0.05rem 0.55rem;
   }
   .hero__title {
     font-family: var(--font-display);
