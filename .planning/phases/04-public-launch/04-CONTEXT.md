@@ -53,3 +53,28 @@ Agreed with the maintainer on 2026-12-11.
 - Exact cell wording within D-08's meaning, the checklist's file and layout, how the social preview image is rebuilt (the existing script or source, if any).
 
 </decisions>
+
+<decisions_after_research>
+## Decisions after research (the maintainer, 2026-12-11)
+
+These replace the matching parts of D-08, D-11 and D-13 above.
+
+- **D-15:** The first diagram's scan box says "a deterministic app graph, no AI". It fits the current box, so the diagram keeps its size; nothing is widened.
+- **D-16:** The "Why Helpwright" table, the whole of it, in the README and the website docs home alike ("What you get" goes):
+
+  |  | By hand | Your agent alone | **Your agent + Helpwright** |
+  |---|---|---|---|
+  | **Starts from** | Memory | The files it opens | A **deterministic** app graph: same code, same graph |
+  | **Coverage** | What someone remembers | What it happened to read | Every screen, task, setting, error and permission, or a reason why not |
+  | **Unknowns** | Found by users | Not listed | Gaps, with file and line |
+  | **Accuracy** | Until the next release | Unchecked | Every citation checked |
+  | **After a change** | Reread everything | Start over | Only what the change touched is rewritten |
+  | **Review** | The writer | You read it all | Every page and FAQ cites its source, so you can check it; you approve each FAQ |
+  | **Cost** | Weeks of writing | Your agent's usage | Your agent's usage; no server, API key or account |
+
+  "Setting" stays in Coverage for now (the maintainer), although validation's coverage check counts screens, tasks, errors and permissions.
+- **D-17:** The opening line "Written by an AI from scratch, it guesses." becomes "Asked alone, your agent writes from whatever it reads, and nothing checks it." in the README and the docs home.
+- **D-18:** The diagram's update line says "only what it touched is rewritten" (`helpwright diff` finds it; the agent rewrites). The knowledge base line says "every fact cited and checked".
+- **D-19:** "Who it's for" stays as it is: the README's existing one is not renamed and the website's section is not added to the README (replaces D-11).
+- **D-20:** The social preview image drops "Beta" from its label line; there is no "Beta results" text in it.
+</decisions_after_research>
