@@ -8,7 +8,8 @@
 ### A technical writer that lives in your code.
 
 It turns your app's code into a complete user manual, writes the FAQs from it,<br>
-and keeps both up to date when the code changes.
+and keeps both up to date when the code changes.<br>
+**Built for support teams and the AI agents that answer your customers.**
 
 <br>
 
@@ -19,14 +20,14 @@ and keeps both up to date when the code changes.
 [![Platforms](https://img.shields.io/badge/macOS%20·%20Linux%20·%20Windows-blue.svg)](#requirements)
 
 [![Flutter](https://img.shields.io/badge/Flutter-supported-02569B.svg?logo=flutter)](#one-engine-every-stack)
-[![More stacks](https://img.shields.io/badge/React%20Native%20·%20Kotlin%20·%20Swift%20·%20React-coming-lightgrey.svg)](#whats-next)
+[![More stacks](https://img.shields.io/badge/React%20Native%20·%20Kotlin%20·%20Swift%20·%20React%20·%20Next.js-coming-lightgrey.svg)](#whats-next)
 [![Agents](https://img.shields.io/badge/Claude%20Code%20·%20Cursor%20·%20Codex-supported-A6461A.svg)](#works-with-your-agent)
 
 </div>
 
 <br>
 
-Every app needs a help center, and almost none has a good one. Written by hand, it takes weeks and is out of date by the next release. Asked alone, your agent writes from whatever it reads, and nothing checks it.
+Every app needs a help center. Written by hand, it takes weeks and is out of date by the next release. Asked alone, your agent writes from whatever it reads, and nothing checks it.
 
 **Helpwright starts from the code.** It maps everything users can see and do in your app into an **app graph**, the same way every time and with no AI. Your AI agent, following the **Helpwright skill**, turns that graph into a **knowledge base**: a complete user manual, with every fact cited and checked. From it, you get:
 
@@ -105,6 +106,7 @@ After a code change, type `/helpwright` again. Helpwright finds what changed, an
 | **After a change** | Reread everything | Start over | Only what the change touched is rewritten |
 | **Review** | The writer | You read it all | Every page and FAQ cites its source, so you can check it; you approve each FAQ |
 | **Cost** | Weeks of writing | Your agent's usage | Your agent's usage; no server, API key or account |
+| **What you get** | Articles to keep up by hand | Text to check line by line | A cited user manual, and FAQs from it, ready for your support platform and your app |
 
 <br>
 
