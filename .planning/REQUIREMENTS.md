@@ -23,10 +23,10 @@ Milestone 1: the public release (v0.1). Each maps to a roadmap phase.
 
 ### Launch
 
-- [ ] **LNCH-01**: The website is deployed on GitHub Pages from this repository and reachable at its public address
-- [ ] **LNCH-02**: The repository has its description, website link and topics set
-- [ ] **LNCH-03**: The repository is public
-- [ ] **LNCH-04**: A first tagged release exists, and the one-line install commands (macOS, Linux, Windows) install that release
+- [x] **LNCH-01**: The website is deployed on GitHub Pages from this repository and reachable at its public address
+- [x] **LNCH-02**: The repository has its description, website link and topics set
+- [x] **LNCH-03**: The repository is public
+- [x] **LNCH-04**: A first tagged release exists, and the one-line install commands (macOS, Linux, Windows) install that release
 
 ### Contributors
 
@@ -75,10 +75,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | CONT-01 | Phase 3 | Complete |
 | CONT-02 | Phase 3 | Complete |
 | CONT-03 | Phase 3 | Complete |
-| LNCH-01 | Phase 4 | Pending |
-| LNCH-02 | Phase 4 | Pending |
-| LNCH-03 | Phase 4 | Pending |
-| LNCH-04 | Phase 4 | Pending |
+| LNCH-01 | Phase 4 | Complete |
+| LNCH-02 | Phase 4 | Complete |
+| LNCH-03 | Phase 4 | Complete |
+| LNCH-04 | Phase 4 | Complete |
 
 **Coverage:**
 - v1 requirements: 14 total

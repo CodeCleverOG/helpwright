@@ -19,7 +19,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: CI on pull requests** - Every pull request runs lint, types, unit tests, the Flutter fixtures, the Dart helper's checks and the website checks (completed 2026-12-11)
 - [x] **Phase 2: Release trust** - Licence notices for what the binaries bundle, build attestations on release archives, workflow actions pinned to commit SHAs (completed 2026-12-11)
 - [x] **Phase 3: Contributor workflow** - CONTRIBUTING explains working through GSD; issue and pull request templates exist (completed 2026-12-11)
-- [ ] **Phase 4: Public launch** - Launch checklist, public repository with its metadata, website on GitHub Pages, first tagged release that the one-line install fetches
+- [x] **Phase 4: Public launch** - Launch checklist, public repository with its metadata, website on GitHub Pages, first tagged release that the one-line install fetches (completed 2026-12-11)
 
 ## Phase Details
 
@@ -91,13 +91,13 @@ Plans:
   7. The "Why Helpwright" section (the README and the website's docs home page) is reviewed before launch: each claim is accurate and backed by the test results or the design (what it adds over a coding agent alone: every screen covered with gaps listed, facts checked against the code, repeatable output, `helpwright diff` for updates, a person approving every answer), the comparison is with a coding agent alone (no separate limits line for now, by the maintainer; Flutter-only stays visible in the badges and "Supported today"), and the README and the website say the same thing.
   8. Helpwright's edge over a coding agent alone is stated where readers meet it, not only in "Why Helpwright": the diagrams, the README's opening and "How it works", and the website's home and docs home name the specific advantage at each step. For example, the first diagram's scan box (`.github/assets/what-helpwright-makes-{light,dark}.svg`, now "the app graph and gaps, no AI") says "a deterministic app graph and gaps, no AI"; the agent step says it writes from checked facts; the diff step says only what a change touched is rewritten. Each wording stays short, true and consistent between the README, the website and the SVG descriptions and alt texts.
 
-**Plans**: 4 plans
+**Plans**: 4/4 plans complete
 
 Plans:
-- [ ] 04-01-PLAN.md — "beta" dropped as a label on the website: the site config and its readers, footers, llms.txt, the docs home, and the social image re-rendered (wave 1)
-- [ ] 04-02-PLAN.md — "Test results" everywhere (the website page, its sidebar entry and links, the README section and badge), and `CHANGELOG.md` reset to one undated 0.1.0 section with its website copy and a test that keeps the copy current (wave 2)
-- [ ] 04-03-PLAN.md — the "Why Helpwright" table and opening line in the README and the docs home, "deterministic" bold once, and the edge at each step in the first diagram (light and dark), its alt texts and both How it works pages (wave 3)
-- [ ] 04-04-PLAN.md — the launch checklist, the Releasing pointer and the project notes, local checks of the branch, then the maintainer's checkpoints: Pages, the merge, the About box, the rule on `main`, the dated changelog, the `v0.1.0` tag, the attestation and the three-system install (wave 4, not autonomous)
+- [x] 04-01-PLAN.md — "beta" dropped as a label on the website: the site config and its readers, footers, llms.txt, the docs home, and the social image re-rendered (wave 1)
+- [x] 04-02-PLAN.md — "Test results" everywhere (the website page, its sidebar entry and links, the README section and badge), and `CHANGELOG.md` reset to one undated 0.1.0 section with its website copy and a test that keeps the copy current (wave 2)
+- [x] 04-03-PLAN.md — the "Why Helpwright" table and opening line in the README and the docs home, "deterministic" bold once, and the edge at each step in the first diagram (light and dark), its alt texts and both How it works pages (wave 3)
+- [x] 04-04-PLAN.md — the launch checklist, the Releasing pointer and the project notes, local checks of the branch, then the maintainer's checkpoints: Pages, the merge, the About box, the rule on `main`, the dated changelog, the `v0.1.0` tag, the attestation and the three-system install (wave 4, not autonomous)
 
 ## Progress
 
@@ -109,4 +109,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. CI on pull requests | 3/3 | Complete    | 2026-12-11 |
 | 2. Release trust | 3/3 | Complete    | 2026-12-11 |
 | 3. Contributor workflow | 1/1 | Complete    | 2026-12-11 |
-| 4. Public launch | 0/4 | Planned | - |
+| 4. Public launch | 4/4 | Complete    | 2026-12-11 |
